@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-01T08:27:49+09:00",
+ "generated_at": "2026-12-01T08:45:01+09:00",
  "today": "2026-12-01",
  "dates": [
   "2026-11-30",
@@ -378,7 +378,7 @@ window.SCHEDULE = {
      ],
      "title": "보니스팍스 윈터 파이널세일! 쇼라 최저가 도전❤️",
      "pgm": "백화점 프리오픈쇼(멀티커머스)",
-     "hot": 3
+     "hot": 2
     },
     {
      "start": "09:00",
@@ -4441,7 +4441,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 9
+     "hot": 10
     },
     {
      "start": "03:00",
@@ -9914,7 +9914,8 @@ window.SCHEDULE = {
      "slot_id": "62163",
      "pgm": "엠앤엠즈 어드벤트 캘린더",
      "title": "12월 이클립스 라이브 특가",
-     "category": "식품"
+     "category": "식품",
+     "hot": 5
     },
     {
      "start": "08:30",
@@ -10215,8 +10216,8 @@ window.SCHEDULE = {
   "dates": [
    "2026-12-01"
   ],
-  "matched": 2,
-  "unmatched": 6
+  "matched": 3,
+  "unmatched": 5
  },
  "fixed": {
   "rows": [
