@@ -2,7 +2,7 @@
  "company": "HD",
  "channel": "showra",
  "month": "2026-11",
- "updated_at": "2026-11-27T12:02:42+09:00",
+ "updated_at": "2026-11-27T18:00:58+09:00",
  "days": {
   "2026-11-01": [
    {
@@ -9030,14 +9030,14 @@
     "start": "21:00",
     "end": "21:59",
     "brand": "보스",
-    "product": "[BOSE] 울트라 오픈 이어버드 2세대",
+    "product": "BOSE 울트라 오픈 이어버드 2세대",
     "price": 359000,
     "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258470686",
     "slot_id": "202611266015",
     "items": [
      {
       "brand": "보스",
-      "product": "[BOSE] 울트라 오픈 이어버드 2세대",
+      "product": "BOSE 울트라 오픈 이어버드 2세대",
       "price": 359000,
       "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258470686"
      }
@@ -9466,6 +9466,25 @@
     "pgm": "[앤드윈] 인바디 체중계 (편성)"
    },
    {
+    "start": "22:00",
+    "end": "22:59",
+    "brand": "SOUP",
+    "product": "[숲] 숏 구스다운 패딩 SCADO30",
+    "price": 195000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2255713997",
+    "slot_id": "202611276024",
+    "items": [
+     {
+      "brand": "SOUP",
+      "product": "[숲] 숏 구스다운 패딩 SCADO30",
+      "price": 195000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2255713997"
+     }
+    ],
+    "title": "[SOUP] 포근한 겨울 의류 최대 혜택💖",
+    "pgm": "[재방] SOUP 여성의류 (멀티커머스팀)"
+   },
+   {
     "start": "23:00",
     "end": "23:59",
     "brand": "CC콜렉트",
@@ -9483,6 +9502,25 @@
     ],
     "title": "CC콜렉트✨ 26FW UPTO 50%▼ + 22%쿠폰",
     "pgm": "현대렐라쇼 (멀티커머스)"
+   },
+   {
+    "start": "23:00",
+    "end": "23:59",
+    "brand": "르크루제",
+    "product": "레뚜알 릴리프 시그니처 냄비24cm 세트 (색상선택) 2837242079314444445",
+    "price": 638000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2256994957",
+    "slot_id": "202611276025",
+    "items": [
+     {
+      "brand": "르크루제",
+      "product": "레뚜알 릴리프 시그니처 냄비24cm 세트 (색상선택) 2837242079314444445",
+      "price": 638000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2256994957"
+     }
+    ],
+    "title": "르크루제 최대 57% OFF",
+    "pgm": "[재방] 르크루제 (멀티커머스)"
    }
   ],
   "2026-11-28": [
@@ -9605,14 +9643,14 @@
     "end": "12:59",
     "brand": "아이러브경북",
     "product": "박가정 수제소시지 220g 4팩 기본/훈제",
-    "price": 32900,
+    "price": 29900,
     "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2252338335",
     "slot_id": "202611286009",
     "items": [
      {
       "brand": "아이러브경북",
       "product": "박가정 수제소시지 220g 4팩 기본/훈제",
-      "price": 32900,
+      "price": 29900,
       "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2252338335"
      }
     ],
@@ -9886,6 +9924,25 @@
     ],
     "title": "[켄트] 믿고 쓰는 칫솔",
     "pgm": "[켄트] 칫솔 (리빙)"
+   },
+   {
+    "start": "11:00",
+    "end": "11:59",
+    "brand": "밋앤밀",
+    "product": "산지직송 김제오이 특품 2kg",
+    "price": 16200,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258354846",
+    "slot_id": "202611296002",
+    "items": [
+     {
+      "brand": "밋앤밀",
+      "product": "산지직송 김제오이 특품 2kg",
+      "price": 16200,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258354846"
+     }
+    ],
+    "title": "김제 산지직송 아삭한 김제 오이 론칭 특별가",
+    "pgm": "[잭슨코리아] 오이 (쇼핑라이브)"
    },
    {
     "start": "12:00",
@@ -10175,6 +10232,25 @@
     "pgm": "백화점 프리오픈쇼(멀티커머스)"
    },
    {
+    "start": "10:00",
+    "end": "10:59",
+    "brand": "에르노",
+    "product": "26FW 여성 다운 자켓 블랙 PI002313D 12017Z 9300",
+    "price": 1235000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2253202097",
+    "slot_id": "202611306006",
+    "items": [
+     {
+      "brand": "에르노",
+      "product": "26FW 여성 다운 자켓 블랙 PI002313D 12017Z 9300",
+      "price": 1235000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2253202097"
+     }
+    ],
+    "title": "[투명쇼] 에르노/막스마라 아우터 특별전",
+    "pgm": "투명쇼 (패션잡화)"
+   },
+   {
     "start": "11:00",
     "end": "11:59",
     "brand": "에클랏",
@@ -10249,6 +10325,25 @@
     ],
     "title": "[한유원] 전라도할매 김치류 & 바른장인 게장 쇼라",
     "pgm": "[바른장인/노스팜] 장류/김치 (일반식품2)"
+   },
+   {
+    "start": "15:00",
+    "end": "15:59",
+    "brand": "라뽐므",
+    "product": "[싱글2장] 라뽐므 40수 호주산 양모 이불 SS(화이트1+화이트1)",
+    "price": 217000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2246979714",
+    "slot_id": "202611306011",
+    "items": [
+     {
+      "brand": "라뽐므",
+      "product": "[싱글2장] 라뽐므 40수 호주산 양모 이불 SS(화이트1+화이트1)",
+      "price": 217000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2246979714"
+     }
+    ],
+    "title": "라뽐므 호주산 100% 양모이불 단 하루 특별가",
+    "pgm": "[잭슨코리아] 라뽐므 침구"
    },
    {
     "start": "16:00",
@@ -10350,14 +10445,14 @@
     "end": "22:59",
     "brand": "핏플랍",
     "product": "핏플랍 여성 IQ-COMFF 스웨이드 집업 앵클부츠 블랙 FT69K2B025",
-    "price": 279000,
+    "price": 223200,
     "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2257020326",
     "slot_id": "202611306017",
     "items": [
      {
       "brand": "핏플랍",
       "product": "핏플랍 여성 IQ-COMFF 스웨이드 집업 앵클부츠 블랙 FT69K2B025",
-      "price": 279000,
+      "price": 223200,
       "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2257020326"
      }
     ],
