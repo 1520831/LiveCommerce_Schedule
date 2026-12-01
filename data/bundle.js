@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-01T10:02:33+09:00",
+ "generated_at": "2026-12-01T10:20:18+09:00",
  "today": "2026-12-01",
  "dates": [
   "2026-11-30",
@@ -378,7 +378,7 @@ window.SCHEDULE = {
      ],
      "title": "보니스팍스 윈터 파이널세일! 쇼라 최저가 도전❤️",
      "pgm": "백화점 프리오픈쇼(멀티커머스)",
-     "hot": 3
+     "hot": 8
     },
     {
      "start": "09:00",
@@ -397,8 +397,7 @@ window.SCHEDULE = {
       }
      ],
      "title": "[헤지스ACC] 겨울 필수템! 머플러&장갑 3만원대부터",
-     "pgm": "백화점 프리오픈쇼(멀티커머스)",
-     "hot": 8
+     "pgm": "백화점 프리오픈쇼(멀티커머스)"
     },
     {
      "start": "11:00",
@@ -1029,7 +1028,7 @@ window.SCHEDULE = {
      "title": "☃️셀렙샵 에디션 26FW 겨울시즌",
      "pgm": "라이브쇼",
      "pgm_cd": "0146",
-     "hot": 2
+     "hot": 3
     },
     {
      "start": "10:00",
@@ -4779,8 +4778,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "푸드",
-     "hot": 10
+     "category": "푸드"
     },
     {
      "start": "09:00",
@@ -4797,8 +4795,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "푸드",
-     "hot": 7
+     "category": "푸드"
     },
     {
      "start": "09:30",
@@ -5194,7 +5191,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "푸드"
+     "category": "푸드",
+     "hot": 2
     },
     {
      "start": "10:00",
@@ -5488,7 +5486,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "라이프"
+     "category": "라이프",
+     "hot": 7
     },
     {
      "start": "10:00",
@@ -6060,7 +6059,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "키즈"
+     "category": "키즈",
+     "hot": 6
     },
     {
      "start": "10:30",
@@ -9917,8 +9917,7 @@ window.SCHEDULE = {
      "slot_id": "62163",
      "pgm": "엠앤엠즈 어드벤트 캘린더",
      "title": "12월 이클립스 라이브 특가",
-     "category": "식품",
-     "hot": 5
+     "category": "식품"
     },
     {
      "start": "08:30",
@@ -10219,8 +10218,8 @@ window.SCHEDULE = {
   "dates": [
    "2026-12-01"
   ],
-  "matched": 6,
-  "unmatched": 3
+  "matched": 5,
+  "unmatched": 4
  },
  "fixed": {
   "rows": [
