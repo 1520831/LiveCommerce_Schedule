@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-01T15:04:48+09:00",
+ "generated_at": "2026-12-01T15:22:22+09:00",
  "today": "2026-12-01",
  "dates": [
   "2026-11-30",
@@ -9472,7 +9472,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "키즈",
-     "hot": 7
+     "hot": 8
     },
     {
      "start": "11:00",
