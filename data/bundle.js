@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-01T12:05:25+09:00",
+ "generated_at": "2026-12-01T12:21:25+09:00",
  "today": "2026-12-01",
  "dates": [
   "2026-11-30",
@@ -2257,7 +2257,7 @@ window.SCHEDULE = {
      "pgm": "스타일 나래이션",
      "pgm_cd": "1116",
      "category": "여성패션",
-     "hot": 5
+     "hot": 4
     },
     {
      "start": "12:00",
@@ -8655,7 +8655,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 4
+     "hot": 5
     },
     {
      "start": "10:30",
