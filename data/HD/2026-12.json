@@ -2,7 +2,7 @@
  "company": "HD",
  "channel": "showra",
  "month": "2026-12",
- "updated_at": "2026-12-01T18:01:27+09:00",
+ "updated_at": "2026-12-01T23:32:11+09:00",
  "days": {
   "2026-12-01": [
    {
@@ -254,16 +254,16 @@
     "start": "19:00",
     "end": "19:59",
     "brand": "니콘",
-    "product": "니콘 NIKKOR Z 600mm f/4 TC VR S+MONARCH M7 8X42쌍안경+H Point 20만",
-    "price": 20980000,
-    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2245390784",
+    "product": "Z TELECONVERTER TC-1.4x",
+    "price": 720000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2247276816",
     "slot_id": "202612016001",
     "items": [
      {
       "brand": "니콘",
-      "product": "니콘 NIKKOR Z 600mm f/4 TC VR S+MONARCH M7 8X42쌍안경+H Point 20만",
-      "price": 20980000,
-      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2245390784"
+      "product": "Z TELECONVERTER TC-1.4x",
+      "price": 720000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2247276816"
      }
     ],
     "title": "이후민 작가와 함께하는 NIKON 라이브",
@@ -464,17 +464,17 @@
    {
     "start": "07:00",
     "end": "07:59",
-    "brand": "골든클레프",
-    "product": "18K 웨이브 스피가 브레이슬릿",
-    "price": 4499000,
-    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2251232952",
+    "brand": "에클랏",
+    "product": "18K 벨리시모 목걸이",
+    "price": 899000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258575733",
     "slot_id": "202612026020",
     "items": [
      {
-      "brand": "골든클레프",
-      "product": "18K 웨이브 스피가 브레이슬릿",
-      "price": 4499000,
-      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2251232952"
+      "brand": "에클랏",
+      "product": "18K 벨리시모 목걸이",
+      "price": 899000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258575733"
      }
     ],
     "title": "[노블리타] 11월 골드피날레 전 상품 사상 최저가도전",
