@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-02T08:00:16+09:00",
+ "generated_at": "2026-12-02T08:22:41+09:00",
  "today": "2026-12-02",
  "dates": [
   "2026-12-01",
@@ -511,7 +511,8 @@ window.SCHEDULE = {
       }
      ],
      "title": "써스데이아일랜드 따뜻한 겨울신상코디 최대55%▼",
-     "pgm": "백화점 프리오픈쇼(멀티커머스)"
+     "pgm": "백화점 프리오픈쇼(멀티커머스)",
+     "hot": 4
     },
     {
      "start": "09:00",
@@ -6435,7 +6436,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 4
+     "hot": 6
     },
     {
      "start": "01:10",
@@ -6808,7 +6809,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크"
+     "category": "테크",
+     "hot": 10
     },
     {
      "start": "10:00",
@@ -21827,8 +21829,8 @@ window.SCHEDULE = {
    "2026-12-01",
    "2026-12-02"
   ],
-  "matched": 8,
-  "unmatched": 9
+  "matched": 10,
+  "unmatched": 8
  },
  "fixed": {
   "rows": [
