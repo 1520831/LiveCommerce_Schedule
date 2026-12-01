@@ -2,7 +2,7 @@
  "company": "HD",
  "channel": "showra",
  "month": "2026-12",
- "updated_at": "2026-12-01T23:32:11+09:00",
+ "updated_at": "2026-12-02T07:01:19+09:00",
  "days": {
   "2026-12-01": [
    {
@@ -86,14 +86,14 @@
     "end": "10:59",
     "brand": "셀린느",
     "product": "미디엄 아바 트리옹프 숄더백 114493DGQ 04LU 탄",
-    "price": 3123000,
+    "price": 2740000,
     "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258048516",
     "slot_id": "202612016005",
     "items": [
      {
       "brand": "셀린느",
       "product": "미디엄 아바 트리옹프 숄더백 114493DGQ 04LU 탄",
-      "price": 3123000,
+      "price": 2740000,
       "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258048516"
      }
     ],
@@ -141,14 +141,14 @@
     "end": "13:59",
     "brand": "스텐팩토리",
     "product": "올스텐 304 이동식 세탁바구니 빨래바구니 2단세트",
-    "price": 129000,
+    "price": 139000,
     "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2244279586",
     "slot_id": "202612016008",
     "items": [
      {
       "brand": "스텐팩토리",
       "product": "올스텐 304 이동식 세탁바구니 빨래바구니 2단세트",
-      "price": 129000,
+      "price": 139000,
       "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2244279586"
      }
     ],
@@ -274,14 +274,14 @@
     "end": "19:59",
     "brand": "셀린느",
     "product": "미디엄 아바 트리옹프 숄더백 114493DGQ 04LU 탄",
-    "price": 3123000,
+    "price": 2740000,
     "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258048516",
     "slot_id": "202612016023",
     "items": [
      {
       "brand": "셀린느",
       "product": "미디엄 아바 트리옹프 숄더백 114493DGQ 04LU 탄",
-      "price": 3123000,
+      "price": 2740000,
       "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258048516"
      }
     ],
@@ -363,25 +363,6 @@
     ],
     "title": "보니스팍스 윈터 파이널세일! 쇼라 최저가 도전❤️",
     "pgm": "[재방] 보니스팍스 의류 (멀티커머스)"
-   },
-   {
-    "start": "22:00",
-    "end": "22:59",
-    "brand": "러브앤쇼",
-    "product": "배색 퍼 하이넥 레더 점퍼 GCGLGJP03 GCGLGJP03",
-    "price": 142200,
-    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258579772",
-    "slot_id": "202612016016",
-    "items": [
-     {
-      "brand": "러브앤쇼",
-      "product": "배색 퍼 하이넥 레더 점퍼 GCGLGJP03 GCGLGJP03",
-      "price": 142200,
-      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258579772"
-     }
-    ],
-    "title": "✨러브앤쇼✨ 베이직스타일의 정석! UP TO 43%▼",
-    "pgm": "[러브앤쇼] 의류 (패션1Lab)"
    },
    {
     "start": "22:00",
@@ -579,20 +560,39 @@
     "start": "13:00",
     "end": "13:59",
     "brand": "맘스미",
-    "product": "BEST팩 (쌀스틱6+떡뻥3+동글이3)",
-    "price": 24900,
-    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258570779",
+    "product": "인기팩 쌀스틱 8봉(사과당근4봉+자색고구마4봉)",
+    "price": 15900,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258570451",
     "slot_id": "202612026006",
     "items": [
      {
       "brand": "맘스미",
-      "product": "BEST팩 (쌀스틱6+떡뻥3+동글이3)",
-      "price": 24900,
-      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258570779"
+      "product": "인기팩 쌀스틱 8봉(사과당근4봉+자색고구마4봉)",
+      "price": 15900,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258570451"
      }
     ],
     "title": "[한유원] 맘스밀 쌀과자 쇼라 특집!",
     "pgm": "[이음새 농업회사법인] 쌀과자 (일반식품2)"
+   },
+   {
+    "start": "14:00",
+    "end": "14:59",
+    "brand": "코아시스",
+    "product": "[쟈스더마] BEST 혼합 앰플 20000 4개",
+    "price": 39600,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258732143",
+    "slot_id": "202612026007",
+    "items": [
+     {
+      "brand": "코아시스",
+      "product": "[쟈스더마] BEST 혼합 앰플 20000 4개",
+      "price": 39600,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258732143"
+     }
+    ],
+    "title": "[코아시스x쟈스더마] 코아시스 압도적 1등 앰플&크림",
+    "pgm": "[코아시스] 쟈스더마 (뷰티브랜드)"
    },
    {
     "start": "15:00",
@@ -1708,6 +1708,65 @@
      }
     ],
     "title": "[SOUP]의 포근한 겨울 의류 UP TO 75%▼",
+    "pgm": "현대렐라쇼 (멀티커머스)"
+   }
+  ],
+  "2026-12-07": [
+   {
+    "start": "14:00",
+    "end": "14:59",
+    "brand": "지센",
+    "product": "(3컬러) 카라 자켓형 덕다운 여성 경량 패딩 LCLWOA25",
+    "price": 104100,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2256324204",
+    "slot_id": "202612076007",
+    "items": [
+     {
+      "brand": "지센",
+      "product": "(3컬러) 카라 자켓형 덕다운 여성 경량 패딩 LCLWOA25",
+      "price": 104100,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2256324204"
+     }
+    ],
+    "title": "[지센] 장희령 PICK! 따뜻한 겨울을 위한 패션",
+    "pgm": "[지센] 여성의류 (패션1Lab)"
+   },
+   {
+    "start": "19:00",
+    "end": "19:59",
+    "brand": "한민금거래소",
+    "product": "24K 순금 미니 하트 반지 1.875g",
+    "price": 483000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2253619003",
+    "slot_id": "202612076012",
+    "items": [
+     {
+      "brand": "한민금거래소",
+      "product": "24K 순금 미니 하트 반지 1.875g",
+      "price": 483000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2253619003"
+     }
+    ],
+    "title": "[한민금거래소] 24K 순금 주얼리&골드바 혜택 폭발",
+    "pgm": "[한민금거래소] 금 (패션잡화)"
+   },
+   {
+    "start": "23:00",
+    "end": "23:59",
+    "brand": "주크",
+    "product": "브이넥 배색카라 레이어드 풀오버 Z264KSK021 Z264KSK021",
+    "price": 259000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258743606",
+    "slot_id": "202612076015",
+    "items": [
+     {
+      "brand": "주크",
+      "product": "브이넥 배색카라 레이어드 풀오버 Z264KSK021 Z264KSK021",
+      "price": 259000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258743606"
+     }
+    ],
+    "title": "쥬크와 함께하는 겨울 이너·아우터 특집 방송📺",
     "pgm": "현대렐라쇼 (멀티커머스)"
    }
   ]
