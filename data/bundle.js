@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-01T09:40:27+09:00",
+ "generated_at": "2026-12-01T10:02:33+09:00",
  "today": "2026-12-01",
  "dates": [
   "2026-11-30",
@@ -398,7 +398,7 @@ window.SCHEDULE = {
      ],
      "title": "[헤지스ACC] 겨울 필수템! 머플러&장갑 3만원대부터",
      "pgm": "백화점 프리오픈쇼(멀티커머스)",
-     "hot": 10
+     "hot": 8
     },
     {
      "start": "11:00",
@@ -4780,7 +4780,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "푸드",
-     "hot": 9
+     "hot": 10
     },
     {
      "start": "09:00",
@@ -4798,7 +4798,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "푸드",
-     "hot": 8
+     "hot": 7
     },
     {
      "start": "09:30",
@@ -9918,7 +9918,7 @@ window.SCHEDULE = {
      "pgm": "엠앤엠즈 어드벤트 캘린더",
      "title": "12월 이클립스 라이브 특가",
      "category": "식품",
-     "hot": 4
+     "hot": 5
     },
     {
      "start": "08:30",
