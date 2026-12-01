@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-01T10:20:18+09:00",
+ "generated_at": "2026-12-01T10:41:19+09:00",
  "today": "2026-12-01",
  "dates": [
   "2026-11-30",
@@ -377,8 +377,7 @@ window.SCHEDULE = {
       }
      ],
      "title": "보니스팍스 윈터 파이널세일! 쇼라 최저가 도전❤️",
-     "pgm": "백화점 프리오픈쇼(멀티커머스)",
-     "hot": 8
+     "pgm": "백화점 프리오픈쇼(멀티커머스)"
     },
     {
      "start": "09:00",
@@ -1028,7 +1027,7 @@ window.SCHEDULE = {
      "title": "☃️셀렙샵 에디션 26FW 겨울시즌",
      "pgm": "라이브쇼",
      "pgm_cd": "0146",
-     "hot": 3
+     "hot": 8
     },
     {
      "start": "10:00",
@@ -5146,7 +5145,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "푸드"
+     "category": "푸드",
+     "hot": 10
     },
     {
      "start": "10:00",
@@ -5192,7 +5192,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "푸드",
-     "hot": 2
+     "hot": 1
     },
     {
      "start": "10:00",
@@ -6060,7 +6060,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "키즈",
-     "hot": 6
+     "hot": 4
     },
     {
      "start": "10:30",
