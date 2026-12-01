@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-01T10:41:19+09:00",
+ "generated_at": "2026-12-01T11:00:27+09:00",
  "today": "2026-12-01",
  "dates": [
   "2026-11-30",
@@ -1026,8 +1026,7 @@ window.SCHEDULE = {
      "slot_id": "32301",
      "title": "☃️셀렙샵 에디션 26FW 겨울시즌",
      "pgm": "라이브쇼",
-     "pgm_cd": "0146",
-     "hot": 8
+     "pgm_cd": "0146"
     },
     {
      "start": "10:00",
@@ -5146,7 +5145,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "푸드",
-     "hot": 10
+     "hot": 9
     },
     {
      "start": "10:00",
@@ -5487,7 +5486,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "라이프",
-     "hot": 7
+     "hot": 8
     },
     {
      "start": "10:00",
@@ -6060,7 +6059,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "키즈",
-     "hot": 4
+     "hot": 5
     },
     {
      "start": "10:30",
@@ -6079,7 +6078,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크"
+     "category": "테크",
+     "hot": 3
     },
     {
      "start": "10:30",
