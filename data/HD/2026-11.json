@@ -2,7 +2,7 @@
  "company": "HD",
  "channel": "showra",
  "month": "2026-11",
- "updated_at": "2026-11-27T18:00:58+09:00",
+ "updated_at": "2026-12-01T12:02:58+09:00",
  "days": {
   "2026-11-01": [
    {
@@ -10232,18 +10232,36 @@
     "pgm": "백화점 프리오픈쇼(멀티커머스)"
    },
    {
+    "start": "09:00",
+    "end": "09:59",
+    "brand": "레코브",
+    "product": "기모절개배럴핏데님팬 LG31F1DP501X LG31F1DP501X",
+    "price": 40400,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258174691",
+    "slot_id": "202611306005",
+    "items": [
+     {
+      "brand": "레코브",
+      "product": "기모절개배럴핏데님팬 LG31F1DP501X LG31F1DP501X",
+      "price": 40400,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258174691"
+     }
+    ],
+    "title": "[레코브] 겨울 데일리룩! 기모팬츠/무스탕 外"
+   },
+   {
     "start": "10:00",
     "end": "10:59",
     "brand": "에르노",
     "product": "26FW 여성 다운 자켓 블랙 PI002313D 12017Z 9300",
-    "price": 1235000,
+    "price": 1269000,
     "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2253202097",
     "slot_id": "202611306006",
     "items": [
      {
       "brand": "에르노",
       "product": "26FW 여성 다운 자켓 블랙 PI002313D 12017Z 9300",
-      "price": 1235000,
+      "price": 1269000,
       "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2253202097"
      }
     ],
@@ -10270,25 +10288,6 @@
     "pgm": "노블리타 (노블레스)"
    },
    {
-    "start": "12:00",
-    "end": "12:59",
-    "brand": "소핀",
-    "product": "[H드엘리사XHmall] 소핀 세탁조 클리너 300ml 1+1개",
-    "price": 19800,
-    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258582928",
-    "slot_id": "202611306008",
-    "items": [
-     {
-      "brand": "소핀",
-      "product": "[H드엘리사XHmall] 소핀 세탁조 클리너 300ml 1+1개",
-      "price": 19800,
-      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258582928"
-     }
-    ],
-    "title": "[인플루언서 마켓] 드엘리사 X 독일 소핀 SOFIN",
-    "pgm": "[쇼핀] 세탁조 클리너 (액티브라이프)"
-   },
-   {
     "start": "13:00",
     "end": "13:59",
     "brand": "헤이데이무드",
@@ -10312,18 +10311,18 @@
     "end": "14:59",
     "brand": "전라도할매",
     "product": "국내산 원재료 겉절이 2kg + 1kg  총 3kg",
-    "price": 17000,
+    "price": 10900,
     "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258113021",
     "slot_id": "202611306010",
     "items": [
      {
       "brand": "전라도할매",
       "product": "국내산 원재료 겉절이 2kg + 1kg  총 3kg",
-      "price": 17000,
+      "price": 10900,
       "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258113021"
      }
     ],
-    "title": "[한유원] 전라도할매 김치류 & 바른장인 게장 쇼라",
+    "title": "[한유원] 전라도할매 겉절이 & 바른장인 게장 쇼라",
     "pgm": "[바른장인/노스팜] 장류/김치 (일반식품2)"
    },
    {
@@ -10349,14 +10348,14 @@
     "start": "16:00",
     "end": "16:59",
     "brand": "아르트몽",
-    "product": "백화수오 딥케어 쿨링 헤어팩 2+2 (300ml x4) +율무콩 미니세트",
+    "product": "아르트몽 백화수오 딥케어 쿨링 헤어팩 2+2 (300ml x4) +율무콩 미니세트",
     "price": 148048,
     "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258496353",
     "slot_id": "202611306012",
     "items": [
      {
       "brand": "아르트몽",
-      "product": "백화수오 딥케어 쿨링 헤어팩 2+2 (300ml x4) +율무콩 미니세트",
+      "product": "아르트몽 백화수오 딥케어 쿨링 헤어팩 2+2 (300ml x4) +율무콩 미니세트",
       "price": 148048,
       "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258496353"
      }
@@ -10387,16 +10386,16 @@
     "start": "18:00",
     "end": "18:59",
     "brand": "스마트카라",
-    "product": "블레이드X 그라나이트S 패키지(스토리지타워 포함) 스마트카라 음식물처리기 5L 건조분쇄형 SC-D0403-A",
-    "price": 759000,
-    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2257534850",
+    "product": "블레이드X 그라나이트S 화강암 스마트카라 음식물처리기 5L 건조분쇄형 SC-D0403-A",
+    "price": 599000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2257121743",
     "slot_id": "202611306014",
     "items": [
      {
       "brand": "스마트카라",
-      "product": "블레이드X 그라나이트S 패키지(스토리지타워 포함) 스마트카라 음식물처리기 5L 건조분쇄형 SC-D0403-A",
-      "price": 759000,
-      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2257534850"
+      "product": "블레이드X 그라나이트S 화강암 스마트카라 음식물처리기 5L 건조분쇄형 SC-D0403-A",
+      "price": 599000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2257121743"
      }
     ],
     "title": "스마트카라 음처기 특집전! 필터 1개 더!",
@@ -10458,6 +10457,24 @@
     ],
     "title": "[핏플랍] BEST 부츠/로퍼 外 최대 30%▼",
     "pgm": "[핏플랍] 슈즈 (멀티커머스)"
+   },
+   {
+    "start": "23:00",
+    "end": "23:59",
+    "brand": "JJ지고트",
+    "product": "울 핸드메이드 와이드 칼라 벨티드 코트 GSBM0CT921 GSBM0CT921",
+    "price": 269000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258245780",
+    "slot_id": "202611306018",
+    "items": [
+     {
+      "brand": "JJ지고트",
+      "product": "울 핸드메이드 와이드 칼라 벨티드 코트 GSBM0CT921 GSBM0CT921",
+      "price": 269000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258245780"
+     }
+    ],
+    "title": "[JJ지고트] 베이직 데일리룩부터 캐주얼 모임룩까지💖"
    }
   ]
  }
