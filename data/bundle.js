@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-01T09:02:38+09:00",
+ "generated_at": "2026-12-01T09:20:42+09:00",
  "today": "2026-12-01",
  "dates": [
   "2026-11-30",
@@ -1027,7 +1027,8 @@ window.SCHEDULE = {
      "slot_id": "32301",
      "title": "☃️셀렙샵 에디션 26FW 겨울시즌",
      "pgm": "라이브쇼",
-     "pgm_cd": "0146"
+     "pgm_cd": "0146",
+     "hot": 7
     },
     {
      "start": "10:00",
@@ -4794,7 +4795,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "푸드"
+     "category": "푸드",
+     "hot": 8
     },
     {
      "start": "09:30",
@@ -9914,7 +9916,7 @@ window.SCHEDULE = {
      "pgm": "엠앤엠즈 어드벤트 캘린더",
      "title": "12월 이클립스 라이브 특가",
      "category": "식품",
-     "hot": 5
+     "hot": 4
     },
     {
      "start": "08:30",
@@ -10215,8 +10217,8 @@ window.SCHEDULE = {
   "dates": [
    "2026-12-01"
   ],
-  "matched": 2,
-  "unmatched": 6
+  "matched": 4,
+  "unmatched": 4
  },
  "fixed": {
   "rows": [
