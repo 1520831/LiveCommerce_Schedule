@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-01T19:00:25+09:00",
+ "generated_at": "2026-12-01T20:00:16+09:00",
  "today": "2026-12-01",
  "dates": [
   "2026-11-30",
@@ -602,7 +602,8 @@ window.SCHEDULE = {
       }
      ],
      "title": "이후민 작가와 함께하는 NIKON 라이브",
-     "pgm": "[니콘] 카메라 (가전)"
+     "pgm": "[니콘] 카메라 (가전)",
+     "hot": 6
     },
     {
      "start": "19:00",
@@ -2560,7 +2561,7 @@ window.SCHEDULE = {
      "pgm": "스타일 나래이션",
      "pgm_cd": "1116",
      "category": "여성패션",
-     "hot": 4
+     "hot": 5
     },
     {
      "start": "12:00",
@@ -7756,7 +7757,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 5
+     "hot": 7
     },
     {
      "start": "10:30",
@@ -8571,8 +8572,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "키즈",
-     "hot": 10
+     "category": "키즈"
     },
     {
      "start": "11:00",
@@ -23358,7 +23358,7 @@ window.SCHEDULE = {
    "2026-12-01"
   ],
   "matched": 9,
-  "unmatched": 6
+  "unmatched": 7
  },
  "fixed": {
   "rows": [
