@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-02T07:02:37+09:00",
+ "generated_at": "2026-12-02T08:00:16+09:00",
  "today": "2026-12-02",
  "dates": [
   "2026-12-01",
@@ -472,7 +472,7 @@ window.SCHEDULE = {
      ],
      "title": "[투명쇼] 몽클레어 후드 패딩 월 3만원대 득템찬스",
      "pgm": "[재방] 투명쇼 (패션잡화)",
-     "hot": 2
+     "hot": 3
     },
     {
      "start": "07:00",
@@ -491,7 +491,8 @@ window.SCHEDULE = {
       }
      ],
      "title": "[노블리타] 11월 골드피날레 전 상품 사상 최저가도전",
-     "pgm": "[재방] 노블리타 (노블레스)"
+     "pgm": "[재방] 노블리타 (노블레스)",
+     "hot": 2
     },
     {
      "start": "08:00",
@@ -6434,7 +6435,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 3
+     "hot": 4
     },
     {
      "start": "01:10",
@@ -21826,8 +21827,8 @@ window.SCHEDULE = {
    "2026-12-01",
    "2026-12-02"
   ],
-  "matched": 7,
-  "unmatched": 11
+  "matched": 8,
+  "unmatched": 9
  },
  "fixed": {
   "rows": [
