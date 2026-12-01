@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-01T11:20:10+09:00",
+ "generated_at": "2026-12-01T11:40:16+09:00",
  "today": "2026-12-01",
  "dates": [
   "2026-11-30",
@@ -6056,8 +6056,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "키즈",
-     "hot": 7
+     "category": "키즈"
     },
     {
      "start": "10:30",
@@ -6077,7 +6076,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 5
+     "hot": 4
     },
     {
      "start": "10:30",
@@ -6579,7 +6578,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "키즈",
-     "hot": 2
+     "hot": 3
     },
     {
      "start": "11:00",
@@ -6661,7 +6660,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "라이프",
-     "hot": 10
+     "hot": 6
     },
     {
      "start": "11:00",
@@ -6829,7 +6828,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "키즈"
+     "category": "키즈",
+     "hot": 7
     },
     {
      "start": "11:00",
@@ -10219,7 +10219,7 @@ window.SCHEDULE = {
    "2026-12-01"
   ],
   "matched": 5,
-  "unmatched": 4
+  "unmatched": 3
  },
  "fixed": {
   "rows": [
