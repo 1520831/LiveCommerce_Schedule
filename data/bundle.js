@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-01T09:20:42+09:00",
+ "generated_at": "2026-12-01T09:40:27+09:00",
  "today": "2026-12-01",
  "dates": [
   "2026-11-30",
@@ -378,7 +378,7 @@ window.SCHEDULE = {
      ],
      "title": "보니스팍스 윈터 파이널세일! 쇼라 최저가 도전❤️",
      "pgm": "백화점 프리오픈쇼(멀티커머스)",
-     "hot": 2
+     "hot": 3
     },
     {
      "start": "09:00",
@@ -397,7 +397,8 @@ window.SCHEDULE = {
       }
      ],
      "title": "[헤지스ACC] 겨울 필수템! 머플러&장갑 3만원대부터",
-     "pgm": "백화점 프리오픈쇼(멀티커머스)"
+     "pgm": "백화점 프리오픈쇼(멀티커머스)",
+     "hot": 10
     },
     {
      "start": "11:00",
@@ -1028,7 +1029,7 @@ window.SCHEDULE = {
      "title": "☃️셀렙샵 에디션 26FW 겨울시즌",
      "pgm": "라이브쇼",
      "pgm_cd": "0146",
-     "hot": 7
+     "hot": 2
     },
     {
      "start": "10:00",
@@ -4778,7 +4779,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "푸드"
+     "category": "푸드",
+     "hot": 9
     },
     {
      "start": "09:00",
@@ -10217,8 +10219,8 @@ window.SCHEDULE = {
   "dates": [
    "2026-12-01"
   ],
-  "matched": 4,
-  "unmatched": 4
+  "matched": 6,
+  "unmatched": 3
  },
  "fixed": {
   "rows": [
