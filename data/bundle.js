@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-01T11:40:16+09:00",
+ "generated_at": "2026-12-01T12:01:20+09:00",
  "today": "2026-12-01",
  "dates": [
   "2026-11-30",
@@ -5190,7 +5190,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "푸드",
-     "hot": 1
+     "hot": 3
     },
     {
      "start": "10:00",
@@ -6578,7 +6578,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "키즈",
-     "hot": 3
+     "hot": 2
     },
     {
      "start": "11:00",
@@ -6660,7 +6660,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "라이프",
-     "hot": 6
+     "hot": 8
     },
     {
      "start": "11:00",
@@ -6829,7 +6829,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "키즈",
-     "hot": 7
+     "hot": 9
     },
     {
      "start": "11:00",
