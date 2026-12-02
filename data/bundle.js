@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-02T17:00:34+09:00",
+ "generated_at": "2026-12-02T17:41:13+09:00",
  "today": "2026-12-02",
  "dates": [
   "2026-12-01",
@@ -2390,7 +2390,7 @@ window.SCHEDULE = {
      "pgm": "맘만하니",
      "pgm_cd": "1100",
      "category": "여성패션",
-     "hot": 9
+     "hot": 10
     },
     {
      "start": "10:00",
@@ -24721,7 +24721,7 @@ window.SCHEDULE = {
    "2026-12-02"
   ],
   "matched": 10,
-  "unmatched": 6
+  "unmatched": 5
  },
  "fixed": {
   "rows": [
