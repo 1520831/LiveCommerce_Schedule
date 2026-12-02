@@ -2,7 +2,7 @@
  "company": "KA",
  "channel": "shoppinglive",
  "month": "2026-12",
- "updated_at": "2026-12-02T12:06:08+09:00",
+ "updated_at": "2026-12-02T18:02:22+09:00",
  "days": {
   "2026-12-01": [
    {
@@ -130,7 +130,7 @@
     "end": "20:26",
     "brand": "에스트라",
     "product": "[대용량트리플] 홀리데이 아토베리어365 크림 150ml 3개 (+홀리데이 담요)",
-    "price": 165000,
+    "price": 127000,
     "link": "https://gift.kakao.com/product/14619457?url=product&cId=14619457",
     "slot_id": "62235",
     "pgm": "에스트라 홀리데이 특집",
@@ -224,8 +224,20 @@
     "category": "키즈"
    },
    {
+    "start": "14:16",
+    "end": "14:59",
+    "brand": "터치그라운드 스니커즈",
+    "product": "터치그라운드 이지롤링 슬라이드 특허받은 족저근막 아치슬리퍼 뮬 통굽 발편한 여름 여성 남성",
+    "price": 49000,
+    "link": "https://store.kakao.com/touchground/products/774098244",
+    "slot_id": "62579",
+    "pgm": "집에서도 따뜻하게",
+    "title": "터치그라운드 따뜻한 털슬리퍼",
+    "category": "패션"
+   },
+   {
     "start": "17:00",
-    "end": "18:30",
+    "end": "18:00",
     "brand": "홍익상회",
     "product": "[홍익상회]  팔팔닭갈비 500g 2인분 x 3팩 100% 닭다리살 진짜 춘천닭갈비",
     "price": 38000,
@@ -252,7 +264,7 @@
     "end": "22:00",
     "brand": "웹투어(주)",
     "product": "[더앤리조트 호텔앤스파 양양] 룸온리 / 조식&가든온 패키지_패키지 연박시 F&B 특전",
-    "price": 65000,
+    "price": 330000,
     "link": "https://store.kakao.com/webtour/products/398787796",
     "slot_id": "62154",
     "pgm": "온천 여행 추천! 더앤리조트",
@@ -276,7 +288,7 @@
     "end": "20:30",
     "brand": "도라지미",
     "product": "목건강 지킴이 수제청 홍도라지 생강 진액청 500g",
-    "price": 24900,
+    "price": 30900,
     "link": "https://store.kakao.com/dorazime/products/88757180",
     "slot_id": "62614",
     "pgm": "겨울 아침 한 포 배도라지즙",
@@ -334,21 +346,21 @@
     "category": "뷰티",
     "rerun": true,
     "rerun_of": "62187"
-   },
-   {
-    "start": "22:30",
-    "end": "00:00",
-    "brand": "터치그라운드 스니커즈",
-    "product": "터치그라운드 이지롤링 슬라이드 특허받은 족저근막 아치슬리퍼 뮬 통굽 발편한 여름 여성 남성",
-    "price": 49000,
-    "link": "https://store.kakao.com/touchground/products/774098244",
-    "slot_id": "62579",
-    "pgm": "집에서도 따뜻하게",
-    "title": "터치그라운드 따뜻한 털슬리퍼",
-    "category": "패션"
    }
   ],
   "2026-12-03": [
+   {
+    "start": "08:00",
+    "end": "09:30",
+    "brand": "에클리스",
+    "product": "에클리스 10중 히알루론산 바이알 앰플 50ml",
+    "price": 35000,
+    "link": "https://store.kakao.com/ecliss/products/744658015",
+    "slot_id": "62646",
+    "pgm": "얼리버드 선착순 50% 특가",
+    "title": "히알루론산/촉촉 바이알앰플",
+    "category": "뷰티"
+   },
    {
     "start": "08:30",
     "end": "11:30",
@@ -381,8 +393,8 @@
     "price": 15000,
     "link": "https://store.kakao.com/honeyjh/products/433048241",
     "slot_id": "62530",
-    "pgm": "진해양봉 카쇼라 앵콜!!!",
-    "title": "프리미엄등급 자연벌꿀 특집!",
+    "pgm": "벌꿀도 등급이 있다는 사실!",
+    "title": "알고 계셨나요? 진짜꿀찬스",
     "category": "식품"
    },
    {
@@ -390,7 +402,7 @@
     "end": "11:30",
     "brand": "샘표 공식 스토어",
     "product": "차오차이 짜장/마파/짬뽕/마라탕 3+3+3 골라담기(+2개 증정)",
-    "price": 19900,
+    "price": 35900,
     "link": "https://store.kakao.com/semiemarket/products/344194955",
     "slot_id": "61994",
     "pgm": "차오차이로 우리집이 맛집",
@@ -414,7 +426,7 @@
     "end": "13:00",
     "brand": "대상웰라이프 공식몰",
     "product": "국내 판매 1위 완전균형영양식 카카오 단독 뉴케어 미니시리즈 4종/클래식/당플랜 외~",
-    "price": 32900,
+    "price": 44000,
     "link": "https://store.kakao.com/dswellife/products/525496677",
     "slot_id": "61991",
     "pgm": "뉴케어 신제품 런칭LIVE",
@@ -711,7 +723,7 @@
     "price": 220000,
     "link": "https://store.kakao.com/jeppetto/products/556557282",
     "slot_id": "62459",
-    "pgm": "제페토하우스 메가맥타일즈",
+    "pgm": "메가맥타일즈",
     "title": "카쇼라 단독 특가 LIVE",
     "category": "키즈"
    },
@@ -755,11 +767,12 @@
     "start": "20:30",
     "end": "22:00",
     "brand": "롯데웰푸드 공식 스토어",
-    "product": "크리스마스 아이스크림 에디션 찰떡아이스 돼지바 구구콘 티코 구성",
+    "product": "크리스마스 과자상자 세트 11종/13종 칸쵸 빼빼로 꼬깔콘등",
     "price": 18900,
-    "link": "https://store.kakao.com/dithings/products/822211916",
+    "link": "https://store.kakao.com/dithings/products/69186272",
     "slot_id": "62572",
     "pgm": "크리스마스 패키지 에디션",
+    "title": "선물상자부터 아이스크림패키지",
     "category": "식품"
    },
    {
@@ -804,7 +817,7 @@
     "start": "10:00",
     "end": "11:30",
     "brand": "킨드나나",
-    "product": "[킨드나나] FW 인기 파자마 겨울 잠옷 74종 특가 모음전",
+    "product": "[킨드나나] FW 인기 신상 파자마 겨울 잠옷 100종 특가 모음전",
     "price": 39800,
     "link": "https://store.kakao.com/kindnana/products/750667264",
     "slot_id": "62475",
@@ -847,6 +860,18 @@
     "pgm": "얼라인랩X카쇼라 마사지기",
     "title": "블랙 컬러 출시 라이브",
     "category": "테크"
+   },
+   {
+    "start": "19:00",
+    "end": "20:30",
+    "brand": "샘샘로스터스",
+    "product": "[스페셜티] 샘샘로스터스 커피원두 싱글 시그니처 블렌드 11종",
+    "price": 26500,
+    "link": "https://store.kakao.com/samsamroasters/products/823826950",
+    "slot_id": "62637",
+    "pgm": "스페셜티 커피원두11종",
+    "title": "프리미엄 로링로스팅 ~40%",
+    "category": "식품"
    },
    {
     "start": "20:30",
@@ -939,7 +964,7 @@
     "end": "11:30",
     "brand": "피에브",
     "product": "피에브 에어워셔 고체탈취제 250g X 3개 [쇼핑백 1개 증정] 실내탈취제 방향제 화장실 하수구 냉장고 냄새 제거",
-    "price": 56400,
+    "price": 54900,
     "link": "https://gift.kakao.com/product/12658647?url=product&cId=12658647",
     "slot_id": "62375",
     "pgm": "피에브 고체탈취제로",
@@ -991,7 +1016,7 @@
     "link": "https://store.kakao.com/mrdangol/products/812713088",
     "slot_id": "62367",
     "pgm": "통영 \"생굴\" 겉절이",
-    "title": "지금만 맛볼수 있는 겨울별미",
+    "title": "지금 맛 볼수 있는 겨울별미",
     "category": "식품"
    },
    {
