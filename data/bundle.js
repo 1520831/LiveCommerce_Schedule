@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-02T10:41:02+09:00",
+ "generated_at": "2026-12-02T11:00:25+09:00",
  "today": "2026-12-02",
  "dates": [
   "2026-12-01",
@@ -509,8 +509,7 @@ window.SCHEDULE = {
       }
      ],
      "title": "써스데이아일랜드 따뜻한 겨울신상코디 최대55%▼",
-     "pgm": "백화점 프리오픈쇼(멀티커머스)",
-     "hot": 10
+     "pgm": "백화점 프리오픈쇼(멀티커머스)"
     },
     {
      "start": "09:00",
@@ -548,7 +547,8 @@ window.SCHEDULE = {
       }
      ],
      "title": "[투명쇼] 막스마라 무스너클 FW패딩 특별가",
-     "pgm": "투명쇼 (패션잡화)"
+     "pgm": "투명쇼 (패션잡화)",
+     "hot": 10
     },
     {
      "start": "11:00",
@@ -2280,7 +2280,7 @@ window.SCHEDULE = {
      "pgm_cd": "1053",
      "category": "가구·침구",
      "cast": "influencer",
-     "hot": 6
+     "hot": 5
     },
     {
      "start": "10:00",
@@ -20884,7 +20884,7 @@ window.SCHEDULE = {
      "pgm": "JHP BIG SALE",
      "title": "창고 대방출 특가전",
      "category": "뷰티",
-     "hot": 7
+     "hot": 6
     },
     {
      "start": "17:00",
