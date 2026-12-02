@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-03T08:01:37+09:00",
+ "generated_at": "2026-12-03T08:20:20+09:00",
  "today": "2026-12-03",
  "dates": [
   "2026-12-02",
@@ -418,7 +418,7 @@ window.SCHEDULE = {
      ],
      "title": "믿을 수 있는 한민금거래소 골드바 핫딜",
      "pgm": "[재방] 한민금거래소 (패션잡화)",
-     "hot": 7
+     "hot": 9
     },
     {
      "start": "07:00",
@@ -457,7 +457,8 @@ window.SCHEDULE = {
       }
      ],
      "title": "[레노마셔츠] 겨울 셔츠外 연말 선물추천 LIVE",
-     "pgm": "백화점 프리오픈쇼(멀티커머스)"
+     "pgm": "백화점 프리오픈쇼(멀티커머스)",
+     "hot": 7
     },
     {
      "start": "09:00",
@@ -21757,8 +21758,8 @@ window.SCHEDULE = {
    "2026-12-02",
    "2026-12-03"
   ],
-  "matched": 8,
-  "unmatched": 7
+  "matched": 9,
+  "unmatched": 6
  },
  "fixed": {
   "rows": [
