@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-03T08:20:20+09:00",
+ "generated_at": "2026-12-03T08:42:32+09:00",
  "today": "2026-12-03",
  "dates": [
   "2026-12-02",
@@ -417,8 +417,7 @@ window.SCHEDULE = {
       }
      ],
      "title": "믿을 수 있는 한민금거래소 골드바 핫딜",
-     "pgm": "[재방] 한민금거래소 (패션잡화)",
-     "hot": 9
+     "pgm": "[재방] 한민금거래소 (패션잡화)"
     },
     {
      "start": "07:00",
@@ -2386,7 +2385,8 @@ window.SCHEDULE = {
      "title": "다시보는 르포엠 겨울 세일💕 스커트/니트/아우터 방송 중 최저가",
      "pgm": "라이브쇼",
      "pgm_cd": "1016",
-     "category": "여성패션"
+     "category": "여성패션",
+     "hot": 8
     },
     {
      "start": "09:00",
@@ -6202,7 +6202,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 4
+     "hot": 6
     },
     {
      "start": "08:00",
@@ -6281,7 +6281,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크"
+     "category": "테크",
+     "hot": 5
     },
     {
      "start": "08:00",
@@ -21758,8 +21759,8 @@ window.SCHEDULE = {
    "2026-12-02",
    "2026-12-03"
   ],
-  "matched": 9,
-  "unmatched": 6
+  "matched": 10,
+  "unmatched": 5
  },
  "fixed": {
   "rows": [
