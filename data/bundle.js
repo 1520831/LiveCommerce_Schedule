@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-02T20:00:14+09:00",
+ "generated_at": "2026-12-02T21:00:14+09:00",
  "today": "2026-12-02",
  "dates": [
   "2026-12-01",
@@ -737,7 +737,8 @@ window.SCHEDULE = {
       }
      ],
      "title": "[현명쇼] 막스마라 울 캐시 월 1만원대▶22점 선착순",
-     "pgm": "현명쇼(노블레스)"
+     "pgm": "현명쇼(노블레스)",
+     "hot": 2
     },
     {
      "start": "21:00",
@@ -2590,7 +2591,7 @@ window.SCHEDULE = {
      "pgm_cd": "1052",
      "category": "유아동",
      "cast": "influencer",
-     "hot": 2
+     "hot": 3
     },
     {
      "start": "10:00",
@@ -7826,7 +7827,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "키즈",
-     "hot": 5
+     "hot": 6
     },
     {
      "start": "10:00",
@@ -8629,7 +8630,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 8
+     "hot": 9
     },
     {
      "start": "11:00",
@@ -8980,7 +8981,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 3
+     "hot": 4
     },
     {
      "start": "14:00",
@@ -10449,7 +10450,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "뷰티"
+     "category": "뷰티",
+     "hot": 10
     },
     {
      "start": "20:00",
@@ -24507,8 +24509,8 @@ window.SCHEDULE = {
    "2026-12-01",
    "2026-12-02"
   ],
-  "matched": 10,
-  "unmatched": 5
+  "matched": 12,
+  "unmatched": 4
  },
  "fixed": {
   "rows": [
