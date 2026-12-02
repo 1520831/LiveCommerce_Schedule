@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-02T13:40:39+09:00",
+ "generated_at": "2026-12-02T14:01:19+09:00",
  "today": "2026-12-02",
  "dates": [
   "2026-12-01",
@@ -2390,7 +2390,7 @@ window.SCHEDULE = {
      "pgm": "맘만하니",
      "pgm_cd": "1100",
      "category": "여성패션",
-     "hot": 10
+     "hot": 8
     },
     {
      "start": "10:00",
@@ -2419,7 +2419,7 @@ window.SCHEDULE = {
      "pgm_cd": "1052",
      "category": "유아동",
      "cast": "influencer",
-     "hot": 2
+     "hot": 1
     },
     {
      "start": "10:00",
@@ -7658,7 +7658,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "키즈",
-     "hot": 5
+     "hot": 3
     },
     {
      "start": "10:00",
@@ -7965,8 +7965,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "라이프",
-     "hot": 3
+     "category": "라이프"
     },
     {
      "start": "11:00",
@@ -8205,8 +8204,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "푸드",
-     "hot": 1
+     "category": "푸드"
     },
     {
      "start": "11:00",
@@ -8463,7 +8461,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 8
+     "hot": 6
     },
     {
      "start": "11:00",
@@ -8608,7 +8606,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크"
+     "category": "테크",
+     "hot": 9
     },
     {
      "start": "11:00",
@@ -8814,7 +8813,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 4
+     "hot": 2
     },
     {
      "start": "14:00",
@@ -24722,8 +24721,8 @@ window.SCHEDULE = {
    "2026-12-01",
    "2026-12-02"
   ],
-  "matched": 12,
-  "unmatched": 5
+  "matched": 11,
+  "unmatched": 6
  },
  "fixed": {
   "rows": [
