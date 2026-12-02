@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-02T21:00:14+09:00",
+ "generated_at": "2026-12-02T22:00:15+09:00",
  "today": "2026-12-02",
  "dates": [
   "2026-12-01",
@@ -738,7 +738,7 @@ window.SCHEDULE = {
      ],
      "title": "[현명쇼] 막스마라 울 캐시 월 1만원대▶22점 선착순",
      "pgm": "현명쇼(노블레스)",
-     "hot": 2
+     "hot": 3
     },
     {
      "start": "21:00",
@@ -757,7 +757,8 @@ window.SCHEDULE = {
       }
      ],
      "title": "[LG정수기] 최신상 모델 최초 공개 핫딜🔥",
-     "pgm": "[LG] 정수기 (렌탈)"
+     "pgm": "[LG] 정수기 (렌탈)",
+     "hot": 2
     },
     {
      "start": "22:00",
@@ -2591,7 +2592,7 @@ window.SCHEDULE = {
      "pgm_cd": "1052",
      "category": "유아동",
      "cast": "influencer",
-     "hot": 3
+     "hot": 4
     },
     {
      "start": "10:00",
@@ -7827,7 +7828,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "키즈",
-     "hot": 6
+     "hot": 7
     },
     {
      "start": "10:00",
@@ -8629,8 +8630,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크",
-     "hot": 9
+     "category": "테크"
     },
     {
      "start": "11:00",
@@ -8981,7 +8981,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 4
+     "hot": 5
     },
     {
      "start": "14:00",
@@ -10450,8 +10450,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "뷰티",
-     "hot": 10
+     "category": "뷰티"
     },
     {
      "start": "20:00",
@@ -24509,7 +24508,7 @@ window.SCHEDULE = {
    "2026-12-01",
    "2026-12-02"
   ],
-  "matched": 12,
+  "matched": 11,
   "unmatched": 4
  },
  "fixed": {
