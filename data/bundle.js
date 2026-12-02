@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-02T09:22:33+09:00",
+ "generated_at": "2026-12-02T09:40:27+09:00",
  "today": "2026-12-02",
  "dates": [
   "2026-12-01",
@@ -472,7 +472,7 @@ window.SCHEDULE = {
      ],
      "title": "[투명쇼] 몽클레어 후드 패딩 월 3만원대 득템찬스",
      "pgm": "[재방] 투명쇼 (패션잡화)",
-     "hot": 8
+     "hot": 10
     },
     {
      "start": "07:00",
@@ -2240,7 +2240,8 @@ window.SCHEDULE = {
      "title": "까사렐 윈터 세일☃️ 방송에서만 추가 할인!",
      "pgm": "라이브쇼",
      "pgm_cd": "0146",
-     "category": "여성패션"
+     "category": "여성패션",
+     "hot": 8
     },
     {
      "start": "09:00",
@@ -6810,8 +6811,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크",
-     "hot": 9
+     "category": "테크"
     },
     {
      "start": "10:00",
