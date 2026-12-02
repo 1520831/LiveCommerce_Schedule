@@ -2,7 +2,7 @@
  "company": "CJ",
  "channel": "liveshow",
  "month": "2026-12",
- "updated_at": "2026-12-02T18:02:15+09:00",
+ "updated_at": "2026-12-02T23:33:20+09:00",
  "days": {
   "2026-12-01": [
    {
@@ -529,15 +529,14 @@
    {
     "start": "11:00",
     "end": "11:59",
-    "brand": "로라메르시에",
-    "product": "[최화정쇼PICK]세럼 바디크림 엠버바닐라 2개 + 핸드크림1개",
-    "price": 144000,
-    "link": "https://item.cjonstyle.com/item/2074057461?channelCode=30002002",
+    "brand": "",
+    "product": "[최화정쇼 프렌즈] 1년에 단 한번! 올해 더 이상 방송 불가 확정!",
+    "price": 0,
+    "link": "https://mlive.cjonstyle.com/m/mlc/main/32314",
     "slot_id": "32314",
     "title": "[최화정쇼 프렌즈] 1년에 단 한번! 올해 더 이상 방송 불가 확정!",
     "pgm": "최화정쇼",
-    "pgm_cd": "1043",
-    "category": "뷰티"
+    "pgm_cd": "1043"
    },
    {
     "start": "11:00",
@@ -763,9 +762,9 @@
     "start": "19:00",
     "end": "19:59",
     "brand": "더엣지",
-    "product": "26FW 버튼업 핑거홀 기모 니팅후드 3종",
-    "price": 75910,
-    "link": "https://item.cjonstyle.com/item/2095447942?channelCode=30002002",
+    "product": "26FW 기모 벨벳 트랙 팬츠",
+    "price": 79900,
+    "link": "https://item.cjonstyle.com/item/2094879512?channelCode=30002002",
     "slot_id": "32317",
     "title": "엣지쇼❤️더엣지 26윈터 세일! 방송 중 혜택가",
     "pgm": "엣지쇼",
@@ -2211,6 +2210,19 @@
     "title": "앤트레디션 X 카루셀리✨플라워팟 램프 특가+비밀쿠폰 찬스!",
     "pgm": "오늘도 카루셀리PICK",
     "pgm_cd": "1071",
+    "category": "가전"
+   },
+   {
+    "start": "21:00",
+    "end": "21:59",
+    "brand": "LG전자",
+    "product": "LG 오브제컬렉션 하이드로타워 HY706RSUABM + 급수키트 + 무빙휠",
+    "price": 1146100,
+    "link": "https://item.cjonstyle.com/item/2095263156?channelCode=30002002",
+    "slot_id": "32550",
+    "title": "LG 하이드로타워, 공기청정기 연말맞이 최대할인👀",
+    "pgm": "전자전능",
+    "pgm_cd": "1020",
     "category": "가전"
    }
   ]
