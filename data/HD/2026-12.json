@@ -2,7 +2,7 @@
  "company": "HD",
  "channel": "showra",
  "month": "2026-12",
- "updated_at": "2026-12-02T23:33:08+09:00",
+ "updated_at": "2026-12-03T07:02:25+09:00",
  "days": {
   "2026-12-01": [
    {
@@ -576,25 +576,6 @@
     "pgm": "[이음새 농업회사법인] 쌀과자 (일반식품2)"
    },
    {
-    "start": "14:00",
-    "end": "14:59",
-    "brand": "코아시스",
-    "product": "[쟈스더마] BEST 혼합 앰플 20000 4개",
-    "price": 39600,
-    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258732143",
-    "slot_id": "202612026007",
-    "items": [
-     {
-      "brand": "코아시스",
-      "product": "[쟈스더마] BEST 혼합 앰플 20000 4개",
-      "price": 39600,
-      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258732143"
-     }
-    ],
-    "title": "[코아시스x쟈스더마] 코아시스 압도적 1등 앰플&크림",
-    "pgm": "[코아시스] 쟈스더마 (뷰티브랜드)"
-   },
-   {
     "start": "15:00",
     "end": "15:59",
     "brand": "밋앤밀",
@@ -1075,16 +1056,16 @@
     "start": "20:00",
     "end": "20:59",
     "brand": "입생로랑뷰티",
-    "product": "[입생로랑 뷰티]오일 글로스 + 미니 립 라이너 홀리데이 세트",
-    "price": 55000,
-    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2257739672",
+    "product": "[입생로랑 뷰티][LIVE] 메쉬 핑크 쿠션 세트(+리브르 7.5ml+러브누드 미니어처 07)",
+    "price": 114000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2252525230",
     "slot_id": "202612036014",
     "items": [
      {
       "brand": "입생로랑뷰티",
-      "product": "[입생로랑 뷰티]오일 글로스 + 미니 립 라이너 홀리데이 세트",
-      "price": 55000,
-      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2257739672"
+      "product": "[입생로랑 뷰티][LIVE] 메쉬 핑크 쿠션 세트(+리브르 7.5ml+러브누드 미니어처 07)",
+      "price": 114000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2252525230"
      }
     ],
     "title": "[입생로랑] 홀리데이 기프트 셀렉션🎁",
@@ -1344,14 +1325,14 @@
     "end": "16:59",
     "brand": "실리밀리(Silimili)",
     "product": "[실리밀리] 오리지널 스탠딩 실리콘지퍼백 200ml (열탕 냉동 전자레인지)",
-    "price": 9800,
+    "price": 7900,
     "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258589894",
     "slot_id": "202612046009",
     "items": [
      {
       "brand": "실리밀리(Silimili)",
       "product": "[실리밀리] 오리지널 스탠딩 실리콘지퍼백 200ml (열탕 냉동 전자레인지)",
-      "price": 9800,
+      "price": 7900,
       "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258589894"
      }
     ],
@@ -1977,14 +1958,14 @@
     "end": "12:59",
     "brand": "쿠쿠",
     "product": "10%쿠폰 쿠쿠 트윈프레셔 마스터셰프 저당밥솥 사일런스 오브제 6인용 CRP-OHNLLR0610FGW",
-    "price": 518000,
+    "price": 575000,
     "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2240336805",
     "slot_id": "202612076005",
     "items": [
      {
       "brand": "쿠쿠",
       "product": "10%쿠폰 쿠쿠 트윈프레셔 마스터셰프 저당밥솥 사일런스 오브제 6인용 CRP-OHNLLR0610FGW",
-      "price": 518000,
+      "price": 575000,
       "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2240336805"
      }
     ],
@@ -2066,6 +2047,160 @@
     ],
     "title": "쥬크와 함께하는 겨울 이너·아우터 특집 방송📺",
     "pgm": "현대렐라쇼 (멀티커머스)"
+   }
+  ],
+  "2026-12-08": [
+   {
+    "start": "08:00",
+    "end": "08:59",
+    "brand": "스튜디오톰보이",
+    "product": "[톰보이] 체크 배색 포인트 롱 코트 (9166411883) 9166411883",
+    "price": 299000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258137871",
+    "slot_id": "202612086002",
+    "items": [
+     {
+      "brand": "스튜디오톰보이",
+      "product": "[톰보이] 체크 배색 포인트 롱 코트 (9166411883) 9166411883",
+      "price": 299000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258137871"
+     }
+    ],
+    "title": "[스튜디오톰보이]만의 감각적인 이너·아우터 방송📺",
+    "pgm": "백화점 프리오픈쇼(멀티커머스)"
+   },
+   {
+    "start": "09:00",
+    "end": "09:59",
+    "brand": "소다",
+    "product": "여성 장식 탈부착 앵클부츠 5CM (ERB602 LC10) ERB602LC10",
+    "price": 209000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258750408",
+    "slot_id": "202612086003",
+    "items": [
+     {
+      "brand": "소다",
+      "product": "여성 장식 탈부착 앵클부츠 5CM (ERB602 LC10) ERB602LC10",
+      "price": 209000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258750408"
+     }
+    ],
+    "title": "[소다] 인기슈즈 방송 중 최대 70%▼",
+    "pgm": "백화점 프리오픈쇼(멀티커머스)"
+   },
+   {
+    "start": "11:00",
+    "end": "11:59",
+    "brand": "레고",
+    "product": "시티 60367 여객기 [공식]",
+    "price": 154900,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2153874994",
+    "slot_id": "202612086005",
+    "items": [
+     {
+      "brand": "레고",
+      "product": "시티 60367 여객기 [공식]",
+      "price": 154900,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2153874994"
+     }
+    ],
+    "title": "[LEGO/레고공식] 크리스마스 선물 준비 🎁",
+    "pgm": "육아일기"
+   },
+   {
+    "start": "12:00",
+    "end": "12:59",
+    "brand": "골드앤",
+    "product": "[당일출고]골드앤 24K 순금 크리스마스 오브제 카드 1종 [별]",
+    "price": 159600,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258610430",
+    "slot_id": "202612086006",
+    "items": [
+     {
+      "brand": "골드앤",
+      "product": "[당일출고]골드앤 24K 순금 크리스마스 오브제 카드 1종 [별]",
+      "price": 159600,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258610430"
+     }
+    ],
+    "title": "[골드앤] 황금빛 가치를 소장하다",
+    "pgm": "[골드앤] 주얼리 (패션잡화)"
+   },
+   {
+    "start": "16:00",
+    "end": "16:59",
+    "brand": "듀엘",
+    "product": "[라이브무료반품][듀엘] 하이넥 패딩 페이크퍼 베스트 _D264PSG346",
+    "price": 276500,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258768425",
+    "slot_id": "202612086010",
+    "items": [
+     {
+      "brand": "듀엘",
+      "product": "[라이브무료반품][듀엘] 하이넥 패딩 페이크퍼 베스트 _D264PSG346",
+      "price": 276500,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258768425"
+     }
+    ],
+    "title": "💙듀엘 WINTER LIVE ~83%OFF",
+    "pgm": "[듀엘] 여성의류 (패션1Lab)"
+   },
+   {
+    "start": "17:00",
+    "end": "17:59",
+    "brand": "데상트",
+    "product": "[데상트공식] 여성 기모 하이넥 긴팔 티셔츠 SR322STL91",
+    "price": 99000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2253740368",
+    "slot_id": "202612086018",
+    "items": [
+     {
+      "brand": "데상트",
+      "product": "[데상트공식] 여성 기모 하이넥 긴팔 티셔츠 SR322STL91",
+      "price": 99000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2253740368"
+     }
+    ],
+    "title": "[데상트] 우먼스 다운자켓/기모셋업 라이브 특별 혜택",
+    "pgm": "[데상트] 스포츠의류 (레포츠)"
+   },
+   {
+    "start": "18:00",
+    "end": "18:59",
+    "brand": "빌레로이앤보흐",
+    "product": "[빌레로이앤보흐] 크리스마스에디션 2026 브런치 2p세트",
+    "price": 194000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258558849",
+    "slot_id": "202612086011",
+    "items": [
+     {
+      "brand": "빌레로이앤보흐",
+      "product": "[빌레로이앤보흐] 크리스마스에디션 2026 브런치 2p세트",
+      "price": 194000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258558849"
+     }
+    ],
+    "title": "현대백화점 빌레로이앤보흐 컴백 ★",
+    "pgm": "[빌레로이앤보흐] 주방용품 (멀티커머스)"
+   },
+   {
+    "start": "20:00",
+    "end": "20:59",
+    "brand": "금성침대",
+    "product": "(비밀)베드리움 파인드 LED 서랍형침대SS+릴렉서 허리특허 유로탑(M)",
+    "price": 649000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2250166711",
+    "slot_id": "202612086012",
+    "items": [
+     {
+      "brand": "금성침대",
+      "product": "(비밀)베드리움 파인드 LED 서랍형침대SS+릴렉서 허리특허 유로탑(M)",
+      "price": 649000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2250166711"
+     }
+    ],
+    "title": "[금성침대 베드리움] 쇼라 연말결산",
+    "pgm": "[금성침대] 침대 (리빙)"
    }
   ]
  }
