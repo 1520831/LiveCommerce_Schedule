@@ -2,7 +2,7 @@
  "company": "HD",
  "channel": "showra",
  "month": "2026-12",
- "updated_at": "2026-12-02T07:01:19+09:00",
+ "updated_at": "2026-12-02T12:05:33+09:00",
  "days": {
   "2026-12-01": [
    {
@@ -236,14 +236,14 @@
     "end": "18:59",
     "brand": "조지루시",
     "product": "[공식판매점] 조지루시 가열식 가습기 하이 파워 4L 공식 AS가능 EE-TAH60K",
-    "price": 379000,
+    "price": 420120,
     "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2253255502",
     "slot_id": "202612016013",
     "items": [
      {
       "brand": "조지루시",
       "product": "[공식판매점] 조지루시 가열식 가습기 하이 파워 4L 공식 AS가능 EE-TAH60K",
-      "price": 379000,
+      "price": 420120,
       "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2253255502"
      }
     ],
@@ -264,6 +264,12 @@
       "product": "Z TELECONVERTER TC-1.4x",
       "price": 720000,
       "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2247276816"
+     },
+     {
+      "brand": "니콘",
+      "product": "니콘 NIKKOR Z 600mm f/4 TC VR S",
+      "price": 20980000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2245390784"
      }
     ],
     "title": "이후민 작가와 함께하는 NIKON 라이브",
@@ -331,14 +337,14 @@
     "end": "21:59",
     "brand": "한국귀금속보석거래소",
     "product": "24K 순금 행운의 부적 0.1g 카드 한귀보 미니골드바",
-    "price": 47800,
+    "price": 48500,
     "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258348580",
     "slot_id": "202612016015",
     "items": [
      {
       "brand": "한국귀금속보석거래소",
       "product": "24K 순금 행운의 부적 0.1g 카드 한귀보 미니골드바",
-      "price": 47800,
+      "price": 48500,
       "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258348580"
      }
     ],
@@ -407,14 +413,14 @@
     "end": "23:59",
     "brand": "한국귀금속보석거래소",
     "product": "24K 순금 행운의 부적 0.1g 카드 한귀보 미니골드바",
-    "price": 47800,
+    "price": 48500,
     "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258348580",
     "slot_id": "202612016025",
     "items": [
      {
       "brand": "한국귀금속보석거래소",
       "product": "24K 순금 행운의 부적 0.1g 카드 한귀보 미니골드바",
-      "price": 47800,
+      "price": 48500,
       "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258348580"
      }
     ],
@@ -521,17 +527,17 @@
    {
     "start": "11:00",
     "end": "11:59",
-    "brand": "메타다이아몬드",
-    "product": "메타다아아몬드 14K 리얼진주 귀걸이",
-    "price": 49000,
-    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258507939",
+    "brand": "GMX",
+    "product": "24K 순금 3.75g 골드바",
+    "price": 780800,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258510011",
     "slot_id": "202612026004",
     "items": [
      {
-      "brand": "메타다이아몬드",
-      "product": "메타다아아몬드 14K 리얼진주 귀걸이",
-      "price": 49000,
-      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258507939"
+      "brand": "GMX",
+      "product": "24K 순금 3.75g 골드바",
+      "price": 780800,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258510011"
      }
     ],
     "title": "[메타다이아몬드]골드바/18K/다이아 주얼리 특별혜택전",
@@ -694,14 +700,14 @@
     "end": "20:59",
     "brand": "버버리",
     "product": "후디드 벨트 롱 다운 패딩(81052081)",
-    "price": 2389000,
+    "price": 2289000,
     "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2257709324",
     "slot_id": "202612026013",
     "items": [
      {
       "brand": "버버리",
       "product": "후디드 벨트 롱 다운 패딩(81052081)",
-      "price": 2389000,
+      "price": 2289000,
       "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2257709324"
      }
     ],
@@ -1327,6 +1333,25 @@
     "pgm": "[휴롬] 착즙기 (가전)"
    },
    {
+    "start": "20:00",
+    "end": "20:59",
+    "brand": "스노야",
+    "product": "[SNOYA]스노야 울캐시 컬러 집업니트",
+    "price": 189000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2243276524",
+    "slot_id": "202612046013",
+    "items": [
+     {
+      "brand": "스노야",
+      "product": "[SNOYA]스노야 울캐시 컬러 집업니트",
+      "price": 189000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2243276524"
+     }
+    ],
+    "title": "[스노야] 컬러테라피 브랜드 스노야! 최대 56%▼",
+    "pgm": "[스노야] 의류 (패션3Lab)"
+   },
+   {
     "start": "21:00",
     "end": "21:59",
     "brand": "에바큐브",
@@ -1344,6 +1369,25 @@
     ],
     "title": "★프리미엄 소재의 명가, 에바큐브★",
     "pgm": "[에바큐브] 의류 (패션2Lab)"
+   },
+   {
+    "start": "23:00",
+    "end": "23:59",
+    "brand": "모노크롬",
+    "product": "챔버경량다운베스트M264PD04 M264PD04",
+    "price": 269000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258744789",
+    "slot_id": "202612046016",
+    "items": [
+     {
+      "brand": "모노크롬",
+      "product": "챔버경량다운베스트M264PD04 M264PD04",
+      "price": 269000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258744789"
+     }
+    ],
+    "title": "모노크롬 연말 결산! 추가 OFF🔻+7% 카드혜택❤️",
+    "pgm": "현대렐라쇼 (멀티커머스)"
    }
   ],
   "2026-12-05": [
@@ -1382,7 +1426,7 @@
       "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2253448800"
      }
     ],
-    "title": "[코데즈컴바인] UP TO 65%▼ 방송특가 OPEN⭐",
+    "title": "[코데즈컴바인] UP TO 65%▼ 방송특별가OPEN⭐",
     "pgm": "백화점 프리오픈쇼(멀티커머스)"
    },
    {
@@ -1420,7 +1464,7 @@
       "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2253180309"
      }
     ],
-    "title": "[경동나비엔] 경동매트 단독 특가! 추가 쿠폰+카드할인",
+    "title": "[경동나비엔] 경동매트 단독 특별가💛 쿠폰+카드할인",
     "pgm": "[경동] 온수매트 (가전)"
    },
    {
@@ -1481,6 +1525,25 @@
     "pgm": "[잭슨코리아] 유자 (쇼핑라이브)"
    },
    {
+    "start": "18:00",
+    "end": "18:59",
+    "brand": "힘펠",
+    "product": "[본사공식] 힘펠환풍기 휴젠뜨 노바 FHD2-C150P NOVA 욕실 화장실 온풍 제습 자가설치",
+    "price": 429000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2239989547",
+    "slot_id": "202612056006",
+    "items": [
+     {
+      "brand": "힘펠",
+      "product": "[본사공식] 힘펠환풍기 휴젠뜨 노바 FHD2-C150P NOVA 욕실 화장실 온풍 제습 자가설치",
+      "price": 429000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2239989547"
+     }
+    ],
+    "title": "힘펠 욕실환풍기 겨울특가",
+    "pgm": "[힘펠] 환풍기 (가전)"
+   },
+   {
     "start": "20:00",
     "end": "20:59",
     "brand": "헤르마",
@@ -1532,6 +1595,12 @@
       "product": "[JJQUEEN] 카트린 벨벳 리본핀 HR382",
       "price": 39600,
       "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258611927"
+     },
+     {
+      "brand": "JJ퀸",
+      "product": "[JJQUEEN] 플로렌스 레이스 리본핀 HR2276",
+      "price": 99000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258739945"
      }
     ],
     "title": "[JJ QUEEN] 고급 헤어주얼리 타임 찬스 특별가",
@@ -1692,6 +1761,25 @@
     "pgm": "[오운] 주얼리 (패션잡화)"
    },
    {
+    "start": "21:00",
+    "end": "21:59",
+    "brand": "다우닝가구",
+    "product": "[다우닝] 클로 3인 전체 천연가죽 소파 [11/29 17시 상품권5만+클리너]",
+    "price": 1980000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2240411570",
+    "slot_id": "202612066020",
+    "items": [
+     {
+      "brand": "다우닝가구",
+      "product": "[다우닝] 클로 3인 전체 천연가죽 소파 [11/29 17시 상품권5만+클리너]",
+      "price": 1980000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2240411570"
+     }
+    ],
+    "title": "[다우닝] 20%쿠폰 + 3% 깜짝쿠폰",
+    "pgm": "[재방] 다우닝 소파 (리빙)"
+   },
+   {
     "start": "23:00",
     "end": "23:59",
     "brand": "SOUP",
@@ -1712,6 +1800,44 @@
    }
   ],
   "2026-12-07": [
+   {
+    "start": "08:00",
+    "end": "08:59",
+    "brand": "레노마",
+    "product": "[뤼드레노마] 캐시미어혼방 헤링본 핸드메이드 자켓 (R2G41HJK030) R2G41HJK030",
+    "price": 168000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258392713",
+    "slot_id": "202612076001",
+    "items": [
+     {
+      "brand": "레노마",
+      "product": "[뤼드레노마] 캐시미어혼방 헤링본 핸드메이드 자켓 (R2G41HJK030) R2G41HJK030",
+      "price": 168000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258392713"
+     }
+    ],
+    "title": "레노마 윈터 파이널 세일! 쇼라 혜택 2만원대부터❤️",
+    "pgm": "백화점 프리오픈쇼(멀티커머스)"
+   },
+   {
+    "start": "13:00",
+    "end": "13:59",
+    "brand": "파크론",
+    "product": "1+1 자카드 러그 발매트 (60x45cm)",
+    "price": 27900,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2243058813",
+    "slot_id": "202612076006",
+    "items": [
+     {
+      "brand": "파크론",
+      "product": "1+1 자카드 러그 발매트 (60x45cm)",
+      "price": 27900,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2243058813"
+     }
+    ],
+    "title": "[파크론] 매트의 선구자 파크론",
+    "pgm": "[파크론] 발매트 (리빙)"
+   },
    {
     "start": "14:00",
     "end": "14:59",
