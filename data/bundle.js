@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-02T10:00:54+09:00",
+ "generated_at": "2026-12-02T10:23:12+09:00",
  "today": "2026-12-02",
  "dates": [
   "2026-12-01",
@@ -490,8 +490,7 @@ window.SCHEDULE = {
       }
      ],
      "title": "[노블리타] 11월 골드피날레 전 상품 사상 최저가도전",
-     "pgm": "[재방] 노블리타 (노블레스)",
-     "hot": 4
+     "pgm": "[재방] 노블리타 (노블레스)"
     },
     {
      "start": "08:00",
@@ -511,7 +510,7 @@ window.SCHEDULE = {
      ],
      "title": "써스데이아일랜드 따뜻한 겨울신상코디 최대55%▼",
      "pgm": "백화점 프리오픈쇼(멀티커머스)",
-     "hot": 2
+     "hot": 5
     },
     {
      "start": "09:00",
@@ -2239,8 +2238,7 @@ window.SCHEDULE = {
      "title": "까사렐 윈터 세일☃️ 방송에서만 추가 할인!",
      "pgm": "라이브쇼",
      "pgm_cd": "0146",
-     "category": "여성패션",
-     "hot": 6
+     "category": "여성패션"
     },
     {
      "start": "09:00",
@@ -2253,8 +2251,7 @@ window.SCHEDULE = {
      "title": "오하루 견과류 연말결산🎁 BEST 골라담기 특집전!",
      "pgm": "라이브쇼",
      "pgm_cd": "1016",
-     "category": "식품·건강",
-     "hot": 8
+     "category": "식품·건강"
     },
     {
      "start": "10:00",
@@ -2267,7 +2264,8 @@ window.SCHEDULE = {
      "title": "[맘만하니]공주들의 겨울을 책임질 🎀아이러브제이🎀~71%OFF",
      "pgm": "맘만하니",
      "pgm_cd": "1100",
-     "category": "여성패션"
+     "category": "여성패션",
+     "hot": 4
     },
     {
      "start": "10:00",
@@ -2281,7 +2279,8 @@ window.SCHEDULE = {
      "pgm": "드엘리사적인시선",
      "pgm_cd": "1053",
      "category": "가구·침구",
-     "cast": "influencer"
+     "cast": "influencer",
+     "hot": 7
     },
     {
      "start": "10:00",
@@ -2294,7 +2293,8 @@ window.SCHEDULE = {
      "title": "옥스포드리딩트리X핫세맘🌈ORT 연말기념 역대급 사은품 49종 쏩니다!",
      "pgm": "인플루언서LIVE",
      "pgm_cd": "1052",
-     "cast": "influencer"
+     "cast": "influencer",
+     "hot": 3
     },
     {
      "start": "10:00",
@@ -6769,8 +6769,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크",
-     "hot": 3
+     "category": "테크"
     },
     {
      "start": "08:00",
@@ -6810,8 +6809,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크",
-     "hot": 9
+     "category": "테크"
     },
     {
      "start": "10:00",
@@ -7345,7 +7343,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "키즈"
+     "category": "키즈",
+     "hot": 1
     },
     {
      "start": "10:00",
@@ -20847,8 +20846,7 @@ window.SCHEDULE = {
      "slot_id": "62182",
      "pgm": "센녹이 준비한 홀리데이 선물",
      "title": "카카오 단독 ~25%OFF",
-     "category": "뷰티",
-     "hot": 5
+     "category": "뷰티"
     },
     {
      "start": "10:00",
@@ -20872,7 +20870,8 @@ window.SCHEDULE = {
      "slot_id": "62115",
      "pgm": "파파야나인 푸쉬카 기획전",
      "title": "크리스마스 전 도착",
-     "category": "키즈"
+     "category": "키즈",
+     "hot": 6
     },
     {
      "start": "10:00",
@@ -20884,7 +20883,8 @@ window.SCHEDULE = {
      "slot_id": "62187",
      "pgm": "JHP BIG SALE",
      "title": "창고 대방출 특가전",
-     "category": "뷰티"
+     "category": "뷰티",
+     "hot": 10
     },
     {
      "start": "17:00",
@@ -21832,7 +21832,7 @@ window.SCHEDULE = {
    "2026-12-02"
   ],
   "matched": 12,
-  "unmatched": 6
+  "unmatched": 5
  },
  "fixed": {
   "rows": [
