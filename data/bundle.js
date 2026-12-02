@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-02T19:00:16+09:00",
+ "generated_at": "2026-12-02T20:00:14+09:00",
  "today": "2026-12-02",
  "dates": [
   "2026-12-01",
@@ -2561,8 +2561,7 @@ window.SCHEDULE = {
      "title": "[맘만하니]공주들의 겨울을 책임질 🎀아이러브제이🎀~71%OFF",
      "pgm": "맘만하니",
      "pgm_cd": "1100",
-     "category": "여성패션",
-     "hot": 10
+     "category": "여성패션"
     },
     {
      "start": "10:00",
@@ -2591,7 +2590,7 @@ window.SCHEDULE = {
      "pgm_cd": "1052",
      "category": "유아동",
      "cast": "influencer",
-     "hot": 1
+     "hot": 2
     },
     {
      "start": "10:00",
@@ -7827,7 +7826,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "키즈",
-     "hot": 4
+     "hot": 5
     },
     {
      "start": "10:00",
@@ -8630,7 +8629,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 7
+     "hot": 8
     },
     {
      "start": "11:00",
@@ -8981,7 +8980,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 2
+     "hot": 3
     },
     {
      "start": "14:00",
@@ -23545,7 +23544,8 @@ window.SCHEDULE = {
      "slot_id": "62086",
      "pgm": "로보락 S10 스팀 신제품",
      "title": "방송중 구매시 악세서리 키트",
-     "category": "테크"
+     "category": "테크",
+     "hot": 1
     },
     {
      "start": "19:00",
