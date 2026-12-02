@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-02T08:41:31+09:00",
+ "generated_at": "2026-12-02T09:00:24+09:00",
  "today": "2026-12-02",
  "dates": [
   "2026-12-01",
@@ -472,7 +472,7 @@ window.SCHEDULE = {
      ],
      "title": "[투명쇼] 몽클레어 후드 패딩 월 3만원대 득템찬스",
      "pgm": "[재방] 투명쇼 (패션잡화)",
-     "hot": 4
+     "hot": 6
     },
     {
      "start": "07:00",
@@ -492,7 +492,7 @@ window.SCHEDULE = {
      ],
      "title": "[노블리타] 11월 골드피날레 전 상품 사상 최저가도전",
      "pgm": "[재방] 노블리타 (노블레스)",
-     "hot": 2
+     "hot": 3
     },
     {
      "start": "08:00",
@@ -512,7 +512,7 @@ window.SCHEDULE = {
      ],
      "title": "써스데이아일랜드 따뜻한 겨울신상코디 최대55%▼",
      "pgm": "백화점 프리오픈쇼(멀티커머스)",
-     "hot": 3
+     "hot": 2
     },
     {
      "start": "09:00",
@@ -6436,7 +6436,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 7
+     "hot": 10
     },
     {
      "start": "01:10",
@@ -6769,7 +6769,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크"
+     "category": "테크",
+     "hot": 4
     },
     {
      "start": "08:00",
@@ -6809,8 +6810,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크",
-     "hot": 10
+     "category": "테크"
     },
     {
      "start": "10:00",
@@ -20846,7 +20846,8 @@ window.SCHEDULE = {
      "slot_id": "62182",
      "pgm": "센녹이 준비한 홀리데이 선물",
      "title": "카카오 단독 ~25%OFF",
-     "category": "뷰티"
+     "category": "뷰티",
+     "hot": 7
     },
     {
      "start": "10:00",
@@ -21829,8 +21830,8 @@ window.SCHEDULE = {
    "2026-12-01",
    "2026-12-02"
   ],
-  "matched": 10,
-  "unmatched": 8
+  "matched": 11,
+  "unmatched": 7
  },
  "fixed": {
   "rows": [
