@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-02T10:23:12+09:00",
+ "generated_at": "2026-12-02T10:41:02+09:00",
  "today": "2026-12-02",
  "dates": [
   "2026-12-01",
@@ -510,7 +510,7 @@ window.SCHEDULE = {
      ],
      "title": "써스데이아일랜드 따뜻한 겨울신상코디 최대55%▼",
      "pgm": "백화점 프리오픈쇼(멀티커머스)",
-     "hot": 5
+     "hot": 10
     },
     {
      "start": "09:00",
@@ -2280,7 +2280,7 @@ window.SCHEDULE = {
      "pgm_cd": "1053",
      "category": "가구·침구",
      "cast": "influencer",
-     "hot": 7
+     "hot": 6
     },
     {
      "start": "10:00",
@@ -2294,7 +2294,7 @@ window.SCHEDULE = {
      "pgm": "인플루언서LIVE",
      "pgm_cd": "1052",
      "cast": "influencer",
-     "hot": 3
+     "hot": 2
     },
     {
      "start": "10:00",
@@ -20871,7 +20871,7 @@ window.SCHEDULE = {
      "pgm": "파파야나인 푸쉬카 기획전",
      "title": "크리스마스 전 도착",
      "category": "키즈",
-     "hot": 6
+     "hot": 9
     },
     {
      "start": "10:00",
@@ -20884,7 +20884,7 @@ window.SCHEDULE = {
      "pgm": "JHP BIG SALE",
      "title": "창고 대방출 특가전",
      "category": "뷰티",
-     "hot": 10
+     "hot": 7
     },
     {
      "start": "17:00",
