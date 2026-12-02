@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-02T11:20:24+09:00",
+ "generated_at": "2026-12-02T11:40:24+09:00",
  "today": "2026-12-02",
  "dates": [
   "2026-12-01",
@@ -2264,7 +2264,7 @@ window.SCHEDULE = {
      "pgm": "맘만하니",
      "pgm_cd": "1100",
      "category": "여성패션",
-     "hot": 5
+     "hot": 7
     },
     {
      "start": "10:00",
@@ -2278,8 +2278,7 @@ window.SCHEDULE = {
      "pgm": "드엘리사적인시선",
      "pgm_cd": "1053",
      "category": "가구·침구",
-     "cast": "influencer",
-     "hot": 8
+     "cast": "influencer"
     },
     {
      "start": "10:00",
@@ -7649,7 +7648,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "라이프",
-     "hot": 10
+     "hot": 4
     },
     {
      "start": "11:00",
@@ -8126,7 +8125,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크"
+     "category": "테크",
+     "hot": 8
     },
     {
      "start": "11:00",
@@ -20884,7 +20884,7 @@ window.SCHEDULE = {
      "pgm": "JHP BIG SALE",
      "title": "창고 대방출 특가전",
      "category": "뷰티",
-     "hot": 7
+     "hot": 10
     },
     {
      "start": "17:00",
