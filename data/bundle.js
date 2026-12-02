@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-02T11:00:25+09:00",
+ "generated_at": "2026-12-02T11:20:24+09:00",
  "today": "2026-12-02",
  "dates": [
   "2026-12-01",
@@ -547,8 +547,7 @@ window.SCHEDULE = {
       }
      ],
      "title": "[투명쇼] 막스마라 무스너클 FW패딩 특별가",
-     "pgm": "투명쇼 (패션잡화)",
-     "hot": 10
+     "pgm": "투명쇼 (패션잡화)"
     },
     {
      "start": "11:00",
@@ -2265,7 +2264,7 @@ window.SCHEDULE = {
      "pgm": "맘만하니",
      "pgm_cd": "1100",
      "category": "여성패션",
-     "hot": 4
+     "hot": 5
     },
     {
      "start": "10:00",
@@ -2280,7 +2279,7 @@ window.SCHEDULE = {
      "pgm_cd": "1053",
      "category": "가구·침구",
      "cast": "influencer",
-     "hot": 5
+     "hot": 8
     },
     {
      "start": "10:00",
@@ -2294,7 +2293,7 @@ window.SCHEDULE = {
      "pgm": "인플루언서LIVE",
      "pgm_cd": "1052",
      "cast": "influencer",
-     "hot": 2
+     "hot": 3
     },
     {
      "start": "10:00",
@@ -7649,7 +7648,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "라이프"
+     "category": "라이프",
+     "hot": 10
     },
     {
      "start": "11:00",
@@ -7869,7 +7869,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "푸드"
+     "category": "푸드",
+     "hot": 2
     },
     {
      "start": "11:00",
@@ -20870,8 +20871,7 @@ window.SCHEDULE = {
      "slot_id": "62115",
      "pgm": "파파야나인 푸쉬카 기획전",
      "title": "크리스마스 전 도착",
-     "category": "키즈",
-     "hot": 9
+     "category": "키즈"
     },
     {
      "start": "10:00",
@@ -20884,7 +20884,7 @@ window.SCHEDULE = {
      "pgm": "JHP BIG SALE",
      "title": "창고 대방출 특가전",
      "category": "뷰티",
-     "hot": 6
+     "hot": 7
     },
     {
      "start": "17:00",
