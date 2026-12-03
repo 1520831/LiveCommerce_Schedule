@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-03T10:43:05+09:00",
+ "generated_at": "2026-12-03T11:03:57+09:00",
  "today": "2026-12-03",
  "dates": [
   "2026-12-02",
@@ -493,7 +493,8 @@ window.SCHEDULE = {
       }
      ],
      "title": "[투명쇼] 버버리 아우터 득템찬스!",
-     "pgm": "투명쇼 (패션잡화)"
+     "pgm": "투명쇼 (패션잡화)",
+     "hot": 10
     },
     {
      "start": "11:00",
@@ -2486,7 +2487,8 @@ window.SCHEDULE = {
      "title": "4만 원대부터 캐시미어울 코트&패딩 특가 with 더핸드메이드",
      "pgm": "브랜디드 라이브쇼",
      "pgm_cd": "1130",
-     "category": "여성패션"
+     "category": "여성패션",
+     "hot": 5
     },
     {
      "start": "11:00",
@@ -6462,8 +6464,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크",
-     "hot": 7
+     "category": "테크"
     },
     {
      "start": "10:00",
@@ -6546,7 +6547,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "뷰티",
-     "hot": 2
+     "hot": 3
     },
     {
      "start": "10:00",
@@ -7203,7 +7204,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "푸드",
-     "hot": 3
+     "hot": 7
     },
     {
      "start": "10:00",
@@ -7971,7 +7972,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "키즈"
+     "category": "키즈",
+     "hot": 2
     },
     {
      "start": "11:00",
@@ -21762,7 +21764,7 @@ window.SCHEDULE = {
    "2026-12-02",
    "2026-12-03"
   ],
-  "matched": 13,
+  "matched": 15,
   "unmatched": 1
  },
  "fixed": {
