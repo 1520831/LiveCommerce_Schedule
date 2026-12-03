@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-03T15:20:57+09:00",
+ "generated_at": "2026-12-03T15:43:13+09:00",
  "today": "2026-12-03",
  "dates": [
   "2026-12-02",
@@ -2710,7 +2710,8 @@ window.SCHEDULE = {
      "title": "다시보는 아티드 26FW SALE🤍구스다운/퍼자켓/무스탕 최대 할인전",
      "pgm": "브랜디드 라이브쇼",
      "pgm_cd": "1130",
-     "category": "여성패션"
+     "category": "여성패션",
+     "hot": 6
     },
     {
      "start": "15:00",
@@ -6881,7 +6882,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "hot": 9
+     "hot": 10
     },
     {
      "start": "10:00",
@@ -7001,7 +7002,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "hot": 7
+     "hot": 8
     },
     {
      "start": "10:00",
@@ -7354,7 +7355,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "hot": 8
+     "hot": 9
     },
     {
      "start": "10:00",
@@ -7895,8 +7896,7 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "hot": 10
+     ]
     },
     {
      "start": "11:00",
@@ -8381,7 +8381,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "hot": 6
+     "hot": 7
     },
     {
      "start": "11:00",
