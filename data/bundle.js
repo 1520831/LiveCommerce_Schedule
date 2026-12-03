@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-03T09:21:41+09:00",
+ "generated_at": "2026-12-03T09:42:49+09:00",
  "today": "2026-12-03",
  "dates": [
   "2026-12-02",
@@ -475,7 +475,8 @@ window.SCHEDULE = {
       }
      ],
      "title": "[닥스] 인기 겨울슈즈 쇼라특별가",
-     "pgm": "백화점 프리오픈쇼(멀티커머스)"
+     "pgm": "백화점 프리오픈쇼(멀티커머스)",
+     "hot": 8
     },
     {
      "start": "10:00",
@@ -2397,8 +2398,7 @@ window.SCHEDULE = {
      "title": "다시보는 명품 윈터 시즌 클리어런스 세일! 최대 할인",
      "pgm": "끝장세일",
      "pgm_cd": "1082",
-     "category": "여성패션",
-     "hot": 10
+     "category": "여성패션"
     },
     {
      "start": "10:00",
@@ -6415,7 +6415,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "키즈"
+     "category": "키즈",
+     "hot": 6
     },
     {
      "start": "09:55",
@@ -20558,7 +20559,7 @@ window.SCHEDULE = {
      "pgm": "윌리엄모리스 어드벤트 캘린더",
      "title": "메인세트 구매시 에코백증정",
      "category": "뷰티",
-     "hot": 3
+     "hot": 4
     },
     {
      "start": "08:30",
@@ -20571,7 +20572,7 @@ window.SCHEDULE = {
      "pgm": "몽제 매트리스 첫 라이브!",
      "title": "최대 40% 할인 + 증정",
      "category": "리빙",
-     "hot": 4
+     "hot": 3
     },
     {
      "start": "08:30",
@@ -21759,7 +21760,7 @@ window.SCHEDULE = {
    "2026-12-02",
    "2026-12-03"
   ],
-  "matched": 10,
+  "matched": 11,
   "unmatched": 4
  },
  "fixed": {
