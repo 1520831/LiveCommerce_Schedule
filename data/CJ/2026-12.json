@@ -2,7 +2,7 @@
  "company": "CJ",
  "channel": "liveshow",
  "month": "2026-12",
- "updated_at": "2026-12-03T18:02:20+09:00",
+ "updated_at": "2026-12-03T23:33:14+09:00",
  "days": {
   "2026-12-01": [
    {
@@ -529,15 +529,14 @@
    {
     "start": "11:00",
     "end": "11:59",
-    "brand": "로라메르시에",
-    "product": "[최화정쇼PICK / 2026 마지막] 세럼 바디크림 엠버바닐라 2개 + 핸드크림1개",
-    "price": 144000,
-    "link": "https://item.cjonstyle.com/item/2074057461?channelCode=30002002",
+    "brand": "",
+    "product": "[최화정쇼 프렌즈] 1년에 단 한번! 올해 더 이상 방송 불가 확정!",
+    "price": 0,
+    "link": "https://mlive.cjonstyle.com/m/mlc/main/32314",
     "slot_id": "32314",
     "title": "[최화정쇼 프렌즈] 1년에 단 한번! 올해 더 이상 방송 불가 확정!",
     "pgm": "최화정쇼",
-    "pgm_cd": "1043",
-    "category": "뷰티"
+    "pgm_cd": "1043"
    },
    {
     "start": "11:00",
@@ -1035,15 +1034,14 @@
    {
     "start": "10:20",
     "end": "11:24",
-    "brand": "에르헴",
-    "product": "26FW 캐시미어100 홀가먼트 라운드 풀오버 1종",
-    "price": 103200,
-    "link": "https://item.cjonstyle.com/item/2092837052?channelCode=30002002",
+    "brand": "",
+    "product": "❤️‍🔥캐시미어 맛집 에르헴",
+    "price": 0,
+    "link": "https://mlive.cjonstyle.com/m/mlc/main/32323",
     "slot_id": "32323",
     "title": "❤️‍🔥캐시미어 맛집 에르헴",
     "pgm": "스타일 나래이션",
-    "pgm_cd": "1116",
-    "category": "여성패션"
+    "pgm_cd": "1116"
    },
    {
     "start": "11:00",
@@ -1571,7 +1569,7 @@
     "end": "11:59",
     "brand": "닥터피엘",
     "product": "아토샤워헤드 1년세트 (기본세트 + 6개월 올인원필터 1ea)",
-    "price": 58010,
+    "price": 59800,
     "link": "https://item.cjonstyle.com/item/2087737988?channelCode=30002002",
     "slot_id": "32088",
     "title": "샤워기 1등 닥터피엘 연말결산 특집, 단 하루 특가전",
@@ -1739,7 +1737,7 @@
     "start": "18:00",
     "end": "18:59",
     "brand": "하아르",
-    "product": "닥터란 프리미 탈모샴푸 500ml 4개 + (증) 브러쉬 1개 + (증) 닥터란 75ml 1개",
+    "product": "닥터란 프리미엄 탈모샴푸 500ml 4개 + (증) 브러쉬 1개 + (증) 닥터란 75ml 1개",
     "price": 93800,
     "link": "https://item.cjonstyle.com/item/2076349754?channelCode=30002002",
     "slot_id": "32481",
@@ -2356,13 +2354,26 @@
     "end": "12:59",
     "brand": "드시모네",
     "product": "키즈스텝1 딸기바나나 3박스 150포",
-    "price": 231000,
+    "price": 209250,
     "link": "https://item.cjonstyle.com/item/2083045769?channelCode=30002002",
     "slot_id": "32543",
     "title": "드시모네 우리 아이&온가족 유산균, 최대 58% 할인!🩵",
     "pgm": "온스타라이브",
     "pgm_cd": "1070",
     "category": "식품·건강"
+   },
+   {
+    "start": "18:00",
+    "end": "18:59",
+    "brand": "플루크",
+    "product": "[정상가 119,600] [1+1]라이트 데이오프 오버핏 맨투맨 티셔츠 + 슬램로고 스트링 트레이닝 팬츠  FMT901/FTP205",
+    "price": 62640,
+    "link": "https://item.cjonstyle.com/item/2098625672?channelCode=30002002",
+    "slot_id": "32348",
+    "title": "플루크 FW 신상 73% OFF💗트레이닝 상하의 세트 4만원대",
+    "pgm": "브랜디드 라이브쇼",
+    "pgm_cd": "1130",
+    "category": "여성패션"
    },
    {
     "start": "19:00",

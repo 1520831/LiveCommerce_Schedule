@@ -2,7 +2,7 @@
  "company": "HD",
  "channel": "showra",
  "month": "2026-12",
- "updated_at": "2026-12-03T18:02:08+09:00",
+ "updated_at": "2026-12-03T23:33:01+09:00",
  "days": {
   "2026-12-01": [
    {
@@ -829,14 +829,14 @@
     "end": "08:59",
     "brand": "레노마",
     "product": "[레노마 셔츠] 구김적고 따뜻한 겨울 기모 남방 20종 컬렉션  QWSGL020NY",
-    "price": 53000,
+    "price": 50000,
     "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2253964312",
     "slot_id": "202612036002",
     "items": [
      {
       "brand": "레노마",
       "product": "[레노마 셔츠] 구김적고 따뜻한 겨울 기모 남방 20종 컬렉션  QWSGL020NY",
-      "price": 53000,
+      "price": 50000,
       "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2253964312"
      }
     ],
@@ -1165,6 +1165,25 @@
     ],
     "title": "가장 특별한 12월 지고트 쇼라 프라이빗 특별가❤️",
     "pgm": "현대렐라쇼 (멀티커머스)"
+   },
+   {
+    "start": "23:00",
+    "end": "23:59",
+    "brand": "입생로랑뷰티",
+    "product": "[입생로랑 뷰티][LIVE] 메쉬 핑크 쿠션 세트(+리브르 7.5ml+러브누드 미니어처 07)",
+    "price": 114000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2252525230",
+    "slot_id": "202612036023",
+    "items": [
+     {
+      "brand": "입생로랑뷰티",
+      "product": "[입생로랑 뷰티][LIVE] 메쉬 핑크 쿠션 세트(+리브르 7.5ml+러브누드 미니어처 07)",
+      "price": 114000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2252525230"
+     }
+    ],
+    "title": "[입생로랑] 홀리데이 기프트 셀렉션🎁",
+    "pgm": "[재방] 초밀착뷰티쇼 (멀티커머스)"
    }
   ],
   "2026-12-04": [
@@ -1380,17 +1399,17 @@
    {
     "start": "17:00",
     "end": "17:59",
-    "brand": "바오바오",
-    "product": "루센트 베이직 토트백 AG053 국내배송 (베이지/화이트/블랙/실버)",
-    "price": 569000,
-    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258608329",
+    "brand": "이세이미야케",
+    "product": "[베이직] 플리츠플리즈 가디건 JO106 국내배송 (블랙/그레이/라이트그레이)",
+    "price": 589000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258810037",
     "slot_id": "202612046010",
     "items": [
      {
-      "brand": "바오바오",
-      "product": "루센트 베이직 토트백 AG053 국내배송 (베이지/화이트/블랙/실버)",
-      "price": 569000,
-      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258608329"
+      "brand": "이세이미야케",
+      "product": "[베이직] 플리츠플리즈 가디건 JO106 국내배송 (블랙/그레이/라이트그레이)",
+      "price": 589000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258810037"
      }
     ],
     "title": "[이세이미야케] 플리츠플리즈 시즌오프 특별가전",
@@ -1495,16 +1514,16 @@
     "start": "23:00",
     "end": "23:59",
     "brand": "모노크롬",
-    "product": "챔버경량다운베스트M264PD04 M264PD04",
-    "price": 269000,
-    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258744789",
+    "product": "데비꽃플리스점퍼M264LF01 M264LF01",
+    "price": 413000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258744797",
     "slot_id": "202612046016",
     "items": [
      {
       "brand": "모노크롬",
-      "product": "챔버경량다운베스트M264PD04 M264PD04",
-      "price": 269000,
-      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258744789"
+      "product": "데비꽃플리스점퍼M264LF01 M264LF01",
+      "price": 413000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258744797"
      }
     ],
     "title": "모노크롬 연말 결산! 추가 OFF🔻+7% 카드혜택❤️",
@@ -2106,6 +2125,25 @@
     "pgm": "백화점 프리오픈쇼(멀티커머스)"
    },
    {
+    "start": "10:00",
+    "end": "10:59",
+    "brand": "몽클레르",
+    "product": "MONCLER 몽클레어 자스민 여성 패딩 점퍼 1A00029 597YG 212 L1093",
+    "price": 2946000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2254006999",
+    "slot_id": "202612076003",
+    "items": [
+     {
+      "brand": "몽클레르",
+      "product": "MONCLER 몽클레어 자스민 여성 패딩 점퍼 1A00029 597YG 212 L1093",
+      "price": 2946000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2254006999"
+     }
+    ],
+    "title": "[투명쇼] 막스마라 패딩 64만원대 득템찬스",
+    "pgm": "투명쇼 (패션잡화)"
+   },
+   {
     "start": "11:00",
     "end": "11:59",
     "brand": "골든클레프",
@@ -2321,14 +2359,14 @@
     "end": "09:59",
     "brand": "소다",
     "product": "여성 장식 탈부착 앵클부츠 5CM (ERB602 LC10) ERB602LC10",
-    "price": 209000,
+    "price": 189000,
     "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258750408",
     "slot_id": "202612086003",
     "items": [
      {
       "brand": "소다",
       "product": "여성 장식 탈부착 앵클부츠 5CM (ERB602 LC10) ERB602LC10",
-      "price": 209000,
+      "price": 189000,
       "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258750408"
      }
     ],
