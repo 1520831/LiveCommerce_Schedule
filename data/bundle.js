@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-03T08:42:32+09:00",
+ "generated_at": "2026-12-03T09:05:04+09:00",
  "today": "2026-12-03",
  "dates": [
   "2026-12-02",
@@ -457,7 +457,7 @@ window.SCHEDULE = {
      ],
      "title": "[레노마셔츠] 겨울 셔츠外 연말 선물추천 LIVE",
      "pgm": "백화점 프리오픈쇼(멀티커머스)",
-     "hot": 7
+     "hot": 10
     },
     {
      "start": "09:00",
@@ -2385,8 +2385,7 @@ window.SCHEDULE = {
      "title": "다시보는 르포엠 겨울 세일💕 스커트/니트/아우터 방송 중 최저가",
      "pgm": "라이브쇼",
      "pgm_cd": "1016",
-     "category": "여성패션",
-     "hot": 8
+     "category": "여성패션"
     },
     {
      "start": "09:00",
@@ -6201,8 +6200,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크",
-     "hot": 6
+     "category": "테크"
     },
     {
      "start": "08:00",
@@ -6282,7 +6280,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 5
+     "hot": 7
     },
     {
      "start": "08:00",
@@ -20559,7 +20557,8 @@ window.SCHEDULE = {
      "slot_id": "62108",
      "pgm": "윌리엄모리스 어드벤트 캘린더",
      "title": "메인세트 구매시 에코백증정",
-     "category": "뷰티"
+     "category": "뷰티",
+     "hot": 4
     },
     {
      "start": "08:30",
@@ -20571,7 +20570,8 @@ window.SCHEDULE = {
      "slot_id": "62191",
      "pgm": "몽제 매트리스 첫 라이브!",
      "title": "최대 40% 할인 + 증정",
-     "category": "리빙"
+     "category": "리빙",
+     "hot": 2
     },
     {
      "start": "08:30",
@@ -21760,7 +21760,7 @@ window.SCHEDULE = {
    "2026-12-03"
   ],
   "matched": 10,
-  "unmatched": 5
+  "unmatched": 4
  },
  "fixed": {
   "rows": [
