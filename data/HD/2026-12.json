@@ -2,7 +2,7 @@
  "company": "HD",
  "channel": "showra",
  "month": "2026-12",
- "updated_at": "2026-12-03T07:02:25+09:00",
+ "updated_at": "2026-12-03T12:07:54+09:00",
  "days": {
   "2026-12-01": [
    {
@@ -791,14 +791,14 @@
     "end": "00:59",
     "brand": "한민금거래소",
     "product": "[LIVE.한민금거래소] 사랑 카드 골드바 24K 순금 3.75g",
-    "price": 807200,
+    "price": 788600,
     "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2251967998",
     "slot_id": "202612036019",
     "items": [
      {
       "brand": "한민금거래소",
       "product": "[LIVE.한민금거래소] 사랑 카드 골드바 24K 순금 3.75g",
-      "price": 807200,
+      "price": 788600,
       "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2251967998"
      }
     ],
@@ -942,16 +942,16 @@
     "start": "14:00",
     "end": "14:59",
     "brand": "가이모",
-    "product": "[GAIMO] ROBI 웨지 에스파드류 샌들",
-    "price": 236000,
-    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2237743558",
+    "product": "[GAIMO] 가이모 ADEA 여성 플랫슈즈",
+    "price": 220740,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258473050",
     "slot_id": "202612036008",
     "items": [
      {
       "brand": "가이모",
-      "product": "[GAIMO] ROBI 웨지 에스파드류 샌들",
-      "price": 236000,
-      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2237743558"
+      "product": "[GAIMO] 가이모 ADEA 여성 플랫슈즈",
+      "price": 220740,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258473050"
      }
     ],
     "title": "[가이모] 겨울 프리미엄 슈즈 기획특별전",
@@ -1000,14 +1000,14 @@
     "end": "17:59",
     "brand": "베어파우",
     "product": "쇼티 여성 방한 양털 미니 부츠 2860W-220",
-    "price": 64900,
+    "price": 62600,
     "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2253590775",
     "slot_id": "202612036011",
     "items": [
      {
       "brand": "베어파우",
       "product": "쇼티 여성 방한 양털 미니 부츠 2860W-220",
-      "price": 64900,
+      "price": 62600,
       "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2253590775"
      }
     ],
@@ -1037,14 +1037,14 @@
     "start": "19:00",
     "end": "19:59",
     "brand": "매스티나",
-    "product": "화이트 매스틱 코어앰플 60ml 1개 + 매스틱 알부민 크림 50ml 1개 + 글로우 마스크팩(4ea) 1박스",
+    "product": "화이트 매스틱 코어앰플 60ml 1개 + 매스틱 화이트 크림 50ml 1개 + 글로우 마스크팩(4ea) 1박스",
     "price": 214000,
     "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258550873",
     "slot_id": "202612036013",
     "items": [
      {
       "brand": "매스티나",
-      "product": "화이트 매스틱 코어앰플 60ml 1개 + 매스틱 알부민 크림 50ml 1개 + 글로우 마스크팩(4ea) 1박스",
+      "product": "화이트 매스틱 코어앰플 60ml 1개 + 매스틱 화이트 크림 50ml 1개 + 글로우 마스크팩(4ea) 1박스",
       "price": 214000,
       "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258550873"
      }
@@ -1435,6 +1435,25 @@
     "pgm": "[에바큐브] 의류 (패션2Lab)"
    },
    {
+    "start": "22:00",
+    "end": "22:59",
+    "brand": "테팔",
+    "product": "매직핸즈 IH 세리니티 유칼립투스 6p",
+    "price": 299000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249927561",
+    "slot_id": "202612046015",
+    "items": [
+     {
+      "brand": "테팔",
+      "product": "매직핸즈 IH 세리니티 유칼립투스 6p",
+      "price": 299000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249927561"
+     }
+    ],
+    "title": "[테팔] 매직핸즈 시리즈",
+    "pgm": "[앤드윈] 테팔 주방용품 (편성)"
+   },
+   {
     "start": "23:00",
     "end": "23:59",
     "brand": "모노크롬",
@@ -1455,6 +1474,25 @@
    }
   ],
   "2026-12-05": [
+   {
+    "start": "00:00",
+    "end": "00:59",
+    "brand": "스노야",
+    "product": "[SNOYA]스노야 플로우핏 허그 셔닐자켓",
+    "price": 129000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2242316190",
+    "slot_id": "202612056013",
+    "items": [
+     {
+      "brand": "스노야",
+      "product": "[SNOYA]스노야 플로우핏 허그 셔닐자켓",
+      "price": 129000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2242316190"
+     }
+    ],
+    "title": "컬러테라피 스노야❤️ 인기 상품 특별가!",
+    "pgm": "[재방] 스노야 (패션3Lab)"
+   },
    {
     "start": "07:00",
     "end": "07:59",
@@ -1604,7 +1642,7 @@
       "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258036744"
      }
     ],
-    "title": "산지직송 고흥  유기농 유자 생과 라이브 특가!",
+    "title": "산지직송 고흥  유기농 유자 생과 라이브 특별가!",
     "pgm": "[잭슨코리아] 유자 (쇼핑라이브)"
    },
    {
@@ -1623,7 +1661,7 @@
       "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2239989547"
      }
     ],
-    "title": "힘펠 욕실환풍기 겨울특가",
+    "title": "힘펠 욕실환풍기 겨울특별가",
     "pgm": "[힘펠] 환풍기 (가전)"
    },
    {
@@ -1699,7 +1737,7 @@
       "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2254846929"
      }
     ],
-    "title": "타미진 겨울 아우터 방송중 최대 44%할인전",
+    "title": "타미진 겨울 아우터 방송중 최대 44% OFF 특집전",
     "pgm": "현대렐라쇼 (멀티커머스)"
    }
   ],
@@ -1741,6 +1779,25 @@
     ],
     "title": "[노블리타] 11월 골드피날레 전 상품 사상 최저가도전",
     "pgm": "[재방] 노블리타 (노블레스)"
+   },
+   {
+    "start": "10:00",
+    "end": "10:59",
+    "brand": "예본모피",
+    "product": "반후드 베스트",
+    "price": 2870000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2253961266",
+    "slot_id": "202612066001",
+    "items": [
+     {
+      "brand": "예본모피",
+      "product": "반후드 베스트",
+      "price": 2870000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2253961266"
+     }
+    ],
+    "title": "[예본모피] 프리머엄 모피 쇼라 특별전",
+    "pgm": "[예본모피] 모피 (패션1Lab)"
    },
    {
     "start": "11:00",
@@ -1834,7 +1891,7 @@
       "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2229162339"
      }
     ],
-    "title": "[고비] 현대쇼룸 1시간 한정 단독특가 6만원대~",
+    "title": "[고비] 현대쇼룸 1시간 한정 단독 특별가 6만원대~",
     "pgm": "현대쇼룸 (패션)"
    },
    {
@@ -1931,7 +1988,7 @@
       "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258775257"
      }
     ],
-    "title": "[파슨스] 겨울 패션템 최대 89%OFF",
+    "title": "[MJ] 겨울 패션템 최대 89%OFF",
     "pgm": "백화점 프리오픈쇼(멀티커머스)"
    },
    {
@@ -1950,7 +2007,7 @@
       "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2252905617"
      }
     ],
-    "title": "[노블리타] 12월 연말 선물 사상 최저가 특집전",
+    "title": "[노블리타] 12월 연말 선물 사상 최저가도전 특집전",
     "pgm": "노블리타 (노블레스)"
    },
    {
@@ -2011,23 +2068,61 @@
     "pgm": "[지센] 여성의류 (패션1Lab)"
    },
    {
+    "start": "17:00",
+    "end": "17:59",
+    "brand": "에그레히오",
+    "product": "[올레오에스테파] 에그레히오 유기농 엑스트라버진 올리브 오일 3병 세트",
+    "price": 129000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2244698134",
+    "slot_id": "202612076010",
+    "items": [
+     {
+      "brand": "에그레히오",
+      "product": "[올레오에스테파] 에그레히오 유기농 엑스트라버진 올리브 오일 3병 세트",
+      "price": 129000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2244698134"
+     }
+    ],
+    "title": "[글로벌쇼라] 이탈리아 현지 LIVE",
+    "pgm": "[이탈리아 현지방송] 에그레히오 올리브오일 (쇼핑라이브)"
+   },
+   {
     "start": "19:00",
     "end": "19:59",
     "brand": "한민금거래소",
     "product": "24K 순금 미니 하트 반지 1.875g",
-    "price": 483000,
+    "price": 484100,
     "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2253619003",
     "slot_id": "202612076012",
     "items": [
      {
       "brand": "한민금거래소",
       "product": "24K 순금 미니 하트 반지 1.875g",
-      "price": 483000,
+      "price": 484100,
       "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2253619003"
      }
     ],
     "title": "[한민금거래소] 24K 순금 주얼리&골드바 혜택 폭발",
     "pgm": "[한민금거래소] 금 (패션잡화)"
+   },
+   {
+    "start": "22:00",
+    "end": "22:59",
+    "brand": "아이더",
+    "product": "(DWW26512)그래티넘 여성 후디드 푸퍼 구스 다운 자켓(4칼라) DWW26512",
+    "price": 354000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258755072",
+    "slot_id": "202612076014",
+    "items": [
+     {
+      "brand": "아이더",
+      "product": "(DWW26512)그래티넘 여성 후디드 푸퍼 구스 다운 자켓(4칼라) DWW26512",
+      "price": 354000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258755072"
+     }
+    ],
+    "title": "[아이더] 방송 중 특별가! 쿠폰 + 카드 할인",
+    "pgm": "[아이더] 아웃도어 (멀티커머스)"
    },
    {
     "start": "23:00",
@@ -2125,6 +2220,25 @@
     ],
     "title": "[골드앤] 황금빛 가치를 소장하다",
     "pgm": "[골드앤] 주얼리 (패션잡화)"
+   },
+   {
+    "start": "14:00",
+    "end": "14:59",
+    "brand": "마이르핀",
+    "product": "글리터얀 믹스 레귤러핏 터틀넥 니트",
+    "price": 33200,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2257537942",
+    "slot_id": "202612086008",
+    "items": [
+     {
+      "brand": "마이르핀",
+      "product": "글리터얀 믹스 레귤러핏 터틀넥 니트",
+      "price": 33200,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2257537942"
+     }
+    ],
+    "title": "[마이르핀] 겨울을 위한 따뜻한 코디룩",
+    "pgm": "[마이르핀] 의류 (패션1Lab)"
    },
    {
     "start": "16:00",

@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-03T11:47:14+09:00",
+ "generated_at": "2026-12-03T12:17:06+09:00",
  "today": "2026-12-03",
  "dates": [
   "2026-12-02",
@@ -405,14 +405,14 @@ window.SCHEDULE = {
      "end": "00:59",
      "brand": "한민금거래소",
      "product": "[LIVE.한민금거래소] 사랑 카드 골드바 24K 순금 3.75g",
-     "price": 807200,
+     "price": 788600,
      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2251967998",
      "slot_id": "202612036019",
      "items": [
       {
        "brand": "한민금거래소",
        "product": "[LIVE.한민금거래소] 사랑 카드 골드바 24K 순금 3.75g",
-       "price": 807200,
+       "price": 788600,
        "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2251967998"
       }
      ],
@@ -556,16 +556,16 @@ window.SCHEDULE = {
      "start": "14:00",
      "end": "14:59",
      "brand": "가이모",
-     "product": "[GAIMO] ROBI 웨지 에스파드류 샌들",
-     "price": 236000,
-     "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2237743558",
+     "product": "[GAIMO] 가이모 ADEA 여성 플랫슈즈",
+     "price": 220740,
+     "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258473050",
      "slot_id": "202612036008",
      "items": [
       {
        "brand": "가이모",
-       "product": "[GAIMO] ROBI 웨지 에스파드류 샌들",
-       "price": 236000,
-       "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2237743558"
+       "product": "[GAIMO] 가이모 ADEA 여성 플랫슈즈",
+       "price": 220740,
+       "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258473050"
       }
      ],
      "title": "[가이모] 겨울 프리미엄 슈즈 기획특별전",
@@ -614,14 +614,14 @@ window.SCHEDULE = {
      "end": "17:59",
      "brand": "베어파우",
      "product": "쇼티 여성 방한 양털 미니 부츠 2860W-220",
-     "price": 64900,
+     "price": 62600,
      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2253590775",
      "slot_id": "202612036011",
      "items": [
       {
        "brand": "베어파우",
        "product": "쇼티 여성 방한 양털 미니 부츠 2860W-220",
-       "price": 64900,
+       "price": 62600,
        "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2253590775"
       }
      ],
@@ -651,14 +651,14 @@ window.SCHEDULE = {
      "start": "19:00",
      "end": "19:59",
      "brand": "매스티나",
-     "product": "화이트 매스틱 코어앰플 60ml 1개 + 매스틱 알부민 크림 50ml 1개 + 글로우 마스크팩(4ea) 1박스",
+     "product": "화이트 매스틱 코어앰플 60ml 1개 + 매스틱 화이트 크림 50ml 1개 + 글로우 마스크팩(4ea) 1박스",
      "price": 214000,
      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258550873",
      "slot_id": "202612036013",
      "items": [
       {
        "brand": "매스티나",
-       "product": "화이트 매스틱 코어앰플 60ml 1개 + 매스틱 알부민 크림 50ml 1개 + 글로우 마스크팩(4ea) 1박스",
+       "product": "화이트 매스틱 코어앰플 60ml 1개 + 매스틱 화이트 크림 50ml 1개 + 글로우 마스크팩(4ea) 1박스",
        "price": 214000,
        "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258550873"
       }
@@ -1049,6 +1049,25 @@ window.SCHEDULE = {
      "pgm": "[에바큐브] 의류 (패션2Lab)"
     },
     {
+     "start": "22:00",
+     "end": "22:59",
+     "brand": "테팔",
+     "product": "매직핸즈 IH 세리니티 유칼립투스 6p",
+     "price": 299000,
+     "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249927561",
+     "slot_id": "202612046015",
+     "items": [
+      {
+       "brand": "테팔",
+       "product": "매직핸즈 IH 세리니티 유칼립투스 6p",
+       "price": 299000,
+       "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249927561"
+      }
+     ],
+     "title": "[테팔] 매직핸즈 시리즈",
+     "pgm": "[앤드윈] 테팔 주방용품 (편성)"
+    },
+    {
      "start": "23:00",
      "end": "23:59",
      "brand": "모노크롬",
@@ -1069,6 +1088,25 @@ window.SCHEDULE = {
     }
    ],
    "2026-12-05": [
+    {
+     "start": "00:00",
+     "end": "00:59",
+     "brand": "스노야",
+     "product": "[SNOYA]스노야 플로우핏 허그 셔닐자켓",
+     "price": 129000,
+     "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2242316190",
+     "slot_id": "202612056013",
+     "items": [
+      {
+       "brand": "스노야",
+       "product": "[SNOYA]스노야 플로우핏 허그 셔닐자켓",
+       "price": 129000,
+       "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2242316190"
+      }
+     ],
+     "title": "컬러테라피 스노야❤️ 인기 상품 특별가!",
+     "pgm": "[재방] 스노야 (패션3Lab)"
+    },
     {
      "start": "07:00",
      "end": "07:59",
@@ -1218,7 +1256,7 @@ window.SCHEDULE = {
        "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258036744"
       }
      ],
-     "title": "산지직송 고흥  유기농 유자 생과 라이브 특가!",
+     "title": "산지직송 고흥  유기농 유자 생과 라이브 특별가!",
      "pgm": "[잭슨코리아] 유자 (쇼핑라이브)"
     },
     {
@@ -1237,7 +1275,7 @@ window.SCHEDULE = {
        "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2239989547"
       }
      ],
-     "title": "힘펠 욕실환풍기 겨울특가",
+     "title": "힘펠 욕실환풍기 겨울특별가",
      "pgm": "[힘펠] 환풍기 (가전)"
     },
     {
@@ -1313,7 +1351,7 @@ window.SCHEDULE = {
        "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2254846929"
       }
      ],
-     "title": "타미진 겨울 아우터 방송중 최대 44%할인전",
+     "title": "타미진 겨울 아우터 방송중 최대 44% OFF 특집전",
      "pgm": "현대렐라쇼 (멀티커머스)"
     }
    ],
@@ -1355,6 +1393,25 @@ window.SCHEDULE = {
      ],
      "title": "[노블리타] 11월 골드피날레 전 상품 사상 최저가도전",
      "pgm": "[재방] 노블리타 (노블레스)"
+    },
+    {
+     "start": "10:00",
+     "end": "10:59",
+     "brand": "예본모피",
+     "product": "반후드 베스트",
+     "price": 2870000,
+     "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2253961266",
+     "slot_id": "202612066001",
+     "items": [
+      {
+       "brand": "예본모피",
+       "product": "반후드 베스트",
+       "price": 2870000,
+       "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2253961266"
+      }
+     ],
+     "title": "[예본모피] 프리머엄 모피 쇼라 특별전",
+     "pgm": "[예본모피] 모피 (패션1Lab)"
     },
     {
      "start": "11:00",
@@ -1448,7 +1505,7 @@ window.SCHEDULE = {
        "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2229162339"
       }
      ],
-     "title": "[고비] 현대쇼룸 1시간 한정 단독특가 6만원대~",
+     "title": "[고비] 현대쇼룸 1시간 한정 단독 특별가 6만원대~",
      "pgm": "현대쇼룸 (패션)"
     },
     {
@@ -1545,7 +1602,7 @@ window.SCHEDULE = {
        "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258775257"
       }
      ],
-     "title": "[파슨스] 겨울 패션템 최대 89%OFF",
+     "title": "[MJ] 겨울 패션템 최대 89%OFF",
      "pgm": "백화점 프리오픈쇼(멀티커머스)"
     },
     {
@@ -1564,7 +1621,7 @@ window.SCHEDULE = {
        "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2252905617"
       }
      ],
-     "title": "[노블리타] 12월 연말 선물 사상 최저가 특집전",
+     "title": "[노블리타] 12월 연말 선물 사상 최저가도전 특집전",
      "pgm": "노블리타 (노블레스)"
     },
     {
@@ -1625,23 +1682,61 @@ window.SCHEDULE = {
      "pgm": "[지센] 여성의류 (패션1Lab)"
     },
     {
+     "start": "17:00",
+     "end": "17:59",
+     "brand": "에그레히오",
+     "product": "[올레오에스테파] 에그레히오 유기농 엑스트라버진 올리브 오일 3병 세트",
+     "price": 129000,
+     "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2244698134",
+     "slot_id": "202612076010",
+     "items": [
+      {
+       "brand": "에그레히오",
+       "product": "[올레오에스테파] 에그레히오 유기농 엑스트라버진 올리브 오일 3병 세트",
+       "price": 129000,
+       "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2244698134"
+      }
+     ],
+     "title": "[글로벌쇼라] 이탈리아 현지 LIVE",
+     "pgm": "[이탈리아 현지방송] 에그레히오 올리브오일 (쇼핑라이브)"
+    },
+    {
      "start": "19:00",
      "end": "19:59",
      "brand": "한민금거래소",
      "product": "24K 순금 미니 하트 반지 1.875g",
-     "price": 483000,
+     "price": 484100,
      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2253619003",
      "slot_id": "202612076012",
      "items": [
       {
        "brand": "한민금거래소",
        "product": "24K 순금 미니 하트 반지 1.875g",
-       "price": 483000,
+       "price": 484100,
        "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2253619003"
       }
      ],
      "title": "[한민금거래소] 24K 순금 주얼리&골드바 혜택 폭발",
      "pgm": "[한민금거래소] 금 (패션잡화)"
+    },
+    {
+     "start": "22:00",
+     "end": "22:59",
+     "brand": "아이더",
+     "product": "(DWW26512)그래티넘 여성 후디드 푸퍼 구스 다운 자켓(4칼라) DWW26512",
+     "price": 354000,
+     "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258755072",
+     "slot_id": "202612076014",
+     "items": [
+      {
+       "brand": "아이더",
+       "product": "(DWW26512)그래티넘 여성 후디드 푸퍼 구스 다운 자켓(4칼라) DWW26512",
+       "price": 354000,
+       "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258755072"
+      }
+     ],
+     "title": "[아이더] 방송 중 특별가! 쿠폰 + 카드 할인",
+     "pgm": "[아이더] 아웃도어 (멀티커머스)"
     },
     {
      "start": "23:00",
@@ -1739,6 +1834,25 @@ window.SCHEDULE = {
      ],
      "title": "[골드앤] 황금빛 가치를 소장하다",
      "pgm": "[골드앤] 주얼리 (패션잡화)"
+    },
+    {
+     "start": "14:00",
+     "end": "14:59",
+     "brand": "마이르핀",
+     "product": "글리터얀 믹스 레귤러핏 터틀넥 니트",
+     "price": 33200,
+     "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2257537942",
+     "slot_id": "202612086008",
+     "items": [
+      {
+       "brand": "마이르핀",
+       "product": "글리터얀 믹스 레귤러핏 터틀넥 니트",
+       "price": 33200,
+       "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2257537942"
+      }
+     ],
+     "title": "[마이르핀] 겨울을 위한 따뜻한 코디룩",
+     "pgm": "[마이르핀] 의류 (패션1Lab)"
     },
     {
      "start": "16:00",
@@ -1943,14 +2057,15 @@ window.SCHEDULE = {
     {
      "start": "11:00",
      "end": "11:59",
-     "brand": "",
-     "product": "[최화정쇼 프렌즈] 1년에 단 한번! 올해 더 이상 방송 불가 확정!",
-     "price": 0,
-     "link": "https://mlive.cjonstyle.com/m/mlc/main/32314",
+     "brand": "로라메르시에",
+     "product": "[최화정쇼PICK / 2026 마지막] 세럼 바디크림 엠버바닐라 2개 + 핸드크림1개",
+     "price": 144000,
+     "link": "https://item.cjonstyle.com/item/2074057461?channelCode=30002002",
      "slot_id": "32314",
      "title": "[최화정쇼 프렌즈] 1년에 단 한번! 올해 더 이상 방송 불가 확정!",
      "pgm": "최화정쇼",
-     "pgm_cd": "1043"
+     "pgm_cd": "1043",
+     "category": "뷰티"
     },
     {
      "start": "11:00",
@@ -2401,33 +2516,35 @@ window.SCHEDULE = {
     {
      "start": "10:00",
      "end": "10:59",
-     "brand": "",
-     "product": "맘만하니💙리베로 기저귀 스페셜 사은품 혜택! 테나/빈나 최초 공개",
-     "price": 0,
-     "link": "https://mlive.cjonstyle.com/m/preview/32321",
+     "brand": "리베로",
+     "product": "기저귀 터치 밴드형 1~7단계 모음",
+     "price": 60200,
+     "link": "https://item.cjonstyle.com/item/2006770622?channelCode=30002002",
      "slot_id": "32321",
      "title": "맘만하니💙리베로 기저귀 스페셜 사은품 혜택! 테나/빈나 최초 공개",
      "pgm": "맘만하니",
-     "pgm_cd": "0099"
+     "pgm_cd": "0099",
+     "category": "유아동"
     },
     {
      "start": "10:00",
      "end": "10:59",
-     "brand": "",
-     "product": "레드루트 1.8L 대용량 머스크피오니향🌸CJ단독 공구 앵콜 LIVE✨",
-     "price": 0,
-     "link": "https://mlive.cjonstyle.com/m/preview/32322",
+     "brand": "레드루트",
+     "product": "[공동구매] 세탁세제3개+유연제2개+건조기시트1개",
+     "price": 57900,
+     "link": "https://item.cjonstyle.com/item/2080686338?channelCode=30002002",
      "slot_id": "32322",
      "title": "레드루트 1.8L 대용량 머스크피오니향🌸CJ단독 공구 앵콜 LIVE✨",
      "pgm": "두둥맘대로",
-     "pgm_cd": "1119"
+     "pgm_cd": "1119",
+     "category": "유아동"
     },
     {
      "start": "10:00",
      "end": "10:59",
      "brand": "수앤진골드",
      "product": "[소소하우스pick] 양 돌반지 24K 순금 3.75g",
-     "price": 1050000,
+     "price": 776440,
      "link": "https://item.cjonstyle.com/item/2095360564?channelCode=30002002",
      "slot_id": "32448",
      "title": "[소소하우스x수앤진골드]24k 99.9%순금 돌반지/골드바 원데이 최저가",
@@ -2454,7 +2571,7 @@ window.SCHEDULE = {
      "end": "11:24",
      "brand": "에르헴",
      "product": "26FW 캐시미어100 홀가먼트 라운드 풀오버 1종",
-     "price": 103200,
+     "price": 98040,
      "link": "https://item.cjonstyle.com/item/2092837052?channelCode=30002002",
      "slot_id": "32323",
      "title": "❤️‍🔥캐시미어 맛집 에르헴",
@@ -2467,8 +2584,8 @@ window.SCHEDULE = {
      "start": "11:00",
      "end": "11:59",
      "brand": "한샘",
-     "product": "샘키즈 수납장 1305 + 책장 435",
-     "price": 249300,
+     "product": "[SET기획] 샘키즈 수납장 1305 + 책장 435 세트",
+     "price": 223680,
      "link": "https://item.cjonstyle.com/item/2097563095?channelCode=30002002",
      "slot_id": "32084",
      "title": "한샘 x 희아패밀리 최초공구💛 샘키즈 수납장/책장 최저가 찬스!",
@@ -2481,7 +2598,7 @@ window.SCHEDULE = {
      "start": "11:00",
      "end": "11:59",
      "brand": "더핸드메이드",
-     "product": "[바로도착] [최초가 109000원] 리버시블 덕 다운 (3컬러) (44~88)",
+     "product": "리버시블 덕 다운 (3컬러) (44~88)",
      "price": 56610,
      "link": "https://item.cjonstyle.com/item/2093684673?channelCode=30002002",
      "slot_id": "32085",
@@ -2508,7 +2625,7 @@ window.SCHEDULE = {
      "end": "12:59",
      "brand": "베이비(BAY-B)",
      "product": "[다겨미네][최초가 32900원]아동 마시멜로우 누빔 패딩조끼 4COLOR",
-     "price": 16900,
+     "price": 10360,
      "link": "https://item.cjonstyle.com/item/2096004730?channelCode=30002002",
      "slot_id": "32450",
      "title": "❤️BAY-B❤️ 공구 기간 파격 특가! 최대 70% 할인, 선물까지!",
@@ -2574,7 +2691,7 @@ window.SCHEDULE = {
      "end": "14:59",
      "brand": "몰리멜리",
      "product": "반짝반짝버니크롭퍼점퍼",
-     "price": 52200,
+     "price": 29900,
      "link": "https://item.cjonstyle.com/item/2075129094?channelCode=30002002",
      "slot_id": "32624",
      "title": "[주원맘x몰리멜리] 몰리멜리 여아맘 취향저격템 ~83%+무료배송",
@@ -2640,7 +2757,7 @@ window.SCHEDULE = {
      "end": "16:59",
      "brand": "수면공감",
      "product": "1+1 NEW우유베개 기능성 경추베개/빨아쓰는 우유토퍼",
-     "price": 103680,
+     "price": 89000,
      "link": "https://item.cjonstyle.com/item/2036129947?channelCode=30002002",
      "slot_id": "32635",
      "title": "다시보는 NEW우유베개 시리즈로 꿀잠 정착! 방송 한정특가",
@@ -2773,7 +2890,7 @@ window.SCHEDULE = {
      "end": "19:59",
      "brand": "에이스침대",
      "product": "BMA1139-E CA3등급/SS(슈퍼싱글사이즈)",
-     "price": 1035990,
+     "price": 984200,
      "link": "https://item.cjonstyle.com/item/2083792918?channelCode=30002002",
      "slot_id": "32461",
      "title": "다시보는 에이스침대💫올해 마지막! 12월 이 가격 마지막 찬스",
@@ -2959,8 +3076,8 @@ window.SCHEDULE = {
      "start": "10:00",
      "end": "10:59",
      "brand": "한샘",
-     "product": "샘키즈 수납장 1305 + 책장 435",
-     "price": 249300,
+     "product": "[SET기획] 샘키즈 수납장 1305 + 책장 435 세트",
+     "price": 223680,
      "link": "https://item.cjonstyle.com/item/2097563095?channelCode=30002002",
      "slot_id": "32472",
      "title": "다시보는 한샘Ⅹ희아패밀리 최초공구💛 샘키즈 수납장/책장 최저가 찬스!",
@@ -3010,14 +3127,28 @@ window.SCHEDULE = {
     {
      "start": "11:00",
      "end": "11:59",
-     "brand": "",
-     "product": "다시보는 레드루트 1.8L 대용량 머스크피오니향🌸CJ단독 공구 앵콜✨",
-     "price": 0,
-     "link": "https://mlive.cjonstyle.com/m/preview/32474",
+     "brand": "레드루트",
+     "product": "[공동구매] 세탁세제3개+유연제2개+건조기시트1개",
+     "price": 57900,
+     "link": "https://item.cjonstyle.com/item/2080686338?channelCode=30002002",
      "slot_id": "32474",
      "title": "다시보는 레드루트 1.8L 대용량 머스크피오니향🌸CJ단독 공구 앵콜✨",
      "pgm": "두둥맘대로",
-     "pgm_cd": "1119"
+     "pgm_cd": "1119",
+     "category": "유아동"
+    },
+    {
+     "start": "12:00",
+     "end": "12:59",
+     "brand": "닥스",
+     "product": "[정상가 90,000]  캐시미어100% 머플러 FKS300",
+     "price": 49680,
+     "link": "https://item.cjonstyle.com/item/2091962978?channelCode=30002002",
+     "slot_id": "32475",
+     "title": "다시보는 닥스 홀리데이 특집❤️ 윈터시즌 베스트 잡화 최대 할인",
+     "pgm": "브랜디드 라이브쇼",
+     "pgm_cd": "1130",
+     "category": "잡화·슈즈"
     },
     {
      "start": "12:00",
@@ -3097,6 +3228,19 @@ window.SCHEDULE = {
      "pgm": "브랜디드 라이브쇼",
      "pgm_cd": "1130",
      "category": "가구·침구"
+    },
+    {
+     "start": "15:00",
+     "end": "17:01",
+     "brand": "컬럼비아",
+     "product": "B 26FW 폴리 스판 기모 모크넥 4종세트 남녀 택1",
+     "price": 89010,
+     "link": "https://item.cjonstyle.com/item/2098439530?channelCode=30002002",
+     "slot_id": "32478",
+     "title": "다시보는 ♥컬럼비아/캘빈클라인 한파 특가 폰드그룹 연합전♥",
+     "pgm": "OPEN LOOK",
+     "pgm_cd": "1155",
+     "category": "스포츠·아웃도어"
     },
     {
      "start": "16:00",
@@ -3247,7 +3391,7 @@ window.SCHEDULE = {
      "end": "21:59",
      "brand": "에이스침대",
      "product": "BMA1139-E CA3등급/SS(슈퍼싱글사이즈)",
-     "price": 1035990,
+     "price": 984200,
      "link": "https://item.cjonstyle.com/item/2083792918?channelCode=30002002",
      "slot_id": "32488",
      "title": "다시보는 에이스침대💫올해 마지막! 12월 이 가격 마지막 찬스",
@@ -3257,7 +3401,7 @@ window.SCHEDULE = {
     },
     {
      "start": "22:00",
-     "end": "22:59",
+     "end": "23:00",
      "brand": "",
      "product": "다시보는 집가구싶다X아늑앳홈🏠첫론칭 단잠+경추베개 최대 혜택",
      "price": 0,
@@ -3279,21 +3423,75 @@ window.SCHEDULE = {
      "pgm": "스튜디오B",
      "pgm_cd": "1108",
      "category": "여성패션"
+    },
+    {
+     "start": "23:00",
+     "end": "23:59",
+     "brand": "에르메스 퍼퓸",
+     "product": "[PARFUMS HERMES] 어메니티 오 도랑쥬 베르트 헤어3종 기프트 세트",
+     "price": 69000,
+     "link": "https://item.cjonstyle.com/item/2098446833?channelCode=30002002",
+     "slot_id": "32629",
+     "title": "다시보는 럭셔리 연말 선물X류니키친🎁에르메스 어메니티&향수 최대할인",
+     "pgm": "인플루언서LIVE",
+     "pgm_cd": "1052",
+     "category": "뷰티",
+     "cast": "influencer"
     }
    ],
    "2026-12-05": [
     {
+     "start": "08:00",
+     "end": "08:59",
+     "brand": "던스트",
+     "product": "UNISEX 2-WAY 3 BUTTON CASHMERE COAT_UDCO6D121",
+     "price": 276750,
+     "link": "https://item.cjonstyle.com/item/2095270872?channelCode=30002002",
+     "slot_id": "32651",
+     "title": "다시보는 옷,가방,신발 최대 SALE❤️던스트+오소이+핏플랍+루이까또즈",
+     "pgm": "라이브쇼",
+     "pgm_cd": "0213",
+     "category": "여성패션"
+    },
+    {
+     "start": "08:00",
+     "end": "08:59",
+     "brand": "옥스포드리딩트리",
+     "product": "NEW ORT 사운드북 1+~12단계 풀세트 (키퍼펜/그린스파크 포함)",
+     "price": 2029000,
+     "link": "https://item.cjonstyle.com/item/2054077663?channelCode=30002002",
+     "slot_id": "32653",
+     "title": "다시보는 옥스포드리딩트리X핫세맘🌈ORT 연말기념 역대급 사은품 49종!",
+     "pgm": "인플루언서LIVE",
+     "pgm_cd": "1052",
+     "category": "유아동",
+     "cast": "influencer"
+    },
+    {
      "start": "09:00",
      "end": "09:59",
      "brand": "한샘",
-     "product": "샘키즈 수납장 1305 + 책장 435",
-     "price": 249300,
+     "product": "[SET기획] 샘키즈 수납장 1305 + 책장 435 세트",
+     "price": 223680,
      "link": "https://item.cjonstyle.com/item/2097563095?channelCode=30002002",
      "slot_id": "32491",
      "title": "다시보는 한샘Ⅹ희아패밀리 최초공구💛 샘키즈 수납장/책장 최저가 찬스!",
      "pgm": "희아패밀리",
      "pgm_cd": "1149",
      "category": "가구·침구"
+    },
+    {
+     "start": "09:00",
+     "end": "09:59",
+     "brand": "스튜디오톰보이",
+     "product": "우먼 리버시블 무스탕 점퍼 9166461881",
+     "price": 201040,
+     "link": "https://item.cjonstyle.com/item/2088598814?channelCode=30002002",
+     "slot_id": "32492",
+     "title": "다시보는 돌싱글즈 다은PICK🤎스튜디오톰보이 무스탕&다운점퍼 최초공개!",
+     "pgm": "남다른 스타일",
+     "pgm_cd": "1141",
+     "category": "여성패션"
     },
     {
      "start": "10:00",
@@ -3310,6 +3508,45 @@ window.SCHEDULE = {
      "cast": "influencer"
     },
     {
+     "start": "10:00",
+     "end": "10:59",
+     "brand": "락포트",
+     "product": "여성 토탈모션 세미 부츠 TAUPE (RW0058)",
+     "price": 168000,
+     "link": "https://item.cjonstyle.com/item/2038759480?channelCode=30002002",
+     "slot_id": "32495",
+     "title": "다시보는 발 편한 트루테크 락포트🤍FW 베스트 부츠 파격 할인전",
+     "pgm": "라이브쇼",
+     "pgm_cd": "1016",
+     "category": "잡화·슈즈"
+    },
+    {
+     "start": "11:00",
+     "end": "11:59",
+     "brand": "삼성금거래소",
+     "product": "[신상] 24K 포나인 프레스 골드바 3.75g",
+     "price": 743820,
+     "link": "https://item.cjonstyle.com/item/2095264953?channelCode=30002002",
+     "slot_id": "32496",
+     "title": "다시보는🚨삼성금거래소 골드바&주얼리 최저가",
+     "pgm": "라이브쇼",
+     "pgm_cd": "0146",
+     "category": "잡화·슈즈"
+    },
+    {
+     "start": "11:00",
+     "end": "11:59",
+     "brand": "제너럴아이디어",
+     "product": "코듀로이 하이넥 플리스 반집업 3COL / GF3LSS510",
+     "price": 75050,
+     "link": "https://item.cjonstyle.com/item/2095288666?channelCode=30002002",
+     "slot_id": "32497",
+     "title": "다시보는 제너럴아이디어🤎 26FW 겨울 신상 공개! 최대 할인",
+     "pgm": "브랜디드 라이브쇼",
+     "pgm_cd": "1130",
+     "category": "여성패션"
+    },
+    {
      "start": "12:00",
      "end": "12:59",
      "brand": "아르떼미데",
@@ -3322,6 +3559,19 @@ window.SCHEDULE = {
      "pgm_cd": "1052",
      "category": "가전",
      "cast": "influencer"
+    },
+    {
+     "start": "12:00",
+     "end": "12:59",
+     "brand": "플로라",
+     "product": "빌리브 M2 알러지케어 그래핀 사계절 차렵이불 단품 및 세트 SS/Q/K 2colors",
+     "price": 64900,
+     "link": "https://item.cjonstyle.com/item/2041469097?channelCode=30002002",
+     "slot_id": "32636",
+     "title": "다시보는 플로라 FW 특집🐰  모달 사계절 + 버니 극세사 라인업",
+     "pgm": "라이브쇼",
+     "pgm_cd": "0216",
+     "category": "가구·침구"
     },
     {
      "start": "14:00",
@@ -3368,7 +3618,7 @@ window.SCHEDULE = {
      "end": "19:59",
      "brand": "에이스침대",
      "product": "BMA1139-E CA3등급/SS(슈퍼싱글사이즈)",
-     "price": 1035990,
+     "price": 984200,
      "link": "https://item.cjonstyle.com/item/2083792918?channelCode=30002002",
      "slot_id": "32507",
      "title": "다시보는 에이스침대💫올해 마지막! 12월 이 가격 마지막 찬스",
@@ -3405,6 +3655,20 @@ window.SCHEDULE = {
     {
      "start": "22:00",
      "end": "22:59",
+     "brand": "리복골프",
+     "product": "26FW 하이테크 경량패딩 남성",
+     "price": 60000,
+     "link": "https://item.cjonstyle.com/item/2093520999?channelCode=30002002",
+     "slot_id": "32512",
+     "title": "[은세로운발견] 겨울 패딩 총집합🔥에스까다/에디바우어/리복/컬럼비아 外",
+     "pgm": "은세로운 발견",
+     "pgm_cd": "1075",
+     "category": "스포츠·아웃도어",
+     "cast": "influencer"
+    },
+    {
+     "start": "22:00",
+     "end": "22:59",
      "brand": "다우닝",
      "product": "플랫 3.5인 스윙 전체 천연가죽 소파",
      "price": 2499840,
@@ -3421,8 +3685,8 @@ window.SCHEDULE = {
      "start": "11:00",
      "end": "11:59",
      "brand": "한샘",
-     "product": "샘키즈 수납장 1305 + 책장 435",
-     "price": 249300,
+     "product": "[SET기획] 샘키즈 수납장 1305 + 책장 435 세트",
+     "price": 223680,
      "link": "https://item.cjonstyle.com/item/2097563095?channelCode=30002002",
      "slot_id": "32517",
      "title": "다시보는 한샘Ⅹ희아패밀리 최초공구💛 샘키즈 수납장/책장 최저가 찬스!",
@@ -3542,7 +3806,7 @@ window.SCHEDULE = {
      "end": "22:59",
      "brand": "에이스침대",
      "product": "BMA1139-E CA3등급/SS(슈퍼싱글사이즈)",
-     "price": 1035990,
+     "price": 984200,
      "link": "https://item.cjonstyle.com/item/2083792918?channelCode=30002002",
      "slot_id": "32536",
      "title": "다시보는 에이스침대💫올해 마지막! 12월 이 가격 마지막 찬스",
@@ -3573,7 +3837,7 @@ window.SCHEDULE = {
      "price": 990,
      "link": "https://item.cjonstyle.com/item/2094169362?channelCode=30002002",
      "slot_id": "32539",
-     "title": "맘만하니❤️도하상점 맘가이드A 베베숲 위드레드 핫딜! 10% 적립혜택🎄",
+     "title": "맘만하니❤️베베숲 맘가이드A 위드레드 핫딜! 10% 적립혜택🎄",
      "pgm": "맘만하니",
      "pgm_cd": "1100",
      "category": "서비스·렌탈"
@@ -3721,6 +3985,20 @@ window.SCHEDULE = {
      "pgm_cd": "0092"
     },
     {
+     "start": "19:00",
+     "end": "19:59",
+     "brand": "마지스",
+     "product": "360 5단 트롤리 / MGS-AC250",
+     "price": 1450900,
+     "link": "https://item.cjonstyle.com/item/2091782172?channelCode=30002002",
+     "slot_id": "32558",
+     "title": "우리가 사랑한 마지스 트롤리❤️올해 이 가격 마지막! 전상품 최저가",
+     "pgm": "오늘도 카루셀리PICK",
+     "pgm_cd": "1071",
+     "category": "주방·잡화",
+     "cast": "influencer"
+    },
+    {
      "start": "20:00",
      "end": "20:59",
      "brand": "메디킨",
@@ -3746,6 +4024,20 @@ window.SCHEDULE = {
      "pgm": "남다른 스타일",
      "pgm_cd": "1141",
      "category": "스포츠·아웃도어"
+    },
+    {
+     "start": "20:00",
+     "end": "20:59",
+     "brand": "앤트레디션",
+     "product": "플라워팟 포터블램프 /Flowerpot VP9 (8color)",
+     "price": 310000,
+     "link": "https://item.cjonstyle.com/item/2072781576?channelCode=30002002",
+     "slot_id": "32694",
+     "title": "다시보는 앤트레디션 X 카루셀리✨플라워팟 램프 특가+비밀쿠폰 찬스!",
+     "pgm": "오늘도 카루셀리PICK",
+     "pgm_cd": "1071",
+     "category": "가전",
+     "cast": "influencer"
     },
     {
      "start": "21:00",
@@ -6199,12 +6491,11 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "테크"
+     ]
     },
     {
      "start": "08:00",
-     "end": "",
+     "end": "10:00",
      "brand": "삼성",
      "product": "삼성 비스포크 키친핏 냉장고 김치냉장고 1등급 세트 RM70H63R1A RQ33DB74C1AP 코타화이트 953리터",
      "price": 4099000,
@@ -6278,12 +6569,11 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "테크"
+     ]
     },
     {
      "start": "08:00",
-     "end": "",
+     "end": "09:55",
      "brand": "비스포크",
      "product": "삼성 WD80H25BHB 비스포크 AI콤보 세탁25kg 건조18kg 26년형 일체형 1등급",
      "price": 3199000,
@@ -6318,12 +6608,11 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "테크"
+     ]
     },
     {
      "start": "09:00",
-     "end": "",
+     "end": "10:59",
      "brand": "CUCKOO",
      "product": "[연말총결산] [16만+추가적립] 쿠쿠 인앤아웃 직수 정수기 CP-TS011WS",
      "price": 2512800,
@@ -6355,12 +6644,11 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "테크"
+     ]
     },
     {
      "start": "09:30",
-     "end": "",
+     "end": "11:29",
      "brand": "로엠걸즈",
      "product": "[8:2 덕다운] 로엠걸즈 글로시 허리 벨트 롱코트 다운 RGJD26T2C",
      "price": 159000,
@@ -6412,19 +6700,68 @@ window.SCHEDULE = {
       {},
       {},
       {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
       {}
-     ],
-     "category": "키즈"
+     ]
     },
     {
      "start": "09:55",
-     "end": "",
+     "end": "11:00",
      "brand": "갤럭시",
      "product": "삼성 공식 갤럭시 Z폴드8 256GB 자급제 SM-F971N",
      "price": 2276890,
      "link": "https://shoppinglive.naver.com/livebridge/2102999",
      "slot_id": "2102999",
-     "pgm": "📱[브랜드위크]갤럭시 자급제 전모델 쇼마젠시 특별 추가적립 라이브📱",
+     "pgm": "📱[S26데이X브랜드위크]갤럭시 자급제 전모델 특별 추가적립 라이브📱",
      "title": "📢 자급제 최대혜택 라이브",
      "items": [
       {},
@@ -6463,12 +6800,11 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "테크"
+     ]
     },
     {
      "start": "10:00",
-     "end": "",
+     "end": "11:01",
      "brand": "아이오페",
      "product": "[소살PICK] 아이오페 6세대 슈퍼바이탈 크림 50ml (안티에이징 탄력 주름개선 크림)",
      "price": 101400,
@@ -6546,12 +6882,11 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "뷰티",
      "hot": 8
     },
     {
      "start": "10:00",
-     "end": "",
+     "end": "11:18",
      "brand": "마더케이",
      "product": "디아 아기세제 리필형1.7L 2개+본품1L+세탁비누 /총4.4L 무향 신생아",
      "price": 38600,
@@ -6577,13 +6912,13 @@ window.SCHEDULE = {
       {},
       {},
       {},
+      {},
       {}
-     ],
-     "category": "키즈"
+     ]
     },
     {
      "start": "10:00",
-     "end": "",
+     "end": "11:00",
      "brand": "헤이미니",
      "product": "[헤이미니] 쁘띠프릴골지기모플레어티셔츠",
      "price": 19900,
@@ -6619,12 +6954,11 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "키즈"
+     ]
     },
     {
      "start": "10:00",
-     "end": "",
+     "end": "11:39",
      "brand": "덴프스",
      "product": "트루바이타민 액티브 멀티비타민 종합 영양제 30포, 4개",
      "price": 104000,
@@ -6668,15 +7002,14 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "푸드",
      "hot": 2
     },
     {
      "start": "10:00",
-     "end": "",
+     "end": "11:04",
      "brand": "홀리추얼",
-     "product": "홀리추얼 뉴트리 엘릭서 미스트 140ml",
-     "price": 58000,
+     "product": "홀리추얼 래디언스 리설페이싱 필 필링패드 12매 x 2세트",
+     "price": 96000,
      "link": "https://shoppinglive.naver.com/livebridge/2088549",
      "slot_id": "2088549",
      "pgm": "나만 알고 싶은 에스테틱의 비밀, 홀리추얼",
@@ -6704,12 +7037,11 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "뷰티"
+     ]
     },
     {
      "start": "10:00",
-     "end": "",
+     "end": "11:02",
      "brand": "브리타",
      "product": "브리타 정수기 글라스저그 2.5L +기본필터 1입+추가필터 3입(퓨어필터 총 4입)",
      "price": 76900,
@@ -6763,12 +7095,11 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "테크"
+     ]
     },
     {
      "start": "10:00",
-     "end": "",
+     "end": "11:05",
      "brand": "슈펜 (208870)",
      "product": "윈터 메리제인 운동화 HPCR5GF901",
      "price": 44910,
@@ -6875,17 +7206,15 @@ window.SCHEDULE = {
       {},
       {},
       {},
-      {},
       {}
-     ],
-     "category": "패션"
+     ]
     },
     {
      "start": "10:00",
-     "end": "",
+     "end": "11:02",
      "brand": "올키",
      "product": "올키X헬로카봇 비타젤리 열대과일맛 3박스 외 2종 (총 45포) 성장기 어린이 아연 비타민 젤리",
-     "price": 40400,
+     "price": 38900,
      "link": "https://shoppinglive.naver.com/livebridge/2096609",
      "slot_id": "2096609",
      "pgm": "[블루밍] 2O26 결산🏆 올키 전 품목 최대 96%할인 & 증정💸",
@@ -6909,16 +7238,17 @@ window.SCHEDULE = {
       {},
       {},
       {},
+      {},
+      {},
       {}
-     ],
-     "category": "푸드"
+     ]
     },
     {
      "start": "10:00",
-     "end": "",
+     "end": "11:43",
      "brand": "스파오",
-     "product": "[N배송]스파오 콜라보 수면 파자마 모음(산리오,다마고치,리락쿠마,케로로,짱구,망그러진곰,담곰이,포켓몬,해리포터)",
-     "price": 44910,
+     "product": "[N배송][리사이클] 스파오 베이직 퍼플리스 집업 SPFZG4TC01",
+     "price": 26910,
      "link": "https://shoppinglive.naver.com/livebridge/2096749",
      "slot_id": "2096749",
      "pgm": "[스파오] 브랜드데이 첫 LIVE🎉 초특가로 겨울 준비하기!",
@@ -7025,12 +7355,11 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "패션",
      "hot": 7
     },
     {
      "start": "10:00",
-     "end": "",
+     "end": "11:05",
      "brand": "그린핑거",
      "product": "그린핑거 베베그로우 자기주도 실리콘 흡착식판+스푼포크 세트  / 신생아, 유아, 키즈, 어린이",
      "price": 43900,
@@ -7093,12 +7422,11 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "키즈"
+     ]
     },
     {
      "start": "10:00",
-     "end": "",
+     "end": "11:55",
      "brand": "비스포크",
      "product": "삼성 WD80H25BHB 비스포크 AI콤보 세탁25kg 건조18kg 26년형 일체형 1등급",
      "price": 3199000,
@@ -7133,12 +7461,11 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "테크"
+     ]
     },
     {
      "start": "10:00",
-     "end": "",
+     "end": "10:35",
      "brand": "오뚜기",
      "product": "오뚜기 맛있는 오뚜기밥 18개 2가지맛 선택, 총36개 1BOX (흰밥 발아현미 발아흑미 오곡 수향미 현미밥 보리밥 작은밥 외 10종)",
      "price": 34900,
@@ -7199,12 +7526,11 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "푸드"
+     ]
     },
     {
      "start": "10:00",
-     "end": "",
+     "end": "11:00",
      "brand": "뉴트리원",
      "product": "뉴트리원 164 루테인 지아잔틴 AX 에이엑스 아스타잔틴 190일분 눈건강",
      "price": 85500,
@@ -7243,12 +7569,11 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "푸드"
+     ]
     },
     {
      "start": "10:00",
-     "end": "",
+     "end": "12:00",
      "brand": "휴롬",
      "product": "[신규상품] 휴롬 착즙기 H90 / 원액기 쥬서기 녹즙기",
      "price": 659000,
@@ -7269,12 +7594,11 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "테크"
+     ]
     },
     {
      "start": "10:00",
-     "end": "",
+     "end": "12:00",
      "brand": "비스포크AI콤보",
      "product": "삼성 비스포크 AI콤보 세탁25kg 건조18kg 26년형 일체형 1등급 WD80H25BHY",
      "price": 3199000,
@@ -7312,8 +7636,7 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "테크"
+     ]
     },
     {
      "start": "10:50",
@@ -7379,15 +7702,14 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "테크"
+     ]
     },
     {
      "start": "11:00",
-     "end": "",
+     "end": "12:01",
      "brand": "로버츠베리에",
      "product": "로버츠베리에 야생 빌베리 블루베리주스 착즙쥬스 음료선물세트 1BOX",
-     "price": 39900,
+     "price": 38900,
      "link": "https://shoppinglive.naver.com/livebridge/2077473",
      "slot_id": "2077473",
      "pgm": "[블루밍] 12월의 선물 로버츠베리에 최대22% 혜택",
@@ -7407,12 +7729,11 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "푸드"
+     ]
     },
     {
      "start": "11:00",
-     "end": "",
+     "end": "11:59",
      "brand": "파크론",
      "product": "[파크론] 웜텍 따뜻AIR 온수매트 싱글 (PMD-255-CR-C)",
      "price": 239000,
@@ -7424,15 +7745,14 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "테크"
+     ]
     },
     {
      "start": "11:00",
      "end": "",
      "brand": "호빵맨",
      "product": "호빵맨 장난감 오늘은 뭘 살까 호빵맨 카트놀이",
-     "price": 48000,
+     "price": 35000,
      "link": "https://shoppinglive.naver.com/livebridge/2079612",
      "slot_id": "2079612",
      "pgm": "🩵[블루밍] 초이락샵 12월 호빵맨 산타의 선물 특가 라이브 ~60%",
@@ -7452,12 +7772,11 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "키즈"
+     ]
     },
     {
      "start": "11:00",
-     "end": "",
+     "end": "12:03",
      "brand": "라네즈",
      "product": "한정수량 [50%할인+N페이1,500점] 라네즈 네오 쿠션 뮤이 싱글 15g SPF42 PA++ /촉촉한 수부지 쿠션",
      "price": 32000,
@@ -7505,15 +7824,14 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "뷰티"
+     ]
     },
     {
      "start": "11:00",
-     "end": "",
+     "end": "12:00",
      "brand": "청호나이스",
-     "product": "얼음냉온정수기 The M WI-37C90720N + N포인트 40만 + 반값",
-     "price": 3304800,
+     "product": "자가관리 냉온정수기 셀프 오트밀 WP-30C9460BN + N포인트 20만 + 6개월 반값",
+     "price": 1974000,
      "link": "https://shoppinglive.naver.com/livebridge/2088532",
      "slot_id": "2088532",
      "pgm": "💜브랜드데이💜단 하루, 가장 특별한 혜택이 펼쳐지는 순간",
@@ -7533,12 +7851,11 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "테크"
+     ]
     },
     {
      "start": "11:00",
-     "end": "",
+     "end": "12:08",
      "brand": "시저",
      "product": "시저 쇠고기 100g 36개입 세트",
      "price": 58400,
@@ -7579,12 +7896,11 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "라이프"
+     ]
     },
     {
      "start": "11:00",
-     "end": "",
+     "end": "12:03",
      "brand": "AMT",
      "product": "AMT 샤프 28cm 파티웍 316Ti 스텐냄비 통5중 인덕션용 냄비",
      "price": 232000,
@@ -7686,13 +8002,15 @@ window.SCHEDULE = {
       {},
       {},
       {},
+      {},
+      {},
+      {},
       {}
-     ],
-     "category": "라이프"
+     ]
     },
     {
      "start": "11:00",
-     "end": "",
+     "end": "12:01",
      "brand": "쿠첸",
      "product": "쿠첸 브레인 풀스텐 듀얼프레셔 6인용 IH전기압력밥솥 CRT-TWS0630W",
      "price": 280000,
@@ -7716,12 +8034,11 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "테크"
+     ]
     },
     {
      "start": "11:00",
-     "end": "",
+     "end": "12:01",
      "brand": "푸마바디웨어",
      "product": "푸마 남자 팬티 프리미엄 모달 터치업 드로즈 8PACK",
      "price": 70900,
@@ -7746,27 +8063,125 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "패션"
+     ]
     },
     {
      "start": "11:00",
-     "end": "",
-     "brand": "",
-     "product": "",
-     "price": 0,
+     "end": "12:01",
+     "brand": "CLOVIS",
+     "product": "[클라비스] 26FW 울혼방 가디건 4종 모음",
+     "price": 34930,
      "link": "https://shoppinglive.naver.com/livebridge/2099057",
      "slot_id": "2099057",
      "pgm": "12/3 멤버십 10% 추가할인! 슈퍼할인 라이브",
      "title": "슈퍼할인 패션 랭킹템 모음!",
-     "planned": true
+     "planned": true,
+     "items": [
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {}
+     ]
     },
     {
      "start": "11:00",
-     "end": "",
+     "end": "12:01",
      "brand": "힘펠공식몰",
      "product": "힘펠 휴젠뜨 노바 휴젠트 환풍기 욕실 복합 화장실 제습 온풍 전동댐퍼 자가설치",
-     "price": 429000,
+     "price": 372000,
      "link": "https://shoppinglive.naver.com/livebridge/2100992",
      "slot_id": "2100992",
      "pgm": "[블루밍] [오늘의 윤미담X힘펠 휴젠뜨] 욕실 온풍 환풍기 특가방송💕",
@@ -7784,15 +8199,14 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크",
      "hot": 5
     },
     {
      "start": "11:00",
-     "end": "",
+     "end": "12:01",
      "brand": "선화동매운실비김치",
      "product": "맛있게 매운 대전 선화동 실비 김치 800g, 1개",
-     "price": 13200,
+     "price": 11880,
      "link": "https://shoppinglive.naver.com/livebridge/2101875",
      "slot_id": "2101875",
      "pgm": "[블루밍데이즈] 크리스마스? 실비김치 빨간맛으로 매콤하게",
@@ -7817,12 +8231,11 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "푸드"
+     ]
     },
     {
      "start": "11:00",
-     "end": "",
+     "end": "12:01",
      "brand": "갤럭시",
      "product": "삼성 공식 갤럭시 Z폴드8 256GB 자급제 SM-F971N",
      "price": 2276890,
@@ -7867,7 +8280,6 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크",
      "hot": 3
     },
     {
@@ -7875,7 +8287,7 @@ window.SCHEDULE = {
      "end": "",
      "brand": "닥터슈 크리에이티브",
      "product": "닥터슈 제넥실 멀티 펩타이드 M2 탈모완화 쿨링 두피케어 샴푸 500ml, 1개",
-     "price": 28900,
+     "price": 25900,
      "link": "https://shoppinglive.naver.com/livebridge/2106448",
      "slot_id": "2106448",
      "pgm": "💙신성한 쇼핑x닥터슈 크리에이티브 M² 샴푸🔥 최대 45% 할인!🎁",
@@ -7886,15 +8298,14 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "뷰티"
+     ]
     },
     {
      "start": "11:00",
      "end": "",
      "brand": "호무로",
      "product": "호무로 필굿 웜&릴렉스 알러지케어 차렵이불 SS",
-     "price": 113000,
+     "price": 107000,
      "link": "https://shoppinglive.naver.com/livebridge/2107691",
      "slot_id": "2107691",
      "pgm": "🏅 스포츠인 100인이 선택한 리커버리 침구 LIVE",
@@ -7914,13 +8325,14 @@ window.SCHEDULE = {
       {},
       {},
       {},
+      {},
+      {},
       {}
-     ],
-     "category": "라이프"
+     ]
     },
     {
      "start": "11:00",
-     "end": "",
+     "end": "12:02",
      "brand": "도노도노",
      "product": "도노도노 사계절 모달＆인견 양면 낮잠이불 풀세트(건조기 가능) 스타 베어",
      "price": 119000,
@@ -7944,12 +8356,11 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "키즈"
+     ]
     },
     {
      "start": "11:00",
-     "end": "",
+     "end": "12:02",
      "brand": "팸퍼스",
      "product": "팸퍼스 2027 NEW 프리미엄 터치 오브 네이처 밴드형 기저귀 1단계 6팩(총348매)",
      "price": 125600,
@@ -7970,12 +8381,11 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "키즈",
      "hot": 1
     },
     {
      "start": "11:00",
-     "end": "",
+     "end": "12:02",
      "brand": "엘프레리",
      "product": "엘프레리 사계절 팬티형 낮기저귀 에어필 중형/대형/특대형/점보형 12팩 출산준비",
      "price": 97900,
@@ -8002,12 +8412,11 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "키즈"
+     ]
     },
     {
      "start": "11:00",
-     "end": "",
+     "end": "12:00",
      "brand": "에어메이드",
      "product": "에어메이드 가열 살균 가습기 열풍 건조 세척 아쿠아마린 9002",
      "price": 169000,
@@ -8020,8 +8429,7 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "테크"
+     ]
     },
     {
      "start": "11:00",
@@ -8060,8 +8468,7 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "테크"
+     ]
     },
     {
      "start": "11:00",
@@ -8076,12 +8483,11 @@ window.SCHEDULE = {
      "items": [
       {},
       {}
-     ],
-     "category": "키즈"
+     ]
     },
     {
      "start": "11:00",
-     "end": "",
+     "end": "12:01",
      "brand": "대구 워터파크 스파밸리",
      "product": "[네쇼라] 대구 워터파크 스파밸리 라이브 특가",
      "price": 17900,
@@ -8092,8 +8498,7 @@ window.SCHEDULE = {
      "planned": true,
      "items": [
       {}
-     ],
-     "category": "여행/체험"
+     ]
     },
     {
      "start": "11:00",
@@ -8136,27 +8541,25 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "테크"
+     ]
     },
     {
      "start": "11:00",
-     "end": "",
+     "end": "12:01",
      "brand": "한일",
      "product": "한일 숨 미니 김치냉장고 40L 뚜껑형 소형 슬림형 라이트그레이",
-     "price": 379000,
+     "price": 339000,
      "link": "https://shoppinglive.naver.com/livebridge/2115108",
      "slot_id": "2115108",
      "pgm": "26년NEW🎉한일전기 미니 김치냉장고 특가 LIVE",
      "title": "NEW 한일 미니 김치냉장고",
      "items": [
       {}
-     ],
-     "category": "테크"
+     ]
     },
     {
      "start": "11:00",
-     "end": "",
+     "end": "12:05",
      "brand": "엘레나",
      "product": "엘레나 질유산균 임산부 수유부 프로바이오틱스 180캡슐, 1개",
      "price": 145000,
@@ -8232,12 +8635,11 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "푸드"
+     ]
     },
     {
      "start": "11:00",
-     "end": "",
+     "end": "12:00",
      "brand": "셀리온",
      "product": "27년형 셀리온 양모 모달 탄소 카본 전기 온열매트 전자파 걱정 없는 DC 싱글 1인용 SPC-DCEM-C26",
      "price": 388000,
@@ -8253,12 +8655,11 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "테크"
+     ]
     },
     {
      "start": "11:00",
-     "end": "",
+     "end": "11:56",
      "brand": "바디프랜드",
      "product": "[건강구독 전용][N포인트 10만] 바디프랜드 카릭스로봇 안마의자 헬스케어로봇",
      "price": 3900000,
@@ -8290,12 +8691,11 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "라이프"
+     ]
     },
     {
      "start": "11:00",
-     "end": "",
+     "end": "12:03",
      "brand": "훈훈수산",
      "product": "홍가리비 생물 가리비 제철 조개",
      "price": 12300,
@@ -8306,8 +8706,7 @@ window.SCHEDULE = {
      "items": [
       {},
       {}
-     ],
-     "category": "푸드"
+     ]
     },
     {
      "start": "11:00",
@@ -8343,8 +8742,7 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "테크"
+     ]
     },
     {
      "start": "11:30",
@@ -8374,14 +8772,13 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "키즈"
+     ]
     },
     {
      "start": "11:40",
      "end": "",
      "brand": "갤럭시",
-     "product": "삼성 갤럭시 워치9 강화유리 패키지 크림, 40mm, 블루투스",
+     "product": "삼성 갤럭시 워치9 스마트워치 그라파이트, 40mm, 블루투스",
      "price": 499000,
      "link": "https://shoppinglive.naver.com/livebridge/2112547",
      "slot_id": "2112547",
@@ -8475,8 +8872,7 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "테크"
+     ]
     },
     {
      "start": "12:00",
@@ -8531,8 +8927,7 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "테크"
+     ]
     },
     {
      "start": "12:00",
@@ -8546,9 +8941,10 @@ window.SCHEDULE = {
      "title": "10일 오후2시까지 1+1",
      "items": [
       {},
+      {},
+      {},
       {}
-     ],
-     "category": "라이프"
+     ]
     },
     {
      "start": "13:00",
@@ -8568,8 +8964,7 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "테크"
+     ]
     },
     {
      "start": "13:00",
@@ -8586,8 +8981,7 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "키즈"
+     ]
     },
     {
      "start": "13:00",
@@ -8621,15 +9015,14 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "테크"
+     ]
     },
     {
      "start": "13:00",
      "end": "",
      "brand": "베드리움",
-     "product": "[베드리움] NEW 스마트메이트 편백 LED 수납침대 SS+릴렉서 허리특허 유로탑 SET",
-     "price": 709000,
+     "product": "허리가 단단한 코어블렌딩 3단 접이식 매트리스 15cm",
+     "price": 139000,
      "link": "https://shoppinglive.naver.com/livebridge/2112560",
      "slot_id": "2112560",
      "pgm": "[금성침대] 목요매트리스데이🍂꿀잠보장😍",
@@ -8687,9 +9080,11 @@ window.SCHEDULE = {
       {},
       {},
       {},
+      {},
+      {},
+      {},
       {}
-     ],
-     "category": "라이프"
+     ]
     },
     {
      "start": "13:00",
@@ -8731,8 +9126,7 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "테크"
+     ]
     },
     {
      "start": "13:00",
@@ -8768,8 +9162,7 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "테크"
+     ]
     },
     {
      "start": "14:00",
@@ -8791,8 +9184,1120 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "테크"
+     ]
+    },
+    {
+     "start": "14:20",
+     "end": "",
+     "brand": "갤럭시",
+     "product": "[공식] 삼성전자 갤럭시 버즈 온 클립형 귀찌 오픈형 무선 블루투스 이어폰 SM-U600",
+     "price": 299000,
+     "link": "https://shoppinglive.naver.com/livebridge/2110802",
+     "slot_id": "2110802",
+     "pgm": "✨ [Npay 1만원 적립] 갤럭시 버즈 라이브 ✨",
+     "title": "갤럭시 버즈 라이브방송",
+     "items": [
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {}
+     ]
+    },
+    {
+     "start": "15:00",
+     "end": "",
+     "brand": "스파오",
+     "product": "[N배송]스파오 콜라보 수면 파자마 모음(산리오,다마고치,리락쿠마,케로로,짱구,망그러진곰,담곰이,포켓몬,해리포터)",
+     "price": 44910,
+     "link": "https://shoppinglive.naver.com/livebridge/2096753",
+     "slot_id": "2096753",
+     "pgm": "[스파오] 망설이면 품절! 브랜드데이 혜택으로 쇼핑하기🔥",
+     "title": "라이브 최대혜택가💕",
+     "items": [
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {}
+     ]
+    },
+    {
+     "start": "16:00",
+     "end": "",
+     "brand": "워시콤보",
+     "product": "LG 워시콤보 미니워시 FH25WAX 화이트 세탁기 건조기 일체형 25kg 15kg 4kg",
+     "price": 3589000,
+     "link": "https://shoppinglive.naver.com/livebridge/2102789",
+     "slot_id": "2102789",
+     "pgm": "💚LIVE적립🎁[LG가전상담쇼]?무엇이든 물어보세요!",
+     "title": "LG 가전 특가 LIVE",
+     "items": [
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {}
+     ]
+    },
+    {
+     "start": "16:00",
+     "end": "",
+     "brand": "삼성",
+     "product": "삼성 키친핏 김치냉장고 313L 3도어 1등급 비스포크 RQ33DB74C1AP 코타화이트",
+     "price": 1592000,
+     "link": "https://shoppinglive.naver.com/livebridge/2113225",
+     "slot_id": "2113225",
+     "pgm": "[AI활용]🎁삼성 New 냉장고 김치냉장고 키친핏 세트 +무풍 에어컨",
+     "title": "쿠폰+카드+적립+@ N단혜택",
+     "items": [
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {}
+     ]
+    },
+    {
+     "start": "16:00",
+     "end": "",
+     "brand": "갤럭시",
+     "product": "삼성 갤럭시 워치8 (강화유리 패키지) 실버, 40mm, 블루투스",
+     "price": 419000,
+     "link": "https://shoppinglive.naver.com/livebridge/2116374",
+     "slot_id": "2116374",
+     "pgm": "⏰라이브 한정!갤럭시 워치9 울트라2 갤럭시워치8 클래식 최대혜택⏰",
+     "title": "⏰라이브 한정!갤럭시 워치9",
+     "items": [
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {}
+     ]
+    },
+    {
+     "start": "17:00",
+     "end": "",
+     "brand": "잇미샤",
+     "product": "[잇미샤] 여성 페이크 스웨이드 스탠카라 자켓(ITQ9YLJ860)",
+     "price": 227400,
+     "link": "https://shoppinglive.naver.com/livebridge/2095953",
+     "slot_id": "2095953",
+     "pgm": "[신세계아울렛] 잇미샤 12월 슈퍼위크 LIVE",
+     "title": "잇미샤 슈퍼위크 라이브",
+     "items": [
+      {}
+     ]
+    },
+    {
+     "start": "17:00",
+     "end": "",
+     "brand": "코웨이",
+     "product": "코웨이 정수기 아이콘 3 CHP-7220N 냉온정수기",
+     "price": 2584800,
+     "link": "https://shoppinglive.naver.com/livebridge/2105356",
+     "slot_id": "2105356",
+     "pgm": "🎁 [코웨이x연말 감사 프로모션] 특별한 혜택 LIVE 🎁",
+     "title": "코웨이 특집 라이브!",
+     "items": [
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {}
+     ]
+    },
+    {
+     "start": "17:00",
+     "end": "",
+     "brand": "고수의집밥",
+     "product": "여주 우정옥 한우 곰탕 1kg(2인분) 몸보신 사골육수 선물세트",
+     "price": 12900,
+     "link": "https://shoppinglive.naver.com/livebridge/2112903",
+     "slot_id": "2112903",
+     "pgm": "우정옥 한우사골곰탕 12,900원 특가💥외 전상품 특가!",
+     "title": "뼛속까지 따듯해지는 곰탕",
+     "planned": true,
+     "items": [
+      {},
+      {},
+      {}
+     ]
+    },
+    {
+     "start": "17:00",
+     "end": "",
+     "brand": "CUCKOO",
+     "product": "[연말총결산] [16만+추가적립] 쿠쿠 인앤아웃 직수 정수기 CP-TS011WS",
+     "price": 2512800,
+     "link": "https://shoppinglive.naver.com/livebridge/2117891",
+     "slot_id": "2117891",
+     "pgm": "[AI라이브] 쿠쿠 연말결산 BIG SALE✨인기 정수기 단독 특가🔥",
+     "title": "📢 본사 직영 단독 혜택",
+     "items": [
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {}
+     ]
+    },
+    {
+     "start": "17:10",
+     "end": "",
+     "brand": "갤럭시",
+     "product": "삼성 갤럭시 워치8 (강화유리 패키지) 실버, 40mm, 블루투스",
+     "price": 419000,
+     "link": "https://shoppinglive.naver.com/livebridge/2116379",
+     "slot_id": "2116379",
+     "pgm": "⏰라이브 한정!갤럭시 워치9 울트라2 갤럭시워치8 클래식 최대혜택⏰",
+     "title": "⏰라이브 한정!갤럭시 워치9",
+     "items": [
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {}
+     ]
+    },
+    {
+     "start": "18:00",
+     "end": "",
+     "brand": "듀먼",
+     "product": "듀먼 자연화식 70팩 100g 맞춤세트 강아지 화식 자연식 수제 습식 소프트 시니어 노견 사료",
+     "price": 127900,
+     "link": "https://shoppinglive.naver.com/livebridge/2085960",
+     "slot_id": "2085960",
+     "pgm": "[네이버펫이쏜다X듀먼] COMING SOON",
+     "title": "최저가+3중콤보할인+경품추첨",
+     "items": [
+      {},
+      {},
+      {},
+      {},
+      {},
+      {}
+     ]
+    },
+    {
+     "start": "18:00",
+     "end": "",
+     "brand": "포항마라도회식당",
+     "product": "40년 포항 구룡포 과메기 야채세트 마라도회식당",
+     "price": 34000,
+     "link": "https://shoppinglive.naver.com/livebridge/2094412",
+     "slot_id": "2094412",
+     "pgm": "[블루밍데이즈]“비린 맛 0%! 깔끔하고 담백한 그 맛,햇 과메기😍✨",
+     "title": "😁햇햇햇구룡포과메기 맛👏",
+     "items": [
+      {}
+     ]
+    },
+    {
+     "start": "18:00",
+     "end": "",
+     "brand": "라엘",
+     "product": "라엘 무표백 순면커버 생리대 대용량 중형 3팩(108개입)",
+     "price": 28050,
+     "link": "https://shoppinglive.naver.com/livebridge/2104047",
+     "slot_id": "2104047",
+     "pgm": "생리대/입오버/라이너/건강식품 ~50%할인+슈퍼적립까지",
+     "title": "라엘X슈퍼적립 라이브",
+     "planned": true,
+     "items": [
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {}
+     ]
+    },
+    {
+     "start": "18:00",
+     "end": "",
+     "brand": "디오스",
+     "product": "LG 디오스 4도어 냉장고 매직스페이스 오토클로징 1등급 T876MEE111 베이지",
+     "price": 2599000,
+     "link": "https://shoppinglive.naver.com/livebridge/2104493",
+     "slot_id": "2104493",
+     "pgm": "[Live추가적립] LG전자 에어컨·냉장고 AI 할인혜택 안내 라이브",
+     "title": "✨구매혜택안내 Ai Live",
+     "items": [
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {}
+     ]
+    },
+    {
+     "start": "18:00",
+     "end": "",
+     "brand": "여수엄마",
+     "product": "여수엄마 간장게장 양념게장 국내산 알배기 암꽃게 HACCP 간장꽃게장",
+     "price": 40900,
+     "link": "https://shoppinglive.naver.com/livebridge/2112882",
+     "slot_id": "2112882",
+     "pgm": "[연말감사할인] 연말에 맛있는 제철 꽃게장과 함께 ❤️",
+     "title": "간장게장 할인받고 먹기🥰",
+     "planned": true,
+     "items": [
+      {}
+     ]
+    },
+    {
+     "start": "18:00",
+     "end": "",
+     "brand": "블루엘스위트",
+     "product": "블루엘스위트 브라우니 저당 글루텐프리 간식 야식 답례품 (3개입)",
+     "price": 9970,
+     "link": "https://shoppinglive.naver.com/livebridge/2116501",
+     "slot_id": "2116501",
+     "pgm": "💙🐰달달한 연말 블루엘스위트 저당 쿠키&브라우니 라이브 특가🐰💙",
+     "title": "블루엘스위트 라이브 특가",
+     "items": [
+      {},
+      {},
+      {}
+     ]
+    },
+    {
+     "start": "18:30",
+     "end": "",
+     "brand": "듀엘",
+     "product": "DEWL 듀엘 노르딕 자카드 풀오버 D254KSK044",
+     "price": 115150,
+     "link": "https://shoppinglive.naver.com/livebridge/2101910",
+     "slot_id": "2101910",
+     "pgm": "[신세계아울렛] 듀엘 12월 슈퍼위크 LIVE",
+     "title": "단 하루! 특가+10% 쿠폰",
+     "items": [
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {}
+     ]
+    },
+    {
+     "start": "19:00",
+     "end": "",
+     "brand": "이고진",
+     "product": "이고진 가정용 접이식 실내자전거 LPH1 헬스 사이클 홈트 바이크 유산소 운동기구",
+     "price": 109000,
+     "link": "https://shoppinglive.naver.com/livebridge/2072415",
+     "slot_id": "2072415",
+     "pgm": "[EGOJIN] 일상생활부터 안마까지 건강한 단독 초특가",
+     "title": "✨홈트 No.1 이고진✨",
+     "items": [
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {}
+     ]
+    },
+    {
+     "start": "19:00",
+     "end": "",
+     "brand": "ANKER",
+     "product": "앤커 맥고 파워뱅크 2 프로 10000mAh 45W 무선충전 보조배터리 A110R",
+     "price": 151900,
+     "link": "https://shoppinglive.naver.com/livebridge/2073782",
+     "slot_id": "2073782",
+     "pgm": "[핫IT슈] 앤커 신상 음향기기&보조배터리 베스트셀러 최대 51% 혜택!",
+     "title": "앤커 베스트셀러 ~51%",
+     "items": [
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {}
+     ]
+    },
+    {
+     "start": "19:00",
+     "end": "",
+     "brand": "헤라",
+     "product": "헤라 New 누드 립 밤 3.5g (11/30 출시) / 수분 플럼핑",
+     "price": 36000,
+     "link": "https://shoppinglive.naver.com/livebridge/2080091",
+     "slot_id": "2080091",
+     "pgm": "12/3 컬러맛집💄HERA 수분플럼핑 누드 립밤 론칭 LIVE",
+     "title": "HERA💄누드 립밤 론칭",
+     "items": [
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {}
+     ]
     }
    ],
    "2026-12-04": [
@@ -15451,8 +16956,7 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "테크"
+     ]
     },
     {
      "start": "08:00",
@@ -15530,8 +17034,7 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "테크"
+     ]
     },
     {
      "start": "08:00",
@@ -15570,8 +17073,7 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "테크"
+     ]
     },
     {
      "start": "09:30",
@@ -15670,9 +17172,9 @@ window.SCHEDULE = {
       {},
       {},
       {},
+      {},
       {}
-     ],
-     "category": "테크"
+     ]
     },
     {
      "start": "09:55",
@@ -15721,8 +17223,7 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "테크"
+     ]
     },
     {
      "start": "10:00",
@@ -15835,8 +17336,7 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "테크"
+     ]
     },
     {
      "start": "10:00",
@@ -15871,8 +17371,7 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "키즈"
+     ]
     },
     {
      "start": "10:00",
@@ -15914,8 +17413,7 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "푸드"
+     ]
     },
     {
      "start": "10:00",
@@ -15983,8 +17481,7 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "푸드"
+     ]
     },
     {
      "start": "10:00",
@@ -16086,8 +17583,7 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "푸드"
+     ]
     },
     {
      "start": "10:00",
@@ -16101,8 +17597,7 @@ window.SCHEDULE = {
      "title": "이랜드위크,단독35%할인",
      "items": [
       {}
-     ],
-     "category": "키즈"
+     ]
     },
     {
      "start": "10:00",
@@ -16112,8 +17607,8 @@ window.SCHEDULE = {
      "price": 30700,
      "link": "https://shoppinglive.naver.com/livebridge/2096998",
      "slot_id": "2096998",
-     "pgm": "💰뉴케어&단백질음료 최대 15% 슈퍼적립위크 막차 찬스!",
-     "title": "🔥오늘만! 역대급 혜택",
+     "pgm": "🎉오늘 종료! 뉴케어&마이밀 최대 반값 LIVE🎉",
+     "title": "🔥단 1시간! 역대급 혜택",
      "items": [
       {},
       {},
@@ -16144,8 +17639,7 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "푸드"
+     ]
     },
     {
      "start": "10:00",
@@ -16173,8 +17667,7 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "푸드"
+     ]
     },
     {
      "start": "10:00",
@@ -16252,8 +17745,7 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "푸드"
+     ]
     },
     {
      "start": "10:00",
@@ -16279,8 +17771,7 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "테크"
+     ]
     },
     {
      "start": "10:00",
@@ -16382,8 +17873,7 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "라이프"
+     ]
     },
     {
      "start": "10:00",
@@ -16496,8 +17986,7 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "푸드"
+     ]
     },
     {
      "start": "10:00",
@@ -16511,8 +18000,7 @@ window.SCHEDULE = {
      "title": "두 가지 원두 취향 즐기기",
      "items": [
       {}
-     ],
-     "category": "테크"
+     ]
     },
     {
      "start": "10:00",
@@ -16530,8 +18018,30 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "푸드"
+     ]
+    },
+    {
+     "start": "10:00",
+     "end": "",
+     "brand": "팸퍼스",
+     "product": "팸퍼스 NEW 엔젤브리즈 팬티형 기저귀 5단계 3박스 6팩(총432매)",
+     "price": 223800,
+     "link": "https://shoppinglive.naver.com/livebridge/2110633",
+     "slot_id": "2110633",
+     "pgm": "겨울에도 포근하게 팸퍼스와! 최대 43% 혜택 LIVE",
+     "title": "보송한 엉덩이를 위해서!",
+     "items": [
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {}
+     ]
     },
     {
      "start": "10:00",
@@ -16582,8 +18092,7 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "패션"
+     ]
     },
     {
      "start": "10:00",
@@ -16625,33 +18134,7 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "테크"
-    },
-    {
-     "start": "10:30",
-     "end": "",
-     "brand": "티피링크",
-     "product": "티피링크 Tapo C210 300만화소 가정용 카메라 홈캠 펫캠 아기 베이비캠 실시간 스마트폰 CCTV",
-     "price": 45900,
-     "link": "https://shoppinglive.naver.com/livebridge/2094150",
-     "slot_id": "2094150",
-     "pgm": "[블루밍] 티피링크 겨울맞이 할인전☃️",
-     "title": "티피링크 특가할인+추가혜택",
-     "items": [
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {}
-     ],
-     "category": "라이프"
+     ]
     },
     {
      "start": "10:30",
@@ -16710,8 +18193,7 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "푸드"
+     ]
     },
     {
      "start": "10:50",
@@ -16777,8 +18259,7 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "테크"
+     ]
     },
     {
      "start": "11:00",
@@ -16804,8 +18285,7 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "푸드"
+     ]
     },
     {
      "start": "11:00",
@@ -16828,8 +18308,7 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "뷰티"
+     ]
     },
     {
      "start": "11:00",
@@ -16853,10 +18332,8 @@ window.SCHEDULE = {
       {},
       {},
       {},
-      {},
       {}
-     ],
-     "category": "라이프"
+     ]
     },
     {
      "start": "11:00",
@@ -16874,8 +18351,7 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "푸드"
+     ]
     },
     {
      "start": "11:00",
@@ -16913,8 +18389,7 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "테크"
+     ]
     },
     {
      "start": "11:00",
@@ -16978,8 +18453,7 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "푸드"
+     ]
     },
     {
      "start": "11:00",
@@ -17028,15 +18502,14 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "라이프"
+     ]
     },
     {
      "start": "11:00",
      "end": "",
      "brand": "언니에반하다",
      "product": "핫팩에반하다 흔드는 미니 어린이 핫팩 40개 30g 2개입 20세트 1BOX 국산 손난로",
-     "price": 12900,
+     "price": 11900,
      "link": "https://shoppinglive.naver.com/livebridge/2095641",
      "slot_id": "2095641",
      "pgm": "🧣블루밍데이즈☃️국산 핫팩 1시간 타임딜! 핫팩에반하다",
@@ -17057,8 +18530,7 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "취미레저"
+     ]
     },
     {
      "start": "11:00",
@@ -17072,8 +18544,59 @@ window.SCHEDULE = {
      "title": "동구밭 2026년 동지 세일",
      "items": [
       {}
-     ],
-     "category": "뷰티"
+     ]
+    },
+    {
+     "start": "11:00",
+     "end": "",
+     "brand": "스포틀러",
+     "product": "스포틀러 가뿌너 이수지 지압 트위스터 스텝퍼 발지압판 허리돌리기 운동기구 아큐프레스 홈트",
+     "price": 38900,
+     "link": "https://shoppinglive.naver.com/livebridge/2098920",
+     "slot_id": "2098920",
+     "pgm": "[블루밍] 12월7일 스포틀러 신상위크 2차",
+     "title": "🔥최대 45% 특가혜택🔥",
+     "items": [
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {}
+     ]
+    },
+    {
+     "start": "11:00",
+     "end": "",
+     "brand": "쿠첸",
+     "product": "쿠첸 티탄 컬렉션 X 듀얼프레셔  6인용 IH압력밥솥 CRT-XPD0640TETS",
+     "price": 473000,
+     "link": "https://shoppinglive.naver.com/livebridge/2098922",
+     "slot_id": "2098922",
+     "pgm": "[블루밍] 쿠첸 티탄 컬렉션 LIVE SHOW 한정 특별 혜택",
+     "title": "COMING SOON",
+     "items": [
+      {},
+      {},
+      {},
+      {}
+     ]
     },
     {
      "start": "11:00",
@@ -17088,8 +18611,7 @@ window.SCHEDULE = {
      "items": [
       {},
       {}
-     ],
-     "category": "라이프"
+     ]
     },
     {
      "start": "11:00",
@@ -17103,8 +18625,60 @@ window.SCHEDULE = {
      "title": "종가 홀리데이 라이브",
      "items": [
       {}
-     ],
-     "category": "푸드"
+     ]
+    },
+    {
+     "start": "11:00",
+     "end": "",
+     "brand": "바디프랜드",
+     "product": "[N포인트 38만] 바디프랜드 뉴팔콘 안마의자 헬스케어로봇",
+     "price": 4200000,
+     "link": "https://shoppinglive.naver.com/livebridge/2103931",
+     "slot_id": "2103931",
+     "pgm": "🎁바디프랜드🎁 팔콘N 추가혜택 받고 렌탈하세요! 체험 후 결정해도OK",
+     "title": "바디프랜드, 체험하고 결정!",
+     "items": [
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {}
+     ]
     },
     {
      "start": "11:00",
@@ -17150,8 +18724,7 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "테크"
+     ]
     },
     {
      "start": "11:00",
@@ -17165,8 +18738,7 @@ window.SCHEDULE = {
      "title": "윈터페스타 특가 라이브",
      "items": [
       {}
-     ],
-     "category": "키즈"
+     ]
     },
     {
      "start": "11:00",
@@ -17186,8 +18758,7 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "테크"
+     ]
     },
     {
      "start": "11:00",
@@ -17218,8 +18789,24 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "테크"
+     ]
+    },
+    {
+     "start": "11:00",
+     "end": "",
+     "brand": "테라바디",
+     "product": "[단하루 특별기획] 테라바디 테라건 릴리프 진동 마사지건 더블구성",
+     "price": 398000,
+     "link": "https://shoppinglive.naver.com/livebridge/2111117",
+     "slot_id": "2111117",
+     "pgm": "[신성한쇼핑 X 테라바디] 가격 인상 전 마지막 최대 할인🎁",
+     "title": "신성한쇼핑 라이브 특별 혜택",
+     "items": [
+      {},
+      {},
+      {},
+      {}
+     ]
     },
     {
      "start": "11:00",
@@ -17258,8 +18845,7 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "테크"
+     ]
     },
     {
      "start": "11:00",
@@ -17277,8 +18863,7 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "라이프"
+     ]
     },
     {
      "start": "11:00",
@@ -17295,8 +18880,7 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "테크"
+     ]
     },
     {
      "start": "11:00",
@@ -17310,8 +18894,7 @@ window.SCHEDULE = {
      "title": "최대할인+최다혜택 시공특가",
      "items": [
       {}
-     ],
-     "category": "키즈"
+     ]
     },
     {
      "start": "11:40",
@@ -17424,8 +19007,30 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "테크"
+     ]
+    },
+    {
+     "start": "11:50",
+     "end": "",
+     "brand": "삼성",
+     "product": "삼성 외장하드 Y3 2TB 파우치 패키지 HX-MK20Y",
+     "price": 214000,
+     "link": "https://shoppinglive.naver.com/livebridge/2119272",
+     "slot_id": "2119272",
+     "pgm": "⛄ 라이브 혜택｜삼성 외장하드 Y3 라이브 1TB·2TB·4TB 💾",
+     "title": "삼성 외장하드 라이브 혜택",
+     "items": [
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {}
+     ]
     },
     {
      "start": "12:00",
@@ -17439,8 +19044,7 @@ window.SCHEDULE = {
      "title": "🎉연말 최대 특가 할인🎉",
      "items": [
       {}
-     ],
-     "category": "뷰티"
+     ]
     },
     {
      "start": "12:00",
@@ -17470,8 +19074,7 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "키즈"
+     ]
     },
     {
      "start": "12:00",
@@ -17487,8 +19090,7 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "테크"
+     ]
     },
     {
      "start": "13:00",
@@ -17535,8 +19137,7 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "테크"
+     ]
     },
     {
      "start": "13:00",
@@ -17584,8 +19185,7 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "테크"
+     ]
     },
     {
      "start": "13:00",
@@ -17627,8 +19227,130 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "테크"
+     ]
+    },
+    {
+     "start": "13:50",
+     "end": "",
+     "brand": "갤럭시",
+     "product": "삼성 갤럭시 워치9 스마트워치 그라파이트, 40mm, 블루투스",
+     "price": 499000,
+     "link": "https://shoppinglive.naver.com/livebridge/2118946",
+     "slot_id": "2118946",
+     "pgm": "🎁한정 혜택｜갤럭시 워치9·울트라2·워치8 클래식·충전기류 🧸",
+     "title": "갤럭시 워치9ㅣ울트라2 혜택",
+     "items": [
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {}
+     ]
+    },
+    {
+     "start": "14:00",
+     "end": "",
+     "brand": "삼성",
+     "product": "삼성 외장하드 Y3 2TB 파우치 패키지 HX-MK20Y",
+     "price": 214000,
+     "link": "https://shoppinglive.naver.com/livebridge/2119276",
+     "slot_id": "2119276",
+     "pgm": "⛄ 라이브 혜택｜삼성 외장하드 Y3 라이브 1TB·2TB·4TB 💾",
+     "title": "삼성 외장하드 라이브 혜택",
+     "items": [
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {}
+     ]
     },
     {
      "start": "15:00",
@@ -17651,8 +19373,7 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "패션"
+     ]
     },
     {
      "start": "15:00",
@@ -17691,8 +19412,7 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "테크"
+     ]
     },
     {
      "start": "15:00",
@@ -17765,19 +19485,18 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "테크"
+     ]
     },
     {
-     "start": "16:00",
+     "start": "15:00",
      "end": "",
-     "brand": "삼성",
-     "product": "삼성전자 NZ63B4026AK 블랙 3구 듀얼링 대화구 인덕션 빌트인 프리스탠딩 전기레인지",
-     "price": 739000,
-     "link": "https://shoppinglive.naver.com/livebridge/2094403",
-     "slot_id": "2094403",
-     "pgm": "[블루밍] 연말기념 할인특가🎁삼성 비스포크 주방가전 특별라이브!",
-     "title": "연말기념 할인특가🎁",
+     "brand": "메이튼",
+     "product": "[국내배송] 메이튼 테슬라 요크핸들 모델Y 주니퍼 모델YL 전용 튜닝 용품 악세사리 350mm 2세대 일반",
+     "price": 240000,
+     "link": "https://shoppinglive.naver.com/livebridge/2119156",
+     "slot_id": "2119156",
+     "pgm": "테슬라 연말 특가! 기어스톡·요크핸들 최대 66% 라이브",
+     "title": "테슬라 전용 차량용품!",
      "items": [
       {},
       {},
@@ -17795,348 +19514,257 @@ window.SCHEDULE = {
       {},
       {},
       {},
-      {},
       {}
-     ],
-     "category": "테크"
-    },
-    {
-     "start": "16:00",
-     "end": "",
-     "brand": "삼성",
-     "product": "삼성 키친핏 김치냉장고 313L 3도어 1등급 비스포크 RQ33DB74C1AP 코타화이트",
-     "price": 1592000,
-     "link": "https://shoppinglive.naver.com/livebridge/2113233",
-     "slot_id": "2113233",
-     "pgm": "[AI활용]🎁삼성 New 냉장고 김치냉장고 키친핏 세트 +무풍 에어컨",
-     "title": "쿠폰+카드+적립+@ N단혜택",
-     "items": [
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {}
-     ],
-     "category": "테크"
-    },
-    {
-     "start": "18:00",
-     "end": "",
-     "brand": "그리니즈",
-     "product": "그리니즈 티니 오리지널 130개입 1.02kg",
-     "price": 58900,
-     "link": "https://shoppinglive.naver.com/livebridge/2104456",
-     "slot_id": "2104456",
-     "pgm": "[가장 적립적 쇼핑 X 마이펫클럽]⭐한국마즈⭐ 굿바이 26년 특별가!",
-     "title": "선착순쿠폰에 마이펫클럽 적립",
-     "planned": true,
-     "items": [
-      {},
-      {},
-      {},
-      {},
-      {}
-     ],
-     "category": "라이프"
-    },
-    {
-     "start": "18:00",
-     "end": "",
-     "brand": "디오스",
-     "product": "LG 디오스 4도어 냉장고 매직스페이스 오토클로징 1등급 T876MEE111 베이지",
-     "price": 2599000,
-     "link": "https://shoppinglive.naver.com/livebridge/2104502",
-     "slot_id": "2104502",
-     "pgm": "[Live추가적립] LG전자 에어컨·냉장고 AI 할인혜택 안내 라이브",
-     "title": "✨구매혜택안내 Ai Live",
-     "items": [
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {}
-     ],
-     "category": "테크"
-    },
-    {
-     "start": "18:00",
-     "end": "",
-     "brand": "유심사",
-     "product": "일본 이심 eSIM 도쿄 오사카 대마도 소프트뱅크 완전 무제한 1일 유심사 알림톡",
-     "price": 2640,
-     "link": "https://shoppinglive.naver.com/livebridge/2113161",
-     "slot_id": "2113161",
-     "pgm": "[~45% 할인]오늘밤 할인 54000%를 할거야🔥",
-     "title": "~30% OFF❤",
-     "items": [
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {}
-     ],
-     "category": "여행/체험"
-    },
-    {
-     "start": "18:30",
-     "end": "",
-     "brand": "JJ지고트",
-     "product": "JJ JIGOTT 25F/W 알파카 블렌드 발마칸 코트 GRBA0CTJ11",
-     "price": 279000,
-     "link": "https://shoppinglive.naver.com/livebridge/2097069",
-     "slot_id": "2097069",
-     "pgm": "🔥롯데몰 광명 「JJ지고트」 SUPER 1 DAY 연말 파격 세일🔥",
-     "title": "겨울룩 연말 파격 세일",
-     "items": [
-      {},
-      {}
-     ],
-     "category": "패션"
-    },
-    {
-     "start": "19:00",
-     "end": "",
-     "brand": "샥즈",
-     "product": "샥즈 오픈닷 2 E320 클립형 귀찌 오픈형 초경량 스포츠 귀안아픈 무선 블루투스 이어폰",
-     "price": 284050,
-     "link": "https://shoppinglive.naver.com/livebridge/2073785",
-     "slot_id": "2073785",
-     "pgm": "[핫IT슈 4주년] 2026년 잇섭의 기부 라이브 결산",
-     "title": "2026년 기부 라이브 결산",
-     "items": [
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {}
-     ],
-     "category": "테크"
-    },
-    {
-     "start": "19:00",
-     "end": "",
-     "brand": "유닉스",
-     "product": "유닉스 디오 폴드 프리볼트 BLDC 여행용 스타일 드라이기 UN-A9300B",
-     "price": 119900,
-     "link": "https://shoppinglive.naver.com/livebridge/2076137",
-     "slot_id": "2076137",
-     "pgm": "가볍게 떠나는 연말, 디오 폴드 LIVE",
-     "title": "라이브 특별 증정 혜택✨",
-     "items": [
-      {},
-      {},
-      {},
-      {}
-     ],
-     "category": "뷰티"
+     ]
     }
    ],
    "2026-12-08": [
+    {
+     "start": "01:10",
+     "end": "",
+     "brand": "갤럭시",
+     "product": "삼성 갤럭시 워치9 스마트워치 그라파이트, 40mm, 블루투스",
+     "price": 499000,
+     "link": "https://shoppinglive.naver.com/livebridge/2118951",
+     "slot_id": "2118951",
+     "pgm": "🎁한정 혜택｜갤럭시 워치9·울트라2·워치8 클래식·충전기류 🧸",
+     "title": "갤럭시 워치9ㅣ울트라2 혜택",
+     "items": [
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {}
+     ]
+    },
+    {
+     "start": "01:20",
+     "end": "",
+     "brand": "삼성",
+     "product": "삼성 외장하드 Y3 2TB 파우치 패키지 HX-MK20Y",
+     "price": 214000,
+     "link": "https://shoppinglive.naver.com/livebridge/2119285",
+     "slot_id": "2119285",
+     "pgm": "⛄ 라이브 혜택｜삼성 외장하드 Y3 라이브 1TB·2TB·4TB 💾",
+     "title": "삼성 외장하드 라이브 혜택",
+     "items": [
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {}
+     ]
+    },
+    {
+     "start": "03:20",
+     "end": "",
+     "brand": "갤럭시",
+     "product": "삼성 갤럭시 워치9 스마트워치 그라파이트, 40mm, 블루투스",
+     "price": 499000,
+     "link": "https://shoppinglive.naver.com/livebridge/2118952",
+     "slot_id": "2118952",
+     "pgm": "🎁한정 혜택｜갤럭시 워치9·울트라2·워치8 클래식·충전기류 🧸",
+     "title": "갤럭시 워치9ㅣ울트라2 혜택",
+     "items": [
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {}
+     ]
+    },
+    {
+     "start": "03:30",
+     "end": "",
+     "brand": "삼성",
+     "product": "삼성 외장하드 Y3 2TB 파우치 패키지 HX-MK20Y",
+     "price": 214000,
+     "link": "https://shoppinglive.naver.com/livebridge/2119289",
+     "slot_id": "2119289",
+     "pgm": "⛄ 라이브 혜택｜삼성 외장하드 Y3 라이브 1TB·2TB·4TB 💾",
+     "title": "삼성 외장하드 라이브 혜택",
+     "items": [
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {}
+     ]
+    },
     {
      "start": "08:00",
      "end": "",
@@ -18213,8 +19841,7 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "테크"
+     ]
     },
     {
      "start": "09:00",
@@ -18232,8 +19859,7 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "푸드"
+     ]
     },
     {
      "start": "09:30",
@@ -18255,8 +19881,7 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "취미레저"
+     ]
     },
     {
      "start": "10:00",
@@ -18369,8 +19994,42 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "테크"
+     ]
+    },
+    {
+     "start": "10:00",
+     "end": "",
+     "brand": "몰리멜리",
+     "product": "[몰리멜리] [1+1]베이직스타반폴라티셔츠",
+     "price": 23000,
+     "link": "https://shoppinglive.naver.com/livebridge/2088808",
+     "slot_id": "2088808",
+     "pgm": "몰리멜리 올해 마지막 LIVE 특가",
+     "title": "겨울신상 네이버 단독 특가",
+     "items": [
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {}
+     ]
     },
     {
      "start": "10:00",
@@ -18428,8 +20087,7 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "푸드"
+     ]
     },
     {
      "start": "10:00",
@@ -18443,8 +20101,117 @@ window.SCHEDULE = {
      "title": "라이브 최대혜택가💕",
      "items": [
       {}
-     ],
-     "category": "패션"
+     ]
+    },
+    {
+     "start": "10:00",
+     "end": "",
+     "brand": "미쏘",
+     "product": "[N배송][미쏘] 울블렌디드 하프코트_MIWJHGV3PG",
+     "price": 89910,
+     "link": "https://shoppinglive.naver.com/livebridge/2097546",
+     "slot_id": "2097546",
+     "pgm": "[미쏘] 브랜드데이 연말 최대 혜택",
+     "title": "라이브 한정 특가",
+     "items": [
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {}
+     ]
     },
     {
      "start": "10:00",
@@ -18483,8 +20250,7 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "테크"
+     ]
     },
     {
      "start": "10:00",
@@ -18503,8 +20269,7 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "푸드"
+     ]
     },
     {
      "start": "10:00",
@@ -18529,8 +20294,7 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "푸드"
+     ]
     },
     {
      "start": "10:00",
@@ -18549,8 +20313,7 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "키즈"
+     ]
     },
     {
      "start": "10:00",
@@ -18569,8 +20332,7 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "키즈"
+     ]
     },
     {
      "start": "10:00",
@@ -18612,8 +20374,26 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "테크"
+     ]
+    },
+    {
+     "start": "10:00",
+     "end": "",
+     "brand": "상세페이지 참조",
+     "product": "훈훈 칵테일새우 900g 생 새우살 냉동 특대 깐새우 흰다리새우살",
+     "price": 13800,
+     "link": "https://shoppinglive.naver.com/livebridge/2118824",
+     "slot_id": "2118824",
+     "pgm": "🔥칵테일새우 11,250원! 생새우살·가리비관자까지 라이브 한정 특가!",
+     "title": "라이브 연말 한정 특가🎁",
+     "items": [
+      {},
+      {},
+      {},
+      {},
+      {},
+      {}
+     ]
     },
     {
      "start": "10:30",
@@ -18641,8 +20421,7 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "라이프"
+     ]
     },
     {
      "start": "10:30",
@@ -18695,23 +20474,7 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "라이프"
-    },
-    {
-     "start": "10:30",
-     "end": "",
-     "brand": "아토앤오투",
-     "product": "[아토앤오투] 옥시젠 세라오 찐보습 순한 유아 크림 160g 2개세트",
-     "price": 62900,
-     "link": "https://shoppinglive.naver.com/livebridge/2088602",
-     "slot_id": "2088602",
-     "pgm": "[블루밍] 아토앤오투 신제품 출시기념 브랜드세일💛",
-     "title": "라이브 한정 이벤트",
-     "items": [
-      {}
-     ],
-     "category": "키즈"
+     ]
     },
     {
      "start": "10:30",
@@ -18728,8 +20491,7 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "테크"
+     ]
     },
     {
      "start": "10:30",
@@ -18745,8 +20507,7 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "푸드"
+     ]
     },
     {
      "start": "10:30",
@@ -18770,8 +20531,7 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "라이프"
+     ]
     },
     {
      "start": "10:50",
@@ -18837,8 +20597,7 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "테크"
+     ]
     },
     {
      "start": "11:00",
@@ -18860,8 +20619,7 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "푸드"
+     ]
     },
     {
      "start": "11:00",
@@ -18875,8 +20633,7 @@ window.SCHEDULE = {
      "title": "한우 라이브 최대 혜택가!",
      "items": [
       {}
-     ],
-     "category": "푸드"
+     ]
     },
     {
      "start": "11:00",
@@ -18990,8 +20747,7 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "푸드"
+     ]
     },
     {
      "start": "11:00",
@@ -19009,8 +20765,7 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "키즈"
+     ]
     },
     {
      "start": "11:00",
@@ -19050,8 +20805,7 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "키즈"
+     ]
     },
     {
      "start": "11:00",
@@ -19081,8 +20835,7 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "테크"
+     ]
     },
     {
      "start": "11:00",
@@ -19107,8 +20860,7 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "키즈"
+     ]
     },
     {
      "start": "11:00",
@@ -19139,8 +20891,7 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "푸드"
+     ]
     },
     {
      "start": "11:00",
@@ -19178,8 +20929,7 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "패션"
+     ]
     },
     {
      "start": "11:00",
@@ -19207,8 +20957,7 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "패션"
+     ]
     },
     {
      "start": "11:00",
@@ -19295,8 +21044,27 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "뷰티"
+     ]
+    },
+    {
+     "start": "11:00",
+     "end": "",
+     "brand": "풀무원",
+     "product": "풀무원 프로틴 솔루션 블랙 7곡, 45g, 7개",
+     "price": 25900,
+     "link": "https://shoppinglive.naver.com/livebridge/2103400",
+     "slot_id": "2103400",
+     "pgm": "[풀무원] 프로틴솔루션으로 단백질 챙기기!",
+     "title": "구매인증/소통왕 이벤트💝",
+     "items": [
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {}
+     ]
     },
     {
      "start": "11:00",
@@ -19311,8 +21079,7 @@ window.SCHEDULE = {
      "items": [
       {},
       {}
-     ],
-     "category": "라이프"
+     ]
     },
     {
      "start": "11:00",
@@ -19375,8 +21142,7 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "푸드"
+     ]
     },
     {
      "start": "11:00",
@@ -19410,8 +21176,7 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "키즈"
+     ]
     },
     {
      "start": "11:00",
@@ -19442,8 +21207,7 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "테크"
+     ]
     },
     {
      "start": "11:00",
@@ -19482,8 +21246,7 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "테크"
+     ]
     },
     {
      "start": "11:00",
@@ -19519,8 +21282,7 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "패션"
+     ]
     },
     {
      "start": "11:00",
@@ -19600,8 +21362,7 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "키즈"
+     ]
     },
     {
      "start": "11:00",
@@ -19621,8 +21382,7 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "키즈"
+     ]
     },
     {
      "start": "11:00",
@@ -19636,8 +21396,7 @@ window.SCHEDULE = {
      "title": "단1시간 라이브혜택",
      "items": [
       {}
-     ],
-     "category": "키즈"
+     ]
     },
     {
      "start": "11:00",
@@ -19651,8 +21410,7 @@ window.SCHEDULE = {
      "title": "드리누아 베드 최초공개 !",
      "items": [
       {}
-     ],
-     "category": "라이프"
+     ]
     },
     {
      "start": "11:00",
@@ -19667,8 +21425,32 @@ window.SCHEDULE = {
      "planned": true,
      "items": [
       {}
-     ],
-     "category": "여행/체험"
+     ]
+    },
+    {
+     "start": "11:00",
+     "end": "",
+     "brand": "에어메이드",
+     "product": "[S급 리퍼] 에어메이드 가열 살균 가습기 열풍 건조 세척 아쿠아마린 9002",
+     "price": 135000,
+     "link": "https://shoppinglive.naver.com/livebridge/2117785",
+     "slot_id": "2117785",
+     "pgm": "❤️리퍼데이✨에어메이드 가습기, 청소기 초특가 LIVE",
+     "title": "✨리퍼데이 LIVE",
+     "items": [
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {},
+      {}
+     ]
     },
     {
      "start": "11:00",
@@ -19688,8 +21470,37 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "푸드"
+     ]
+    },
+    {
+     "start": "11:00",
+     "end": "",
+     "brand": "별똥별",
+     "product": "야물야물 생활동화&PLUS/ 한국정서 생활동화, 세이펜호환책",
+     "price": 99000,
+     "link": "https://shoppinglive.naver.com/livebridge/2118599",
+     "slot_id": "2118599",
+     "pgm": "[책육아맘원픽책]야물야물생활동화 초핫딜/[루틴표+색칠놀이]워크시트증정",
+     "title": "세트구매시 야물스탬프증정",
+     "items": [
+      {},
+      {}
+     ]
+    },
+    {
+     "start": "11:00",
+     "end": "",
+     "brand": "파파야나인",
+     "product": "봄봄 자동 출수형 분유포트 주전자형 스테인리스 출수관 잔여수배출",
+     "price": 138000,
+     "link": "https://shoppinglive.naver.com/livebridge/2118818",
+     "slot_id": "2118818",
+     "pgm": "[라방특가+파우치2종] 5개월 만에 돌아온 봄봄 출수형·휴대용 분유포트",
+     "title": "세트 구매 시 파우치 증정",
+     "items": [
+      {},
+      {}
+     ]
     },
     {
      "start": "11:30",
@@ -19705,8 +21516,7 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "키즈"
+     ]
     },
     {
      "start": "11:40",
@@ -19819,8 +21629,7 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "테크"
+     ]
     },
     {
      "start": "12:00",
@@ -19837,8 +21646,7 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "키즈"
+     ]
     },
     {
      "start": "12:00",
@@ -19890,14 +21698,28 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "패션"
+     ]
+    },
+    {
+     "start": "12:00",
+     "end": "",
+     "brand": "리훈",
+     "product": "2027년 하고싶은말 위클리 다이어리 2027 다이어리 날짜형 머스타드",
+     "price": 18520,
+     "link": "https://shoppinglive.naver.com/livebridge/2114963",
+     "slot_id": "2114963",
+     "pgm": "[30%] 2027 하고싶은말, 달력스티커북",
+     "title": "8일 오후2시까지 30%",
+     "items": [
+      {},
+      {}
+     ]
     },
     {
      "start": "13:00",
      "end": "",
      "brand": "그램16",
-     "product": "(193만+케어) LG그램 16 윈도우11 애로우레이크 울트라5 엘지 노트북",
+     "product": "(199만+케어) LG그램 16 윈도우11 애로우레이크 울트라5 엘지 노트북",
      "price": 2336000,
      "link": "https://shoppinglive.naver.com/livebridge/2109634",
      "slot_id": "2109634",
@@ -19919,8 +21741,7 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "테크"
+     ]
     },
     {
      "start": "13:00",
@@ -19962,8 +21783,7 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "테크"
+     ]
     },
     {
      "start": "14:00",
@@ -19979,437 +21799,7 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "category": "테크"
-    },
-    {
-     "start": "15:00",
-     "end": "",
-     "brand": "삼성",
-     "product": "삼성전자 삼성 포터블 외장 SSD T9 (정품) 파우치 1TB, 블랙",
-     "price": 394000,
-     "link": "https://shoppinglive.naver.com/livebridge/2096963",
-     "slot_id": "2096963",
-     "pgm": "[AI라이브] 삼성전자 SSD 인기제품 특가 라이브!!",
-     "title": "삼성전자 SSD 인기제품!!",
-     "items": [
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {}
-     ],
-     "category": "테크"
-    },
-    {
-     "start": "15:00",
-     "end": "",
-     "brand": "워시콤보",
-     "product": "LG 워시콤보 미니워시 FH25WAX 화이트 세탁기 건조기 일체형 25kg 15kg 4kg",
-     "price": 3589000,
-     "link": "https://shoppinglive.naver.com/livebridge/2111761",
-     "slot_id": "2111761",
-     "pgm": "💚LIVE적립 🎁 우리 집 가전 바꾸는 날! LG 특별 LIVE",
-     "title": "LG전자 1시간 특가LIVE",
-     "items": [
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {}
-     ],
-     "category": "테크"
-    },
-    {
-     "start": "16:00",
-     "end": "",
-     "brand": "맥도도",
-     "product": "맥도도 GaN 67W 듀얼 C타입 케이블 일체형 초고속 멀티 충전기 CH354",
-     "price": 62500,
-     "link": "https://shoppinglive.naver.com/livebridge/2096396",
-     "slot_id": "2096396",
-     "pgm": "[핫딜]빌트인 케이블이 2개나 들어있는 케이블 일체형 초고속 충전기⚡",
-     "title": "듀얼 케이블 일체형 충전기",
-     "items": [
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {}
-     ],
-     "category": "테크"
-    },
-    {
-     "start": "16:00",
-     "end": "",
-     "brand": "올리브데올리브",
-     "product": "바로배송 올리브데올리브 2025 폭스퍼 후드 벨티드 롱 패딩 점퍼 YP5WH001",
-     "price": 129000,
-     "link": "https://shoppinglive.naver.com/livebridge/2099807",
-     "slot_id": "2099807",
-     "pgm": "「올리브데올리브」 SUPER 1DAY 라이브💖",
-     "title": "슈퍼원데이특가+추가쿠폰",
-     "items": [
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {}
-     ],
-     "category": "패션"
-    },
-    {
-     "start": "16:00",
-     "end": "",
-     "brand": "evne",
-     "product": "[라이브팩]이브네 퓨어스킨 생리대(중형16매x4팩+대형14매x2팩+입는오버나이트 대형 4매x2팩) + 퓨어스킨 중형 1팩(16매)증정!",
-     "price": 22880,
-     "link": "https://shoppinglive.naver.com/livebridge/2112130",
-     "slot_id": "2112130",
-     "pgm": "[블루밍] 이브네(EVNE)로 자유를 입다! 이브네 생리대 라이브💕",
-     "title": "오늘의 라이브 혜택까지!",
-     "items": [
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {}
-     ],
-     "category": "라이프"
-    },
-    {
-     "start": "16:00",
-     "end": "",
-     "brand": "삼성",
-     "product": "삼성 키친핏 김치냉장고 313L 3도어 1등급 비스포크 RQ33DB74C1AP 코타화이트",
-     "price": 1592000,
-     "link": "https://shoppinglive.naver.com/livebridge/2113235",
-     "slot_id": "2113235",
-     "pgm": "[AI활용]🎁삼성 New 냉장고 김치냉장고 키친핏 세트 +무풍 에어컨",
-     "title": "쿠폰+카드+적립+@ N단혜택",
-     "items": [
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {}
-     ],
-     "category": "테크"
-    },
-    {
-     "start": "17:00",
-     "end": "",
-     "brand": "낭만부부",
-     "product": "낭만부부 치즈 몽땅 떡볶이 밀키트 옛날 어린시절 떡복이 500g 2봉",
-     "price": 15900,
-     "link": "https://shoppinglive.naver.com/livebridge/2084722",
-     "slot_id": "2084722",
-     "pgm": "❣️[12월 블루밍] 연말 라방 특가 치즈폭탄 떡볶이 밀키트❣️",
-     "title": "6100 할인, 24시까지",
-     "items": [
-      {},
-      {}
-     ],
-     "category": "푸드"
-    },
-    {
-     "start": "17:30",
-     "end": "",
-     "brand": "잇미샤",
-     "product": "잇미샤 폭스 퍼 트렌치 롱 구스다운 ITPCYPD310",
-     "price": 399500,
-     "link": "https://shoppinglive.naver.com/livebridge/2101569",
-     "slot_id": "2101569",
-     "pgm": "SUPER 1DAY 「잇미샤 」 SUPER SALE 라이브!🌸",
-     "title": "💘SUPER 세일 라이브!",
-     "items": [
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {}
-     ],
-     "category": "패션"
-    },
-    {
-     "start": "18:00",
-     "end": "",
-     "brand": "네꼬모리",
-     "product": "네꼬모리 두부국시 나노입자 고양이 두부모래 2.8kgx6개 무향 (1박스) 진공포장",
-     "price": 38900,
-     "link": "https://shoppinglive.naver.com/livebridge/2094833",
-     "slot_id": "2094833",
-     "pgm": "[블루밍] 두부모래 넘버원👍 두부국시 역대급 혜택",
-     "title": "네꼬모리 두부국시 특가판매!",
-     "items": [
-      {}
-     ],
-     "category": "라이프"
-    },
-    {
-     "start": "18:00",
-     "end": "",
-     "brand": "헤이홈",
-     "product": "헤이홈 홈캠 홈카메라 500만 화소 CCTV CARE 5MP G2 2대 + 3m케이블 2개",
-     "price": 234800,
-     "link": "https://shoppinglive.naver.com/livebridge/2104485",
-     "slot_id": "2104485",
-     "pgm": "헤이홈 HOT! 베스트셀러 패키지, 단하루 특가⏰",
-     "title": "헤이홈 홈캠 특가!",
-     "planned": true,
-     "items": [
-      {},
-      {},
-      {},
-      {}
-     ],
-     "category": "라이프"
-    },
-    {
-     "start": "18:00",
-     "end": "",
-     "brand": "디오스",
-     "product": "LG 디오스 4도어 냉장고 매직스페이스 오토클로징 1등급 T876MEE111 베이지",
-     "price": 2599000,
-     "link": "https://shoppinglive.naver.com/livebridge/2104519",
-     "slot_id": "2104519",
-     "pgm": "[Live추가적립] LG전자 에어컨·냉장고 AI 할인혜택 안내 라이브",
-     "title": "✨구매혜택안내 Ai Live",
-     "items": [
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {},
-      {}
-     ],
-     "category": "테크"
+     ]
     }
    ]
   },
@@ -20493,7 +21883,7 @@ window.SCHEDULE = {
      "end": "20:01",
      "brand": "도라지미",
      "product": "목건강 지킴이 수제청 홍도라지 생강 진액청 500g",
-     "price": 30900,
+     "price": 24900,
      "link": "https://store.kakao.com/dorazime/products/88757180",
      "slot_id": "62614",
      "pgm": "겨울 아침 한 포 배도라지즙",
@@ -20541,20 +21931,8 @@ window.SCHEDULE = {
    ],
    "2026-12-03": [
     {
-     "start": "08:00",
-     "end": "09:30",
-     "brand": "에클리스",
-     "product": "에클리스 10중 히알루론산 바이알 앰플 50ml",
-     "price": 35000,
-     "link": "https://store.kakao.com/ecliss/products/744658015",
-     "slot_id": "62646",
-     "pgm": "얼리버드 선착순 50% 특가",
-     "title": "히알루론산/촉촉 바이알앰플",
-     "category": "뷰티"
-    },
-    {
      "start": "08:30",
-     "end": "11:30",
+     "end": "09:52",
      "brand": "윌리엄모리스",
      "product": "윌리엄모리스 홀리데이 어드벤트 캘린더(24종) + 쇼핑백 증정",
      "price": 55000,
@@ -20566,7 +21944,7 @@ window.SCHEDULE = {
     },
     {
      "start": "08:30",
-     "end": "10:00",
+     "end": "09:51",
      "brand": "몽제 MONGZE",
      "product": "[몽제] 딥슬립 매트리스 (S/SS/Q/K) (세탁망 증정)",
      "price": 395000,
@@ -20578,7 +21956,7 @@ window.SCHEDULE = {
     },
     {
      "start": "08:30",
-     "end": "10:00",
+     "end": "09:36",
      "brand": "진해양봉",
      "product": "진해양봉 벌꿀스틱 12g, 10개입",
      "price": 15000,
@@ -20590,7 +21968,7 @@ window.SCHEDULE = {
     },
     {
      "start": "10:00",
-     "end": "11:30",
+     "end": "11:02",
      "brand": "샘표 공식 스토어",
      "product": "차오차이 짜장/마파/짬뽕/마라탕 3+3+3 골라담기(+2개 증정)",
      "price": 35900,
@@ -20602,7 +21980,7 @@ window.SCHEDULE = {
     },
     {
      "start": "10:30",
-     "end": "12:00",
+     "end": "11:45",
      "brand": "라디셀 스토어",
      "product": "[라디셀] 겨울에도 들뜸 ZERO! 수분광 톤업크림 단독 최저가  (악어겔팩 증정)",
      "price": 28000,
@@ -20611,6 +21989,18 @@ window.SCHEDULE = {
      "pgm": "라디셀 겨울보습 특가",
      "title": "7900원~",
      "category": "뷰티"
+    },
+    {
+     "start": "10:38",
+     "end": "11:17",
+     "brand": "터치그라운드 스니커즈",
+     "product": "터치그라운드 이지롤링 슬라이드 특허받은 족저근막 아치슬리퍼 뮬 통굽 발편한 여름 여성 남성",
+     "price": 49000,
+     "link": "https://store.kakao.com/touchground/products/774098244",
+     "slot_id": "62624",
+     "pgm": "집에서도 포근하게",
+     "title": "터치그라운드 털슬리퍼",
+     "category": "패션"
     },
     {
      "start": "11:30",
@@ -20731,18 +22121,6 @@ window.SCHEDULE = {
      "pgm": "SOUP FW 신상 BEST",
      "title": "20% 쿠폰 + 무료배송",
      "category": "패션"
-    },
-    {
-     "start": "22:30",
-     "end": "00:00",
-     "brand": "터치그라운드 스니커즈",
-     "product": "터치그라운드 이지롤링 슬라이드 특허받은 족저근막 아치슬리퍼 뮬 통굽 발편한 여름 여성 남성",
-     "price": 49000,
-     "link": "https://store.kakao.com/touchground/products/774098244",
-     "slot_id": "62624",
-     "pgm": "집에서도 포근하게",
-     "title": "터치그라운드 털슬리퍼",
-     "category": "패션"
     }
    ],
    "2026-12-04": [
@@ -20786,9 +22164,9 @@ window.SCHEDULE = {
      "start": "11:00",
      "end": "12:30",
      "brand": "경북프레시몰",
-     "product": "둥이당 카스테라인절미 1kg",
-     "price": 20400,
-     "link": "https://store.kakao.com/gbfresh/products/520795840",
+     "product": "",
+     "price": 0,
+     "link": "https://shoppinglive.kakao.com/live/62484",
      "slot_id": "62484",
      "pgm": "[영주] 카스테라 인절미",
      "title": "카쇼라 특가딜",
@@ -20879,6 +22257,18 @@ window.SCHEDULE = {
      "category": "여행",
      "rerun": true,
      "rerun_of": "62102"
+    },
+    {
+     "start": "22:30",
+     "end": "00:00",
+     "brand": "터치그라운드 스니커즈",
+     "product": "터치그라운드 이지롤링 슬라이드 특허받은 족저근막 아치슬리퍼 뮬 통굽 발편한 여름 여성 남성",
+     "price": 49000,
+     "link": "https://store.kakao.com/touchground/products/774098244",
+     "slot_id": "62668",
+     "pgm": "발에 입는 패딩",
+     "title": "터치그라운드 패딩슈즈",
+     "category": "패션"
     }
    ],
    "2026-12-05": [
@@ -21166,9 +22556,9 @@ window.SCHEDULE = {
      "start": "10:00",
      "end": "11:30",
      "brand": "코코지",
-     "product": "코코지 하우스와 이중언어 말놀이 선물 세트",
-     "price": 181200,
-     "link": "https://gift.kakao.com/product/11068453?url=product&cId=11068453",
+     "product": "코코지 하우스와 첫시작 베스트 입문 세트",
+     "price": 179900,
+     "link": "https://gift.kakao.com/product/11066856?url=product&cId=11066856",
      "slot_id": "62559",
      "pgm": "크리스마스 선물은 코코지!",
      "title": "단 60분 한정 특가",
@@ -21650,9 +23040,9 @@ window.SCHEDULE = {
      "start": "19:00",
      "end": "22:00",
      "brand": "폴로 랄프 로렌(키즈)",
-     "product": "폴로 랄프 로렌 키즈 7-18세 플래드 백팩 앤 슈즈 백 세트 (2color)",
-     "price": 349000,
-     "link": "https://gift.kakao.com/product/14695113?url=product&cId=14695113",
+     "product": "폴로 랄프 로렌 키즈 8-18세 로고 백팩 앤 슈즈 백 세트 (2color)",
+     "price": 299000,
+     "link": "https://gift.kakao.com/product/14695117?url=product&cId=14695117",
      "slot_id": "62391",
      "pgm": "폴로 랄프 로렌 칠드런",
      "title": "신학기 책가방 최초 공개",
@@ -21698,9 +23088,9 @@ window.SCHEDULE = {
      "start": "20:30",
      "end": "22:00",
      "brand": "오브제바이쿤달(뷰티)",
-     "product": "오브제바이쿤달 모이스트 글림 바디워시 기프트 450ml (4종 택 1)",
-     "price": 31000,
-     "link": "https://gift.kakao.com/product/11283342?url=product&cId=11283342",
+     "product": "오브제바이쿤달 핸드크림 50ml (4종 택1)",
+     "price": 20900,
+     "link": "https://gift.kakao.com/product/10285719?url=product&cId=10285719",
      "slot_id": "62205",
      "pgm": "오브제바이쿤달 홀리데이",
      "title": "바디&헤어 BEST ~59%",
@@ -21746,11 +23136,11 @@ window.SCHEDULE = {
   }
  },
  "updated_at": {
-  "HD": "2026-12-03T07:02:25+09:00",
-  "CJ": "2026-12-03T07:02:33+09:00",
-  "NV": "2026-12-03T07:04:55+09:00",
+  "HD": "2026-12-03T12:07:54+09:00",
+  "CJ": "2026-12-03T12:08:14+09:00",
+  "NV": "2026-12-03T12:14:30+09:00",
   "GM": "2026-11-26T08:14:16+09:00",
-  "KA": "2026-12-03T07:02:54+09:00"
+  "KA": "2026-12-03T12:09:00+09:00"
  },
  "cast_kinds": [
   "celeb",
@@ -22029,7 +23419,7 @@ window.SCHEDULE = {
     ],
     "kind": "weekly",
     "tier": "fixed",
-    "hits": 3,
+    "hits": 4,
     "span": 41,
     "wd_hits": [
      0,
@@ -22038,7 +23428,7 @@ window.SCHEDULE = {
      0,
      0,
      0,
-     3
+     4
     ],
     "wd_span": [
      6,
