@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-04T08:00:19+09:00",
+ "generated_at": "2026-12-04T08:23:45+09:00",
  "today": "2026-12-04",
  "dates": [
   "2026-12-03",
@@ -492,7 +492,8 @@ window.SCHEDULE = {
       }
      ],
      "title": "[BCBG] 겨울 컬렉션 최대 77%▼",
-     "pgm": "백화점 프리오픈쇼(멀티커머스)"
+     "pgm": "백화점 프리오픈쇼(멀티커머스)",
+     "hot": 2
     },
     {
      "start": "09:00",
@@ -6534,7 +6535,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 5
+     "hot": 7
     },
     {
      "start": "00:50",
@@ -6649,7 +6650,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 3
+     "hot": 5
     },
     {
      "start": "08:00",
@@ -22897,8 +22898,8 @@ window.SCHEDULE = {
    "2026-12-03",
    "2026-12-04"
   ],
-  "matched": 7,
-  "unmatched": 11
+  "matched": 8,
+  "unmatched": 9
  },
  "fixed": {
   "rows": [
