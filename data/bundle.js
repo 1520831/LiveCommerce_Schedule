@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-03T11:03:57+09:00",
+ "generated_at": "2026-12-03T11:20:23+09:00",
  "today": "2026-12-03",
  "dates": [
   "2026-12-02",
@@ -493,8 +493,7 @@ window.SCHEDULE = {
       }
      ],
      "title": "[투명쇼] 버버리 아우터 득템찬스!",
-     "pgm": "투명쇼 (패션잡화)",
-     "hot": 10
+     "pgm": "투명쇼 (패션잡화)"
     },
     {
      "start": "11:00",
@@ -2461,7 +2460,8 @@ window.SCHEDULE = {
      "title": "❤️‍🔥캐시미어 맛집 에르헴",
      "pgm": "스타일 나래이션",
      "pgm_cd": "1116",
-     "category": "여성패션"
+     "category": "여성패션",
+     "hot": 8
     },
     {
      "start": "11:00",
@@ -2474,7 +2474,8 @@ window.SCHEDULE = {
      "title": "한샘 x 희아패밀리 최초공구💛 샘키즈 수납장/책장 최저가 찬스!",
      "pgm": "희아패밀리",
      "pgm_cd": "1149",
-     "category": "가구·침구"
+     "category": "가구·침구",
+     "hot": 5
     },
     {
      "start": "11:00",
@@ -2487,8 +2488,7 @@ window.SCHEDULE = {
      "title": "4만 원대부터 캐시미어울 코트&패딩 특가 with 더핸드메이드",
      "pgm": "브랜디드 라이브쇼",
      "pgm_cd": "1130",
-     "category": "여성패션",
-     "hot": 5
+     "category": "여성패션"
     },
     {
      "start": "11:00",
@@ -6547,7 +6547,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "뷰티",
-     "hot": 3
+     "hot": 6
     },
     {
      "start": "10:00",
@@ -6669,7 +6669,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "푸드",
-     "hot": 1
+     "hot": 2
     },
     {
      "start": "10:00",
@@ -6765,7 +6765,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 6
+     "hot": 9
     },
     {
      "start": "10:00",
@@ -6912,8 +6912,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "푸드",
-     "hot": 8
+     "category": "푸드"
     },
     {
      "start": "10:00",
@@ -7028,7 +7027,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "패션",
-     "hot": 4
+     "hot": 7
     },
     {
      "start": "10:00",
@@ -7096,8 +7095,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "키즈",
-     "hot": 9
+     "category": "키즈"
     },
     {
      "start": "10:00",
@@ -7204,7 +7202,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "푸드",
-     "hot": 7
+     "hot": 10
     },
     {
      "start": "10:00",
@@ -7788,7 +7786,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크"
+     "category": "테크",
+     "hot": 4
     },
     {
      "start": "11:00",
@@ -7870,7 +7869,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크"
+     "category": "테크",
+     "hot": 3
     },
     {
      "start": "11:00",
@@ -7973,7 +7973,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "키즈",
-     "hot": 2
+     "hot": 1
     },
     {
      "start": "11:00",
