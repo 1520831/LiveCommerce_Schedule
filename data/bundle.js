@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-04T07:02:28+09:00",
+ "generated_at": "2026-12-04T07:03:29+09:00",
  "today": "2026-12-04",
  "dates": [
   "2026-12-03",
@@ -473,7 +473,7 @@ window.SCHEDULE = {
      ],
      "title": "[노블리타] 18K 반값이상▼ 한정수량 오픈!",
      "pgm": "[재방] 노블리타 (노블레스)",
-     "hot": 5
+     "hot": 2
     },
     {
      "start": "08:00",
@@ -6534,7 +6534,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 4
+     "hot": 5
     },
     {
      "start": "00:50",
@@ -6649,7 +6649,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 2
+     "hot": 3
     },
     {
      "start": "08:00",
