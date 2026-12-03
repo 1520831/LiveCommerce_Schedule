@@ -2,7 +2,7 @@
  "company": "KA",
  "channel": "shoppinglive",
  "month": "2026-12",
- "updated_at": "2026-12-03T23:33:32+09:00",
+ "updated_at": "2026-12-04T07:01:10+09:00",
  "days": {
   "2026-12-01": [
    {
@@ -372,18 +372,6 @@
     "category": "뷰티"
    },
    {
-    "start": "10:38",
-    "end": "11:17",
-    "brand": "터치그라운드 스니커즈",
-    "product": "터치그라운드 이지롤링 슬라이드 특허받은 족저근막 아치슬리퍼 뮬 통굽 발편한 여름 여성 남성",
-    "price": 49000,
-    "link": "https://store.kakao.com/touchground/products/774098244",
-    "slot_id": "62624",
-    "pgm": "집에서도 포근하게",
-    "title": "터치그라운드 털슬리퍼",
-    "category": "패션"
-   },
-   {
     "start": "11:30",
     "end": "12:32",
     "brand": "대상웰라이프 공식몰",
@@ -478,32 +466,6 @@
     "pgm": "불스원 26년 마지막",
     "title": "불끈세일 최대혜택",
     "category": "리빙"
-   },
-   {
-    "start": "20:30",
-    "end": "21:38",
-    "brand": "SOUP",
-    "product": "1. 울 컬러 레이어드 카디건(VC9GDE1)_V",
-    "price": 69000,
-    "link": "https://store.kakao.com/soup/products/794688713",
-    "slot_id": "62222",
-    "pgm": "SOUP FW 신상 BEST",
-    "title": "20% 쿠폰 + 무료배송",
-    "category": "패션"
-   },
-   {
-    "start": "22:00",
-    "end": "01:00",
-    "brand": "로보락 브랜드 스토어",
-    "product": "[스팀 Ver.] 로보락 S10 MaxV Ultra Steam 로봇청소기",
-    "price": 1890000,
-    "link": "https://store.kakao.com/roborock/products/794696339",
-    "slot_id": "62706",
-    "pgm": "로보락 쎈딜 S10 스팀",
-    "title": "방송중 구매시 악세서리 키트",
-    "category": "테크",
-    "rerun": true,
-    "rerun_of": "62524"
    }
   ],
   "2026-12-04": [
@@ -536,12 +498,24 @@
     "end": "11:30",
     "brand": "주디앤",
     "product": "[최예나PICK/기프트카드] 주디앤 극세사 수면잠옷 신혼부부선물&커플잠옷&커플선물&집들이선물 홈웨어 긴팔 파자마 잠옷 40종",
-    "price": 25900,
+    "price": 23900,
     "link": "https://gift.kakao.com/product/12762186?url=product&cId=12762186",
     "slot_id": "62455",
     "pgm": "주디앤 수면기모파자마 총집합",
     "title": "겨울 한정 특가 LIVE",
     "category": "패션"
+   },
+   {
+    "start": "10:11",
+    "end": "11:41",
+    "brand": "다이어트맘",
+    "product": "",
+    "price": 0,
+    "link": "https://shoppinglive.kakao.com/live/62707",
+    "slot_id": "62707",
+    "pgm": "CBL 스노우 포밍",
+    "title": "클렌징 워터 200ml",
+    "category": "뷰티"
    },
    {
     "start": "11:30",
@@ -572,7 +546,7 @@
     "end": "22:00",
     "brand": "하나투어",
     "product": "[부대비용 별도][코타키나발루] 마젤란수트라 패키지 3박5일 (NO쇼핑+아일랜드투어+18시레이트체크아웃)",
-    "price": 729000,
+    "price": 829000,
     "link": "https://store.kakao.com/hanatour/products/819908044",
     "slot_id": "62233",
     "pgm": "코타키나발루_관광 vs 휴양",
@@ -812,6 +786,20 @@
     "pgm": "얼라인랩X카쇼라 마사지기",
     "title": "블랙 컬러 출시 라이브",
     "category": "테크"
+   },
+   {
+    "start": "19:00",
+    "end": "22:00",
+    "brand": "웹투어(주)",
+    "product": "[더앤리조트 호텔앤스파 양양] 룸온리 / 조식&가든온 패키지_패키지 연박시 F&B 특전",
+    "price": 330000,
+    "link": "https://store.kakao.com/webtour/products/398787796",
+    "slot_id": "62588",
+    "pgm": "오늘마감!! 더앤리조트",
+    "title": "조식+온천+특전 12만~",
+    "category": "여행",
+    "rerun": true,
+    "rerun_of": "62154"
    },
    {
     "start": "19:00",
@@ -1388,7 +1376,7 @@
     "end": "22:00",
     "brand": "에스티로더",
     "product": "[각인/선물포장] 갈색병 세럼 30ML 세트 (+갈색병 15ml&괄사 증정)",
-    "price": 112200,
+    "price": 132000,
     "link": "https://gift.kakao.com/product/2173406?url=product&cId=2173406",
     "slot_id": "62295",
     "pgm": "에스티로더 ~15%+쿠폰",
@@ -1502,6 +1490,272 @@
     "pgm": "하기스 톡딜위크 특가!",
     "title": "밤부/네이처/맥스드라이 외",
     "category": "키즈"
+   }
+  ],
+  "2026-12-09": [
+   {
+    "start": "08:30",
+    "end": "10:00",
+    "brand": "아토팜",
+    "product": "[1+1] 아토팜 연말결산 MLE 외 보습/워시/선케어/키즈 BEST+워시&로션 키트 증정",
+    "price": 76000,
+    "link": "https://store.kakao.com/atopalm/products/217734984",
+    "slot_id": "62084",
+    "pgm": "아토팜 연말결산 LIVE",
+    "title": "겨울 보습템/워시/키즈 특가",
+    "category": "뷰티"
+   },
+   {
+    "start": "08:30",
+    "end": "10:00",
+    "brand": "아떼",
+    "product": "\"스노우 에디션\" 아떼 립글로이밤 & 스노우 블루 캡 & 눈꽃키링(각인) & 선물포장",
+    "price": 24900,
+    "link": "https://gift.kakao.com/product/10343767?url=product&cId=10343767",
+    "slot_id": "62160",
+    "pgm": "아떼 이즈니 생메르 콜라보",
+    "title": "론칭 & 올해 마지막 특가",
+    "category": "뷰티"
+   },
+   {
+    "start": "08:30",
+    "end": "11:30",
+    "brand": "드시모네",
+    "product": "[민화픽]드시모네 베이비 스텝1 6BOX(6개월분) + 베이비 스텝2 15일분 +  요거트 3개입 증정",
+    "price": 228000,
+    "link": "https://store.kakao.com/desimone/products/162868039",
+    "slot_id": "62174",
+    "pgm": "드시모네 장면역 특허유산균",
+    "title": "15%+7%+7% 추가 할인",
+    "category": "식품"
+   },
+   {
+    "start": "08:30",
+    "end": "10:00",
+    "brand": "그레인온",
+    "product": "그레인온 골드 카무트효소G 기획세트 (2g x 100포) + 파로저당뻥튀기",
+    "price": 34900,
+    "link": "https://store.kakao.com/grainon/products/469647666",
+    "slot_id": "62189",
+    "pgm": "그레인온X톡딜위크",
+    "title": "연말 준비 라이브",
+    "category": "식품"
+   },
+   {
+    "start": "08:30",
+    "end": "11:30",
+    "brand": "제이에스티나(가방)",
+    "product": "[선물포장] 제이에스티나 따뜻한선물 BASIC 머플러 12종 택1 [정상가 48,000원] (+행운메세지카드증정)",
+    "price": 33600,
+    "link": "https://gift.kakao.com/product/5498795?url=product&cId=5498795",
+    "slot_id": "62392",
+    "pgm": "따뜻한 연말선물 제이에스티나",
+    "title": "머플러/장갑/주얼리 외",
+    "category": "패션"
+   },
+   {
+    "start": "10:00",
+    "end": "11:30",
+    "brand": "우고래빗",
+    "product": "우고래빗 밸런스 하루견과 100봉 영양간식 프리미엄견과",
+    "price": 53900,
+    "link": "https://store.kakao.com/woogorabbit/products/755563120",
+    "slot_id": "62158",
+    "pgm": "우고래빗 하루견과 톡딜위크",
+    "title": "카쇼라 단독 사은품 증정!",
+    "category": "식품"
+   },
+   {
+    "start": "10:00",
+    "end": "11:30",
+    "brand": "밀크바오밥",
+    "product": "[2027어워즈] 1+1 세라 샴푸/트리트먼트/바디워시/바디로션 BEST 모음전",
+    "price": 43800,
+    "link": "https://store.kakao.com/taenam/products/100657315",
+    "slot_id": "62331",
+    "pgm": "밀크바오밥X톡딜위크",
+    "title": "헤어&바디 라이브 특가",
+    "category": "뷰티"
+   },
+   {
+    "start": "10:00",
+    "end": "11:30",
+    "brand": "멜리멜로(차량용)",
+    "product": "[멜리멜로] 올인원 다용도 청소 세정티슈 토마토가든 180매 차량용 세정티슈 얼룩 찌든때 제거 이사/자취/생일",
+    "price": 18900,
+    "link": "https://gift.kakao.com/product/13760821?url=product&cId=13760821",
+    "slot_id": "62591",
+    "pgm": "쓰리나인&멜리멜로 LIVE",
+    "title": "20% 할인+사은품 증정",
+    "category": "리빙"
+   },
+   {
+    "start": "11:30",
+    "end": "13:00",
+    "brand": "페넬로페",
+    "product": "페넬로페 크리스마스 에디션 20팩+키링 외 아기물티슈 10팩/20팩/휴대 모음",
+    "price": 59900,
+    "link": "https://store.kakao.com/penelope/products/21735254",
+    "slot_id": "62431",
+    "pgm": "페넬로페 크리스마스 에디션",
+    "title": "고평량 물티슈 특가",
+    "category": "키즈"
+   },
+   {
+    "start": "13:00",
+    "end": "14:30",
+    "brand": "폰드그룹몰",
+    "product": "[어패럴카쇼라] (12/08~) 캘빈클라인 스포츠,퍼포먼스,진스 종합 특가전",
+    "price": 129000,
+    "link": "https://store.kakao.com/pondgroup/products/755893337",
+    "slot_id": "62483",
+    "pgm": "[캘빈클라인스포츠]",
+    "title": "겨울맞이 의류 아우터 할인전",
+    "category": "패션"
+   },
+   {
+    "start": "16:00",
+    "end": "17:30",
+    "brand": "메디힐",
+    "product": "[1+1/팔자주름패치] 콜라겐 캡슐 패치 60매 3종 택 2 (레티놀/비타민C/PDRN)",
+    "price": 50000,
+    "link": "https://store.kakao.com/mediheal/products/807201340",
+    "slot_id": "62569",
+    "pgm": "메디힐 브랜드데이 ~80%",
+    "title": "오늘만 전원 선물+추가 쿠폰",
+    "category": "뷰티"
+   },
+   {
+    "start": "17:00",
+    "end": "18:30",
+    "brand": "더블하트 공식 인증몰",
+    "product": "더블하트 모유실감 PPSU 신상 양띠 뽀양이 젖병 160ml/240ml/330ml+젖꼭지 세트 외 수유용품 모음",
+    "price": 75000,
+    "link": "https://store.kakao.com/coolncooldh/products/359773685",
+    "slot_id": "62437",
+    "pgm": "더블하트 윈터 스페셜",
+    "title": "연말 마지막 초특가 ~60%",
+    "category": "키즈"
+   },
+   {
+    "start": "17:10",
+    "end": "18:40",
+    "brand": "신선하랑",
+    "product": "농협안심한우 1++등급 국거리 200g*3팩 (총 600g)",
+    "price": 32900,
+    "link": "https://store.kakao.com/ssharang/products/811695193",
+    "slot_id": "62690",
+    "pgm": "농협 안심 한우 1++등급",
+    "title": "국거리 총 600g 3팩",
+    "category": "식품"
+   },
+   {
+    "start": "19:00",
+    "end": "22:00",
+    "brand": "조말론런던",
+    "product": "센트 레이어링 코롱 듀오",
+    "price": 70000,
+    "link": "https://gift.kakao.com/product/2977555?url=product&cId=2977555",
+    "slot_id": "62298",
+    "pgm": "조 말론 런던 코롱 ~10%",
+    "title": "주문인증 미니룸스프레이",
+    "category": "뷰티"
+   },
+   {
+    "start": "19:00",
+    "end": "22:00",
+    "brand": "에스트라",
+    "product": "[대용량크림쟁이기] 홀리데이 아토베리어365 크림 150mlx3개(+복조리 파우치)",
+    "price": 165000,
+    "link": "https://store.kakao.com/aestura1/products/292820470",
+    "slot_id": "62299",
+    "pgm": "에스트라 홀리데이 특집",
+    "title": "선착순 클렌징폼 30g 증정",
+    "category": "뷰티"
+   },
+   {
+    "start": "19:00",
+    "end": "22:00",
+    "brand": "희녹",
+    "product": "더 스프레이 450ml 선물세트 - 100% 제주 편백 탈취 정화수",
+    "price": 39000,
+    "link": "https://gift.kakao.com/product/5441135?url=product&cId=5441135",
+    "slot_id": "62324",
+    "pgm": "희녹 한 해 동안 고생한",
+    "title": "나를 위한 마인드케어 선물",
+    "category": "리빙"
+   },
+   {
+    "start": "19:00",
+    "end": "22:00",
+    "brand": "디젤",
+    "product": "[디젤] K-CODY-A 장갑",
+    "price": 120000,
+    "link": "https://gift.kakao.com/product/14599268?url=product&cId=14599268",
+    "slot_id": "62394",
+    "pgm": "일상속 특별한 아이템 디젤",
+    "title": "홀리데이/연말 추천 선물",
+    "category": "패션"
+   },
+   {
+    "start": "19:00",
+    "end": "20:30",
+    "brand": "유스트",
+    "product": "롤 온 3종 세트 + (마사지봉 증정)",
+    "price": 127000,
+    "link": "https://gift.kakao.com/product/14433978?url=product&cId=14433978",
+    "slot_id": "62502",
+    "pgm": "[유스트] 따뜻한 연말 선물",
+    "title": "스위스 아로마테라피로",
+    "category": "뷰티"
+   },
+   {
+    "start": "20:30",
+    "end": "22:00",
+    "brand": "주영엔에스",
+    "product": "관절엔 콘드로이친 1200 / 뼈엔 엠비피MBP",
+    "price": 495000,
+    "link": "https://store.kakao.com/jyns/products/193793136",
+    "slot_id": "62181",
+    "pgm": "관절엔 콘드로이친 1200",
+    "title": "12월 카쇼라 ~46%",
+    "category": "식품"
+   },
+   {
+    "start": "20:30",
+    "end": "22:00",
+    "brand": "에이치덱스",
+    "product": "[HDEX] 에어 머슬핏 숏 슬리브 / 운동 티셔츠 2종 택1 [남자 선물추천]",
+    "price": 30600,
+    "link": "https://gift.kakao.com/product/9576078?url=product&cId=9576078",
+    "slot_id": "62232",
+    "pgm": "2026 HDEX 연말결산!",
+    "title": "인기템 특가 라이브",
+    "category": "패션"
+   },
+   {
+    "start": "20:30",
+    "end": "22:00",
+    "brand": "힌스",
+    "product": "힌스 잼 투 글라이드 립밤 (+맥세이프 립 홀더 증정)",
+    "price": 17000,
+    "link": "https://gift.kakao.com/product/14481371?url=product&cId=14481371",
+    "slot_id": "62376",
+    "pgm": "힌스 NEW 세럼광 립밤",
+    "title": "카카오 단독 선런칭!",
+    "category": "뷰티"
+   },
+   {
+    "start": "22:00",
+    "end": "23:30",
+    "brand": "아르페지오",
+    "product": "아르페지오 겨울인기 국내생산 겨울 사계절 한파이불 옥수수솜 순면 모달 극세사",
+    "price": 39900,
+    "link": "https://store.kakao.com/arpeggiobasic/products/46236711",
+    "slot_id": "62549",
+    "pgm": "아르페지오 포근한 겨울",
+    "title": "국산 소재별 사계절 한파이불",
+    "category": "리빙"
    }
   ]
  }

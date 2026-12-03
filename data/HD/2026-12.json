@@ -2,7 +2,7 @@
  "company": "HD",
  "channel": "showra",
  "month": "2026-12",
- "updated_at": "2026-12-03T23:33:01+09:00",
+ "updated_at": "2026-12-04T07:00:55+09:00",
  "days": {
   "2026-12-01": [
    {
@@ -809,16 +809,16 @@
     "start": "07:00",
     "end": "07:59",
     "brand": "버버리",
-    "product": "나일론 후드 푸퍼 다운 패딩(81216471)",
-    "price": 2199000,
-    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2252244039",
+    "product": "시그니처 체크 캐시 머플러(81126)",
+    "price": 849000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2251323948",
     "slot_id": "202612036020",
     "items": [
      {
       "brand": "버버리",
-      "product": "나일론 후드 푸퍼 다운 패딩(81216471)",
-      "price": 2199000,
-      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2252244039"
+      "product": "시그니처 체크 캐시 머플러(81126)",
+      "price": 849000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2251323948"
      }
     ],
     "title": "[현명쇼] 막스마라 반값찬스 ★곧종료",
@@ -943,14 +943,14 @@
     "end": "14:59",
     "brand": "가이모",
     "product": "[GAIMO] 가이모 ADEA 여성 플랫슈즈",
-    "price": 220740,
+    "price": 283000,
     "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258473050",
     "slot_id": "202612036008",
     "items": [
      {
       "brand": "가이모",
       "product": "[GAIMO] 가이모 ADEA 여성 플랫슈즈",
-      "price": 220740,
+      "price": 283000,
       "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258473050"
      }
     ],
@@ -1344,14 +1344,14 @@
     "end": "14:59",
     "brand": "김씨언니마켓",
     "product": "저온압착 참기름 350ml 2병+들기름 350ml 2병 김씨언니마켓",
-    "price": 48900,
+    "price": 40900,
     "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2239929424",
     "slot_id": "202612046007",
     "items": [
      {
       "brand": "김씨언니마켓",
       "product": "저온압착 참기름 350ml 2병+들기름 350ml 2병 김씨언니마켓",
-      "price": 48900,
+      "price": 40900,
       "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2239929424"
      }
     ],
@@ -1414,6 +1414,25 @@
     ],
     "title": "[이세이미야케] 플리츠플리즈 시즌오프 특별가전",
     "pgm": "[이세이미야케] 의류 (패션잡화)"
+   },
+   {
+    "start": "18:00",
+    "end": "18:59",
+    "brand": "코아시스",
+    "product": "[씨스터앤] 더블 이펙트 크림 스틱 섀도우 4개",
+    "price": 55600,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2255602504",
+    "slot_id": "202612046019",
+    "items": [
+     {
+      "brand": "코아시스",
+      "product": "[씨스터앤] 더블 이펙트 크림 스틱 섀도우 4개",
+      "price": 55600,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2255602504"
+     }
+    ],
+    "title": "[씨스터앤] 대표 상품 스틱 섀도우부터 립블러까지!",
+    "pgm": "[재방] 코아시스 씨스터앤 색조 (뷰티브랜드)"
    },
    {
     "start": "18:00",
@@ -2064,6 +2083,25 @@
     ],
     "title": "[다우닝] 20%쿠폰 + 3% 깜짝쿠폰",
     "pgm": "[재방] 다우닝 소파 (리빙)"
+   },
+   {
+    "start": "23:00",
+    "end": "23:59",
+    "brand": "SOUP",
+    "product": "[숲] 캐시미어 블렌드 벨티드 코트 SCAHC90 SCAHC90",
+    "price": 119000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258628625",
+    "slot_id": "202612066007",
+    "items": [
+     {
+      "brand": "SOUP",
+      "product": "[숲] 캐시미어 블렌드 벨티드 코트 SCAHC90 SCAHC90",
+      "price": 119000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258628625"
+     }
+    ],
+    "title": "[SOUP]의 포근한 겨울 의류 UP TO 75%▼",
+    "pgm": "현대렐라쇼 (멀티커머스)"
    }
   ],
   "2026-12-07": [
@@ -2562,6 +2600,122 @@
     ],
     "title": "시스티나가 제안하는 로맨틱 겨울, 2만원대부터❤️",
     "pgm": "현대렐라쇼 (멀티커머스)"
+   }
+  ],
+  "2026-12-09": [
+   {
+    "start": "12:00",
+    "end": "12:59",
+    "brand": "선진포크한돈",
+    "product": "[MD추천] 생대패 삼겹살 800g + 더 두툼한 목심 1kg + 등심꽃살 구이용 600g",
+    "price": 62300,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258104491",
+    "slot_id": "202612096006",
+    "items": [
+     {
+      "brand": "선진포크한돈",
+      "product": "[MD추천] 생대패 삼겹살 800g + 더 두툼한 목심 1kg + 등심꽃살 구이용 600g",
+      "price": 62300,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258104491"
+     }
+    ],
+    "title": "★맛춤가게 100회 특집★ 퍼드리는 방송",
+    "pgm": "맛춤가게 (식품)"
+   },
+   {
+    "start": "14:00",
+    "end": "14:59",
+    "brand": "브랜드 없음",
+    "product": "양말박스 3켤레구성 남여 수면양말선물세트 YB1002 겨울양말 기모양말 보온양말",
+    "price": 10000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2245105461",
+    "slot_id": "202612096008",
+    "items": [
+     {
+      "brand": "브랜드 없음",
+      "product": "양말박스 3켤레구성 남여 수면양말선물세트 YB1002 겨울양말 기모양말 보온양말",
+      "price": 10000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2245105461"
+     }
+    ],
+    "title": "[죠다쉬/아놀드파마외] 남/여 겨울양말 특가전",
+    "pgm": "[스프리스] 양말 (패션1Lab)"
+   },
+   {
+    "start": "18:00",
+    "end": "18:59",
+    "brand": "라스본 1488",
+    "product": "[라스본1488] 카시스 리브스 앤 자스민 캔들 75g1개 + 전고객 자스민 캔들 정품(75g) 한 개 더",
+    "price": 43000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258711632",
+    "slot_id": "202612096012",
+    "items": [
+     {
+      "brand": "라스본 1488",
+      "product": "[라스본1488] 카시스 리브스 앤 자스민 캔들 75g1개 + 전고객 자스민 캔들 정품(75g) 한 개 더",
+      "price": 43000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258711632"
+     }
+    ],
+    "title": "[라스본] 전구매고객 8만원 상당 캔들 증정! 🕯️✨",
+    "pgm": "[라스본] 캔들 (뷰티2)"
+   },
+   {
+    "start": "20:00",
+    "end": "20:59",
+    "brand": "버버리",
+    "product": "켄트 롱 다운 패딩(8131875)",
+    "price": 2499000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2252370968",
+    "slot_id": "202612096014",
+    "items": [
+     {
+      "brand": "버버리",
+      "product": "켄트 롱 다운 패딩(8131875)",
+      "price": 2499000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2252370968"
+     }
+    ],
+    "title": "[현명쇼] 버버리 신상 캐시미어 머플러 6만▼",
+    "pgm": "현명쇼(노블레스)"
+   },
+   {
+    "start": "21:00",
+    "end": "21:59",
+    "brand": "LG전자",
+    "product": "QNED AI TV 85형 [85QNED70BKA]",
+    "price": 4290000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2250415693",
+    "slot_id": "202612096001",
+    "items": [
+     {
+      "brand": "LG전자",
+      "product": "QNED AI TV 85형 [85QNED70BKA]",
+      "price": 4290000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2250415693"
+     }
+    ],
+    "title": "[LG 티비+냉장고]",
+    "pgm": "[LG] 가전 특별전 (가전)"
+   },
+   {
+    "start": "22:00",
+    "end": "22:59",
+    "brand": "와이컨셉",
+    "product": "쉐어러스 여성 오리지널 울트라미니 플랫폼 3.5인치 키높이 양털 숏부츠 초SR004004",
+    "price": 111200,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2257899933",
+    "slot_id": "202612096015",
+    "items": [
+     {
+      "brand": "와이컨셉",
+      "product": "쉐어러스 여성 오리지널 울트라미니 플랫폼 3.5인치 키높이 양털 숏부츠 초SR004004",
+      "price": 111200,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2257899933"
+     }
+    ],
+    "title": "[와이컨셉] 양털부츠 6만원대부터 최대 33% ▼",
+    "pgm": "[와이컨셉] 잡화 (멀티커머스)"
    }
   ]
  }
