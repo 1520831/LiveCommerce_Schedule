@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-03T10:03:56+09:00",
+ "generated_at": "2026-12-03T10:20:41+09:00",
  "today": "2026-12-03",
  "dates": [
   "2026-12-02",
@@ -437,7 +437,7 @@ window.SCHEDULE = {
      ],
      "title": "[현명쇼] 막스마라 반값찬스 ★곧종료",
      "pgm": "[재방] 현명쇼 (노블레스팀)",
-     "hot": 2
+     "hot": 6
     },
     {
      "start": "08:00",
@@ -475,8 +475,7 @@ window.SCHEDULE = {
       }
      ],
      "title": "[닥스] 인기 겨울슈즈 쇼라특별가",
-     "pgm": "백화점 프리오픈쇼(멀티커머스)",
-     "hot": 5
+     "pgm": "백화점 프리오픈쇼(멀티커머스)"
     },
     {
      "start": "10:00",
@@ -2398,8 +2397,7 @@ window.SCHEDULE = {
      "title": "다시보는 명품 윈터 시즌 클리어런스 세일! 최대 할인",
      "pgm": "끝장세일",
      "pgm_cd": "1082",
-     "category": "여성패션",
-     "hot": 9
+     "category": "여성패션"
     },
     {
      "start": "10:00",
@@ -6280,8 +6278,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크",
-     "hot": 8
+     "category": "테크"
     },
     {
      "start": "08:00",
@@ -6321,8 +6318,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크",
-     "hot": 7
+     "category": "테크"
     },
     {
      "start": "09:00",
@@ -6418,7 +6414,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "키즈",
-     "hot": 4
+     "hot": 10
     },
     {
      "start": "09:55",
@@ -6468,7 +6464,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크"
+     "category": "테크",
+     "hot": 3
     },
     {
      "start": "10:00",
@@ -6550,7 +6547,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "뷰티"
+     "category": "뷰티",
+     "hot": 4
     },
     {
      "start": "10:00",
@@ -6671,7 +6669,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "푸드"
+     "category": "푸드",
+     "hot": 1
     },
     {
      "start": "10:00",
@@ -6766,7 +6765,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크"
+     "category": "테크",
+     "hot": 9
     },
     {
      "start": "10:00",
@@ -7027,7 +7027,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "패션"
+     "category": "패션",
+     "hot": 7
     },
     {
      "start": "10:00",
@@ -7201,7 +7202,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "푸드"
+     "category": "푸드",
+     "hot": 2
     },
     {
      "start": "10:00",
@@ -20560,8 +20562,7 @@ window.SCHEDULE = {
      "slot_id": "62108",
      "pgm": "윌리엄모리스 어드벤트 캘린더",
      "title": "메인세트 구매시 에코백증정",
-     "category": "뷰티",
-     "hot": 6
+     "category": "뷰티"
     },
     {
      "start": "08:30",
@@ -20574,7 +20575,7 @@ window.SCHEDULE = {
      "pgm": "몽제 매트리스 첫 라이브!",
      "title": "최대 40% 할인 + 증정",
      "category": "리빙",
-     "hot": 3
+     "hot": 8
     },
     {
      "start": "08:30",
@@ -21762,8 +21763,8 @@ window.SCHEDULE = {
    "2026-12-02",
    "2026-12-03"
   ],
-  "matched": 13,
-  "unmatched": 2
+  "matched": 14,
+  "unmatched": 1
  },
  "fixed": {
   "rows": [
