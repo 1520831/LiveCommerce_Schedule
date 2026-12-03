@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-03T13:40:29+09:00",
+ "generated_at": "2026-12-03T14:01:05+09:00",
  "today": "2026-12-03",
  "dates": [
   "2026-12-02",
@@ -2591,7 +2591,7 @@ window.SCHEDULE = {
      "pgm": "희아패밀리",
      "pgm_cd": "1149",
      "category": "가구·침구",
-     "hot": 3
+     "hot": 2
     },
     {
      "start": "11:00",
@@ -7895,7 +7895,8 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ]
+     ],
+     "hot": 10
     },
     {
      "start": "11:00",
@@ -8198,7 +8199,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "hot": 5
+     "hot": 4
     },
     {
      "start": "11:00",
@@ -8279,7 +8280,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "hot": 2
+     "hot": 1
     },
     {
      "start": "11:00",
@@ -8380,7 +8381,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "hot": 1
+     "hot": 6
     },
     {
      "start": "11:00",
@@ -8943,8 +8944,7 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "hot": 10
+     ]
     },
     {
      "start": "13:00",
