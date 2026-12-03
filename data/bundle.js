@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-03T20:00:16+09:00",
+ "generated_at": "2026-12-03T21:00:16+09:00",
  "today": "2026-12-03",
  "dates": [
   "2026-12-02",
@@ -2800,7 +2800,7 @@ window.SCHEDULE = {
      "pgm": "희아패밀리",
      "pgm_cd": "1149",
      "category": "가구·침구",
-     "hot": 5
+     "hot": 8
     },
     {
      "start": "11:00",
@@ -2919,8 +2919,7 @@ window.SCHEDULE = {
      "title": "다시보는 아티드 26FW SALE🤍구스다운/퍼자켓/무스탕 최대 할인전",
      "pgm": "브랜디드 라이브쇼",
      "pgm_cd": "1130",
-     "category": "여성패션",
-     "hot": 9
+     "category": "여성패션"
     },
     {
      "start": "15:00",
@@ -3080,7 +3079,7 @@ window.SCHEDULE = {
      "pgm_cd": "1052",
      "category": "가전",
      "cast": "influencer",
-     "hot": 2
+     "hot": 3
     },
     {
      "start": "19:00",
@@ -7902,7 +7901,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 7
+     "hot": 10
     },
     {
      "start": "11:00",
@@ -7985,7 +7984,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 3
+     "hot": 7
     },
     {
      "start": "11:00",
@@ -8089,8 +8088,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "키즈",
-     "hot": 10
+     "category": "키즈"
     },
     {
      "start": "11:00",
@@ -10381,7 +10379,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "푸드",
-     "hot": 1
+     "hot": 2
     },
     {
      "start": "19:00",
@@ -11454,7 +11452,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "푸드"
+     "category": "푸드",
+     "hot": 1
     },
     {
      "start": "20:00",
@@ -11803,7 +11802,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "라이프"
+     "category": "라이프",
+     "hot": 5
     },
     {
      "start": "20:00",
@@ -23909,7 +23909,7 @@ window.SCHEDULE = {
      "pgm": "로보락 S10 스팀 신제품",
      "title": "방송중 구매시 악세서리 키트",
      "category": "테크",
-     "hot": 4
+     "hot": 6
     },
     {
      "start": "20:30",
