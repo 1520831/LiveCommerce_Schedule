@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-03T09:05:04+09:00",
+ "generated_at": "2026-12-03T09:21:41+09:00",
  "today": "2026-12-03",
  "dates": [
   "2026-12-02",
@@ -456,8 +456,7 @@ window.SCHEDULE = {
       }
      ],
      "title": "[레노마셔츠] 겨울 셔츠外 연말 선물추천 LIVE",
-     "pgm": "백화점 프리오픈쇼(멀티커머스)",
-     "hot": 10
+     "pgm": "백화점 프리오픈쇼(멀티커머스)"
     },
     {
      "start": "09:00",
@@ -2398,7 +2397,8 @@ window.SCHEDULE = {
      "title": "다시보는 명품 윈터 시즌 클리어런스 세일! 최대 할인",
      "pgm": "끝장세일",
      "pgm_cd": "1082",
-     "category": "여성패션"
+     "category": "여성패션",
+     "hot": 10
     },
     {
      "start": "10:00",
@@ -6280,7 +6280,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 7
+     "hot": 5
     },
     {
      "start": "08:00",
@@ -20558,7 +20558,7 @@ window.SCHEDULE = {
      "pgm": "윌리엄모리스 어드벤트 캘린더",
      "title": "메인세트 구매시 에코백증정",
      "category": "뷰티",
-     "hot": 4
+     "hot": 3
     },
     {
      "start": "08:30",
@@ -20571,7 +20571,7 @@ window.SCHEDULE = {
      "pgm": "몽제 매트리스 첫 라이브!",
      "title": "최대 40% 할인 + 증정",
      "category": "리빙",
-     "hot": 2
+     "hot": 4
     },
     {
      "start": "08:30",
