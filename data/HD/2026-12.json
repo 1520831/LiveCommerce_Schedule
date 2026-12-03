@@ -2,7 +2,7 @@
  "company": "HD",
  "channel": "showra",
  "month": "2026-12",
- "updated_at": "2026-12-03T12:07:54+09:00",
+ "updated_at": "2026-12-03T18:02:08+09:00",
  "days": {
   "2026-12-01": [
    {
@@ -618,14 +618,14 @@
     "end": "17:59",
     "brand": "아시아골드",
     "product": "실버바 100g 두루미",
-    "price": 323000,
+    "price": 342000,
     "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2253164017",
     "slot_id": "202612026010",
     "items": [
      {
       "brand": "아시아골드",
       "product": "실버바 100g 두루미",
-      "price": 323000,
+      "price": 342000,
       "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2253164017"
      }
     ],
@@ -791,14 +791,14 @@
     "end": "00:59",
     "brand": "한민금거래소",
     "product": "[LIVE.한민금거래소] 사랑 카드 골드바 24K 순금 3.75g",
-    "price": 788600,
+    "price": 779800,
     "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2251967998",
     "slot_id": "202612036019",
     "items": [
      {
       "brand": "한민금거래소",
       "product": "[LIVE.한민금거래소] 사랑 카드 골드바 24K 순금 3.75g",
-      "price": 788600,
+      "price": 779800,
       "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2251967998"
      }
     ],
@@ -998,17 +998,17 @@
    {
     "start": "17:00",
     "end": "17:59",
-    "brand": "베어파우",
-    "product": "쇼티 여성 방한 양털 미니 부츠 2860W-220",
-    "price": 62600,
-    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2253590775",
+    "brand": "47브랜드",
+    "product": "[타임찬스] 15종 택1 47브랜드 LA다저스 스몰로고 MLB 남자 여성 볼캡 야구 모자",
+    "price": 32400,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2232811408",
     "slot_id": "202612036011",
     "items": [
      {
-      "brand": "베어파우",
-      "product": "쇼티 여성 방한 양털 미니 부츠 2860W-220",
-      "price": 62600,
-      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2253590775"
+      "brand": "47브랜드",
+      "product": "[타임찬스] 15종 택1 47브랜드 LA다저스 스몰로고 MLB 남자 여성 볼캡 야구 모자",
+      "price": 32400,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2232811408"
      }
     ],
     "title": "[베어파우] 폭닥폭닥 양털슈즈 단독 혜택가!",
@@ -1018,16 +1018,16 @@
     "start": "18:00",
     "end": "18:59",
     "brand": "엘루비",
-    "product": "[3개월] 메노락토 오리진 갱년기 유산균 YT1 (450mgX90캡슐)",
-    "price": 159000,
-    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2243070741",
+    "product": "[쇼라]갱년기 유산균 YT1 메노락토 오리진 3개월 +인지코어 1개월",
+    "price": 99000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258693566",
     "slot_id": "202612036012",
     "items": [
      {
       "brand": "엘루비",
-      "product": "[3개월] 메노락토 오리진 갱년기 유산균 YT1 (450mgX90캡슐)",
-      "price": 159000,
-      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2243070741"
+      "product": "[쇼라]갱년기 유산균 YT1 메노락토 오리진 3개월 +인지코어 1개월",
+      "price": 99000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258693566"
      }
     ],
     "title": "갱년기엔 메노락토 쇼라 특별가 ♥",
@@ -1038,14 +1038,14 @@
     "end": "19:59",
     "brand": "매스티나",
     "product": "화이트 매스틱 코어앰플 60ml 1개 + 매스틱 화이트 크림 50ml 1개 + 글로우 마스크팩(4ea) 1박스",
-    "price": 214000,
+    "price": 49000,
     "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258550873",
     "slot_id": "202612036013",
     "items": [
      {
       "brand": "매스티나",
       "product": "화이트 매스틱 코어앰플 60ml 1개 + 매스틱 화이트 크림 50ml 1개 + 글로우 마스크팩(4ea) 1박스",
-      "price": 214000,
+      "price": 49000,
       "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258550873"
      }
     ],
@@ -1069,7 +1069,26 @@
      }
     ],
     "title": "[입생로랑] 홀리데이 기프트 셀렉션🎁",
-    "pgm": "초밀착뷰티쇼 (뷰티)"
+    "pgm": "초밀착뷰티쇼 (멀티커머스)"
+   },
+   {
+    "start": "20:00",
+    "end": "20:59",
+    "brand": "발렌시아가",
+    "product": "BB로고 모나코 라지 슬링백 숄더백 791636 2AA41 1000",
+    "price": 2087000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2252752225",
+    "slot_id": "202612036022",
+    "items": [
+     {
+      "brand": "발렌시아가",
+      "product": "BB로고 모나코 라지 슬링백 숄더백 791636 2AA41 1000",
+      "price": 2087000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2252752225"
+     }
+    ],
+    "title": "[투명쇼] 버버리 아우터 득템찬스!",
+    "pgm": "[재방] 투명쇼 (패션잡화)"
    },
    {
     "start": "21:00",
@@ -1089,6 +1108,25 @@
     ],
     "title": "MORAGA 헝가리구스 최대 55% OFF 혜택",
     "pgm": "[모라가] 아우터 (패션2Lab)"
+   },
+   {
+    "start": "21:00",
+    "end": "21:59",
+    "brand": "종근당건강",
+    "product": "종근당건강 아임비타 프리미엄 멀티비타민 맥스 8개월+산양유 1통",
+    "price": 199000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2252755440",
+    "slot_id": "202612036021",
+    "items": [
+     {
+      "brand": "종근당건강",
+      "product": "종근당건강 아임비타 프리미엄 멀티비타민 맥스 8개월+산양유 1통",
+      "price": 199000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2252755440"
+     }
+    ],
+    "title": "[종근당건강] 왕톡 단독 상품! 오직 쇼라에서만!",
+    "pgm": "[재방] 종근당건강 (건강식품2)"
    },
    {
     "start": "22:00",
@@ -1173,14 +1211,14 @@
     "end": "08:59",
     "brand": "BCBG",
     "product": "[비씨비지] 미엘 JK B5W9J110  B5W9J110",
-    "price": 239000,
+    "price": 199000,
     "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2253654368",
     "slot_id": "202612046001",
     "items": [
      {
       "brand": "BCBG",
       "product": "[비씨비지] 미엘 JK B5W9J110  B5W9J110",
-      "price": 239000,
+      "price": 199000,
       "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2253654368"
      }
     ],
@@ -1210,16 +1248,16 @@
     "start": "10:00",
     "end": "10:59",
     "brand": "몽클레르",
-    "product": "몽클레어 26FW 네이비블루 믹스 구스 다운 자켓 9B00007 N0004 742",
-    "price": 1843000,
-    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258398424",
+    "product": "몽클레어 26FW 블랙 다크그레이 울 니트 믹스 구스 다운 후드 집업 자켓 9B00019 M1131 98",
+    "price": 1862000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258690342",
     "slot_id": "202612046003",
     "items": [
      {
       "brand": "몽클레르",
-      "product": "몽클레어 26FW 네이비블루 믹스 구스 다운 자켓 9B00007 N0004 742",
-      "price": 1843000,
-      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258398424"
+      "product": "몽클레어 26FW 블랙 다크그레이 울 니트 믹스 구스 다운 후드 집업 자켓 9B00019 M1131 98",
+      "price": 1862000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258690342"
      }
     ],
     "title": "[투명쇼] 몽클레어, 막스마라 아우터 특집",
@@ -1229,14 +1267,14 @@
     "start": "11:00",
     "end": "11:59",
     "brand": "내손에",
-    "product": "국내생산 군용 캠핑용 찜질 옷에 붙이는 부착형 핫팩 45g (30개입)",
+    "product": "부착형 핫팩 45g 30개 국내생산 붙이는 보온대 군용 캠핑용 찜질",
     "price": 14900,
     "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2241225471",
     "slot_id": "202612046004",
     "items": [
      {
       "brand": "내손에",
-      "product": "국내생산 군용 캠핑용 찜질 옷에 붙이는 부착형 핫팩 45g (30개입)",
+      "product": "부착형 핫팩 45g 30개 국내생산 붙이는 보온대 군용 캠핑용 찜질",
       "price": 14900,
       "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2241225471"
      }
@@ -1646,6 +1684,25 @@
     "pgm": "[잭슨코리아] 유자 (쇼핑라이브)"
    },
    {
+    "start": "16:00",
+    "end": "17:59",
+    "brand": "프라다",
+    "product": "익스플로어 플랩 숄더백(1BD391)",
+    "price": 3699000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2257587512",
+    "slot_id": "202612056016",
+    "items": [
+     {
+      "brand": "프라다",
+      "product": "익스플로어 플랩 숄더백(1BD391)",
+      "price": 3699000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2257587512"
+     }
+    ],
+    "title": "[현명쇼] 버버리 롱 패딩 월 2만원대 ★곧 종료★",
+    "pgm": "[재방] 현명쇼 (노블레스팀)"
+   },
+   {
     "start": "18:00",
     "end": "18:59",
     "brand": "힘펠",
@@ -1663,6 +1720,25 @@
     ],
     "title": "힘펠 욕실환풍기 겨울특별가",
     "pgm": "[힘펠] 환풍기 (가전)"
+   },
+   {
+    "start": "19:00",
+    "end": "19:59",
+    "brand": "실로",
+    "product": "18K 투톤 브레이드 브레이슬릿",
+    "price": 1399000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2245400420",
+    "slot_id": "202612056007",
+    "items": [
+     {
+      "brand": "실로",
+      "product": "18K 투톤 브레이드 브레이슬릿",
+      "price": 1399000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2245400420"
+     }
+    ],
+    "title": "[이탈리아 주얼리] 이태리 18K 팔찌 48%🔻",
+    "pgm": "[집방] 이탈리아 주얼리 (노블레스)"
    },
    {
     "start": "20:00",
@@ -1726,14 +1802,14 @@
     "end": "23:59",
     "brand": "타미힐피거",
     "product": "[타미진] 여성 박시 미드 기장 덕 다운 패딩 화이트 T32G7QJC24TWL1 YBH T32G7QJC24TWL3",
-    "price": 399000,
+    "price": 279300,
     "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2254846929",
     "slot_id": "202612056011",
     "items": [
      {
       "brand": "타미힐피거",
       "product": "[타미진] 여성 박시 미드 기장 덕 다운 패딩 화이트 T32G7QJC24TWL1 YBH T32G7QJC24TWL3",
-      "price": 399000,
+      "price": 279300,
       "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2254846929"
      }
     ],
@@ -1779,6 +1855,25 @@
     ],
     "title": "[노블리타] 11월 골드피날레 전 상품 사상 최저가도전",
     "pgm": "[재방] 노블리타 (노블레스)"
+   },
+   {
+    "start": "08:00",
+    "end": "09:59",
+    "brand": "버버리",
+    "product": "체크 지퍼 다운 패딩(8110250)",
+    "price": 2499000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2252660554",
+    "slot_id": "202612066013",
+    "items": [
+     {
+      "brand": "버버리",
+      "product": "체크 지퍼 다운 패딩(8110250)",
+      "price": 2499000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2252660554"
+     }
+    ],
+    "title": "[현명쇼] 버버리 롱 패딩 70만▼ ★곧 종료★",
+    "pgm": "[재방] 현명쇼 (노블레스팀)"
    },
    {
     "start": "10:00",
@@ -1857,6 +1952,25 @@
     "pgm": "[재방] 투명쇼 (패션잡화)"
    },
    {
+    "start": "15:00",
+    "end": "15:59",
+    "brand": "버버리",
+    "product": "벨티드 구스 롱 패딩코트(8110313)",
+    "price": 2369000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2242208571",
+    "slot_id": "202612066017",
+    "items": [
+     {
+      "brand": "버버리",
+      "product": "벨티드 구스 롱 패딩코트(8110313)",
+      "price": 2369000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2242208571"
+     }
+    ],
+    "title": "[명품특별전] 버버리 패딩 월 2만원대 선착순",
+    "pgm": "[재방] 명품특별전 (노블레스)"
+   },
+   {
     "start": "18:00",
     "end": "18:59",
     "brand": "허브이오",
@@ -1880,14 +1994,14 @@
     "end": "19:59",
     "brand": "고비",
     "product": "(GOBI) 실크 캐시미어 홀가먼트 후드가디건",
-    "price": 259000,
+    "price": 89000,
     "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2229162339",
     "slot_id": "202612066003",
     "items": [
      {
       "brand": "고비",
       "product": "(GOBI) 실크 캐시미어 홀가먼트 후드가디건",
-      "price": 259000,
+      "price": 89000,
       "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2229162339"
      }
     ],
@@ -1931,28 +2045,28 @@
     ],
     "title": "[다우닝] 20%쿠폰 + 3% 깜짝쿠폰",
     "pgm": "[재방] 다우닝 소파 (리빙)"
-   },
-   {
-    "start": "23:00",
-    "end": "23:59",
-    "brand": "SOUP",
-    "product": "[숲] 캐시미어 블렌드 벨티드 코트 SCAHC90 SCAHC90",
-    "price": 159000,
-    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258628625",
-    "slot_id": "202612066007",
-    "items": [
-     {
-      "brand": "SOUP",
-      "product": "[숲] 캐시미어 블렌드 벨티드 코트 SCAHC90 SCAHC90",
-      "price": 159000,
-      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258628625"
-     }
-    ],
-    "title": "[SOUP]의 포근한 겨울 의류 UP TO 75%▼",
-    "pgm": "현대렐라쇼 (멀티커머스)"
    }
   ],
   "2026-12-07": [
+   {
+    "start": "07:00",
+    "end": "07:59",
+    "brand": "헤지스",
+    "product": "HIBA6E337W3 H-EDGE 시그니처 H 브라운 스웨이드 숄더백 M HIBA6E337E9",
+    "price": 342400,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249551383",
+    "slot_id": "202612076019",
+    "items": [
+     {
+      "brand": "헤지스",
+      "product": "HIBA6E337W3 H-EDGE 시그니처 H 브라운 스웨이드 숄더백 M HIBA6E337E9",
+      "price": 342400,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249551383"
+     }
+    ],
+    "title": "[헤지스ACC] 겨울 필수템! 머플러&장갑 3만원대부터",
+    "pgm": "[재방] 헤지스 잡화 (멀티커머스)"
+   },
    {
     "start": "08:00",
     "end": "08:59",
@@ -2034,14 +2148,14 @@
     "end": "13:59",
     "brand": "파크론",
     "product": "1+1 자카드 러그 발매트 (60x45cm)",
-    "price": 27900,
+    "price": 18900,
     "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2243058813",
     "slot_id": "202612076006",
     "items": [
      {
       "brand": "파크론",
       "product": "1+1 자카드 러그 발매트 (60x45cm)",
-      "price": 27900,
+      "price": 18900,
       "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2243058813"
      }
     ],
@@ -2091,19 +2205,38 @@
     "end": "19:59",
     "brand": "한민금거래소",
     "product": "24K 순금 미니 하트 반지 1.875g",
-    "price": 484100,
+    "price": 488600,
     "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2253619003",
     "slot_id": "202612076012",
     "items": [
      {
       "brand": "한민금거래소",
       "product": "24K 순금 미니 하트 반지 1.875g",
-      "price": 484100,
+      "price": 488600,
       "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2253619003"
      }
     ],
     "title": "[한민금거래소] 24K 순금 주얼리&골드바 혜택 폭발",
     "pgm": "[한민금거래소] 금 (패션잡화)"
+   },
+   {
+    "start": "20:00",
+    "end": "21:59",
+    "brand": "버버리",
+    "product": "켄트 롱 다운 패딩(8131875)",
+    "price": 2499000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2252370968",
+    "slot_id": "202612076013",
+    "items": [
+     {
+      "brand": "버버리",
+      "product": "켄트 롱 다운 패딩(8131875)",
+      "price": 2499000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2252370968"
+     }
+    ],
+    "title": "[현명쇼] 버버리 롱 패딩 50만▼ 연말특집찬스▶곧종료",
+    "pgm": "현명쇼(노블레스)"
    },
    {
     "start": "22:00",
@@ -2145,6 +2278,25 @@
    }
   ],
   "2026-12-08": [
+   {
+    "start": "07:00",
+    "end": "07:59",
+    "brand": "쿠론핸드백",
+    "product": "[쿠론] 포제르 보우 크로스 25_ RCBRX26142BKX_4828 RCBRX26142BKX",
+    "price": 278000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2248165797",
+    "slot_id": "202612086020",
+    "items": [
+     {
+      "brand": "쿠론핸드백",
+      "product": "[쿠론] 포제르 보우 크로스 25_ RCBRX26142BKX_4828 RCBRX26142BKX",
+      "price": 278000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2248165797"
+     }
+    ],
+    "title": "[쿠론] 홀리데이 스타일링 아이템 UP TO 60%",
+    "pgm": "[재방] 쿠론 가방 (멀티커머스)"
+   },
    {
     "start": "08:00",
     "end": "08:59",
@@ -2220,6 +2372,25 @@
     ],
     "title": "[골드앤] 황금빛 가치를 소장하다",
     "pgm": "[골드앤] 주얼리 (패션잡화)"
+   },
+   {
+    "start": "13:00",
+    "end": "13:59",
+    "brand": "프로그",
+    "product": "고리형 고무장갑 그레이 X 10개 (소/중/대)",
+    "price": 26900,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2147613392",
+    "slot_id": "202612086007",
+    "items": [
+     {
+      "brand": "프로그",
+      "product": "고리형 고무장갑 그레이 X 10개 (소/중/대)",
+      "price": 26900,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2147613392"
+     }
+    ],
+    "title": "[프로그] 믿고쓰는 생활용품 프로그",
+    "pgm": "[프로그] 생활용품 (리빙)"
    },
    {
     "start": "14:00",
@@ -2315,6 +2486,44 @@
     ],
     "title": "[금성침대 베드리움] 쇼라 연말결산",
     "pgm": "[금성침대] 침대 (리빙)"
+   },
+   {
+    "start": "22:00",
+    "end": "22:59",
+    "brand": "버버리",
+    "product": "벨티드 구스 패딩코트(8110310)",
+    "price": 2299000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2242208595",
+    "slot_id": "202612086015",
+    "items": [
+     {
+      "brand": "버버리",
+      "product": "벨티드 구스 패딩코트(8110310)",
+      "price": 2299000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2242208595"
+     }
+    ],
+    "title": "[명품특별전] 막스마라 롱 패딩 30만▼ 선착순",
+    "pgm": "명품특별전 (노블레스)"
+   },
+   {
+    "start": "23:00",
+    "end": "23:59",
+    "brand": "시스티나",
+    "product": "울 라운드넥 래글런 풀오버 ASKPOQ41090 ASKPOQ41090",
+    "price": 70200,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258582815",
+    "slot_id": "202612086016",
+    "items": [
+     {
+      "brand": "시스티나",
+      "product": "울 라운드넥 래글런 풀오버 ASKPOQ41090 ASKPOQ41090",
+      "price": 70200,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258582815"
+     }
+    ],
+    "title": "시스티나가 제안하는 로맨틱 겨울, 2만원대부터❤️",
+    "pgm": "현대렐라쇼 (멀티커머스)"
    }
   ]
  }
