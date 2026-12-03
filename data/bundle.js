@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-03T19:00:15+09:00",
+ "generated_at": "2026-12-03T20:00:16+09:00",
  "today": "2026-12-03",
  "dates": [
   "2026-12-02",
@@ -2800,7 +2800,7 @@ window.SCHEDULE = {
      "pgm": "희아패밀리",
      "pgm_cd": "1149",
      "category": "가구·침구",
-     "hot": 2
+     "hot": 5
     },
     {
      "start": "11:00",
@@ -2920,7 +2920,7 @@ window.SCHEDULE = {
      "pgm": "브랜디드 라이브쇼",
      "pgm_cd": "1130",
      "category": "여성패션",
-     "hot": 6
+     "hot": 9
     },
     {
      "start": "15:00",
@@ -3079,7 +3079,8 @@ window.SCHEDULE = {
      "pgm": "인플루언서LIVE",
      "pgm_cd": "1052",
      "category": "가전",
-     "cast": "influencer"
+     "cast": "influencer",
+     "hot": 2
     },
     {
      "start": "19:00",
@@ -7039,8 +7040,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "패션",
-     "hot": 9
+     "category": "패션"
     },
     {
      "start": "10:00",
@@ -7902,7 +7902,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 4
+     "hot": 7
     },
     {
      "start": "11:00",
@@ -7985,7 +7985,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 1
+     "hot": 3
     },
     {
      "start": "11:00",
@@ -8090,7 +8090,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "키즈",
-     "hot": 7
+     "hot": 10
     },
     {
      "start": "11:00",
@@ -10380,7 +10380,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "푸드"
+     "category": "푸드",
+     "hot": 1
     },
     {
      "start": "19:00",
@@ -23907,7 +23908,8 @@ window.SCHEDULE = {
      "slot_id": "62524",
      "pgm": "로보락 S10 스팀 신제품",
      "title": "방송중 구매시 악세서리 키트",
-     "category": "테크"
+     "category": "테크",
+     "hot": 4
     },
     {
      "start": "20:30",
@@ -24951,8 +24953,8 @@ window.SCHEDULE = {
    "2026-12-02",
    "2026-12-03"
   ],
-  "matched": 11,
-  "unmatched": 4
+  "matched": 13,
+  "unmatched": 2
  },
  "fixed": {
   "rows": [
