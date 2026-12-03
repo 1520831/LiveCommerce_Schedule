@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-03T12:17:06+09:00",
+ "generated_at": "2026-12-03T12:18:20+09:00",
  "today": "2026-12-03",
  "dates": [
   "2026-12-02",
@@ -2577,8 +2577,7 @@ window.SCHEDULE = {
      "title": "❤️‍🔥캐시미어 맛집 에르헴",
      "pgm": "스타일 나래이션",
      "pgm_cd": "1116",
-     "category": "여성패션",
-     "hot": 10
+     "category": "여성패션"
     },
     {
      "start": "11:00",
@@ -2592,7 +2591,7 @@ window.SCHEDULE = {
      "pgm": "희아패밀리",
      "pgm_cd": "1149",
      "category": "가구·침구",
-     "hot": 4
+     "hot": 3
     },
     {
      "start": "11:00",
@@ -6882,7 +6881,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "hot": 8
+     "hot": 9
     },
     {
      "start": "10:00",
@@ -7002,7 +7001,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "hot": 2
+     "hot": 7
     },
     {
      "start": "10:00",
@@ -7355,7 +7354,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "hot": 7
+     "hot": 8
     },
     {
      "start": "10:00",
@@ -7896,7 +7895,8 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ]
+     ],
+     "hot": 10
     },
     {
      "start": "11:00",
@@ -8199,7 +8199,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "hot": 5
+     "hot": 4
     },
     {
      "start": "11:00",
@@ -8280,7 +8280,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "hot": 3
+     "hot": 2
     },
     {
      "start": "11:00",
