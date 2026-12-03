@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-03T10:20:41+09:00",
+ "generated_at": "2026-12-03T10:43:05+09:00",
  "today": "2026-12-03",
  "dates": [
   "2026-12-02",
@@ -436,8 +436,7 @@ window.SCHEDULE = {
       }
      ],
      "title": "[현명쇼] 막스마라 반값찬스 ★곧종료",
-     "pgm": "[재방] 현명쇼 (노블레스팀)",
-     "hot": 6
+     "pgm": "[재방] 현명쇼 (노블레스팀)"
     },
     {
      "start": "08:00",
@@ -6413,8 +6412,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "키즈",
-     "hot": 10
+     "category": "키즈"
     },
     {
      "start": "09:55",
@@ -6465,7 +6463,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 3
+     "hot": 7
     },
     {
      "start": "10:00",
@@ -6548,7 +6546,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "뷰티",
-     "hot": 4
+     "hot": 2
     },
     {
      "start": "10:00",
@@ -6766,7 +6764,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 9
+     "hot": 6
     },
     {
      "start": "10:00",
@@ -6913,7 +6911,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "푸드"
+     "category": "푸드",
+     "hot": 8
     },
     {
      "start": "10:00",
@@ -7028,7 +7027,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "패션",
-     "hot": 7
+     "hot": 4
     },
     {
      "start": "10:00",
@@ -7096,7 +7095,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "키즈"
+     "category": "키즈",
+     "hot": 9
     },
     {
      "start": "10:00",
@@ -7203,7 +7203,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "푸드",
-     "hot": 2
+     "hot": 3
     },
     {
      "start": "10:00",
@@ -20574,8 +20574,7 @@ window.SCHEDULE = {
      "slot_id": "62191",
      "pgm": "몽제 매트리스 첫 라이브!",
      "title": "최대 40% 할인 + 증정",
-     "category": "리빙",
-     "hot": 8
+     "category": "리빙"
     },
     {
      "start": "08:30",
@@ -21763,7 +21762,7 @@ window.SCHEDULE = {
    "2026-12-02",
    "2026-12-03"
   ],
-  "matched": 14,
+  "matched": 13,
   "unmatched": 1
  },
  "fixed": {
