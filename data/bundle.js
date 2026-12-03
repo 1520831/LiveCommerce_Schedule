@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-03T12:18:20+09:00",
+ "generated_at": "2026-12-03T12:40:31+09:00",
  "today": "2026-12-03",
  "dates": [
   "2026-12-02",
@@ -8199,7 +8199,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "hot": 4
+     "hot": 5
     },
     {
      "start": "11:00",
