@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-04T13:40:18+09:00",
+ "generated_at": "2026-12-04T14:00:20+09:00",
  "today": "2026-12-04",
  "dates": [
   "2026-12-03",
@@ -8576,7 +8576,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "뷰티",
-     "hot": 1
+     "hot": 5
     },
     {
      "start": "11:00",
@@ -8713,7 +8713,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 4
+     "hot": 3
     },
     {
      "start": "11:00",
@@ -23739,7 +23739,7 @@ window.SCHEDULE = {
      "pgm": "쥬시쥬디 겨울 마지막 특가전",
      "title": "UP TO 88% SALE",
      "category": "패션",
-     "hot": 5
+     "hot": 4
     },
     {
      "start": "10:00",
