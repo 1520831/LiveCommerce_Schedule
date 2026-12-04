@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-04T11:00:27+09:00",
+ "generated_at": "2026-12-04T11:20:23+09:00",
  "today": "2026-12-04",
  "dates": [
   "2026-12-03",
@@ -473,7 +473,7 @@ window.SCHEDULE = {
      ],
      "title": "[노블리타] 18K 반값이상▼ 한정수량 오픈!",
      "pgm": "[재방] 노블리타 (노블레스)",
-     "hot": 7
+     "hot": 10
     },
     {
      "start": "08:00",
@@ -492,8 +492,7 @@ window.SCHEDULE = {
       }
      ],
      "title": "[BCBG] 겨울 컬렉션 최대 77%▼",
-     "pgm": "백화점 프리오픈쇼(멀티커머스)",
-     "hot": 9
+     "pgm": "백화점 프리오픈쇼(멀티커머스)"
     },
     {
      "start": "09:00",
@@ -532,7 +531,7 @@ window.SCHEDULE = {
      ],
      "title": "[투명쇼] 몽클레어, 막스마라 아우터 특집",
      "pgm": "투명쇼 (패션잡화)",
-     "hot": 5
+     "hot": 8
     },
     {
      "start": "11:00",
@@ -2516,8 +2515,7 @@ window.SCHEDULE = {
      "title": "다시보는 엣지쇼💙더엣지 겨울 신상품 할인",
      "pgm": "엣지쇼",
      "pgm_cd": "0223",
-     "category": "여성패션",
-     "hot": 10
+     "category": "여성패션"
     },
     {
      "start": "09:00",
@@ -2545,7 +2543,7 @@ window.SCHEDULE = {
      "pgm": "맘만하니",
      "pgm_cd": "1100",
      "category": "유아동",
-     "hot": 6
+     "hot": 9
     },
     {
      "start": "10:00",
@@ -7255,8 +7253,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "키즈",
-     "hot": 8
+     "category": "키즈"
     },
     {
      "start": "10:00",
@@ -7827,7 +7824,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "뷰티"
+     "category": "뷰티",
+     "hot": 2
     },
     {
      "start": "11:00",
@@ -7867,7 +7865,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "푸드"
+     "category": "푸드",
+     "hot": 7
     },
     {
      "start": "11:00",
@@ -7977,7 +7976,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크"
+     "category": "테크",
+     "hot": 5
     },
     {
      "start": "11:00",
@@ -21615,7 +21615,7 @@ window.SCHEDULE = {
      "pgm": "쥬시쥬디 겨울 마지막 특가전",
      "title": "UP TO 88% SALE",
      "category": "패션",
-     "hot": 3
+     "hot": 4
     },
     {
      "start": "10:00",
