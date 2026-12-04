@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-04T10:20:39+09:00",
+ "generated_at": "2026-12-04T10:41:18+09:00",
  "today": "2026-12-04",
  "dates": [
   "2026-12-03",
@@ -473,7 +473,7 @@ window.SCHEDULE = {
      ],
      "title": "[노블리타] 18K 반값이상▼ 한정수량 오픈!",
      "pgm": "[재방] 노블리타 (노블레스)",
-     "hot": 4
+     "hot": 5
     },
     {
      "start": "08:00",
@@ -512,8 +512,7 @@ window.SCHEDULE = {
       }
      ],
      "title": "[내셔널지오그래픽] 방송 중 특별가+쿠폰+카드할인",
-     "pgm": "백화점 프리오픈쇼(멀티커머스)",
-     "hot": 8
+     "pgm": "백화점 프리오픈쇼(멀티커머스)"
     },
     {
      "start": "10:00",
@@ -533,7 +532,7 @@ window.SCHEDULE = {
      ],
      "title": "[투명쇼] 몽클레어, 막스마라 아우터 특집",
      "pgm": "투명쇼 (패션잡화)",
-     "hot": 10
+     "hot": 7
     },
     {
      "start": "11:00",
@@ -2518,7 +2517,7 @@ window.SCHEDULE = {
      "pgm": "엣지쇼",
      "pgm_cd": "0223",
      "category": "여성패션",
-     "hot": 7
+     "hot": 9
     },
     {
      "start": "09:00",
@@ -2532,8 +2531,7 @@ window.SCHEDULE = {
      "pgm": "인플루언서LIVE",
      "pgm_cd": "1052",
      "category": "유아동",
-     "cast": "influencer",
-     "hot": 9
+     "cast": "influencer"
     },
     {
      "start": "10:00",
@@ -2546,7 +2544,8 @@ window.SCHEDULE = {
      "title": "맘만하니x도하맘💙넘버블록스 NEW주차타워 공개! 미스터리 박스 증정",
      "pgm": "맘만하니",
      "pgm_cd": "1100",
-     "category": "유아동"
+     "category": "유아동",
+     "hot": 10
     },
     {
      "start": "10:00",
@@ -7256,7 +7255,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "키즈"
+     "category": "키즈",
+     "hot": 8
     },
     {
      "start": "10:00",
@@ -21615,7 +21615,7 @@ window.SCHEDULE = {
      "pgm": "쥬시쥬디 겨울 마지막 특가전",
      "title": "UP TO 88% SALE",
      "category": "패션",
-     "hot": 5
+     "hot": 3
     },
     {
      "start": "10:00",
