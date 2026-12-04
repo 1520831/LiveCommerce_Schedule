@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-04T12:20:24+09:00",
+ "generated_at": "2026-12-04T12:41:15+09:00",
  "today": "2026-12-04",
  "dates": [
   "2026-12-03",
@@ -529,8 +529,7 @@ window.SCHEDULE = {
       }
      ],
      "title": "[투명쇼] 몽클레어, 막스마라 아우터 특집",
-     "pgm": "투명쇼 (패션잡화)",
-     "hot": 10
+     "pgm": "투명쇼 (패션잡화)"
     },
     {
      "start": "11:00",
@@ -2843,7 +2842,8 @@ window.SCHEDULE = {
      "pgm": "잇솔지",
      "pgm_cd": "1109",
      "category": "여성패션",
-     "cast": "influencer"
+     "cast": "influencer",
+     "hot": 10
     },
     {
      "start": "13:00",
@@ -8617,7 +8617,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "푸드",
-     "hot": 8
+     "hot": 9
     },
     {
      "start": "11:00",
