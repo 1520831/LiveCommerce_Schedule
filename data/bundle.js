@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-04T08:23:45+09:00",
+ "generated_at": "2026-12-04T09:15:53+09:00",
  "today": "2026-12-04",
  "dates": [
   "2026-12-03",
@@ -512,7 +512,8 @@ window.SCHEDULE = {
       }
      ],
      "title": "[내셔널지오그래픽] 방송 중 특별가+쿠폰+카드할인",
-     "pgm": "백화점 프리오픈쇼(멀티커머스)"
+     "pgm": "백화점 프리오픈쇼(멀티커머스)",
+     "hot": 6
     },
     {
      "start": "10:00",
@@ -2515,7 +2516,8 @@ window.SCHEDULE = {
      "title": "다시보는 엣지쇼💙더엣지 겨울 신상품 할인",
      "pgm": "엣지쇼",
      "pgm_cd": "0223",
-     "category": "여성패션"
+     "category": "여성패션",
+     "hot": 8
     },
     {
      "start": "09:00",
@@ -2529,7 +2531,8 @@ window.SCHEDULE = {
      "pgm": "인플루언서LIVE",
      "pgm_cd": "1052",
      "category": "유아동",
-     "cast": "influencer"
+     "cast": "influencer",
+     "hot": 5
     },
     {
      "start": "10:00",
@@ -6534,8 +6537,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크",
-     "hot": 7
+     "category": "테크"
     },
     {
      "start": "00:50",
@@ -6649,8 +6651,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크",
-     "hot": 5
+     "category": "테크"
     },
     {
      "start": "08:00",
@@ -6729,7 +6730,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크"
+     "category": "테크",
+     "hot": 10
     },
     {
      "start": "08:00",
@@ -21600,7 +21602,8 @@ window.SCHEDULE = {
      "slot_id": "62386",
      "pgm": "겨울에도 편안한 솔브",
      "title": "브라/팬티SET 외 할인전!",
-     "category": "패션"
+     "category": "패션",
+     "hot": 4
     },
     {
      "start": "10:00",
@@ -22898,8 +22901,8 @@ window.SCHEDULE = {
    "2026-12-03",
    "2026-12-04"
   ],
-  "matched": 8,
-  "unmatched": 9
+  "matched": 11,
+  "unmatched": 7
  },
  "fixed": {
   "rows": [
