@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-04T09:40:28+09:00",
+ "generated_at": "2026-12-04T10:00:20+09:00",
  "today": "2026-12-04",
  "dates": [
   "2026-12-03",
@@ -513,7 +513,7 @@ window.SCHEDULE = {
      ],
      "title": "[내셔널지오그래픽] 방송 중 특별가+쿠폰+카드할인",
      "pgm": "백화점 프리오픈쇼(멀티커머스)",
-     "hot": 5
+     "hot": 4
     },
     {
      "start": "10:00",
@@ -2532,7 +2532,7 @@ window.SCHEDULE = {
      "pgm_cd": "1052",
      "category": "유아동",
      "cast": "influencer",
-     "hot": 6
+     "hot": 5
     },
     {
      "start": "10:00",
@@ -6730,7 +6730,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크"
+     "category": "테크",
+     "hot": 10
     },
     {
      "start": "08:00",
@@ -6770,8 +6771,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크",
-     "hot": 9
+     "category": "테크"
     },
     {
      "start": "09:30",
@@ -21603,7 +21603,7 @@ window.SCHEDULE = {
      "pgm": "겨울에도 편안한 솔브",
      "title": "브라/팬티SET 외 할인전!",
      "category": "패션",
-     "hot": 4
+     "hot": 6
     },
     {
      "start": "10:00",
