@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-04T09:20:15+09:00",
+ "generated_at": "2026-12-04T09:40:28+09:00",
  "today": "2026-12-04",
  "dates": [
   "2026-12-03",
@@ -2517,7 +2517,7 @@ window.SCHEDULE = {
      "pgm": "엣지쇼",
      "pgm_cd": "0223",
      "category": "여성패션",
-     "hot": 7
+     "hot": 3
     },
     {
      "start": "09:00",
@@ -6730,8 +6730,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크",
-     "hot": 10
+     "category": "테크"
     },
     {
      "start": "08:00",
@@ -6771,7 +6770,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크"
+     "category": "테크",
+     "hot": 9
     },
     {
      "start": "09:30",
@@ -22902,7 +22902,7 @@ window.SCHEDULE = {
    "2026-12-04"
   ],
   "matched": 11,
-  "unmatched": 7
+  "unmatched": 6
  },
  "fixed": {
   "rows": [
