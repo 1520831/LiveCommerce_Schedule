@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-04T13:00:18+09:00",
+ "generated_at": "2026-12-04T13:22:03+09:00",
  "today": "2026-12-04",
  "dates": [
   "2026-12-03",
@@ -2843,7 +2843,7 @@ window.SCHEDULE = {
      "pgm_cd": "1109",
      "category": "여성패션",
      "cast": "influencer",
-     "hot": 10
+     "hot": 7
     },
     {
      "start": "13:00",
@@ -8617,7 +8617,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "푸드",
-     "hot": 9
+     "hot": 10
     },
     {
      "start": "11:00",
