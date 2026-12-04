@@ -2,7 +2,7 @@
  "company": "KA",
  "channel": "shoppinglive",
  "month": "2026-12",
- "updated_at": "2026-12-04T07:01:10+09:00",
+ "updated_at": "2026-12-04T12:09:18+09:00",
  "days": {
   "2026-12-01": [
    {
@@ -336,18 +336,6 @@
     "category": "리빙"
    },
    {
-    "start": "08:30",
-    "end": "09:36",
-    "brand": "진해양봉",
-    "product": "진해양봉 벌꿀스틱 12g, 10개입",
-    "price": 15000,
-    "link": "https://store.kakao.com/honeyjh/products/433048241",
-    "slot_id": "62530",
-    "pgm": "벌꿀도 등급이 있다는 사실!",
-    "title": "알고 계셨나요? 진짜꿀찬스",
-    "category": "식품"
-   },
-   {
     "start": "10:00",
     "end": "11:02",
     "brand": "샘표 공식 스토어",
@@ -433,18 +421,6 @@
    },
    {
     "start": "19:00",
-    "end": "20:21",
-    "brand": "달바",
-    "product": "달바 프로 2X 미스트 펩타이드 120+120ml 선물세트 (+퍼 슬리퍼 증정)",
-    "price": 49900,
-    "link": "https://gift.kakao.com/product/14484564?url=product&cId=14484564",
-    "slot_id": "62240",
-    "pgm": "설렘 가득한 달바 홀리데이",
-    "title": "TWINKLE HOLIDAY",
-    "category": "뷰티"
-   },
-   {
-    "start": "19:00",
     "end": "20:20",
     "brand": "스노우피크 어패럴",
     "product": "[스노우피크] FW 인기 의류 / ACC 최대 혜택+추가 쿠폰",
@@ -471,7 +447,7 @@
   "2026-12-04": [
    {
     "start": "08:30",
-    "end": "11:30",
+    "end": "09:51",
     "brand": "솔브",
     "product": "[1세트][A-G컵]메쉬스포츠 브라팬티 세트 구성 +팬티증정",
     "price": 35000,
@@ -483,7 +459,7 @@
    },
    {
     "start": "10:00",
-    "end": "11:30",
+    "end": "11:00",
     "brand": "쥬시쥬디",
     "product": "라운드넥울코트 JZCA720A",
     "price": 399000,
@@ -495,7 +471,7 @@
    },
    {
     "start": "10:00",
-    "end": "11:30",
+    "end": "11:00",
     "brand": "주디앤",
     "product": "[최예나PICK/기프트카드] 주디앤 극세사 수면잠옷 신혼부부선물&커플잠옷&커플선물&집들이선물 홈웨어 긴팔 파자마 잠옷 40종",
     "price": 23900,
@@ -504,18 +480,6 @@
     "pgm": "주디앤 수면기모파자마 총집합",
     "title": "겨울 한정 특가 LIVE",
     "category": "패션"
-   },
-   {
-    "start": "10:11",
-    "end": "11:41",
-    "brand": "다이어트맘",
-    "product": "",
-    "price": 0,
-    "link": "https://shoppinglive.kakao.com/live/62707",
-    "slot_id": "62707",
-    "pgm": "CBL 스노우 포밍",
-    "title": "클렌징 워터 200ml",
-    "category": "뷰티"
    },
    {
     "start": "11:30",
@@ -712,6 +676,18 @@
     "pgm": "로보락 S10 스팀 신제품",
     "title": "방송중 구매시 악세서리 키트",
     "category": "테크"
+   },
+   {
+    "start": "22:30",
+    "end": "00:00",
+    "brand": "터치그라운드 스니커즈",
+    "product": "터치그라운드 이지롤링 슬라이드 특허받은 족저근막 아치슬리퍼 뮬 통굽 발편한 여름 여성 남성",
+    "price": 49000,
+    "link": "https://store.kakao.com/touchground/products/774098244",
+    "slot_id": "62710",
+    "pgm": "집에서도 따뜻하게",
+    "title": "터치그라운드 따뜻한 털슬리퍼",
+    "category": "패션"
    }
   ],
   "2026-12-06": [
@@ -848,6 +824,18 @@
     "pgm": "편백트리 16900원 무배",
     "title": "크리스마스 미리준비해요",
     "category": "리빙"
+   },
+   {
+    "start": "22:30",
+    "end": "00:00",
+    "brand": "터치그라운드 스니커즈",
+    "product": "터치그라운드 이지롤링 슬라이드 특허받은 족저근막 아치슬리퍼 뮬 통굽 발편한 여름 여성 남성",
+    "price": 49000,
+    "link": "https://store.kakao.com/touchground/products/774098244",
+    "slot_id": "62711",
+    "pgm": "발에 입는 패딩",
+    "title": "터치그라운드 패딩슈즈",
+    "category": "패션"
    }
   ],
   "2026-12-07": [
@@ -880,7 +868,7 @@
     "end": "11:30",
     "brand": "CJ제일제당",
     "product": "CJ 비비고 고단백 연어 스테이크 60G 5개 생선구이 연어구이 프로틴 단백질 홈파티 자취인 1인가구",
-    "price": 34900,
+    "price": 44900,
     "link": "https://gift.kakao.com/product/13183965?url=product&cId=13183965",
     "slot_id": "62085",
     "pgm": "CJ제일제당 24시 특가부터",
@@ -1096,7 +1084,7 @@
     "end": "22:00",
     "brand": "오셀픽(리빙)",
     "product": "오셀픽 기프트 세트 5P 호텔 수건 40수 고중량 타올 200g 감성 타월 답례 친구 신혼 이사 자취",
-    "price": 29900,
+    "price": 39900,
     "link": "https://gift.kakao.com/product/14198013?url=product&cId=14198013",
     "slot_id": "61744",
     "pgm": "오셀픽 특가! 수건/ 파자마",
@@ -1131,13 +1119,25 @@
     "start": "20:30",
     "end": "22:00",
     "brand": "동국제약",
-    "product": "[동국제약] 마데카크림 파워부스팅 50ml*8개+30ml+멜라캡처앰플패드(60매). 기미잡티토닝. 300시간 항산화.",
+    "product": "[동국제약] 마데카크림 파워부스팅 50ml*8개+15ml+멜라캡처앰플패드(60매). 기미잡티토닝. 300시간 항산화.",
     "price": 113900,
     "link": "https://store.kakao.com/dkpharm/products/680496030",
     "slot_id": "62417",
     "pgm": "동국제약 톡딜위크",
     "title": "파워부스팅 ~76%할인",
     "category": "뷰티"
+   },
+   {
+    "start": "22:30",
+    "end": "00:00",
+    "brand": "터치그라운드 스니커즈",
+    "product": "터치그라운드 이지롤링 슬라이드 특허받은 족저근막 아치슬리퍼 뮬 통굽 발편한 여름 여성 남성",
+    "price": 49000,
+    "link": "https://store.kakao.com/touchground/products/774098244",
+    "slot_id": "62712",
+    "pgm": "집에서도 포근하게",
+    "title": "터치그라운드 털슬리퍼",
+    "category": "패션"
    }
   ],
   "2026-12-08": [
@@ -1169,7 +1169,7 @@
     "start": "08:30",
     "end": "11:30",
     "brand": "덴프스",
-    "product": "덴프스 덴마크 유산균이야기 3박스/6개월분",
+    "product": "덴프스 덴마크 유산균이야기 3박스/6개월분 + 프리바이오틱스 이뮨 7포 증정",
     "price": 276000,
     "link": "https://store.kakao.com/denpsmall/products/15580428",
     "slot_id": "62165",
@@ -1313,7 +1313,7 @@
     "start": "17:00",
     "end": "18:30",
     "brand": "명태잡는날",
-    "product": "밥도둑 궁채장아찌 1kg 1팩, 2팩, 3팩 오독오독 줄기상추",
+    "product": "밥도둑 궁채장아찌 1kg 2팩, 3팩 오독오독 줄기상추",
     "price": 16900,
     "link": "https://store.kakao.com/myeontae/products/181846089",
     "slot_id": "62373",
@@ -1375,7 +1375,7 @@
     "start": "19:00",
     "end": "22:00",
     "brand": "에스티로더",
-    "product": "[각인/선물포장] 갈색병 세럼 30ML 세트 (+갈색병 15ml&괄사 증정)",
+    "product": "[각인/선물포장] 갈색병 세럼 30ML 세트 (+갈색병 7ml 증정)",
     "price": 132000,
     "link": "https://gift.kakao.com/product/2173406?url=product&cId=2173406",
     "slot_id": "62295",
@@ -1638,18 +1638,6 @@
     "category": "키즈"
    },
    {
-    "start": "17:10",
-    "end": "18:40",
-    "brand": "신선하랑",
-    "product": "농협안심한우 1++등급 국거리 200g*3팩 (총 600g)",
-    "price": 32900,
-    "link": "https://store.kakao.com/ssharang/products/811695193",
-    "slot_id": "62690",
-    "pgm": "농협 안심 한우 1++등급",
-    "title": "국거리 총 600g 3팩",
-    "category": "식품"
-   },
-   {
     "start": "19:00",
     "end": "22:00",
     "brand": "조말론런던",
@@ -1726,7 +1714,7 @@
     "end": "22:00",
     "brand": "에이치덱스",
     "product": "[HDEX] 에어 머슬핏 숏 슬리브 / 운동 티셔츠 2종 택1 [남자 선물추천]",
-    "price": 30600,
+    "price": 36000,
     "link": "https://gift.kakao.com/product/9576078?url=product&cId=9576078",
     "slot_id": "62232",
     "pgm": "2026 HDEX 연말결산!",
