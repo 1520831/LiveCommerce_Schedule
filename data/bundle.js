@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-04T10:41:18+09:00",
+ "generated_at": "2026-12-04T11:00:27+09:00",
  "today": "2026-12-04",
  "dates": [
   "2026-12-03",
@@ -473,7 +473,7 @@ window.SCHEDULE = {
      ],
      "title": "[노블리타] 18K 반값이상▼ 한정수량 오픈!",
      "pgm": "[재방] 노블리타 (노블레스)",
-     "hot": 5
+     "hot": 7
     },
     {
      "start": "08:00",
@@ -493,7 +493,7 @@ window.SCHEDULE = {
      ],
      "title": "[BCBG] 겨울 컬렉션 최대 77%▼",
      "pgm": "백화점 프리오픈쇼(멀티커머스)",
-     "hot": 6
+     "hot": 9
     },
     {
      "start": "09:00",
@@ -532,7 +532,7 @@ window.SCHEDULE = {
      ],
      "title": "[투명쇼] 몽클레어, 막스마라 아우터 특집",
      "pgm": "투명쇼 (패션잡화)",
-     "hot": 7
+     "hot": 5
     },
     {
      "start": "11:00",
@@ -2517,7 +2517,7 @@ window.SCHEDULE = {
      "pgm": "엣지쇼",
      "pgm_cd": "0223",
      "category": "여성패션",
-     "hot": 9
+     "hot": 10
     },
     {
      "start": "09:00",
@@ -2545,7 +2545,7 @@ window.SCHEDULE = {
      "pgm": "맘만하니",
      "pgm_cd": "1100",
      "category": "유아동",
-     "hot": 10
+     "hot": 6
     },
     {
      "start": "10:00",
