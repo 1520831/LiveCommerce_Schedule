@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-04T10:00:20+09:00",
+ "generated_at": "2026-12-04T10:20:39+09:00",
  "today": "2026-12-04",
  "dates": [
   "2026-12-03",
@@ -473,7 +473,7 @@ window.SCHEDULE = {
      ],
      "title": "[노블리타] 18K 반값이상▼ 한정수량 오픈!",
      "pgm": "[재방] 노블리타 (노블레스)",
-     "hot": 1
+     "hot": 4
     },
     {
      "start": "08:00",
@@ -493,7 +493,7 @@ window.SCHEDULE = {
      ],
      "title": "[BCBG] 겨울 컬렉션 최대 77%▼",
      "pgm": "백화점 프리오픈쇼(멀티커머스)",
-     "hot": 2
+     "hot": 6
     },
     {
      "start": "09:00",
@@ -513,7 +513,7 @@ window.SCHEDULE = {
      ],
      "title": "[내셔널지오그래픽] 방송 중 특별가+쿠폰+카드할인",
      "pgm": "백화점 프리오픈쇼(멀티커머스)",
-     "hot": 4
+     "hot": 8
     },
     {
      "start": "10:00",
@@ -532,7 +532,8 @@ window.SCHEDULE = {
       }
      ],
      "title": "[투명쇼] 몽클레어, 막스마라 아우터 특집",
-     "pgm": "투명쇼 (패션잡화)"
+     "pgm": "투명쇼 (패션잡화)",
+     "hot": 10
     },
     {
      "start": "11:00",
@@ -2517,7 +2518,7 @@ window.SCHEDULE = {
      "pgm": "엣지쇼",
      "pgm_cd": "0223",
      "category": "여성패션",
-     "hot": 3
+     "hot": 7
     },
     {
      "start": "09:00",
@@ -2532,7 +2533,7 @@ window.SCHEDULE = {
      "pgm_cd": "1052",
      "category": "유아동",
      "cast": "influencer",
-     "hot": 5
+     "hot": 9
     },
     {
      "start": "10:00",
@@ -6730,8 +6731,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크",
-     "hot": 10
+     "category": "테크"
     },
     {
      "start": "08:00",
@@ -21602,8 +21602,7 @@ window.SCHEDULE = {
      "slot_id": "62386",
      "pgm": "겨울에도 편안한 솔브",
      "title": "브라/팬티SET 외 할인전!",
-     "category": "패션",
-     "hot": 6
+     "category": "패션"
     },
     {
      "start": "10:00",
@@ -21615,7 +21614,8 @@ window.SCHEDULE = {
      "slot_id": "62433",
      "pgm": "쥬시쥬디 겨울 마지막 특가전",
      "title": "UP TO 88% SALE",
-     "category": "패션"
+     "category": "패션",
+     "hot": 5
     },
     {
      "start": "10:00",
@@ -22902,7 +22902,7 @@ window.SCHEDULE = {
    "2026-12-04"
   ],
   "matched": 11,
-  "unmatched": 6
+  "unmatched": 7
  },
  "fixed": {
   "rows": [
