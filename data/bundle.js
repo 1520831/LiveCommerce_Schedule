@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-04T09:15:53+09:00",
+ "generated_at": "2026-12-04T09:20:15+09:00",
  "today": "2026-12-04",
  "dates": [
   "2026-12-03",
@@ -513,7 +513,7 @@ window.SCHEDULE = {
      ],
      "title": "[내셔널지오그래픽] 방송 중 특별가+쿠폰+카드할인",
      "pgm": "백화점 프리오픈쇼(멀티커머스)",
-     "hot": 6
+     "hot": 5
     },
     {
      "start": "10:00",
@@ -2517,7 +2517,7 @@ window.SCHEDULE = {
      "pgm": "엣지쇼",
      "pgm_cd": "0223",
      "category": "여성패션",
-     "hot": 8
+     "hot": 7
     },
     {
      "start": "09:00",
@@ -2532,7 +2532,7 @@ window.SCHEDULE = {
      "pgm_cd": "1052",
      "category": "유아동",
      "cast": "influencer",
-     "hot": 5
+     "hot": 6
     },
     {
      "start": "10:00",
