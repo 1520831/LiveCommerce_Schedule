@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-07T14:40:20+09:00",
+ "generated_at": "2026-12-07T15:00:10+09:00",
  "today": "2026-12-07",
  "dates": [
   "2026-12-06",
@@ -474,7 +474,7 @@ window.SCHEDULE = {
      ],
      "title": "[노블리타] 12월 연말 선물 사상 최저가도전 특집전",
      "pgm": "노블리타 (노블레스)",
-     "hot": 7
+     "hot": 8
     },
     {
      "start": "12:00",
@@ -2348,7 +2348,7 @@ window.SCHEDULE = {
      "pgm": "엣지쇼",
      "pgm_cd": "0223",
      "category": "여성패션",
-     "hot": 4
+     "hot": 5
     },
     {
      "start": "11:30",
@@ -2415,7 +2415,7 @@ window.SCHEDULE = {
      "pgm": "OPEN LOOK",
      "pgm_cd": "1155",
      "category": "스포츠·아웃도어",
-     "hot": 8
+     "hot": 4
     },
     {
      "start": "14:00",
@@ -9972,7 +9972,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 5
+     "hot": 6
     },
     {
      "start": "13:00",
@@ -23713,7 +23713,7 @@ window.SCHEDULE = {
      "slot_id": "262048",
      "pgm": "[오뚜기x올인데이] 샷따 올려! BEST 특집❤️",
      "category": "식품·건강",
-     "hot": 6
+     "hot": 7
     },
     {
      "start": "10:00",
