@@ -2,7 +2,7 @@
  "company": "CJ",
  "channel": "liveshow",
  "month": "2026-12",
- "updated_at": "2026-12-07T18:01:28+09:00",
+ "updated_at": "2026-12-07T23:30:53+09:00",
  "days": {
   "2026-12-01": [
    {
@@ -2608,7 +2608,7 @@
     "start": "18:00",
     "end": "18:59",
     "brand": "다우닝",
-    "product": "[12/4 20시 상품권 7만+가죽클리너] 플랫 3.5인 스윙 전체 천연가죽 소파",
+    "product": "플랫 3.5인 스윙 전체 천연가죽 소파",
     "price": 2499840,
     "link": "https://item.cjonstyle.com/item/2009402856?channelCode=30002002",
     "slot_id": "32527",
@@ -3103,7 +3103,7 @@
     "end": "20:59",
     "brand": "다이슨",
     "product": "에어랩 i.d. 멀티 스타일러 앤 드라이어 (버건디/우드)+ 스탠드+ 트래블파우치",
-    "price": 526150,
+    "price": 619000,
     "link": "https://item.cjonstyle.com/item/2092149325?channelCode=30002002",
     "slot_id": "32546",
     "title": "겟잇뷰티💖GLOW UP with 다이슨! 연말 결산 LIVE",
@@ -3623,7 +3623,7 @@
     "end": "19:59",
     "brand": "마지스",
     "product": "360 5단 트롤리 / MGS-AC250",
-    "price": 1450900,
+    "price": 1233270,
     "link": "https://item.cjonstyle.com/item/2091782172?channelCode=30002002",
     "slot_id": "32558",
     "title": "우리가 사랑한 마지스 트롤리❤️올해 이 가격 마지막! 전상품 최저가",
@@ -3688,7 +3688,7 @@
     "end": "20:59",
     "brand": "다이슨",
     "product": "에어랩 i.d. 멀티 스타일러 앤 드라이어 (버건디/우드)+ 스탠드+ 트래블파우치",
-    "price": 526150,
+    "price": 619000,
     "link": "https://item.cjonstyle.com/item/2092149325?channelCode=30002002",
     "slot_id": "32693",
     "title": "다시보는 겟잇뷰티💖GLOW UP with 다이슨! 연말 결산 방송",
@@ -3763,7 +3763,7 @@
    },
    {
     "start": "22:00",
-    "end": "22:59",
+    "end": "23:00",
     "brand": "에르노",
     "product": "PI0505DIC 12017Z 1985 AMELIA 아멜리아 A 셰이프 여성 패딩",
     "price": 748650,
@@ -3868,6 +3868,19 @@
     "category": "주방·잡화"
    },
    {
+    "start": "10:00",
+    "end": "10:59",
+    "brand": "호무로",
+    "product": "[최화정쇼PICK]  알러젠PRO 그래피트 모달 이불 풀세트 SS",
+    "price": 209000,
+    "link": "https://item.cjonstyle.com/item/2096938132?channelCode=30002002",
+    "slot_id": "32701",
+    "title": "겨울침구도 역시 호무로! 알러젠 그래피트 침구풀세트 픽앤딜 론칭 특가💟",
+    "pgm": "라이브쇼",
+    "pgm_cd": "1016",
+    "category": "가구·침구"
+   },
+   {
     "start": "11:00",
     "end": "11:59",
     "brand": "메트로시티",
@@ -3893,6 +3906,19 @@
     "pgm_cd": "0213"
    },
    {
+    "start": "11:00",
+    "end": "11:59",
+    "brand": "팀밸",
+    "product": "[최화정쇼 PICK]팀밸 제로슈거 MCT오일 초콜릿(3캔+쇼핑백+키링)",
+    "price": 68900,
+    "link": "https://item.cjonstyle.com/item/2073796555?channelCode=30002002",
+    "slot_id": "32654",
+    "title": "[최화정쇼 프렌즈] 최화정쇼 X-MAS 홈파티 메리마켓",
+    "pgm": "최화정쇼",
+    "pgm_cd": "1043",
+    "category": "식품·건강"
+   },
+   {
     "start": "15:00",
     "end": "15:59",
     "brand": "똘똘한쇼",
@@ -3906,6 +3932,31 @@
     "category": "식품·건강"
    },
    {
+    "start": "17:00",
+    "end": "17:59",
+    "brand": "닥터포헤어",
+    "product": "폴리젠 실크 샴푸 500mlx2",
+    "price": 31902,
+    "link": "https://item.cjonstyle.com/item/92198571?channelCode=30002002",
+    "slot_id": "32716",
+    "title": "다시보는 탈모샴푸는 닥터포헤어🪮 방송 1시간만 한정 혜택⏰",
+    "pgm": "라이브쇼",
+    "pgm_cd": "1008"
+   },
+   {
+    "start": "17:00",
+    "end": "17:59",
+    "brand": "크리스탈렌",
+    "product": "베키 ( Becky ) 헹롱/HCP 악어가죽 토트백",
+    "price": 1900000,
+    "link": "https://item.cjonstyle.com/item/2091131806?channelCode=30002002",
+    "slot_id": "32717",
+    "title": "다시보는 스타일나래이션X크리스탈렌 악어백 가격 인상전 마지막 방송",
+    "pgm": "스타일 나래이션",
+    "pgm_cd": "1116",
+    "category": "잡화·슈즈"
+   },
+   {
     "start": "18:00",
     "end": "18:59",
     "brand": "파나소닉",
@@ -3916,6 +3967,32 @@
     "title": "[파나소닉] CJ단독 K1, S급리퍼(1대 ONLY), 170만원대부터~",
     "pgm": "라이브쇼",
     "pgm_cd": "1016"
+   },
+   {
+    "start": "18:00",
+    "end": "18:59",
+    "brand": "다이슨",
+    "product": "에어랩 i.d. 멀티 스타일러 앤 드라이어 (버건디/우드)+ 스탠드+ 트래블파우치",
+    "price": 619000,
+    "link": "https://item.cjonstyle.com/item/2092149325?channelCode=30002002",
+    "slot_id": "32718",
+    "title": "다시보는 겟잇뷰티💖GLOW UP with 다이슨! 연말 결산 방송",
+    "pgm": "겟잇뷰티",
+    "pgm_cd": "1012",
+    "category": "뷰티"
+   },
+   {
+    "start": "18:00",
+    "end": "19:04",
+    "brand": "에르헴",
+    "product": "26FW 캐시미어100 홀가먼트 라운드 풀오버 1종",
+    "price": 96750,
+    "link": "https://item.cjonstyle.com/item/2092837052?channelCode=30002002",
+    "slot_id": "32719",
+    "title": "다시보는 ❤️‍🔥캐시미어 맛집 에르헴",
+    "pgm": "스타일 나래이션",
+    "pgm_cd": "1116",
+    "category": "여성패션"
    },
    {
     "start": "19:00",
@@ -3955,6 +4032,19 @@
     "pgm": "오늘도 카루셀리PICK",
     "pgm_cd": "1071",
     "category": "가전"
+   },
+   {
+    "start": "19:00",
+    "end": "19:59",
+    "brand": "메디킨",
+    "product": "본사직영) 메디킨 트리플 콤보 멀티 스킨케어 디바이스 CSD-ETEP10LW",
+    "price": 293000,
+    "link": "https://item.cjonstyle.com/item/2098295534?channelCode=30002002",
+    "slot_id": "32721",
+    "title": "다시보는 은세로운 발견❤️요즘 대세 디바이스, 메디킨! 역대 최저가!",
+    "pgm": "은세로운 발견",
+    "pgm_cd": "1075",
+    "category": "뷰티"
    },
    {
     "start": "19:30",
@@ -4010,9 +4100,22 @@
    {
     "start": "20:00",
     "end": "20:59",
+    "brand": "한일의료기",
+    "product": "[E][내일도착]전기요/국내생산100%/탄소열선/블루포레스트 사이즈 대/중/소",
+    "price": 27900,
+    "link": "https://item.cjonstyle.com/item/2092738172?channelCode=30002002",
+    "slot_id": "32722",
+    "title": "🔥난방가전 맛집 OPEN! 겨울 필수템 BEST를 한자리에!",
+    "pgm": "라이브쇼",
+    "pgm_cd": "1016",
+    "category": "가전"
+   },
+   {
+    "start": "20:00",
+    "end": "20:59",
     "brand": "마지스",
     "product": "360 5단 트롤리 / MGS-AC250",
-    "price": 1450900,
+    "price": 1233270,
     "link": "https://item.cjonstyle.com/item/2091782172?channelCode=30002002",
     "slot_id": "32723",
     "title": "다시보는 우리가 사랑한 마지스 트롤리❤️올해 마지막! 전상품 최저가",
@@ -4028,7 +4131,7 @@
     "price": 457000,
     "link": "https://item.cjonstyle.com/item/2079307235?channelCode=30002002",
     "slot_id": "32574",
-    "title": "브티나는 생활X런쿡스무디🥑🫐🍋 올해 마지막 특/가/찬/스",
+    "title": "브티X런쿡 2026 RUNCOOK AWARDS🏆올해 마지막 특가찬스🥑",
     "pgm": "브티나는 생활",
     "pgm_cd": "0101",
     "category": "식품·건강"
@@ -4049,8 +4152,21 @@
    {
     "start": "21:00",
     "end": "21:59",
+    "brand": "어그",
+    "product": "[공식][26FW] 여성 클래식 울트라 미니 플랫폼 2종 택",
+    "price": 278000,
+    "link": "https://item.cjonstyle.com/item/2094012766?channelCode=30002002",
+    "slot_id": "32724",
+    "title": "다시보는 미국 UGG 최저가 26FW 신상품 최초공개 잘사는 언니들에서",
+    "pgm": "잘사는 언니들",
+    "pgm_cd": "1028",
+    "category": "잡화·슈즈"
+   },
+   {
+    "start": "21:00",
+    "end": "21:59",
     "brand": "다우닝",
-    "product": "[12/4 20시 상품권 7만+가죽클리너] 플랫 3.5인 스윙 전체 천연가죽 소파",
+    "product": "플랫 3.5인 스윙 전체 천연가죽 소파",
     "price": 2499840,
     "link": "https://item.cjonstyle.com/item/2009402856?channelCode=30002002",
     "slot_id": "32725",
@@ -4058,6 +4174,43 @@
     "pgm": "하우스윗",
     "pgm_cd": "1048",
     "category": "가구·침구"
+   },
+   {
+    "start": "22:00",
+    "end": "22:59",
+    "brand": "",
+    "product": "다시보는 미용실 매직기 글램팜! 글램버터 컬러",
+    "price": 0,
+    "link": "https://mlive.cjonstyle.com/m/preview/32726",
+    "slot_id": "32726",
+    "title": "다시보는 미용실 매직기 글램팜! 글램버터 컬러",
+    "pgm": "세븐어택",
+    "pgm_cd": "1113"
+   },
+   {
+    "start": "23:00",
+    "end": "00:00",
+    "brand": "브룩스브라더스",
+    "product": "논아이론 옥스포드 솔리드 셔츠 (BBTHMMG305) (4COLOR)",
+    "price": 152150,
+    "link": "https://item.cjonstyle.com/item/2093434278?channelCode=30002002",
+    "slot_id": "32728",
+    "title": "다시보는 브룩스브라더스❤️ 26FW 할인 최저가보장",
+    "pgm": "스타일온",
+    "pgm_cd": "1049",
+    "category": "여성패션"
+   },
+   {
+    "start": "23:00",
+    "end": "23:59",
+    "brand": "한상궁김치",
+    "product": "한상궁김치 겉절이 2kg",
+    "price": 12200,
+    "link": "https://item.cjonstyle.com/item/2003424003?channelCode=30002002",
+    "slot_id": "32729",
+    "title": "왔다장보러📢프로즌 마라탕+한상궁김치+하남오징어+마른안주 9종+꿀고구마",
+    "pgm": "왔다! 장보러",
+    "pgm_cd": "1120"
    }
   ],
   "2026-12-10": [
@@ -4206,7 +4359,7 @@
     "end": "20:59",
     "brand": "마지스",
     "product": "360 5단 트롤리 / MGS-AC250",
-    "price": 1450900,
+    "price": 1233270,
     "link": "https://item.cjonstyle.com/item/2091782172?channelCode=30002002",
     "slot_id": "32748",
     "title": "다시보는 우리가 사랑한 마지스 트롤리❤️올해 마지막! 전상품 최저가",
@@ -4272,7 +4425,7 @@
     "end": "09:59",
     "brand": "마지스",
     "product": "360 5단 트롤리 / MGS-AC250",
-    "price": 1450900,
+    "price": 1233270,
     "link": "https://item.cjonstyle.com/item/2091782172?channelCode=30002002",
     "slot_id": "32754",
     "title": "다시보는 우리가 사랑한 마지스 트롤리❤️올해 마지막! 전상품 최저가",
@@ -4345,6 +4498,19 @@
    {
     "start": "20:00",
     "end": "20:59",
+    "brand": "락포트",
+    "product": "[공식정품]26FW 리얼 양모 풀스킨 무스탕 부츠",
+    "price": 239000,
+    "link": "https://item.cjonstyle.com/item/2097851451?channelCode=30002002",
+    "slot_id": "32590",
+    "title": "그루의 비밀옷장X락포트 26FW 최신상 시즌오프 초특가전",
+    "pgm": "그루의 비밀 옷장",
+    "pgm_cd": "1140",
+    "category": "잡화·슈즈"
+   },
+   {
+    "start": "20:00",
+    "end": "20:59",
     "brand": "자코모",
     "product": "노빌레 1인 오플 천연면피 소가죽 소파+쿠션1개",
     "price": 902100,
@@ -4388,7 +4554,7 @@
     "end": "10:59",
     "brand": "마지스",
     "product": "360 5단 트롤리 / MGS-AC250",
-    "price": 1450900,
+    "price": 1233270,
     "link": "https://item.cjonstyle.com/item/2091782172?channelCode=30002002",
     "slot_id": "32786",
     "title": "다시보는 우리가 사랑한 마지스 트롤리❤️올해 마지막! 전상품 최저가",

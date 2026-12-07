@@ -2,7 +2,7 @@
  "company": "HD",
  "channel": "showra",
  "month": "2026-12",
- "updated_at": "2026-12-07T18:01:20+09:00",
+ "updated_at": "2026-12-07T23:30:47+09:00",
  "days": {
   "2026-12-01": [
    {
@@ -2459,12 +2459,6 @@
       "product": "26FW 에르노 리조트 여성 구스 다운 후드 패딩 PI00169DR 12017Z 9300 (BLACK)",
       "price": 867000,
       "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2252559064"
-     },
-     {
-      "brand": "에르노",
-      "product": "HERNO 에르노 클리오페 여성 패딩 점퍼 PI0001DIC 12017Z 2600",
-      "price": 931000,
-      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258626028"
      }
     ],
     "title": "[에르노] 구스다운 패딩 59만원대부터",
@@ -2564,6 +2558,24 @@
     ],
     "title": "[한민금거래소] 24K 순금 주얼리&골드바 혜택 폭발",
     "pgm": "[재방] 한민금거래소 (패션잡화)"
+   },
+   {
+    "start": "23:00",
+    "end": "23:59",
+    "brand": "주크",
+    "product": "브이넥 배색카라 레이어드 풀오버 Z264KSK021 Z264KSK021",
+    "price": 141300,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258743606",
+    "slot_id": "202612076015",
+    "items": [
+     {
+      "brand": "주크",
+      "product": "브이넥 배색카라 레이어드 풀오버 Z264KSK021 Z264KSK021",
+      "price": 141300,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258743606"
+     }
+    ],
+    "title": "쥬크와 함께하는 겨울 이너·아우터 특집 방송📺"
    },
    {
     "start": "23:00",
