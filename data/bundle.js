@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-07T21:00:10+09:00",
+ "generated_at": "2026-12-07T22:00:10+09:00",
  "today": "2026-12-07",
  "dates": [
   "2026-12-06",
@@ -651,7 +651,7 @@ window.SCHEDULE = {
      ],
      "title": "[현명쇼] 버버리 롱 패딩 50만▼ 연말특집찬스▶곧종료",
      "pgm": "현명쇼(노블레스)",
-     "hot": 7
+     "hot": 2
     },
     {
      "start": "21:00",
@@ -2524,7 +2524,7 @@ window.SCHEDULE = {
      "pgm": "엣지쇼",
      "pgm_cd": "0223",
      "category": "여성패션",
-     "hot": 9
+     "hot": 10
     },
     {
      "start": "11:30",
@@ -2591,7 +2591,7 @@ window.SCHEDULE = {
      "pgm": "OPEN LOOK",
      "pgm_cd": "1155",
      "category": "스포츠·아웃도어",
-     "hot": 8
+     "hot": 9
     },
     {
      "start": "14:00",
@@ -8296,7 +8296,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "푸드",
-     "hot": 6
+     "hot": 7
     },
     {
      "start": "11:00",
@@ -9195,8 +9195,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크",
-     "hot": 10
+     "category": "테크"
     },
     {
      "start": "13:00",
@@ -10564,7 +10563,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "뷰티",
-     "hot": 3
+     "hot": 4
     },
     {
      "start": "19:00",
@@ -10754,7 +10753,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "뷰티",
-     "hot": 2
+     "hot": 3
     },
     {
      "start": "19:00",
@@ -27648,7 +27647,7 @@ window.SCHEDULE = {
    "2026-12-06",
    "2026-12-07"
   ],
-  "matched": 16,
+  "matched": 15,
   "unmatched": 2
  },
  "fixed": {
