@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-08T08:20:11+09:00",
+ "generated_at": "2026-12-08T08:40:21+09:00",
  "today": "2026-12-08",
  "dates": [
   "2026-12-07",
@@ -416,7 +416,7 @@ window.SCHEDULE = {
      ],
      "title": "[투명쇼] 톰브라운 가디건 월 2만원대",
      "pgm": "[재방] 투명쇼 (패션잡화)",
-     "hot": 1
+     "hot": 4
     },
     {
      "start": "07:00",
@@ -436,7 +436,7 @@ window.SCHEDULE = {
      ],
      "title": "[쿠론] 홀리데이 스타일링 아이템 UP TO 60%",
      "pgm": "[재방] 쿠론 가방 (멀티커머스)",
-     "hot": 4
+     "hot": 9
     },
     {
      "start": "08:00",
@@ -456,7 +456,7 @@ window.SCHEDULE = {
      ],
      "title": "[스튜디오톰보이]만의 감각적인 이너·아우터 방송📺",
      "pgm": "백화점 프리오픈쇼(멀티커머스)",
-     "hot": 6
+     "hot": 7
     },
     {
      "start": "09:00",
@@ -7275,8 +7275,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크",
-     "hot": 8
+     "category": "테크"
     },
     {
      "start": "03:20",
@@ -7521,7 +7520,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 2
+     "hot": 5
     },
     {
      "start": "09:00",
@@ -22043,7 +22042,8 @@ window.SCHEDULE = {
      "slot_id": "62097",
      "pgm": "리바이포유 홀리데이 ~30%",
      "title": "핸드크림 런칭+ 베스트셀러",
-     "category": "뷰티"
+     "category": "뷰티",
+     "hot": 3
     },
     {
      "start": "08:30",
@@ -22055,7 +22055,8 @@ window.SCHEDULE = {
      "slot_id": "62122",
      "pgm": "한끼통살 톡딜위크",
      "title": "닭가슴살 개당 1100원대~",
-     "category": "식품"
+     "category": "식품",
+     "hot": 2
     },
     {
      "start": "08:30",
@@ -22067,7 +22068,8 @@ window.SCHEDULE = {
      "slot_id": "62165",
      "pgm": "덴마크 유산균이야기",
      "title": "톡딜위크 최대 7%+7%할인",
-     "category": "식품"
+     "category": "식품",
+     "hot": 6
     },
     {
      "start": "08:30",
@@ -22091,7 +22093,8 @@ window.SCHEDULE = {
      "slot_id": "62320",
      "pgm": "크리넥스&좋은느낌 톡딜위크",
      "title": "국내 생산 화장지/생리대",
-     "category": "리빙"
+     "category": "리빙",
+     "hot": 1
     },
     {
      "start": "10:00",
@@ -23834,8 +23837,8 @@ window.SCHEDULE = {
    "2026-12-07",
    "2026-12-08"
   ],
-  "matched": 9,
-  "unmatched": 7
+  "matched": 12,
+  "unmatched": 6
  },
  "fixed": {
   "rows": [
