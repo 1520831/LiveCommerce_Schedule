@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-08T08:00:09+09:00",
+ "generated_at": "2026-12-08T08:20:11+09:00",
  "today": "2026-12-08",
  "dates": [
   "2026-12-07",
@@ -436,7 +436,7 @@ window.SCHEDULE = {
      ],
      "title": "[쿠론] 홀리데이 스타일링 아이템 UP TO 60%",
      "pgm": "[재방] 쿠론 가방 (멀티커머스)",
-     "hot": 2
+     "hot": 4
     },
     {
      "start": "08:00",
@@ -455,7 +455,8 @@ window.SCHEDULE = {
       }
      ],
      "title": "[스튜디오톰보이]만의 감각적인 이너·아우터 방송📺",
-     "pgm": "백화점 프리오픈쇼(멀티커머스)"
+     "pgm": "백화점 프리오픈쇼(멀티커머스)",
+     "hot": 6
     },
     {
      "start": "09:00",
@@ -7275,7 +7276,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 5
+     "hot": 8
     },
     {
      "start": "03:20",
@@ -7519,7 +7520,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크"
+     "category": "테크",
+     "hot": 2
     },
     {
      "start": "09:00",
@@ -23832,8 +23834,8 @@ window.SCHEDULE = {
    "2026-12-07",
    "2026-12-08"
   ],
-  "matched": 7,
-  "unmatched": 10
+  "matched": 9,
+  "unmatched": 7
  },
  "fixed": {
   "rows": [
