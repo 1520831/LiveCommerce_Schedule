@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-07T14:20:17+09:00",
+ "generated_at": "2026-12-07T14:40:20+09:00",
  "today": "2026-12-07",
  "dates": [
   "2026-12-06",
@@ -2414,7 +2414,8 @@ window.SCHEDULE = {
      "title": "다시보는 ♥캘빈클라인 올겨울 한파 대비 폰드그룹 특가방송♥",
      "pgm": "OPEN LOOK",
      "pgm_cd": "1155",
-     "category": "스포츠·아웃도어"
+     "category": "스포츠·아웃도어",
+     "hot": 8
     },
     {
      "start": "14:00",
@@ -9170,8 +9171,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "라이프",
-     "hot": 10
+     "category": "라이프"
     },
     {
      "start": "11:00",
@@ -23725,7 +23725,7 @@ window.SCHEDULE = {
      "slot_id": "262049",
      "pgm": "[오뚜기x올인데이] 아미아미 출연! 얼큰북엇국라면 먹방",
      "category": "식품·건강",
-     "hot": 8
+     "hot": 9
     },
     {
      "start": "11:00",
