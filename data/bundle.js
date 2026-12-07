@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-07T13:40:09+09:00",
+ "generated_at": "2026-12-07T14:01:16+09:00",
  "today": "2026-12-07",
  "dates": [
   "2026-12-06",
@@ -474,7 +474,7 @@ window.SCHEDULE = {
      ],
      "title": "[노블리타] 12월 연말 선물 사상 최저가도전 특집전",
      "pgm": "노블리타 (노블레스)",
-     "hot": 6
+     "hot": 7
     },
     {
      "start": "12:00",
@@ -9171,7 +9171,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "라이프",
-     "hot": 9
+     "hot": 10
     },
     {
      "start": "11:00",
@@ -9972,7 +9972,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 10
+     "hot": 5
     },
     {
      "start": "13:00",
@@ -23713,7 +23713,7 @@ window.SCHEDULE = {
      "slot_id": "262048",
      "pgm": "[오뚜기x올인데이] 샷따 올려! BEST 특집❤️",
      "category": "식품·건강",
-     "hot": 5
+     "hot": 6
     },
     {
      "start": "10:00",
@@ -23725,7 +23725,7 @@ window.SCHEDULE = {
      "slot_id": "262049",
      "pgm": "[오뚜기x올인데이] 아미아미 출연! 얼큰북엇국라면 먹방",
      "category": "식품·건강",
-     "hot": 7
+     "hot": 8
     },
     {
      "start": "11:00",
