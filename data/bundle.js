@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-07T09:00:11+09:00",
+ "generated_at": "2026-12-07T09:20:12+09:00",
  "today": "2026-12-07",
  "dates": [
   "2026-12-06",
@@ -2086,7 +2086,8 @@ window.SCHEDULE = {
      "title": "르포엠 9900원~최대 91% OFF 전상품 최저가! CJ단독 신상 공개",
      "pgm": "브랜디드 라이브쇼",
      "pgm_cd": "1130",
-     "category": "여성패션"
+     "category": "여성패션",
+     "hot": 10
     },
     {
      "start": "09:00",
@@ -6839,8 +6840,7 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "hot": 8
+     ]
     },
     {
      "start": "09:30",
@@ -22173,7 +22173,7 @@ window.SCHEDULE = {
      "pgm": "겨울에도 아웃도어프로덕츠!",
      "title": "기모/플리스 외 FW인기템",
      "category": "패션",
-     "hot": 10
+     "hot": 8
     },
     {
      "start": "10:00",
