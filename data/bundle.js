@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-07T19:00:11+09:00",
+ "generated_at": "2026-12-07T20:00:09+09:00",
  "today": "2026-12-07",
  "dates": [
   "2026-12-06",
@@ -473,8 +473,7 @@ window.SCHEDULE = {
       }
      ],
      "title": "[노블리타] 12월 연말 선물 사상 최저가도전 특집전",
-     "pgm": "노블리타 (노블레스)",
-     "hot": 8
+     "pgm": "노블리타 (노블레스)"
     },
     {
      "start": "12:00",
@@ -2524,7 +2523,7 @@ window.SCHEDULE = {
      "pgm": "엣지쇼",
      "pgm_cd": "0223",
      "category": "여성패션",
-     "hot": 5
+     "hot": 8
     },
     {
      "start": "11:30",
@@ -2591,7 +2590,7 @@ window.SCHEDULE = {
      "pgm": "OPEN LOOK",
      "pgm_cd": "1155",
      "category": "스포츠·아웃도어",
-     "hot": 4
+     "hot": 7
     },
     {
      "start": "14:00",
@@ -8296,7 +8295,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "푸드",
-     "hot": 3
+     "hot": 5
     },
     {
      "start": "11:00",
@@ -9196,7 +9195,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 6
+     "hot": 9
     },
     {
      "start": "13:00",
@@ -10348,7 +10347,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크"
+     "category": "테크",
+     "hot": 1
     },
     {
      "start": "19:00",
@@ -10562,7 +10562,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "뷰티"
+     "category": "뷰티",
+     "hot": 2
     },
     {
      "start": "19:00",
@@ -10751,7 +10752,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "뷰티"
+     "category": "뷰티",
+     "hot": 6
     },
     {
      "start": "19:00",
@@ -25010,7 +25012,7 @@ window.SCHEDULE = {
      "slot_id": "262048",
      "pgm": "[오뚜기x올인데이] 샷따 올려! BEST 특집❤️",
      "category": "식품·건강",
-     "hot": 7
+     "hot": 10
     },
     {
      "start": "10:00",
@@ -25021,8 +25023,7 @@ window.SCHEDULE = {
      "link": "https://m.gmarket.co.kr/vi/product/4885534118",
      "slot_id": "262049",
      "pgm": "[오뚜기x올인데이] 아미아미 출연! 얼큰북엇국라면 먹방",
-     "category": "식품·건강",
-     "hot": 9
+     "category": "식품·건강"
     },
     {
      "start": "11:00",
@@ -27647,8 +27648,8 @@ window.SCHEDULE = {
    "2026-12-06",
    "2026-12-07"
   ],
-  "matched": 15,
-  "unmatched": 3
+  "matched": 16,
+  "unmatched": 2
  },
  "fixed": {
   "rows": [
