@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-08T07:02:29+09:00",
+ "generated_at": "2026-12-08T08:00:09+09:00",
  "today": "2026-12-08",
  "dates": [
   "2026-12-07",
@@ -435,7 +435,8 @@ window.SCHEDULE = {
       }
      ],
      "title": "[쿠론] 홀리데이 스타일링 아이템 UP TO 60%",
-     "pgm": "[재방] 쿠론 가방 (멀티커머스)"
+     "pgm": "[재방] 쿠론 가방 (멀티커머스)",
+     "hot": 2
     },
     {
      "start": "08:00",
@@ -7274,7 +7275,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 3
+     "hot": 5
     },
     {
      "start": "03:20",
@@ -7375,8 +7376,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크",
-     "hot": 9
+     "category": "테크"
     },
     {
      "start": "03:30",
@@ -23833,7 +23833,7 @@ window.SCHEDULE = {
    "2026-12-08"
   ],
   "matched": 7,
-  "unmatched": 11
+  "unmatched": 10
  },
  "fixed": {
   "rows": [
