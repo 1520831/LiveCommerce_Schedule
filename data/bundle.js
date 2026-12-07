@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-07T11:20:10+09:00",
+ "generated_at": "2026-12-07T11:40:25+09:00",
  "today": "2026-12-07",
  "dates": [
   "2026-12-06",
@@ -2175,7 +2175,8 @@ window.SCHEDULE = {
      "title": "다시보는 엣지쇼✨ 캐시미어100 할인! 애드아보아/베라왕/지스튜디오 잡화",
      "pgm": "엣지쇼",
      "pgm_cd": "0223",
-     "category": "여성패션"
+     "category": "여성패션",
+     "hot": 6
     },
     {
      "start": "11:30",
@@ -7848,8 +7849,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "푸드",
-     "hot": 10
+     "category": "푸드"
     },
     {
      "start": "10:00",
@@ -7971,7 +7971,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "hot": 6
+     "hot": 7
     },
     {
      "start": "10:00",
@@ -8153,7 +8153,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "푸드",
-     "hot": 7
+     "hot": 8
     },
     {
      "start": "10:50",
@@ -8706,7 +8706,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "푸드",
-     "hot": 4
+     "hot": 2
     },
     {
      "start": "11:00",
@@ -21365,7 +21365,7 @@ window.SCHEDULE = {
      "slot_id": "262048",
      "pgm": "[오뚜기x올인데이] 샷따 올려! BEST 특집❤️",
      "category": "식품·건강",
-     "hot": 3
+     "hot": 4
     },
     {
      "start": "10:00",
@@ -23967,7 +23967,7 @@ window.SCHEDULE = {
    "2026-12-07"
   ],
   "matched": 15,
-  "unmatched": 3
+  "unmatched": 4
  },
  "fixed": {
   "rows": [
