@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-07T09:40:11+09:00",
+ "generated_at": "2026-12-07T10:00:11+09:00",
  "today": "2026-12-07",
  "dates": [
   "2026-12-06",
@@ -2073,7 +2073,7 @@ window.SCHEDULE = {
      "pgm_cd": "1109",
      "category": "여성패션",
      "cast": "influencer",
-     "hot": 5
+     "hot": 6
     },
     {
      "start": "09:00",
@@ -2087,7 +2087,7 @@ window.SCHEDULE = {
      "pgm": "브랜디드 라이브쇼",
      "pgm_cd": "1130",
      "category": "여성패션",
-     "hot": 6
+     "hot": 4
     },
     {
      "start": "09:00",
@@ -2101,7 +2101,7 @@ window.SCHEDULE = {
      "pgm": "라이브쇼",
      "pgm_cd": "1008",
      "category": "잡화·슈즈",
-     "hot": 9
+     "hot": 8
     },
     {
      "start": "10:00",
@@ -6496,8 +6496,7 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "hot": 8
+     ]
     },
     {
      "start": "00:50",
@@ -6801,7 +6800,8 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ]
+     ],
+     "hot": 9
     },
     {
      "start": "08:00",
@@ -23967,7 +23967,7 @@ window.SCHEDULE = {
    "2026-12-07"
   ],
   "matched": 15,
-  "unmatched": 3
+  "unmatched": 2
  },
  "fixed": {
   "rows": [
