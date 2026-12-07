@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-07T20:00:09+09:00",
+ "generated_at": "2026-12-07T21:00:10+09:00",
  "today": "2026-12-07",
  "dates": [
   "2026-12-06",
@@ -650,7 +650,8 @@ window.SCHEDULE = {
       }
      ],
      "title": "[현명쇼] 버버리 롱 패딩 50만▼ 연말특집찬스▶곧종료",
-     "pgm": "현명쇼(노블레스)"
+     "pgm": "현명쇼(노블레스)",
+     "hot": 7
     },
     {
      "start": "21:00",
@@ -2523,7 +2524,7 @@ window.SCHEDULE = {
      "pgm": "엣지쇼",
      "pgm_cd": "0223",
      "category": "여성패션",
-     "hot": 8
+     "hot": 9
     },
     {
      "start": "11:30",
@@ -2590,7 +2591,7 @@ window.SCHEDULE = {
      "pgm": "OPEN LOOK",
      "pgm_cd": "1155",
      "category": "스포츠·아웃도어",
-     "hot": 7
+     "hot": 8
     },
     {
      "start": "14:00",
@@ -8295,7 +8296,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "푸드",
-     "hot": 5
+     "hot": 6
     },
     {
      "start": "11:00",
@@ -9195,7 +9196,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 9
+     "hot": 10
     },
     {
      "start": "13:00",
@@ -10563,7 +10564,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "뷰티",
-     "hot": 2
+     "hot": 3
     },
     {
      "start": "19:00",
@@ -10753,7 +10754,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "뷰티",
-     "hot": 6
+     "hot": 2
     },
     {
      "start": "19:00",
@@ -25011,8 +25012,7 @@ window.SCHEDULE = {
      "link": "https://m.gmarket.co.kr/vi/product/3782617204",
      "slot_id": "262048",
      "pgm": "[오뚜기x올인데이] 샷따 올려! BEST 특집❤️",
-     "category": "식품·건강",
-     "hot": 10
+     "category": "식품·건강"
     },
     {
      "start": "10:00",
