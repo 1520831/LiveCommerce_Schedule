@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-07T10:40:09+09:00",
+ "generated_at": "2026-12-07T11:00:46+09:00",
  "today": "2026-12-07",
  "dates": [
   "2026-12-06",
@@ -2111,8 +2111,7 @@ window.SCHEDULE = {
      "title": "맘만하니❤️베베숲 맘가이드A 위드레드 핫딜! 10% 적립혜택🎄",
      "pgm": "맘만하니",
      "pgm_cd": "1100",
-     "category": "서비스·렌탈",
-     "hot": 10
+     "category": "서비스·렌탈"
     },
     {
      "start": "10:00",
@@ -6988,7 +6987,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "hot": 7
+     "hot": 8
     },
     {
      "start": "10:00",
@@ -7852,7 +7851,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "푸드",
-     "hot": 8
+     "hot": 7
     },
     {
      "start": "10:00",
@@ -7974,7 +7973,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "hot": 3
+     "hot": 5
     },
     {
      "start": "10:00",
@@ -8155,7 +8154,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "푸드"
+     "category": "푸드",
+     "hot": 10
     },
     {
      "start": "10:50",
@@ -21365,7 +21365,7 @@ window.SCHEDULE = {
      "slot_id": "262048",
      "pgm": "[오뚜기x올인데이] 샷따 올려! BEST 특집❤️",
      "category": "식품·건강",
-     "hot": 1
+     "hot": 3
     },
     {
      "start": "10:00",
