@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-07T08:40:11+09:00",
+ "generated_at": "2026-12-07T09:00:11+09:00",
  "today": "2026-12-07",
  "dates": [
   "2026-12-06",
@@ -397,8 +397,7 @@ window.SCHEDULE = {
       }
      ],
      "title": "[헤지스ACC] 겨울 필수템! 머플러&장갑 3만원대부터",
-     "pgm": "[재방] 헤지스 잡화 (멀티커머스)",
-     "hot": 9
+     "pgm": "[재방] 헤지스 잡화 (멀티커머스)"
     },
     {
      "start": "08:00",
@@ -418,7 +417,7 @@ window.SCHEDULE = {
      ],
      "title": "레노마 윈터 파이널 세일! 쇼라 혜택 2만원대부터❤️",
      "pgm": "백화점 프리오픈쇼(멀티커머스)",
-     "hot": 5
+     "hot": 3
     },
     {
      "start": "09:00",
@@ -2074,7 +2073,7 @@ window.SCHEDULE = {
      "pgm_cd": "1109",
      "category": "여성패션",
      "cast": "influencer",
-     "hot": 6
+     "hot": 5
     },
     {
      "start": "09:00",
@@ -6496,7 +6495,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "hot": 4
+     "hot": 6
     },
     {
      "start": "00:50",
@@ -6609,8 +6608,7 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "hot": 10
+     ]
     },
     {
      "start": "03:00",
@@ -6802,7 +6800,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "hot": 8
+     "hot": 9
     },
     {
      "start": "08:00",
@@ -6841,7 +6839,8 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ]
+     ],
+     "hot": 8
     },
     {
      "start": "09:30",
@@ -22173,7 +22172,8 @@ window.SCHEDULE = {
      "slot_id": "62387",
      "pgm": "겨울에도 아웃도어프로덕츠!",
      "title": "기모/플리스 외 FW인기템",
-     "category": "패션"
+     "category": "패션",
+     "hot": 10
     },
     {
      "start": "10:00",
