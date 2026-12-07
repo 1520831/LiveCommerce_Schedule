@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-07T09:20:12+09:00",
+ "generated_at": "2026-12-07T09:40:11+09:00",
  "today": "2026-12-07",
  "dates": [
   "2026-12-06",
@@ -2087,7 +2087,7 @@ window.SCHEDULE = {
      "pgm": "브랜디드 라이브쇼",
      "pgm_cd": "1130",
      "category": "여성패션",
-     "hot": 10
+     "hot": 6
     },
     {
      "start": "09:00",
@@ -2100,7 +2100,8 @@ window.SCHEDULE = {
      "title": "다시보는 엣지쇼X락포트 26FW 신상 세일전! 무스탕부츠 마지막 할인💕",
      "pgm": "라이브쇼",
      "pgm_cd": "1008",
-     "category": "잡화·슈즈"
+     "category": "잡화·슈즈",
+     "hot": 9
     },
     {
      "start": "10:00",
@@ -6496,7 +6497,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "hot": 6
+     "hot": 8
     },
     {
      "start": "00:50",
@@ -6800,8 +6801,7 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "hot": 9
+     ]
     },
     {
      "start": "08:00",
@@ -22173,7 +22173,7 @@ window.SCHEDULE = {
      "pgm": "겨울에도 아웃도어프로덕츠!",
      "title": "기모/플리스 외 FW인기템",
      "category": "패션",
-     "hot": 8
+     "hot": 7
     },
     {
      "start": "10:00",
