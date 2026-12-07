@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-07T12:40:16+09:00",
+ "generated_at": "2026-12-07T13:00:12+09:00",
  "today": "2026-12-07",
  "dates": [
   "2026-12-06",
@@ -9057,7 +9057,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "푸드",
-     "hot": 2
+     "hot": 3
     },
     {
      "start": "11:00",
