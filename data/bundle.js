@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-07T11:00:46+09:00",
+ "generated_at": "2026-12-07T11:20:10+09:00",
  "today": "2026-12-07",
  "dates": [
   "2026-12-06",
@@ -454,8 +454,7 @@ window.SCHEDULE = {
       }
      ],
      "title": "[투명쇼] 막스마라 패딩 64만원대 득템찬스",
-     "pgm": "투명쇼 (패션잡화)",
-     "hot": 9
+     "pgm": "투명쇼 (패션잡화)"
     },
     {
      "start": "11:00",
@@ -6986,8 +6985,7 @@ window.SCHEDULE = {
       {},
       {},
       {}
-     ],
-     "hot": 8
+     ]
     },
     {
      "start": "10:00",
@@ -7851,7 +7849,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "푸드",
-     "hot": 7
+     "hot": 10
     },
     {
      "start": "10:00",
@@ -7973,7 +7971,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "hot": 5
+     "hot": 6
     },
     {
      "start": "10:00",
@@ -8155,7 +8153,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "푸드",
-     "hot": 10
+     "hot": 7
     },
     {
      "start": "10:50",
@@ -8707,7 +8705,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "푸드"
+     "category": "푸드",
+     "hot": 4
     },
     {
      "start": "11:00",
@@ -8821,7 +8820,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "라이프"
+     "category": "라이프",
+     "hot": 9
     },
     {
      "start": "11:00",
@@ -21377,7 +21377,7 @@ window.SCHEDULE = {
      "slot_id": "262049",
      "pgm": "[오뚜기x올인데이] 아미아미 출연! 얼큰북엇국라면 먹방",
      "category": "식품·건강",
-     "hot": 4
+     "hot": 5
     },
     {
      "start": "11:00",
