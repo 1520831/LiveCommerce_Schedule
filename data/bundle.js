@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-08T10:40:37+09:00",
+ "generated_at": "2026-12-08T11:00:14+09:00",
  "today": "2026-12-08",
  "dates": [
   "2026-12-07",
@@ -2138,7 +2138,7 @@ window.SCHEDULE = {
      "pgm": "라이브쇼",
      "pgm_cd": "0146",
      "category": "여성패션",
-     "hot": 4
+     "hot": 8
     },
     {
      "start": "09:00",
@@ -2178,7 +2178,7 @@ window.SCHEDULE = {
      "pgm": "맘만하니",
      "pgm_cd": "0099",
      "category": "유아동",
-     "hot": 9
+     "hot": 6
     },
     {
      "start": "10:00",
@@ -2193,7 +2193,7 @@ window.SCHEDULE = {
      "pgm_cd": "1052",
      "category": "가전",
      "cast": "influencer",
-     "hot": 8
+     "hot": 7
     },
     {
      "start": "10:00",
@@ -8310,7 +8310,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "뷰티",
-     "hot": 5
+     "hot": 4
     },
     {
      "start": "10:00",
@@ -8601,7 +8601,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "키즈"
+     "category": "키즈",
+     "hot": 10
     },
     {
      "start": "10:30",
@@ -22042,8 +22043,7 @@ window.SCHEDULE = {
      "slot_id": "62097",
      "pgm": "리바이포유 홀리데이 ~30%",
      "title": "핸드크림 런칭+ 베스트셀러",
-     "category": "뷰티",
-     "hot": 7
+     "category": "뷰티"
     },
     {
      "start": "08:30",
@@ -22056,7 +22056,7 @@ window.SCHEDULE = {
      "pgm": "한끼통살 톡딜위크",
      "title": "닭가슴살 개당 1100원대~",
      "category": "식품",
-     "hot": 6
+     "hot": 9
     },
     {
      "start": "08:30",
