@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-09T07:03:03+09:00",
+ "generated_at": "2026-12-09T08:00:10+09:00",
  "today": "2026-12-09",
  "dates": [
   "2026-12-08",
@@ -473,7 +473,8 @@ window.SCHEDULE = {
       }
      ],
      "title": "머티리얼랩 26 WINTER 최초 공개",
-     "pgm": "[재방] 머티리얼랩 (패션3Lab)"
+     "pgm": "[재방] 머티리얼랩 (패션3Lab)",
+     "hot": 2
     },
     {
      "start": "08:00",
@@ -6245,7 +6246,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 2
+     "hot": 3
     },
     {
      "start": "01:10",
@@ -23510,8 +23511,8 @@ window.SCHEDULE = {
    "2026-12-08",
    "2026-12-09"
   ],
-  "matched": 6,
-  "unmatched": 13
+  "matched": 7,
+  "unmatched": 11
  },
  "fixed": {
   "rows": [
