@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-08T11:20:17+09:00",
+ "generated_at": "2026-12-08T11:40:14+09:00",
  "today": "2026-12-08",
  "dates": [
   "2026-12-07",
@@ -8307,7 +8307,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "뷰티",
-     "hot": 8
+     "hot": 10
     },
     {
      "start": "10:00",
@@ -8547,7 +8547,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "키즈",
-     "hot": 9
+     "hot": 5
     },
     {
      "start": "10:30",
@@ -9481,7 +9481,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 7
+     "hot": 3
     },
     {
      "start": "11:00",
@@ -9559,7 +9559,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "패션",
-     "hot": 5
+     "hot": 4
     },
     {
      "start": "11:00",
@@ -22068,7 +22068,7 @@ window.SCHEDULE = {
      "pgm": "덴마크 유산균이야기",
      "title": "톡딜위크 최대 7%+7%할인",
      "category": "식품",
-     "hot": 4
+     "hot": 7
     },
     {
      "start": "08:30",
@@ -22093,7 +22093,7 @@ window.SCHEDULE = {
      "pgm": "크리넥스&좋은느낌 톡딜위크",
      "title": "국내 생산 화장지/생리대",
      "category": "리빙",
-     "hot": 3
+     "hot": 6
     },
     {
      "start": "10:00",
@@ -22130,7 +22130,7 @@ window.SCHEDULE = {
      "pgm": "(주원맘픽)팸퍼스X카카오",
      "title": "라이브 톡딜위크 특가!",
      "category": "키즈",
-     "hot": 6
+     "hot": 8
     },
     {
      "start": "10:00",
@@ -22178,7 +22178,8 @@ window.SCHEDULE = {
      "slot_id": "62321",
      "pgm": "순성 육아 필수템",
      "title": "주니어/휴대용/회전형 카시트",
-     "category": "키즈"
+     "category": "키즈",
+     "hot": 9
     },
     {
      "start": "11:30",
@@ -23837,8 +23838,8 @@ window.SCHEDULE = {
    "2026-12-07",
    "2026-12-08"
   ],
-  "matched": 12,
-  "unmatched": 6
+  "matched": 13,
+  "unmatched": 5
  },
  "fixed": {
   "rows": [
