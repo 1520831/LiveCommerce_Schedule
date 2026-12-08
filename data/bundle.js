@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-08T08:40:21+09:00",
+ "generated_at": "2026-12-08T09:00:11+09:00",
  "today": "2026-12-08",
  "dates": [
   "2026-12-07",
@@ -416,7 +416,7 @@ window.SCHEDULE = {
      ],
      "title": "[투명쇼] 톰브라운 가디건 월 2만원대",
      "pgm": "[재방] 투명쇼 (패션잡화)",
-     "hot": 4
+     "hot": 6
     },
     {
      "start": "07:00",
@@ -435,8 +435,7 @@ window.SCHEDULE = {
       }
      ],
      "title": "[쿠론] 홀리데이 스타일링 아이템 UP TO 60%",
-     "pgm": "[재방] 쿠론 가방 (멀티커머스)",
-     "hot": 9
+     "pgm": "[재방] 쿠론 가방 (멀티커머스)"
     },
     {
      "start": "08:00",
@@ -456,7 +455,7 @@ window.SCHEDULE = {
      ],
      "title": "[스튜디오톰보이]만의 감각적인 이너·아우터 방송📺",
      "pgm": "백화점 프리오픈쇼(멀티커머스)",
-     "hot": 7
+     "hot": 5
     },
     {
      "start": "09:00",
@@ -7520,7 +7519,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 5
+     "hot": 7
     },
     {
      "start": "09:00",
@@ -22056,7 +22055,7 @@ window.SCHEDULE = {
      "pgm": "한끼통살 톡딜위크",
      "title": "닭가슴살 개당 1100원대~",
      "category": "식품",
-     "hot": 2
+     "hot": 4
     },
     {
      "start": "08:30",
@@ -22069,7 +22068,7 @@ window.SCHEDULE = {
      "pgm": "덴마크 유산균이야기",
      "title": "톡딜위크 최대 7%+7%할인",
      "category": "식품",
-     "hot": 6
+     "hot": 2
     },
     {
      "start": "08:30",
@@ -22081,7 +22080,8 @@ window.SCHEDULE = {
      "slot_id": "62283",
      "pgm": "지방시 NEW 이레지스터블",
      "title": "카카오 단독 런칭 특가!",
-     "category": "뷰티"
+     "category": "뷰티",
+     "hot": 8
     },
     {
      "start": "08:30",
