@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-08T10:00:12+09:00",
+ "generated_at": "2026-12-08T10:20:11+09:00",
  "today": "2026-12-08",
  "dates": [
   "2026-12-07",
@@ -415,8 +415,7 @@ window.SCHEDULE = {
       }
      ],
      "title": "[투명쇼] 톰브라운 가디건 월 2만원대",
-     "pgm": "[재방] 투명쇼 (패션잡화)",
-     "hot": 10
+     "pgm": "[재방] 투명쇼 (패션잡화)"
     },
     {
      "start": "07:00",
@@ -454,8 +453,7 @@ window.SCHEDULE = {
       }
      ],
      "title": "[스튜디오톰보이]만의 감각적인 이너·아우터 방송📺",
-     "pgm": "백화점 프리오픈쇼(멀티커머스)",
-     "hot": 8
+     "pgm": "백화점 프리오픈쇼(멀티커머스)"
     },
     {
      "start": "09:00",
@@ -474,8 +472,7 @@ window.SCHEDULE = {
       }
      ],
      "title": "[소다] 인기슈즈 방송 중 최대 70%▼",
-     "pgm": "백화점 프리오픈쇼(멀티커머스)",
-     "hot": 6
+     "pgm": "백화점 프리오픈쇼(멀티커머스)"
     },
     {
      "start": "10:00",
@@ -2180,7 +2177,8 @@ window.SCHEDULE = {
      "title": "맘만하니🎄소베맘 기갈대 메리베이비 세트&멀티 휴대용 분유포트 첫공개!",
      "pgm": "맘만하니",
      "pgm_cd": "0099",
-     "category": "유아동"
+     "category": "유아동",
+     "hot": 10
     },
     {
      "start": "10:00",
@@ -2194,7 +2192,8 @@ window.SCHEDULE = {
      "pgm": "인플루언서LIVE",
      "pgm_cd": "1052",
      "category": "가전",
-     "cast": "influencer"
+     "cast": "influencer",
+     "hot": 7
     },
     {
      "start": "10:00",
@@ -7520,8 +7519,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크",
-     "hot": 7
+     "category": "테크"
     },
     {
      "start": "09:00",
@@ -7797,7 +7795,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크"
+     "category": "테크",
+     "hot": 8
     },
     {
      "start": "10:00",
@@ -8311,7 +8310,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "뷰티"
+     "category": "뷰티",
+     "hot": 9
     },
     {
      "start": "10:00",
@@ -22082,8 +22082,7 @@ window.SCHEDULE = {
      "slot_id": "62283",
      "pgm": "지방시 NEW 이레지스터블",
      "title": "카카오 단독 런칭 특가!",
-     "category": "뷰티",
-     "hot": 9
+     "category": "뷰티"
     },
     {
      "start": "08:30",
@@ -22132,7 +22131,8 @@ window.SCHEDULE = {
      "slot_id": "62356",
      "pgm": "(주원맘픽)팸퍼스X카카오",
      "title": "라이브 톡딜위크 특가!",
-     "category": "키즈"
+     "category": "키즈",
+     "hot": 6
     },
     {
      "start": "10:00",
