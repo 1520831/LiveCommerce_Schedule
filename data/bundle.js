@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-08T15:20:13+09:00",
+ "generated_at": "2026-12-08T15:40:17+09:00",
  "today": "2026-12-08",
  "dates": [
   "2026-12-07",
@@ -9653,7 +9653,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 3
+     "hot": 4
     },
     {
      "start": "11:00",
@@ -22670,7 +22670,7 @@ window.SCHEDULE = {
      "slot_id": "261070",
      "pgm": "삼성 가전 세일 페스타✨첫날 최대 혜택+스마일캐시🎁",
      "category": "가전",
-     "hot": 4
+     "hot": 2
     },
     {
      "start": "14:00",
