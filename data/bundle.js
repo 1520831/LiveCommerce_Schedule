@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-08T20:00:13+09:00",
+ "generated_at": "2026-12-08T21:00:13+09:00",
  "today": "2026-12-08",
  "dates": [
   "2026-12-07",
@@ -8328,7 +8328,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 8
+     "hot": 7
     },
     {
      "start": "11:00",
@@ -8406,7 +8406,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "패션",
-     "hot": 4
+     "hot": 3
     },
     {
      "start": "11:00",
@@ -10046,8 +10046,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크",
-     "hot": 1
+     "category": "테크"
     },
     {
      "start": "18:00",
@@ -10142,8 +10141,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "뷰티",
-     "hot": 6
+     "category": "뷰티"
     },
     {
      "start": "18:00",
@@ -10340,7 +10338,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "라이프",
-     "hot": 2
+     "hot": 1
     },
     {
      "start": "19:00",
@@ -10469,7 +10467,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 3
+     "hot": 2
     },
     {
      "start": "19:00",
@@ -11268,7 +11266,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "패션",
-     "hot": 10
+     "hot": 9
     },
     {
      "start": "19:00",
@@ -11964,7 +11962,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "패션"
+     "category": "패션",
+     "hot": 4
     },
     {
      "start": "20:00",
@@ -24919,7 +24918,8 @@ window.SCHEDULE = {
      "slot_id": "62321",
      "pgm": "순성 육아 필수템",
      "title": "주니어/휴대용/회전형 카시트",
-     "category": "키즈"
+     "category": "키즈",
+     "hot": 10
     },
     {
      "start": "11:30",
