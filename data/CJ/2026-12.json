@@ -2,7 +2,7 @@
  "company": "CJ",
  "channel": "liveshow",
  "month": "2026-12",
- "updated_at": "2026-12-08T18:01:43+09:00",
+ "updated_at": "2026-12-08T23:31:00+09:00",
  "days": {
   "2026-12-01": [
    {
@@ -3063,9 +3063,9 @@
     "start": "19:00",
     "end": "19:59",
     "brand": "에르노",
-    "product": "PI0505DIC 12017Z 1985 AMELIA 아멜리아 A 셰이프 여성 패딩",
+    "product": "PI0505DIC 12017Z 2600 AMELIA 아멜리아 A 셰이프 여성 패딩",
     "price": 748650,
-    "link": "https://item.cjonstyle.com/item/2041685389?channelCode=30002002",
+    "link": "https://item.cjonstyle.com/item/2044198360?channelCode=30002002",
     "slot_id": "32545",
     "title": "엣지쇼💙에르노,막스마라,버버리,페트레이 등 명품 아우터 최저가",
     "pgm": "엣지쇼",
@@ -3662,7 +3662,7 @@
     "start": "20:00",
     "end": "20:59",
     "brand": "메디킨",
-    "product": "본사직영) 메디킨 트리플 콤보 멀티 스킨케어 디바이스 CSD-ETEP10LW",
+    "product": "본사직영) 트리플 콤보 멀티 스킨케어 디바이스 CSD-ETEP10LW",
     "price": 168000,
     "link": "https://item.cjonstyle.com/item/2098295534?channelCode=30002002",
     "slot_id": "32559",
@@ -3766,9 +3766,9 @@
     "start": "22:00",
     "end": "23:00",
     "brand": "에르노",
-    "product": "PI0505DIC 12017Z 1985 AMELIA 아멜리아 A 셰이프 여성 패딩",
+    "product": "PI0505DIC 12017Z 2600 AMELIA 아멜리아 A 셰이프 여성 패딩",
     "price": 748650,
-    "link": "https://item.cjonstyle.com/item/2041685389?channelCode=30002002",
+    "link": "https://item.cjonstyle.com/item/2044198360?channelCode=30002002",
     "slot_id": "32697",
     "title": "다시보는 엣지쇼💙에르노,막스마라,버버리,페트레이 등 명품 아우터 최저가",
     "pgm": "엣지쇼",
@@ -3885,7 +3885,7 @@
     "start": "10:00",
     "end": "10:59",
     "brand": "파이엣",
-    "product": "아코디언 드라잉렉 빨래건조대 5단",
+    "product": "아코디언 드라잉렉 빨래건조대 5단+건조망2P",
     "price": 59000,
     "link": "https://item.cjonstyle.com/item/2098430440?channelCode=30002002",
     "slot_id": "32565",
@@ -3925,7 +3925,7 @@
     "end": "11:59",
     "brand": "메트로시티",
     "product": "솔리드 자석 렉스 퍼 머플러 MFFB-3901",
-    "price": 116100,
+    "price": 44000,
     "link": "https://item.cjonstyle.com/item/2098022411?channelCode=30002002",
     "slot_id": "32352",
     "title": "백화점 인기 BEST/연말선물 추천🎁메트로시티 머플러/스카프 2만원대~",
@@ -4208,7 +4208,7 @@
     "start": "19:00",
     "end": "19:59",
     "brand": "메디킨",
-    "product": "본사직영) 메디킨 트리플 콤보 멀티 스킨케어 디바이스 CSD-ETEP10LW",
+    "product": "본사직영) 트리플 콤보 멀티 스킨케어 디바이스 CSD-ETEP10LW",
     "price": 168000,
     "link": "https://item.cjonstyle.com/item/2098295534?channelCode=30002002",
     "slot_id": "32721",
@@ -4488,6 +4488,32 @@
     "category": "식품·건강"
    },
    {
+    "start": "17:00",
+    "end": "18:05",
+    "brand": "피브레노",
+    "product": "[4차 리오더 입고] 디에이치 크로커 바게트 미디움 5컬러 스퀘어 백",
+    "price": 395100,
+    "link": "https://item.cjonstyle.com/item/2091248885?channelCode=30002002",
+    "slot_id": "32741",
+    "title": "다시보는 [투머치쇼X피브레노] 26FW 신상백&호이픽 한정세트까지!",
+    "pgm": "김호영의 투머치쇼",
+    "pgm_cd": "1083",
+    "category": "잡화·슈즈"
+   },
+   {
+    "start": "17:00",
+    "end": "17:59",
+    "brand": "시티브리즈",
+    "product": "[XS추가] 세론 숏 덕 다운_6COLORS",
+    "price": 194330,
+    "link": "https://item.cjonstyle.com/item/2078515349?channelCode=30002002",
+    "slot_id": "32742",
+    "title": "다시보는 시티브리즈 겨울 신상 아우터 최저가☃️",
+    "pgm": "브랜디드 라이브쇼",
+    "pgm_cd": "1130",
+    "category": "여성패션"
+   },
+   {
     "start": "18:00",
     "end": "18:59",
     "brand": "럭키슈에뜨",
@@ -4499,6 +4525,32 @@
     "pgm": "라이브쇼",
     "pgm_cd": "1008",
     "category": "여성패션"
+   },
+   {
+    "start": "18:00",
+    "end": "18:59",
+    "brand": "스노우피크",
+    "product": "[택가 29.9만] (여성) 벨벳 스탠드넥 다운 자켓 S24WWFDJ75",
+    "price": 126650,
+    "link": "https://item.cjonstyle.com/item/2068014044?channelCode=30002002",
+    "slot_id": "32743",
+    "title": "다시보는 남다부부PICK❄️스노우피크 일년에 딱 두번! 이월상품 최대할인",
+    "pgm": "남다른 스타일",
+    "pgm_cd": "1141",
+    "category": "스포츠·아웃도어"
+   },
+   {
+    "start": "18:00",
+    "end": "18:59",
+    "brand": "한일의료기",
+    "product": "[E][내일도착]전기요/국내생산100%/탄소열선/블루포레스트 사이즈 대/중/소",
+    "price": 27900,
+    "link": "https://item.cjonstyle.com/item/2092738172?channelCode=30002002",
+    "slot_id": "32744",
+    "title": "한일의료기/(10/6 19시재방)동계 계절 가전",
+    "pgm": "라이브쇼",
+    "pgm_cd": "1016",
+    "category": "가전"
    },
    {
     "start": "19:00",
@@ -4527,6 +4579,31 @@
     "category": "여성패션"
    },
    {
+    "start": "19:00",
+    "end": "19:59",
+    "brand": "로킷아메리카",
+    "product": "로킷아메리카 NMN  Pterostilbene [3M/3병]",
+    "price": 267000,
+    "link": "https://item.cjonstyle.com/item/2090309944?channelCode=30002002",
+    "slot_id": "32745",
+    "title": "다시보는 브티나는생활 X 로킷아메리카🎁 NMN 앵콜 특가",
+    "pgm": "브티나는 생활",
+    "pgm_cd": "0101"
+   },
+   {
+    "start": "19:00",
+    "end": "19:59",
+    "brand": "파이엣",
+    "product": "아코디언 드라잉렉 빨래건조대 5단+건조망2P",
+    "price": 59000,
+    "link": "https://item.cjonstyle.com/item/2098430440?channelCode=30002002",
+    "slot_id": "32746",
+    "title": "다시보는 [맘만하니] 파이엣 확장형 올스텐 빨래건조대 💗CJ최초공개💗",
+    "pgm": "라이브쇼",
+    "pgm_cd": "1016",
+    "category": "주방·잡화"
+   },
+   {
     "start": "20:00",
     "end": "20:59",
     "brand": "",
@@ -4549,6 +4626,19 @@
     "title": "✨5성급✨웨스틴 조선 부산✨~82%특가✨2인/3인/4인 최대혜택 풀패키지",
     "pgm": "럭셔리체크인",
     "pgm_cd": "0220"
+   },
+   {
+    "start": "20:00",
+    "end": "20:59",
+    "brand": "헌터",
+    "product": "[WOMEN] 인앤아웃 푸퍼 니트 커프 부츠 - 블랙 WFS2265RENBLK",
+    "price": 139700,
+    "link": "https://item.cjonstyle.com/item/2043935926?channelCode=30002002",
+    "slot_id": "32747",
+    "title": "다시보는 하이해나X헌터(HUNTER) 윈터 패딩부츠 ☃",
+    "pgm": "하이해나",
+    "pgm_cd": "1135",
+    "category": "잡화·슈즈"
    },
    {
     "start": "20:00",
@@ -4875,6 +4965,18 @@
     "pgm": "잘사는 언니들",
     "pgm_cd": "1028",
     "category": "가구·침구"
+   },
+   {
+    "start": "19:00",
+    "end": "19:59",
+    "brand": "",
+    "product": "프라이 신상 레이스업 워커부츠 / 울캐시100 머플러 최초 가격 인하🤎",
+    "price": 0,
+    "link": "https://mlive.cjonstyle.com/m/preview/32597",
+    "slot_id": "32597",
+    "title": "프라이 신상 레이스업 워커부츠 / 울캐시100 머플러 최초 가격 인하🤎",
+    "pgm": "라이브쇼",
+    "pgm_cd": "0146"
    },
    {
     "start": "19:00",
