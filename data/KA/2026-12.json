@@ -2,7 +2,7 @@
  "company": "KA",
  "channel": "shoppinglive",
  "month": "2026-12",
- "updated_at": "2026-12-08T12:00:57+09:00",
+ "updated_at": "2026-12-08T18:01:56+09:00",
  "days": {
   "2026-12-01": [
    {
@@ -1227,7 +1227,7 @@
    },
    {
     "start": "11:30",
-    "end": "13:00",
+    "end": "12:31",
     "brand": "케이푸드",
     "product": "농협안심한우 1++등급 불고기 200gX3팩",
     "price": 59900,
@@ -1239,9 +1239,9 @@
    },
    {
     "start": "11:30",
-    "end": "14:30",
+    "end": "12:30",
     "brand": "순성몰",
-    "product": "[LIVE] 미소데이즈 PICK! 순성 카시트 페스타",
+    "product": "미소데이즈 PICK! 순성 카시트 페스타",
     "price": 420000,
     "link": "https://store.kakao.com/soonsung/products/70983086",
     "slot_id": "62321",
@@ -1251,7 +1251,7 @@
    },
    {
     "start": "11:30",
-    "end": "13:00",
+    "end": "12:30",
     "brand": "앙블랑",
     "product": "앙블랑 아기물티슈 80초고평량 네이비 20팩+휴대 물티슈 1박스 외 BEST",
     "price": 91600,
@@ -1263,7 +1263,7 @@
    },
    {
     "start": "11:30",
-    "end": "13:00",
+    "end": "12:31",
     "brand": "밀크마일",
     "product": "[밀크마일] 연말준비! 따뜻한 겨울 아우터/플리스/기모상하복/티셔츠/팬츠/레깅스 외",
     "price": 68900,
@@ -1274,8 +1274,20 @@
     "category": "키즈"
    },
    {
+    "start": "13:00",
+    "end": "14:02",
+    "brand": "생활양식",
+    "product": "[15온스] 그래핀 한일의료기 탄소매트 1인용 전기 장판 한일 싱글 온열매트",
+    "price": 139000,
+    "link": "https://store.kakao.com/sengsiik/products/635998245",
+    "slot_id": "62806",
+    "pgm": "한일의료기 27년형 탄소매트",
+    "title": "전자파 차단",
+    "category": "테크"
+   },
+   {
     "start": "14:00",
-    "end": "15:30",
+    "end": "15:02",
     "brand": "다이어트맘",
     "product": "뚝배기 인덕션용 2~3인용 솥밥 가벼운 냄비",
     "price": 26900,
@@ -1284,18 +1296,6 @@
     "pgm": "무거운 뚝배기는 그만",
     "title": "인덕션 솥밥 뚝배기",
     "category": "리빙"
-   },
-   {
-    "start": "16:00",
-    "end": "17:30",
-    "brand": "엠피나비",
-    "product": "[톡학생증] 삼성전자 갤럭시탭 S11 WiFi SM-X730N 128GB",
-    "price": 1398930,
-    "link": "https://store.kakao.com/mpnavi/products/596205280",
-    "slot_id": "62778",
-    "pgm": "카카오 톡딜 위크!",
-    "title": "갤럭시탭 라이브",
-    "category": "테크"
    },
    {
     "start": "17:00",
@@ -1339,7 +1339,7 @@
     "start": "18:00",
     "end": "19:30",
     "brand": "신일전자 온라인스토어",
-    "product": "신일 초절전 무전자계 EMF 온열 전기요 가정용 전기매트 전기장판 워셔블 쇼파 캠핑",
+    "product": "신일 초절전 무전자계 EMF 온열 전기요 가정용 전기매트 전기장판 쇼파 캠핑",
     "price": 189900,
     "link": "https://store.kakao.com/shinilonline/products/807081538",
     "slot_id": "62551",
@@ -1432,6 +1432,18 @@
     "category": "여행",
     "rerun": true,
     "rerun_of": "62233"
+   },
+   {
+    "start": "20:00",
+    "end": "21:30",
+    "brand": "땡이아빠 땡마켓",
+    "product": "씨없는 청도 반시 고당도 연시 홍시 연화제 동봉 2.5kg 5kg",
+    "price": 10900,
+    "link": "https://store.kakao.com/ttangsmarket/products/797494915",
+    "slot_id": "62821",
+    "pgm": "올해 끝 씨없는 청도 반시",
+    "title": "5kg 45과 13900원",
+    "category": "식품"
    },
    {
     "start": "20:30",
@@ -1827,7 +1839,7 @@
     "start": "08:30",
     "end": "11:30",
     "brand": "이야이야앤프렌즈",
-    "product": "[크리스마스EDT] 화이트 홀리데이 홈파티 테이블 세트 (올리브오일+발사믹식초+소금)",
+    "product": "[12/18 예약배송][크리스마스EDT/단독구성] 화이트 홀리데이 홈파티 테이블 세트 (올리브오일+발사믹식초+소금)",
     "price": 157000,
     "link": "https://gift.kakao.com/product/14698118?url=product&cId=14698118",
     "slot_id": "62286",
@@ -2019,7 +2031,7 @@
     "end": "22:00",
     "brand": "smartinfini",
     "product": "윈터라이트PKG (1박 + 스노우빌리지2매 or 워터파크(실내)2매) (~27/3/1)",
-    "price": 269000,
+    "price": 239000,
     "link": "https://store.kakao.com/smartinfini01/products/820973131",
     "slot_id": "62396",
     "pgm": "휘닉스 파크&아일랜드",
@@ -2290,8 +2302,8 @@
     "price": 176000,
     "link": "https://gift.kakao.com/product/12047926?url=product&cId=12047926",
     "slot_id": "62305",
-    "pgm": "장벽보습 케어 퍼셀 ~41%",
-    "title": "구매금액별 사은품 누적증정",
+    "pgm": "퍼셀 연말 최대 혜택 특가",
+    "title": "라이브 중 본품 누적 증정",
     "category": "뷰티"
    },
    {
@@ -2334,9 +2346,9 @@
     "start": "20:30",
     "end": "23:30",
     "brand": "스탠리코리아",
-    "product": "[스탠리공식온라인몰] 퀜처 H2.0 플로우스테이트 텀블러 1.18L",
-    "price": 64000,
-    "link": "https://store.kakao.com/stanleykorea/products/313355990",
+    "product": "[스탠리공식온라인몰] 퀜처 H2.0 플로우스테이트 텀블러 887ml",
+    "price": 49000,
+    "link": "https://store.kakao.com/stanleykorea/products/54994166",
     "slot_id": "62314",
     "pgm": "스탠리 완전 밀폐 텀블러",
     "title": "퀜처/아이스플로우/클래식 외",
@@ -2541,7 +2553,7 @@
     "end": "22:00",
     "brand": "레오나르디",
     "product": "레오나르디 화이트 발사믹 250ml 외 BEST 발사믹 특가전!",
-    "price": 23400,
+    "price": 32000,
     "link": "https://store.kakao.com/leonardi/products/398142823",
     "slot_id": "62445",
     "pgm": "레오나르디 발사믹 특가",
@@ -2717,7 +2729,7 @@
     "link": "https://store.kakao.com/cuchen/products/783710832",
     "slot_id": "62514",
     "pgm": "쿠첸 티탄 컬렉션 밥솥",
-    "title": "12월 론칭 방송 특가!",
+    "title": "론칭 단독 최대 혜택!",
     "category": "테크"
    },
    {
@@ -2736,7 +2748,7 @@
     "start": "11:30",
     "end": "13:00",
     "brand": "단골아저씨",
-    "product": "26년 햇 제주 구좌 흙당근(중)3kg 아삭 더욱 부드러운 식감! 높은당도 진한향 ABC주스 추천",
+    "product": "제주 구좌 햇 흙당근 (중) 3kg 부터 아삭 더욱 부드러운 식감! 높은 당도 진한향 ABC주스 추천!",
     "price": 29900,
     "link": "https://store.kakao.com/mrdangol/products/198401925",
     "slot_id": "62616",
@@ -2776,8 +2788,8 @@
     "price": 499000,
     "link": "https://store.kakao.com/airmade/products/619931482",
     "slot_id": "62785",
-    "pgm": "춥고 건조한 겨울 끝!",
-    "title": "100도 팔팔 가열식 가습기",
+    "pgm": "안심하고 쓰는 가열식 가습기",
+    "title": "춥고 건조한 겨울 끝!",
     "category": "테크"
    },
    {
@@ -2833,7 +2845,7 @@
     "end": "20:30",
     "brand": "프렌치럭셔리",
     "product": "[프렌치럭셔리] (특대형) 양면 퍼 프릴 블랭킷 담요 국산100% 4colors 따뜻포근선물 학교/사무실담요 집순이",
-    "price": 62900,
+    "price": 72000,
     "link": "https://gift.kakao.com/product/14726342?url=product&cId=14726342",
     "slot_id": "62686",
     "pgm": "프렌치럭셔리 특대형담요",
@@ -2872,8 +2884,8 @@
     "price": 23900,
     "link": "https://store.kakao.com/jaywave/products/47536873",
     "slot_id": "62216",
-    "pgm": "블루나 물티슈 마지막 특가",
-    "title": "[7% 즉시할인 쿠폰]",
+    "pgm": "블루나물티슈 BIG SALE",
+    "title": "[7%+연말 선물 추첨]",
     "category": "리빙"
    },
    {
