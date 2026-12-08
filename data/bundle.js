@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-08T13:20:13+09:00",
+ "generated_at": "2026-12-08T13:40:32+09:00",
  "today": "2026-12-08",
  "dates": [
   "2026-12-07",
@@ -8727,7 +8727,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "키즈",
-     "hot": 5
+     "hot": 6
     },
     {
      "start": "10:30",
@@ -22638,7 +22638,7 @@ window.SCHEDULE = {
      "slot_id": "261057",
      "pgm": "LG가전 홀리데이 90분 특집🎄연말선물도 LG로💖",
      "category": "서비스·렌탈",
-     "hot": 10
+     "hot": 8
     },
     {
      "start": "12:00",
@@ -23459,7 +23459,7 @@ window.SCHEDULE = {
      "pgm": "덴마크 유산균이야기",
      "title": "톡딜위크 최대 7%+7%할인",
      "category": "식품",
-     "hot": 8
+     "hot": 9
     },
     {
      "start": "08:30",
@@ -23521,7 +23521,7 @@ window.SCHEDULE = {
      "pgm": "(주원맘픽)팸퍼스X카카오",
      "title": "라이브 톡딜위크 특가!",
      "category": "키즈",
-     "hot": 9
+     "hot": 10
     },
     {
      "start": "10:00",
@@ -23582,7 +23582,7 @@ window.SCHEDULE = {
      "pgm": "순성 육아 필수템",
      "title": "주니어/휴대용/회전형 카시트",
      "category": "키즈",
-     "hot": 4
+     "hot": 5
     },
     {
      "start": "11:30",
