@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-08T18:03:23+09:00",
+ "generated_at": "2026-12-08T19:00:12+09:00",
  "today": "2026-12-08",
  "dates": [
   "2026-12-07",
@@ -8070,7 +8070,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "뷰티",
-     "hot": 7
+     "hot": 9
     },
     {
      "start": "11:00",
@@ -8329,7 +8329,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 4
+     "hot": 5
     },
     {
      "start": "11:00",
@@ -8407,7 +8407,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "패션",
-     "hot": 1
+     "hot": 2
     },
     {
      "start": "11:00",
@@ -10047,7 +10047,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크"
+     "category": "테크",
+     "hot": 1
     },
     {
      "start": "18:00",
@@ -10142,7 +10143,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "뷰티"
+     "category": "뷰티",
+     "hot": 6
     },
     {
      "start": "18:00",
@@ -23974,8 +23976,7 @@ window.SCHEDULE = {
      "link": "https://m.gmarket.co.kr/vi/product/2352904667",
      "slot_id": "261057",
      "pgm": "LG가전 홀리데이 90분 특집🎄연말선물도 LG로💖",
-     "category": "서비스·렌탈",
-     "hot": 9
+     "category": "서비스·렌탈"
     },
     {
      "start": "12:00",
@@ -24007,7 +24008,7 @@ window.SCHEDULE = {
      "slot_id": "261070",
      "pgm": "삼성 가전 세일 페스타✨첫날 최대 혜택+스마일캐시🎁",
      "category": "가전",
-     "hot": 2
+     "hot": 3
     },
     {
      "start": "14:00",
@@ -24796,8 +24797,7 @@ window.SCHEDULE = {
      "slot_id": "62165",
      "pgm": "덴마크 유산균이야기",
      "title": "톡딜위크 최대 7%+7%할인",
-     "category": "식품",
-     "hot": 10
+     "category": "식품"
     },
     {
      "start": "08:30",
@@ -24822,7 +24822,7 @@ window.SCHEDULE = {
      "pgm": "크리넥스&좋은느낌 톡딜위크",
      "title": "국내 생산 화장지/생리대",
      "category": "리빙",
-     "hot": 8
+     "hot": 10
     },
     {
      "start": "10:00",
@@ -24919,7 +24919,7 @@ window.SCHEDULE = {
      "pgm": "순성 육아 필수템",
      "title": "주니어/휴대용/회전형 카시트",
      "category": "키즈",
-     "hot": 5
+     "hot": 7
     },
     {
      "start": "11:30",
