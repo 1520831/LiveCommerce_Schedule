@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-09T08:00:10+09:00",
+ "generated_at": "2026-12-09T08:20:13+09:00",
  "today": "2026-12-09",
  "dates": [
   "2026-12-08",
@@ -474,7 +474,7 @@ window.SCHEDULE = {
      ],
      "title": "머티리얼랩 26 WINTER 최초 공개",
      "pgm": "[재방] 머티리얼랩 (패션3Lab)",
-     "hot": 2
+     "hot": 3
     },
     {
      "start": "08:00",
@@ -493,7 +493,8 @@ window.SCHEDULE = {
       }
      ],
      "title": "[쥬시쥬디] 올해 마지막 겨울 베스트 특별가💥",
-     "pgm": "[쥬시쥬디] 여성의류 (멀티커머스)"
+     "pgm": "[쥬시쥬디] 여성의류 (멀티커머스)",
+     "hot": 2
     },
     {
      "start": "09:00",
@@ -6246,7 +6247,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 3
+     "hot": 4
     },
     {
      "start": "01:10",
@@ -6615,7 +6616,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크"
+     "category": "테크",
+     "hot": 5
     },
     {
      "start": "09:30",
@@ -23511,8 +23513,8 @@ window.SCHEDULE = {
    "2026-12-08",
    "2026-12-09"
   ],
-  "matched": 7,
-  "unmatched": 11
+  "matched": 9,
+  "unmatched": 8
  },
  "fixed": {
   "rows": [
