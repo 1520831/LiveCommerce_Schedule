@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-08T22:00:12+09:00",
+ "generated_at": "2026-12-08T23:00:10+09:00",
  "today": "2026-12-08",
  "dates": [
   "2026-12-07",
@@ -10046,7 +10046,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크"
+     "category": "테크",
+     "hot": 10
     },
     {
      "start": "18:00",
@@ -11266,7 +11267,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "패션",
-     "hot": 9
+     "hot": 8
     },
     {
      "start": "19:00",
@@ -24919,7 +24920,7 @@ window.SCHEDULE = {
      "pgm": "순성 육아 필수템",
      "title": "주니어/휴대용/회전형 카시트",
      "category": "키즈",
-     "hot": 10
+     "hot": 9
     },
     {
      "start": "11:30",
@@ -26616,8 +26617,8 @@ window.SCHEDULE = {
    "2026-12-07",
    "2026-12-08"
   ],
-  "matched": 13,
-  "unmatched": 4
+  "matched": 14,
+  "unmatched": 3
  },
  "fixed": {
   "rows": [
