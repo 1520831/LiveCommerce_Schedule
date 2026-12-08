@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-09T08:20:13+09:00",
+ "generated_at": "2026-12-09T08:40:13+09:00",
  "today": "2026-12-09",
  "dates": [
   "2026-12-08",
@@ -454,7 +454,7 @@ window.SCHEDULE = {
      ],
      "title": "[노블리타] 11월 골드피날레 전 상품 사상 최저가도전",
      "pgm": "[재방] 노블리타 (노블레스)",
-     "hot": 1
+     "hot": 2
     },
     {
      "start": "07:00",
@@ -474,7 +474,7 @@ window.SCHEDULE = {
      ],
      "title": "머티리얼랩 26 WINTER 최초 공개",
      "pgm": "[재방] 머티리얼랩 (패션3Lab)",
-     "hot": 3
+     "hot": 7
     },
     {
      "start": "08:00",
@@ -494,7 +494,7 @@ window.SCHEDULE = {
      ],
      "title": "[쥬시쥬디] 올해 마지막 겨울 베스트 특별가💥",
      "pgm": "[쥬시쥬디] 여성의류 (멀티커머스)",
-     "hot": 2
+     "hot": 3
     },
     {
      "start": "09:00",
@@ -6247,7 +6247,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 4
+     "hot": 8
     },
     {
      "start": "01:10",
@@ -6617,7 +6617,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 5
+     "hot": 9
     },
     {
      "start": "09:30",
@@ -21816,7 +21816,8 @@ window.SCHEDULE = {
      "slot_id": "62084",
      "pgm": "아토팜 연말결산 LIVE",
      "title": "겨울 보습템/워시/키즈 특가",
-     "category": "뷰티"
+     "category": "뷰티",
+     "hot": 5
     },
     {
      "start": "08:30",
@@ -21840,7 +21841,8 @@ window.SCHEDULE = {
      "slot_id": "62174",
      "pgm": "드시모네 장면역 특허유산균",
      "title": "15%+7%+7% 추가 할인",
-     "category": "식품"
+     "category": "식품",
+     "hot": 1
     },
     {
      "start": "08:30",
@@ -21852,7 +21854,8 @@ window.SCHEDULE = {
      "slot_id": "62189",
      "pgm": "그레인온X톡딜위크",
      "title": "연말 준비 라이브",
-     "category": "식품"
+     "category": "식품",
+     "hot": 4
     },
     {
      "start": "08:30",
@@ -23513,8 +23516,8 @@ window.SCHEDULE = {
    "2026-12-08",
    "2026-12-09"
   ],
-  "matched": 9,
-  "unmatched": 8
+  "matched": 12,
+  "unmatched": 6
  },
  "fixed": {
   "rows": [
