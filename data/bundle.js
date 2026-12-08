@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-08T09:40:13+09:00",
+ "generated_at": "2026-12-08T10:00:12+09:00",
  "today": "2026-12-08",
  "dates": [
   "2026-12-07",
@@ -455,7 +455,7 @@ window.SCHEDULE = {
      ],
      "title": "[스튜디오톰보이]만의 감각적인 이너·아우터 방송📺",
      "pgm": "백화점 프리오픈쇼(멀티커머스)",
-     "hot": 7
+     "hot": 8
     },
     {
      "start": "09:00",
@@ -475,7 +475,7 @@ window.SCHEDULE = {
      ],
      "title": "[소다] 인기슈즈 방송 중 최대 70%▼",
      "pgm": "백화점 프리오픈쇼(멀티커머스)",
-     "hot": 8
+     "hot": 6
     },
     {
      "start": "10:00",
@@ -2141,7 +2141,7 @@ window.SCHEDULE = {
      "pgm": "라이브쇼",
      "pgm_cd": "0146",
      "category": "여성패션",
-     "hot": 5
+     "hot": 3
     },
     {
      "start": "09:00",
@@ -7521,7 +7521,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 6
+     "hot": 7
     },
     {
      "start": "09:00",
@@ -22044,7 +22044,7 @@ window.SCHEDULE = {
      "pgm": "리바이포유 홀리데이 ~30%",
      "title": "핸드크림 런칭+ 베스트셀러",
      "category": "뷰티",
-     "hot": 4
+     "hot": 5
     },
     {
      "start": "08:30",
@@ -22057,7 +22057,7 @@ window.SCHEDULE = {
      "pgm": "한끼통살 톡딜위크",
      "title": "닭가슴살 개당 1100원대~",
      "category": "식품",
-     "hot": 3
+     "hot": 4
     },
     {
      "start": "08:30",
