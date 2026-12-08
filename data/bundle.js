@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-08T13:00:12+09:00",
+ "generated_at": "2026-12-08T13:20:13+09:00",
  "today": "2026-12-08",
  "dates": [
   "2026-12-07",
@@ -8779,8 +8779,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "키즈",
-     "hot": 9
+     "category": "키즈"
     },
     {
      "start": "10:30",
@@ -9621,8 +9620,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "키즈",
-     "hot": 10
+     "category": "키즈"
     },
     {
      "start": "11:00",
@@ -22639,7 +22637,8 @@ window.SCHEDULE = {
      "link": "https://m.gmarket.co.kr/vi/product/2352904667",
      "slot_id": "261057",
      "pgm": "LG가전 홀리데이 90분 특집🎄연말선물도 LG로💖",
-     "category": "서비스·렌탈"
+     "category": "서비스·렌탈",
+     "hot": 10
     },
     {
      "start": "12:00",
@@ -23460,7 +23459,7 @@ window.SCHEDULE = {
      "pgm": "덴마크 유산균이야기",
      "title": "톡딜위크 최대 7%+7%할인",
      "category": "식품",
-     "hot": 7
+     "hot": 8
     },
     {
      "start": "08:30",
@@ -23485,7 +23484,7 @@ window.SCHEDULE = {
      "pgm": "크리넥스&좋은느낌 톡딜위크",
      "title": "국내 생산 화장지/생리대",
      "category": "리빙",
-     "hot": 6
+     "hot": 7
     },
     {
      "start": "10:00",
@@ -23522,7 +23521,7 @@ window.SCHEDULE = {
      "pgm": "(주원맘픽)팸퍼스X카카오",
      "title": "라이브 톡딜위크 특가!",
      "category": "키즈",
-     "hot": 8
+     "hot": 9
     },
     {
      "start": "10:00",
@@ -25268,7 +25267,7 @@ window.SCHEDULE = {
    "2026-12-07",
    "2026-12-08"
   ],
-  "matched": 15,
+  "matched": 14,
   "unmatched": 3
  },
  "fixed": {
