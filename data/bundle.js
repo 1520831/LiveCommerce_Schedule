@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-08T14:40:13+09:00",
+ "generated_at": "2026-12-08T15:00:13+09:00",
  "today": "2026-12-08",
  "dates": [
   "2026-12-07",
@@ -8727,7 +8727,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "키즈",
-     "hot": 5
+     "hot": 6
     },
     {
      "start": "10:30",
@@ -22670,7 +22670,7 @@ window.SCHEDULE = {
      "slot_id": "261070",
      "pgm": "삼성 가전 세일 페스타✨첫날 최대 혜택+스마일캐시🎁",
      "category": "가전",
-     "hot": 6
+     "hot": 4
     },
     {
      "start": "14:00",
@@ -23582,7 +23582,7 @@ window.SCHEDULE = {
      "pgm": "순성 육아 필수템",
      "title": "주니어/휴대용/회전형 카시트",
      "category": "키즈",
-     "hot": 4
+     "hot": 5
     },
     {
      "start": "11:30",
