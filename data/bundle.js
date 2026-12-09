@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-10T08:20:19+09:00",
+ "generated_at": "2026-12-10T08:40:24+09:00",
  "today": "2026-12-10",
  "dates": [
   "2026-12-09",
@@ -436,7 +436,7 @@ window.SCHEDULE = {
      ],
      "title": "믿을 수 있는 한민금거래소 골드바 핫딜",
      "pgm": "[재방] 한민금거래소 (패션잡화)",
-     "hot": 2
+     "hot": 3
     },
     {
      "start": "07:00",
@@ -475,7 +475,8 @@ window.SCHEDULE = {
       }
      ],
      "title": "[레노마캐주얼] 남성 겨울 수트세트外 최대 82%▼",
-     "pgm": "백화점 프리오픈쇼(멀티커머스)"
+     "pgm": "백화점 프리오픈쇼(멀티커머스)",
+     "hot": 10
     },
     {
      "start": "09:00",
@@ -6854,7 +6855,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 3
+     "hot": 4
     },
     {
      "start": "00:50",
@@ -7411,8 +7412,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크",
-     "hot": 9
+     "category": "테크"
     },
     {
      "start": "08:00",
@@ -7452,7 +7452,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 4
+     "hot": 2
     },
     {
      "start": "08:50",
@@ -22123,7 +22123,8 @@ window.SCHEDULE = {
      "slot_id": "62287",
      "pgm": "종근당건강 X 톡딜위크",
      "title": "최대7%+7%+5%추가할인",
-     "category": "식품"
+     "category": "식품",
+     "hot": 8
     },
     {
      "start": "08:30",
@@ -23862,8 +23863,8 @@ window.SCHEDULE = {
    "2026-12-09",
    "2026-12-10"
   ],
-  "matched": 10,
-  "unmatched": 8
+  "matched": 11,
+  "unmatched": 7
  },
  "fixed": {
   "rows": [
