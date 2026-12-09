@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-09T22:00:16+09:00",
+ "generated_at": "2026-12-09T23:00:18+09:00",
  "today": "2026-12-09",
  "dates": [
   "2026-12-08",
@@ -758,7 +758,7 @@ window.SCHEDULE = {
      ],
      "title": "[LG] LG 티비+냉장고",
      "pgm": "[LG] 가전 특별전 (가전)",
-     "hot": 6
+     "hot": 7
     },
     {
      "start": "21:00",
@@ -11084,7 +11084,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "라이프",
-     "hot": 8
+     "hot": 10
     },
     {
      "start": "20:00",
@@ -24365,7 +24365,7 @@ window.SCHEDULE = {
      "slot_id": "261074",
      "pgm": "혜택가39만원대 | 전국출발 대만 에어텔 #필수꾸러미",
      "category": "서비스·렌탈",
-     "hot": 7
+     "hot": 8
     },
     {
      "start": "21:00",
@@ -25118,8 +25118,7 @@ window.SCHEDULE = {
      "slot_id": "62299",
      "pgm": "에스트라 홀리데이 특집",
      "title": "선착순 클렌징폼 30g 증정",
-     "category": "뷰티",
-     "hot": 10
+     "category": "뷰티"
     },
     {
      "start": "19:00",
@@ -26694,8 +26693,8 @@ window.SCHEDULE = {
    "2026-12-08",
    "2026-12-09"
   ],
-  "matched": 12,
-  "unmatched": 6
+  "matched": 11,
+  "unmatched": 7
  },
  "fixed": {
   "rows": [
