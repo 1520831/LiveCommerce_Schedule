@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-09T19:00:16+09:00",
+ "generated_at": "2026-12-09T20:00:16+09:00",
  "today": "2026-12-09",
  "dates": [
   "2026-12-08",
@@ -7075,8 +7075,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "키즈",
-     "hot": 9
+     "category": "키즈"
     },
     {
      "start": "10:00",
@@ -7273,7 +7272,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "푸드",
-     "hot": 7
+     "hot": 10
     },
     {
      "start": "10:00",
@@ -7653,8 +7652,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "뷰티",
-     "hot": 10
+     "category": "뷰티"
     },
     {
      "start": "10:00",
@@ -10306,7 +10304,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "뷰티"
+     "category": "뷰티",
+     "hot": 6
     },
     {
      "start": "19:00",
@@ -24925,7 +24924,7 @@ window.SCHEDULE = {
      "pgm": "아토팜 연말결산 LIVE",
      "title": "겨울 보습템/워시/키즈 특가",
      "category": "뷰티",
-     "hot": 6
+     "hot": 8
     },
     {
      "start": "08:30",
@@ -25106,7 +25105,8 @@ window.SCHEDULE = {
      "slot_id": "62298",
      "pgm": "조 말론 런던 코롱 ~10%",
      "title": "주문인증 미니룸스프레이",
-     "category": "뷰티"
+     "category": "뷰티",
+     "hot": 9
     },
     {
      "start": "19:00",
@@ -25118,7 +25118,8 @@ window.SCHEDULE = {
      "slot_id": "62299",
      "pgm": "에스트라 홀리데이 특집",
      "title": "선착순 클렌징폼 30g 증정",
-     "category": "뷰티"
+     "category": "뷰티",
+     "hot": 5
     },
     {
      "start": "19:00",
@@ -26693,7 +26694,7 @@ window.SCHEDULE = {
    "2026-12-08",
    "2026-12-09"
   ],
-  "matched": 11,
+  "matched": 12,
   "unmatched": 5
  },
  "fixed": {
