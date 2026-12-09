@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-09T12:42:32+09:00",
+ "generated_at": "2026-12-09T13:01:55+09:00",
  "today": "2026-12-09",
  "dates": [
   "2026-12-08",
@@ -567,8 +567,7 @@ window.SCHEDULE = {
       }
      ],
      "title": "★맛춤가게 100회 특집★ 퍼드리는 방송",
-     "pgm": "맛춤가게 (식품)",
-     "hot": 10
+     "pgm": "맛춤가게 (식품)"
     },
     {
      "start": "13:00",
@@ -6644,7 +6643,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "키즈",
-     "hot": 8
+     "hot": 9
     },
     {
      "start": "10:00",
@@ -7223,7 +7222,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "뷰티",
-     "hot": 9
+     "hot": 10
     },
     {
      "start": "10:00",
@@ -23389,7 +23388,7 @@ window.SCHEDULE = {
    "2026-12-08",
    "2026-12-09"
   ],
-  "matched": 12,
+  "matched": 11,
   "unmatched": 6
  },
  "fixed": {
