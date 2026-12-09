@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-09T09:00:16+09:00",
+ "generated_at": "2026-12-09T09:20:18+09:00",
  "today": "2026-12-09",
  "dates": [
   "2026-12-08",
@@ -454,7 +454,7 @@ window.SCHEDULE = {
      ],
      "title": "[노블리타] 11월 골드피날레 전 상품 사상 최저가도전",
      "pgm": "[재방] 노블리타 (노블레스)",
-     "hot": 5
+     "hot": 7
     },
     {
      "start": "07:00",
@@ -474,7 +474,7 @@ window.SCHEDULE = {
      ],
      "title": "머티리얼랩 26 WINTER 최초 공개",
      "pgm": "[재방] 머티리얼랩 (패션3Lab)",
-     "hot": 7
+     "hot": 10
     },
     {
      "start": "08:00",
@@ -494,7 +494,7 @@ window.SCHEDULE = {
      ],
      "title": "[쥬시쥬디] 올해 마지막 겨울 베스트 특별가💥",
      "pgm": "[쥬시쥬디] 여성의류 (멀티커머스)",
-     "hot": 3
+     "hot": 5
     },
     {
      "start": "09:00",
@@ -2348,8 +2348,7 @@ window.SCHEDULE = {
      "title": "다시보는 던스트+루이까또즈 옷,가방 최대 SALE❤️",
      "pgm": "라이브쇼",
      "pgm_cd": "0213",
-     "category": "여성패션",
-     "hot": 10
+     "category": "여성패션"
     },
     {
      "start": "09:00",
@@ -2375,7 +2374,8 @@ window.SCHEDULE = {
      "title": "다시보는🎇프라이 26FW 무스탕부츠 최초공개",
      "pgm": "라이브쇼",
      "pgm_cd": "1008",
-     "category": "잡화·슈즈"
+     "category": "잡화·슈즈",
+     "hot": 9
     },
     {
      "start": "09:15",
@@ -2388,7 +2388,8 @@ window.SCHEDULE = {
      "title": "스타일나래이션❤️지스튜디오 방송중 최저가보장",
      "pgm": "스타일 나래이션",
      "pgm_cd": "1116",
-     "category": "여성패션"
+     "category": "여성패션",
+     "hot": 2
     },
     {
      "start": "10:00",
@@ -6247,8 +6248,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크",
-     "hot": 8
+     "category": "테크"
     },
     {
      "start": "01:10",
@@ -6617,8 +6617,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크",
-     "hot": 9
+     "category": "테크"
     },
     {
      "start": "09:30",
@@ -21818,7 +21817,7 @@ window.SCHEDULE = {
      "pgm": "아토팜 연말결산 LIVE",
      "title": "겨울 보습템/워시/키즈 특가",
      "category": "뷰티",
-     "hot": 2
+     "hot": 3
     },
     {
      "start": "08:30",
@@ -23517,8 +23516,8 @@ window.SCHEDULE = {
    "2026-12-08",
    "2026-12-09"
   ],
-  "matched": 13,
-  "unmatched": 5
+  "matched": 12,
+  "unmatched": 6
  },
  "fixed": {
   "rows": [
