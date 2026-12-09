@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-09T08:40:13+09:00",
+ "generated_at": "2026-12-09T09:00:16+09:00",
  "today": "2026-12-09",
  "dates": [
   "2026-12-08",
@@ -454,7 +454,7 @@ window.SCHEDULE = {
      ],
      "title": "[노블리타] 11월 골드피날레 전 상품 사상 최저가도전",
      "pgm": "[재방] 노블리타 (노블레스)",
-     "hot": 2
+     "hot": 5
     },
     {
      "start": "07:00",
@@ -2348,7 +2348,8 @@ window.SCHEDULE = {
      "title": "다시보는 던스트+루이까또즈 옷,가방 최대 SALE❤️",
      "pgm": "라이브쇼",
      "pgm_cd": "0213",
-     "category": "여성패션"
+     "category": "여성패션",
+     "hot": 10
     },
     {
      "start": "09:00",
@@ -21817,7 +21818,7 @@ window.SCHEDULE = {
      "pgm": "아토팜 연말결산 LIVE",
      "title": "겨울 보습템/워시/키즈 특가",
      "category": "뷰티",
-     "hot": 5
+     "hot": 2
     },
     {
      "start": "08:30",
@@ -23516,8 +23517,8 @@ window.SCHEDULE = {
    "2026-12-08",
    "2026-12-09"
   ],
-  "matched": 12,
-  "unmatched": 6
+  "matched": 13,
+  "unmatched": 5
  },
  "fixed": {
   "rows": [
