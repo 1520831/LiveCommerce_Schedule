@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-09T15:40:19+09:00",
+ "generated_at": "2026-12-09T16:00:36+09:00",
  "today": "2026-12-09",
  "dates": [
   "2026-12-08",
@@ -568,7 +568,7 @@ window.SCHEDULE = {
      ],
      "title": "★맛춤가게 100회 특집★ 퍼드리는 방송",
      "pgm": "맛춤가게 (식품)",
-     "hot": 10
+     "hot": 9
     },
     {
      "start": "13:00",
@@ -6644,7 +6644,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "키즈",
-     "hot": 8
+     "hot": 7
     },
     {
      "start": "10:00",
@@ -6841,7 +6841,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "푸드",
-     "hot": 6
+     "hot": 5
     },
     {
      "start": "10:00",
@@ -7223,7 +7223,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "뷰티",
-     "hot": 9
+     "hot": 8
     },
     {
      "start": "10:00",
@@ -9001,8 +9001,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "푸드",
-     "hot": 4
+     "category": "푸드"
     },
     {
      "start": "14:00",
@@ -21666,7 +21665,7 @@ window.SCHEDULE = {
      "pgm": "아토팜 연말결산 LIVE",
      "title": "겨울 보습템/워시/키즈 특가",
      "category": "뷰티",
-     "hot": 5
+     "hot": 4
     },
     {
      "start": "08:30",
@@ -23388,8 +23387,8 @@ window.SCHEDULE = {
    "2026-12-08",
    "2026-12-09"
   ],
-  "matched": 11,
-  "unmatched": 6
+  "matched": 10,
+  "unmatched": 7
  },
  "fixed": {
   "rows": [
