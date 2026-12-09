@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-09T14:00:21+09:00",
+ "generated_at": "2026-12-09T14:20:23+09:00",
  "today": "2026-12-09",
  "dates": [
   "2026-12-08",
@@ -567,7 +567,8 @@ window.SCHEDULE = {
       }
      ],
      "title": "★맛춤가게 100회 특집★ 퍼드리는 방송",
-     "pgm": "맛춤가게 (식품)"
+     "pgm": "맛춤가게 (식품)",
+     "hot": 10
     },
     {
      "start": "13:00",
@@ -6643,7 +6644,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "키즈",
-     "hot": 9
+     "hot": 8
     },
     {
      "start": "10:00",
@@ -6840,7 +6841,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "푸드",
-     "hot": 7
+     "hot": 5
     },
     {
      "start": "10:00",
@@ -7222,7 +7223,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "뷰티",
-     "hot": 10
+     "hot": 9
     },
     {
      "start": "10:00",
@@ -7510,8 +7511,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "푸드",
-     "hot": 1
+     "category": "푸드"
     },
     {
      "start": "10:30",
@@ -7995,8 +7995,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크",
-     "hot": 5
+     "category": "테크"
     },
     {
      "start": "11:00",
@@ -9002,7 +9001,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "푸드"
+     "category": "푸드",
+     "hot": 6
     },
     {
      "start": "14:00",
@@ -21666,7 +21666,7 @@ window.SCHEDULE = {
      "pgm": "아토팜 연말결산 LIVE",
      "title": "겨울 보습템/워시/키즈 특가",
      "category": "뷰티",
-     "hot": 6
+     "hot": 4
     },
     {
      "start": "08:30",
@@ -21691,7 +21691,7 @@ window.SCHEDULE = {
      "pgm": "드시모네 장면역 특허유산균",
      "title": "15%+7%+7% 추가 할인",
      "category": "식품",
-     "hot": 4
+     "hot": 3
     },
     {
      "start": "08:30",
