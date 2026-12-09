@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-09T10:20:25+09:00",
+ "generated_at": "2026-12-09T10:40:18+09:00",
  "today": "2026-12-09",
  "dates": [
   "2026-12-08",
@@ -492,7 +492,7 @@ window.SCHEDULE = {
      ],
      "title": "[쥬시쥬디] 올해 마지막 겨울 베스트 특별가💥",
      "pgm": "[쥬시쥬디] 여성의류 (멀티커머스)",
-     "hot": 8
+     "hot": 10
     },
     {
      "start": "09:00",
@@ -2372,8 +2372,7 @@ window.SCHEDULE = {
      "title": "다시보는🎇프라이 26FW 무스탕부츠 최초공개",
      "pgm": "라이브쇼",
      "pgm_cd": "1008",
-     "category": "잡화·슈즈",
-     "hot": 9
+     "category": "잡화·슈즈"
     },
     {
      "start": "09:15",
@@ -6784,7 +6783,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "키즈"
+     "category": "키즈",
+     "hot": 9
     },
     {
      "start": "10:00",
@@ -6981,7 +6981,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "푸드",
-     "hot": 5
+     "hot": 6
     },
     {
      "start": "10:00",
@@ -7320,7 +7320,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "라이프",
-     "hot": 6
+     "hot": 5
     },
     {
      "start": "10:00",
@@ -7651,7 +7651,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "푸드"
+     "category": "푸드",
+     "hot": 4
     },
     {
      "start": "10:30",
@@ -21817,7 +21818,7 @@ window.SCHEDULE = {
      "pgm": "아토팜 연말결산 LIVE",
      "title": "겨울 보습템/워시/키즈 특가",
      "category": "뷰티",
-     "hot": 4
+     "hot": 7
     },
     {
      "start": "08:30",
@@ -21855,7 +21856,7 @@ window.SCHEDULE = {
      "pgm": "그레인온X톡딜위크",
      "title": "연말 준비 라이브",
      "category": "식품",
-     "hot": 7
+     "hot": 8
     },
     {
      "start": "08:30",
@@ -23516,8 +23517,8 @@ window.SCHEDULE = {
    "2026-12-08",
    "2026-12-09"
   ],
-  "matched": 12,
-  "unmatched": 6
+  "matched": 13,
+  "unmatched": 5
  },
  "fixed": {
   "rows": [
