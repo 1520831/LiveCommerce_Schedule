@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-09T14:20:23+09:00",
+ "generated_at": "2026-12-09T14:41:06+09:00",
  "today": "2026-12-09",
  "dates": [
   "2026-12-08",
@@ -6841,7 +6841,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "푸드",
-     "hot": 5
+     "hot": 6
     },
     {
      "start": "10:00",
@@ -9002,7 +9002,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "푸드",
-     "hot": 6
+     "hot": 4
     },
     {
      "start": "14:00",
@@ -21666,7 +21666,7 @@ window.SCHEDULE = {
      "pgm": "아토팜 연말결산 LIVE",
      "title": "겨울 보습템/워시/키즈 특가",
      "category": "뷰티",
-     "hot": 4
+     "hot": 5
     },
     {
      "start": "08:30",
