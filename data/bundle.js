@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-10T07:03:10+09:00",
+ "generated_at": "2026-12-10T08:00:13+09:00",
  "today": "2026-12-10",
  "dates": [
   "2026-12-09",
@@ -436,7 +436,7 @@ window.SCHEDULE = {
      ],
      "title": "믿을 수 있는 한민금거래소 골드바 핫딜",
      "pgm": "[재방] 한민금거래소 (패션잡화)",
-     "hot": 1
+     "hot": 2
     },
     {
      "start": "07:00",
@@ -456,7 +456,7 @@ window.SCHEDULE = {
      ],
      "title": "[현명쇼] 막스마라 코트 월 1만원대 ★곧 종료★",
      "pgm": "[재방] 현명쇼 (노블레스팀)",
-     "hot": 9
+     "hot": 1
     },
     {
      "start": "08:00",
@@ -6854,7 +6854,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 2
+     "hot": 3
     },
     {
      "start": "00:50",
@@ -7207,8 +7207,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크",
-     "hot": 10
+     "category": "테크"
     },
     {
      "start": "03:20",
@@ -23861,7 +23860,7 @@ window.SCHEDULE = {
    "2026-12-09",
    "2026-12-10"
   ],
-  "matched": 9,
+  "matched": 8,
   "unmatched": 10
  },
  "fixed": {
