@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-09T09:20:18+09:00",
+ "generated_at": "2026-12-09T09:40:12+09:00",
  "today": "2026-12-09",
  "dates": [
   "2026-12-08",
@@ -454,7 +454,7 @@ window.SCHEDULE = {
      ],
      "title": "[노블리타] 11월 골드피날레 전 상품 사상 최저가도전",
      "pgm": "[재방] 노블리타 (노블레스)",
-     "hot": 7
+     "hot": 8
     },
     {
      "start": "07:00",
@@ -473,8 +473,7 @@ window.SCHEDULE = {
       }
      ],
      "title": "머티리얼랩 26 WINTER 최초 공개",
-     "pgm": "[재방] 머티리얼랩 (패션3Lab)",
-     "hot": 10
+     "pgm": "[재방] 머티리얼랩 (패션3Lab)"
     },
     {
      "start": "08:00",
@@ -2375,7 +2374,7 @@ window.SCHEDULE = {
      "pgm": "라이브쇼",
      "pgm_cd": "1008",
      "category": "잡화·슈즈",
-     "hot": 9
+     "hot": 7
     },
     {
      "start": "09:15",
@@ -2389,7 +2388,7 @@ window.SCHEDULE = {
      "pgm": "스타일 나래이션",
      "pgm_cd": "1116",
      "category": "여성패션",
-     "hot": 2
+     "hot": 1
     },
     {
      "start": "10:00",
@@ -21842,7 +21841,7 @@ window.SCHEDULE = {
      "pgm": "드시모네 장면역 특허유산균",
      "title": "15%+7%+7% 추가 할인",
      "category": "식품",
-     "hot": 1
+     "hot": 2
     },
     {
      "start": "08:30",
@@ -23516,7 +23515,7 @@ window.SCHEDULE = {
    "2026-12-08",
    "2026-12-09"
   ],
-  "matched": 12,
+  "matched": 11,
   "unmatched": 6
  },
  "fixed": {
