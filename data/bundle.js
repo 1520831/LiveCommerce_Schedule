@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-09T11:00:15+09:00",
+ "generated_at": "2026-12-09T11:20:29+09:00",
  "today": "2026-12-09",
  "dates": [
   "2026-12-08",
@@ -529,8 +529,7 @@ window.SCHEDULE = {
       }
      ],
      "title": "[투명쇼] BEST 아이템 쇼라 특별가💘",
-     "pgm": "투명쇼 (패션잡화)",
-     "hot": 10
+     "pgm": "투명쇼 (패션잡화)"
     },
     {
      "start": "11:00",
@@ -6784,7 +6783,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "키즈",
-     "hot": 8
+     "hot": 9
     },
     {
      "start": "10:00",
@@ -7363,7 +7362,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "뷰티"
+     "category": "뷰티",
+     "hot": 10
     },
     {
      "start": "10:00",
@@ -8136,7 +8136,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크"
+     "category": "테크",
+     "hot": 7
     },
     {
      "start": "11:00",
@@ -21818,7 +21819,7 @@ window.SCHEDULE = {
      "pgm": "아토팜 연말결산 LIVE",
      "title": "겨울 보습템/워시/키즈 특가",
      "category": "뷰티",
-     "hot": 7
+     "hot": 8
     },
     {
      "start": "08:30",
@@ -21855,8 +21856,7 @@ window.SCHEDULE = {
      "slot_id": "62189",
      "pgm": "그레인온X톡딜위크",
      "title": "연말 준비 라이브",
-     "category": "식품",
-     "hot": 9
+     "category": "식품"
     },
     {
      "start": "08:30",
