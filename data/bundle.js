@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-09T20:00:16+09:00",
+ "generated_at": "2026-12-09T21:00:16+09:00",
  "today": "2026-12-09",
  "dates": [
   "2026-12-08",
@@ -737,7 +737,8 @@ window.SCHEDULE = {
       }
      ],
      "title": "[현명쇼] 버버리 신상 캐시미어 머플러 6만▼",
-     "pgm": "현명쇼(노블레스)"
+     "pgm": "현명쇼(노블레스)",
+     "hot": 2
     },
     {
      "start": "21:00",
@@ -2726,7 +2727,7 @@ window.SCHEDULE = {
      "pgm": "스타일 나래이션",
      "pgm_cd": "1116",
      "category": "여성패션",
-     "hot": 1
+     "hot": 3
     },
     {
      "start": "10:00",
@@ -7271,8 +7272,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "푸드",
-     "hot": 10
+     "category": "푸드"
     },
     {
      "start": "10:00",
@@ -9983,8 +9983,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "푸드",
-     "hot": 4
+     "category": "푸드"
     },
     {
      "start": "18:00",
@@ -10304,8 +10303,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "뷰티",
-     "hot": 6
+     "category": "뷰티"
     },
     {
      "start": "19:00",
@@ -11042,7 +11040,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크"
+     "category": "테크",
+     "hot": 1
     },
     {
      "start": "20:00",
@@ -24363,7 +24362,8 @@ window.SCHEDULE = {
      "link": "https://player.sauceflex.com/broadcast/lkebay-8583a192f29a446da18032f41e987984",
      "slot_id": "261074",
      "pgm": "혜택가39만원대 | 전국출발 대만 에어텔 #필수꾸러미",
-     "category": "서비스·렌탈"
+     "category": "서비스·렌탈",
+     "hot": 6
     },
     {
      "start": "21:00",
@@ -24923,8 +24923,7 @@ window.SCHEDULE = {
      "slot_id": "62084",
      "pgm": "아토팜 연말결산 LIVE",
      "title": "겨울 보습템/워시/키즈 특가",
-     "category": "뷰티",
-     "hot": 8
+     "category": "뷰티"
     },
     {
      "start": "08:30",
@@ -24949,7 +24948,7 @@ window.SCHEDULE = {
      "pgm": "드시모네 장면역 특허유산균",
      "title": "15%+7%+7% 추가 할인",
      "category": "식품",
-     "hot": 3
+     "hot": 5
     },
     {
      "start": "08:30",
@@ -25106,7 +25105,7 @@ window.SCHEDULE = {
      "pgm": "조 말론 런던 코롱 ~10%",
      "title": "주문인증 미니룸스프레이",
      "category": "뷰티",
-     "hot": 9
+     "hot": 10
     },
     {
      "start": "19:00",
@@ -25119,7 +25118,7 @@ window.SCHEDULE = {
      "pgm": "에스트라 홀리데이 특집",
      "title": "선착순 클렌징폼 30g 증정",
      "category": "뷰티",
-     "hot": 5
+     "hot": 7
     },
     {
      "start": "19:00",
@@ -26694,8 +26693,8 @@ window.SCHEDULE = {
    "2026-12-08",
    "2026-12-09"
   ],
-  "matched": 12,
-  "unmatched": 5
+  "matched": 11,
+  "unmatched": 6
  },
  "fixed": {
   "rows": [
