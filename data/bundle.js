@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-10T20:00:20+09:00",
+ "generated_at": "2026-12-10T21:00:30+09:00",
  "today": "2026-12-10",
  "dates": [
   "2026-12-09",
@@ -683,7 +683,7 @@ window.SCHEDULE = {
      ],
      "title": "[미리크루즈] 동남아 동북아 1+1 여행!",
      "pgm": "[더트래블] 여행 (여행)",
-     "hot": 6
+     "hot": 7
     },
     {
      "start": "19:00",
@@ -2814,7 +2814,7 @@ window.SCHEDULE = {
      "title": "겨울방학은 깨봉수학과 함께🎄CJ 단독 공구 ~47%+추가 기간권 증정!",
      "pgm": "은아쌤의 맘스클래스",
      "pgm_cd": "1115",
-     "hot": 4
+     "hot": 5
     },
     {
      "start": "10:00",
@@ -8500,7 +8500,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 8
+     "hot": 10
     },
     {
      "start": "11:00",
@@ -9957,8 +9957,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크",
-     "hot": 9
+     "category": "테크"
     },
     {
      "start": "15:00",
@@ -11025,7 +11024,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 7
+     "hot": 9
     },
     {
      "start": "19:00",
@@ -11680,7 +11679,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "라이프"
+     "category": "라이프",
+     "hot": 8
     },
     {
      "start": "20:00",
