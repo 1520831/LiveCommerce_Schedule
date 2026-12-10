@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-10T10:20:30+09:00",
+ "generated_at": "2026-12-10T10:40:39+09:00",
  "today": "2026-12-10",
  "dates": [
   "2026-12-09",
@@ -454,8 +454,7 @@ window.SCHEDULE = {
       }
      ],
      "title": "[현명쇼] 막스마라 코트 월 1만원대 ★곧 종료★",
-     "pgm": "[재방] 현명쇼 (노블레스팀)",
-     "hot": 10
+     "pgm": "[재방] 현명쇼 (노블레스팀)"
     },
     {
      "start": "08:00",
@@ -2450,8 +2449,7 @@ window.SCHEDULE = {
      "title": "다시보는 쿠론/오야니 가방💗원데이 쿠폰",
      "pgm": "라이브쇼",
      "pgm_cd": "1008",
-     "category": "잡화·슈즈",
-     "hot": 8
+     "category": "잡화·슈즈"
     },
     {
      "start": "10:00",
@@ -7452,8 +7450,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크",
-     "hot": 9
+     "category": "테크"
     },
     {
      "start": "08:50",
@@ -7808,7 +7805,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "푸드"
+     "category": "푸드",
+     "hot": 10
     },
     {
      "start": "10:00",
@@ -23867,8 +23865,8 @@ window.SCHEDULE = {
    "2026-12-09",
    "2026-12-10"
   ],
-  "matched": 15,
-  "unmatched": 4
+  "matched": 13,
+  "unmatched": 6
  },
  "fixed": {
   "rows": [
