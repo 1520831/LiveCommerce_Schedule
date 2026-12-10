@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-10T10:00:25+09:00",
+ "generated_at": "2026-12-10T10:20:30+09:00",
  "today": "2026-12-10",
  "dates": [
   "2026-12-09",
@@ -435,8 +435,7 @@ window.SCHEDULE = {
       }
      ],
      "title": "믿을 수 있는 한민금거래소 골드바 핫딜",
-     "pgm": "[재방] 한민금거래소 (패션잡화)",
-     "hot": 10
+     "pgm": "[재방] 한민금거래소 (패션잡화)"
     },
     {
      "start": "07:00",
@@ -456,7 +455,7 @@ window.SCHEDULE = {
      ],
      "title": "[현명쇼] 막스마라 코트 월 1만원대 ★곧 종료★",
      "pgm": "[재방] 현명쇼 (노블레스팀)",
-     "hot": 2
+     "hot": 10
     },
     {
      "start": "08:00",
@@ -494,8 +493,7 @@ window.SCHEDULE = {
       }
      ],
      "title": "[핏플랍] 베스트 겨울슈즈 쇼라 핫딜",
-     "pgm": "백화점 프리오픈쇼(멀티커머스)",
-     "hot": 8
+     "pgm": "백화점 프리오픈쇼(멀티커머스)"
     },
     {
      "start": "10:00",
@@ -2411,7 +2409,8 @@ window.SCHEDULE = {
      "title": "[맘만하니] 브루더 모음전! 크리스마스 선물 특가!🎅🎄",
      "pgm": "맘만하니",
      "pgm_cd": "1100",
-     "category": "유아동"
+     "category": "유아동",
+     "hot": 7
     },
     {
      "start": "10:00",
@@ -2424,7 +2423,8 @@ window.SCHEDULE = {
      "title": "앳센셜 몽글 양 타월🐑한정판 최초공개🎁레드에디션 특가찬스🎄",
      "pgm": "드엘리사적인시선",
      "pgm_cd": "1053",
-     "cast": "influencer"
+     "cast": "influencer",
+     "hot": 5
     },
     {
      "start": "10:00",
@@ -2436,7 +2436,8 @@ window.SCHEDULE = {
      "slot_id": "32626",
      "title": "겨울방학은 깨봉수학과 함께🎄CJ 단독 공구 ~47%+추가 기간권 증정!",
      "pgm": "은아쌤의 맘스클래스",
-     "pgm_cd": "1115"
+     "pgm_cd": "1115",
+     "hot": 4
     },
     {
      "start": "10:00",
@@ -2449,7 +2450,8 @@ window.SCHEDULE = {
      "title": "다시보는 쿠론/오야니 가방💗원데이 쿠폰",
      "pgm": "라이브쇼",
      "pgm_cd": "1008",
-     "category": "잡화·슈즈"
+     "category": "잡화·슈즈",
+     "hot": 8
     },
     {
      "start": "10:00",
@@ -7411,8 +7413,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크",
-     "hot": 3
+     "category": "테크"
     },
     {
      "start": "08:00",
@@ -7452,7 +7453,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 1
+     "hot": 9
     },
     {
      "start": "08:50",
@@ -7753,7 +7754,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "푸드"
+     "category": "푸드",
+     "hot": 2
     },
     {
      "start": "10:00",
@@ -7966,7 +7968,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "키즈"
+     "category": "키즈",
+     "hot": 1
     },
     {
      "start": "10:00",
@@ -8122,7 +8125,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "푸드"
+     "category": "푸드",
+     "hot": 6
     },
     {
      "start": "10:00",
@@ -22123,8 +22127,7 @@ window.SCHEDULE = {
      "slot_id": "62287",
      "pgm": "종근당건강 X 톡딜위크",
      "title": "최대7%+7%+5%추가할인",
-     "category": "식품",
-     "hot": 5
+     "category": "식품"
     },
     {
      "start": "08:30",
@@ -22148,7 +22151,8 @@ window.SCHEDULE = {
      "slot_id": "62310",
      "pgm": "브리타 리미티드 에디션",
      "title": "글라스저그/냉온정수기/필터",
-     "category": "리빙"
+     "category": "리빙",
+     "hot": 3
     },
     {
      "start": "10:00",
@@ -23863,8 +23867,8 @@ window.SCHEDULE = {
    "2026-12-09",
    "2026-12-10"
   ],
-  "matched": 11,
-  "unmatched": 8
+  "matched": 15,
+  "unmatched": 4
  },
  "fixed": {
   "rows": [
