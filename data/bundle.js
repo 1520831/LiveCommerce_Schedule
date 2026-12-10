@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-10T12:04:16+09:00",
+ "generated_at": "2026-12-10T12:20:16+09:00",
  "today": "2026-12-10",
  "dates": [
   "2026-12-09",
@@ -2480,7 +2480,7 @@ window.SCHEDULE = {
      "pgm_cd": "1053",
      "category": "가구·침구",
      "cast": "influencer",
-     "hot": 7
+     "hot": 8
     },
     {
      "start": "10:00",
