@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-10T18:03:35+09:00",
+ "generated_at": "2026-12-10T18:04:51+09:00",
  "today": "2026-12-10",
  "dates": [
   "2026-12-09",
@@ -569,7 +569,7 @@ window.SCHEDULE = {
      ],
      "title": "[다미아니] 다미아니 홀리데이 주얼리 ❤️",
      "pgm": "[다미아니] 주얼리 (패션잡화)",
-     "hot": 10
+     "hot": 9
     },
     {
      "start": "14:00",
@@ -2802,7 +2802,7 @@ window.SCHEDULE = {
      "pgm_cd": "1053",
      "category": "가구·침구",
      "cast": "influencer",
-     "hot": 9
+     "hot": 8
     },
     {
      "start": "10:00",
@@ -2815,7 +2815,7 @@ window.SCHEDULE = {
      "title": "겨울방학은 깨봉수학과 함께🎄CJ 단독 공구 ~47%+추가 기간권 증정!",
      "pgm": "은아쌤의 맘스클래스",
      "pgm_cd": "1115",
-     "hot": 4
+     "hot": 3
     },
     {
      "start": "10:00",
@@ -8501,7 +8501,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 6
+     "hot": 5
     },
     {
      "start": "11:00",
@@ -9959,7 +9959,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 7
+     "hot": 6
     },
     {
      "start": "15:00",
@@ -10351,8 +10351,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "라이프",
-     "hot": 1
+     "category": "라이프"
     },
     {
      "start": "18:00",
@@ -26426,7 +26425,7 @@ window.SCHEDULE = {
      "pgm": "브리타 리미티드 에디션",
      "title": "글라스저그/냉온정수기/필터",
      "category": "리빙",
-     "hot": 3
+     "hot": 2
     },
     {
      "start": "10:00",
@@ -28204,8 +28203,8 @@ window.SCHEDULE = {
    "2026-12-09",
    "2026-12-10"
   ],
-  "matched": 12,
-  "unmatched": 7
+  "matched": 11,
+  "unmatched": 8
  },
  "fixed": {
   "rows": [
