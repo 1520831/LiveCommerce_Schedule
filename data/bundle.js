@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-10T19:00:22+09:00",
+ "generated_at": "2026-12-10T20:00:20+09:00",
  "today": "2026-12-10",
  "dates": [
   "2026-12-09",
@@ -568,8 +568,7 @@ window.SCHEDULE = {
       }
      ],
      "title": "[다미아니] 다미아니 홀리데이 주얼리 ❤️",
-     "pgm": "[다미아니] 주얼리 (패션잡화)",
-     "hot": 9
+     "pgm": "[다미아니] 주얼리 (패션잡화)"
     },
     {
      "start": "14:00",
@@ -683,7 +682,8 @@ window.SCHEDULE = {
       }
      ],
      "title": "[미리크루즈] 동남아 동북아 1+1 여행!",
-     "pgm": "[더트래블] 여행 (여행)"
+     "pgm": "[더트래블] 여행 (여행)",
+     "hot": 6
     },
     {
      "start": "19:00",
@@ -2801,8 +2801,7 @@ window.SCHEDULE = {
      "pgm": "드엘리사적인시선",
      "pgm_cd": "1053",
      "category": "가구·침구",
-     "cast": "influencer",
-     "hot": 8
+     "cast": "influencer"
     },
     {
      "start": "10:00",
@@ -2815,7 +2814,7 @@ window.SCHEDULE = {
      "title": "겨울방학은 깨봉수학과 함께🎄CJ 단독 공구 ~47%+추가 기간권 증정!",
      "pgm": "은아쌤의 맘스클래스",
      "pgm_cd": "1115",
-     "hot": 3
+     "hot": 4
     },
     {
      "start": "10:00",
@@ -8501,7 +8500,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 5
+     "hot": 8
     },
     {
      "start": "11:00",
@@ -9959,7 +9958,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 6
+     "hot": 9
     },
     {
      "start": "15:00",
@@ -11002,7 +11001,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "뷰티"
+     "category": "뷰티",
+     "hot": 2
     },
     {
      "start": "19:00",
@@ -11024,7 +11024,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크"
+     "category": "테크",
+     "hot": 7
     },
     {
      "start": "19:00",
@@ -26425,7 +26426,7 @@ window.SCHEDULE = {
      "pgm": "브리타 리미티드 에디션",
      "title": "글라스저그/냉온정수기/필터",
      "category": "리빙",
-     "hot": 2
+     "hot": 3
     },
     {
      "start": "10:00",
@@ -28203,8 +28204,8 @@ window.SCHEDULE = {
    "2026-12-09",
    "2026-12-10"
   ],
-  "matched": 11,
-  "unmatched": 8
+  "matched": 12,
+  "unmatched": 7
  },
  "fixed": {
   "rows": [
