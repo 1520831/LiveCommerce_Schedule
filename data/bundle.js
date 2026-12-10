@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-10T08:40:24+09:00",
+ "generated_at": "2026-12-10T09:00:19+09:00",
  "today": "2026-12-10",
  "dates": [
   "2026-12-09",
@@ -476,7 +476,7 @@ window.SCHEDULE = {
      ],
      "title": "[레노마캐주얼] 남성 겨울 수트세트外 최대 82%▼",
      "pgm": "백화점 프리오픈쇼(멀티커머스)",
-     "hot": 10
+     "hot": 4
     },
     {
      "start": "09:00",
@@ -6855,7 +6855,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 4
+     "hot": 5
     },
     {
      "start": "00:50",
@@ -7412,7 +7412,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크"
+     "category": "테크",
+     "hot": 7
     },
     {
      "start": "08:00",
@@ -22124,7 +22125,7 @@ window.SCHEDULE = {
      "pgm": "종근당건강 X 톡딜위크",
      "title": "최대7%+7%+5%추가할인",
      "category": "식품",
-     "hot": 8
+     "hot": 6
     },
     {
      "start": "08:30",
@@ -23863,8 +23864,8 @@ window.SCHEDULE = {
    "2026-12-09",
    "2026-12-10"
   ],
-  "matched": 11,
-  "unmatched": 7
+  "matched": 12,
+  "unmatched": 6
  },
  "fixed": {
   "rows": [
