@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-10T14:00:46+09:00",
+ "generated_at": "2026-12-10T14:20:42+09:00",
  "today": "2026-12-10",
  "dates": [
   "2026-12-09",
@@ -569,7 +569,7 @@ window.SCHEDULE = {
      ],
      "title": "[다미아니] 다미아니 홀리데이 주얼리 ❤️",
      "pgm": "[다미아니] 주얼리 (패션잡화)",
-     "hot": 9
+     "hot": 8
     },
     {
      "start": "14:00",
@@ -2481,7 +2481,7 @@ window.SCHEDULE = {
      "pgm_cd": "1053",
      "category": "가구·침구",
      "cast": "influencer",
-     "hot": 8
+     "hot": 7
     },
     {
      "start": "10:00",
@@ -10127,7 +10127,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "키즈"
+     "category": "키즈",
+     "hot": 10
     },
     {
      "start": "11:00",
@@ -26616,8 +26617,8 @@ window.SCHEDULE = {
    "2026-12-09",
    "2026-12-10"
   ],
-  "matched": 12,
-  "unmatched": 7
+  "matched": 13,
+  "unmatched": 6
  },
  "fixed": {
   "rows": [
