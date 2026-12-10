@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-10T11:20:33+09:00",
+ "generated_at": "2026-12-10T11:41:11+09:00",
  "today": "2026-12-10",
  "dates": [
   "2026-12-09",
@@ -2408,8 +2408,7 @@ window.SCHEDULE = {
      "title": "[맘만하니] 브루더 모음전! 크리스마스 선물 특가!🎅🎄",
      "pgm": "맘만하니",
      "pgm_cd": "1100",
-     "category": "유아동",
-     "hot": 9
+     "category": "유아동"
     },
     {
      "start": "10:00",
@@ -2423,7 +2422,7 @@ window.SCHEDULE = {
      "pgm": "드엘리사적인시선",
      "pgm_cd": "1053",
      "cast": "influencer",
-     "hot": 6
+     "hot": 7
     },
     {
      "start": "10:00",
@@ -23864,8 +23863,8 @@ window.SCHEDULE = {
    "2026-12-09",
    "2026-12-10"
   ],
-  "matched": 12,
-  "unmatched": 7
+  "matched": 11,
+  "unmatched": 8
  },
  "fixed": {
   "rows": [
