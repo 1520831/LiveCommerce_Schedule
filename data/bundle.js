@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-10T11:01:15+09:00",
+ "generated_at": "2026-12-10T11:20:33+09:00",
  "today": "2026-12-10",
  "dates": [
   "2026-12-09",
@@ -2409,7 +2409,7 @@ window.SCHEDULE = {
      "pgm": "맘만하니",
      "pgm_cd": "1100",
      "category": "유아동",
-     "hot": 8
+     "hot": 9
     },
     {
      "start": "10:00",
@@ -8415,8 +8415,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크",
-     "hot": 9
+     "category": "테크"
     },
     {
      "start": "10:00",
@@ -23865,8 +23864,8 @@ window.SCHEDULE = {
    "2026-12-09",
    "2026-12-10"
   ],
-  "matched": 13,
-  "unmatched": 6
+  "matched": 12,
+  "unmatched": 7
  },
  "fixed": {
   "rows": [
