@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-11T08:40:08+09:00",
+ "generated_at": "2026-12-11T09:00:08+09:00",
  "today": "2026-12-11",
  "dates": [
   "2026-12-10",
@@ -455,7 +455,7 @@ window.SCHEDULE = {
      ],
      "title": "[노블리타] 이탈리아 18K 주얼리 전 상품 최저가도전",
      "pgm": "[재방] 노블리타 (노블레스)",
-     "hot": 1
+     "hot": 2
     },
     {
      "start": "07:00",
@@ -474,8 +474,7 @@ window.SCHEDULE = {
       }
      ],
      "title": "[투명쇼] 톰브라운 가디건 월 2만원대",
-     "pgm": "[재방] 투명쇼 (패션잡화)",
-     "hot": 8
+     "pgm": "[재방] 투명쇼 (패션잡화)"
     },
     {
      "start": "08:00",
@@ -494,7 +493,8 @@ window.SCHEDULE = {
       }
      ],
      "title": "[파슨스] 퀄리티UP✨ 겨울 데일리 아이템 득템찬스",
-     "pgm": "백화점 프리오픈쇼(멀티커머스)"
+     "pgm": "백화점 프리오픈쇼(멀티커머스)",
+     "hot": 9
     },
     {
      "start": "09:00",
@@ -8642,8 +8642,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크",
-     "hot": 9
+     "category": "테크"
     },
     {
      "start": "00:50",
@@ -9161,7 +9160,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 6
+     "hot": 8
     },
     {
      "start": "09:00",
@@ -23112,7 +23111,8 @@ window.SCHEDULE = {
      "slot_id": "62251",
      "pgm": "쿠오카 홀리데이 GIFT",
      "title": "와일드피치 핸드크림 선착증정",
-     "category": "뷰티"
+     "category": "뷰티",
+     "hot": 7
     },
     {
      "start": "08:30",
@@ -23149,7 +23149,7 @@ window.SCHEDULE = {
      "pgm": "일리윤 인텐시브 로션 런칭",
      "title": "카카오단독 뷰티 파우치 증정",
      "category": "뷰티",
-     "hot": 5
+     "hot": 1
     },
     {
      "start": "08:30",
@@ -23162,7 +23162,7 @@ window.SCHEDULE = {
      "pgm": "든든한 한끼 CJ제일제당",
      "title": "고추바삭바삭 신제품 출시",
      "category": "식품",
-     "hot": 10
+     "hot": 4
     },
     {
      "start": "10:00",
