@@ -2,7 +2,7 @@
  "company": "GS",
  "channel": "shoppy",
  "month": "2026-12",
- "updated_at": "2026-12-11T10:28:09+09:00",
+ "updated_at": "2026-12-11T11:35:34+09:00",
  "days": {
   "2026-12-01": [
    {
@@ -2312,7 +2312,7 @@
     "end": "18:59",
     "brand": "모르간",
     "product": "26FW 스탠딩 울 하프코트 [런칭 가격 119,900원]",
-    "price": 84920,
+    "price": 99900,
     "link": "https://m.gsshop.com/prd/prd.gs?prdid=1126625006",
     "slot_id": "49334",
     "pgm": "[모르간] 시즌오프 특집! 최대 47% 할인 찬스"
@@ -2424,7 +2424,7 @@
     "end": "09:59",
     "brand": "모르간",
     "product": "26FW 스탠딩 울 하프코트 [런칭 가격 119,900원]",
-    "price": 84920,
+    "price": 99900,
     "link": "https://m.gsshop.com/prd/prd.gs?prdid=1126625006",
     "slot_id": "49346",
     "pgm": "[모르간] 시즌오프 특집! 최대 47% 할인 찬스"
@@ -2454,7 +2454,7 @@
     "end": "11:59",
     "brand": "로보",
     "product": "26FW 리버시블 하이넥 숏 무스탕",
-    "price": 1190000,
+    "price": 1090000,
     "link": "https://m.gsshop.com/prd/prd.gs?prdid=1138635456",
     "slot_id": "49349",
     "pgm": "[로보] 리얼가죽 인기라인 12개월 무이자+10만원할인"
@@ -2474,7 +2474,7 @@
     "end": "12:59",
     "brand": "오늘의브랜드",
     "product": "이연복셰프 해물 누룽지탕 2팩 (소스/누룽지/해산물야채모둠)",
-    "price": 36900,
+    "price": 32900,
     "link": "https://m.gsshop.com/prd/prd.gs?prdid=1134551562",
     "slot_id": "49351",
     "pgm": "[오늘의브랜드] 겨울엔 뜨끈한 이연복 해물 누룽지탕!"
@@ -2667,7 +2667,7 @@
     "end": "09:59",
     "brand": "모르간",
     "product": "26FW 스탠딩 울 하프코트 [런칭 가격 119,900원]",
-    "price": 84920,
+    "price": 99900,
     "link": "https://m.gsshop.com/prd/prd.gs?prdid=1126625006",
     "slot_id": "49370",
     "pgm": "[모르간] 시즌오프 특집! 최대 47% 할인 찬스"
@@ -2727,7 +2727,7 @@
     "end": "15:59",
     "brand": "스튜디오디페",
     "product": "26FW 플리스 기모 데님",
-    "price": 62910,
+    "price": 69900,
     "link": "https://m.gsshop.com/prd/prd.gs?prdid=1130924203",
     "slot_id": "49377",
     "pgm": "[디페] 방송중에만 앱할인! 29,900원부터~"
@@ -2985,9 +2985,9 @@
     "start": "10:00",
     "end": "10:59",
     "brand": "태.피.없",
-    "product": "[태.피.없] 신학기 맞이 고사양 노트북 방송중 최저가",
-    "price": 0,
-    "link": "https://m.gsshop.com/shop/mobileLive/pgm?pgmId=49539",
+    "product": "베이직북16 Ultra 12/512GB WIN11 노트북 인텔 사무용 업무용 영상편집 주식용 게이밍 고사양",
+    "price": 998000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1130195996",
     "slot_id": "49539",
     "pgm": "[태.피.없] 신학기 맞이 고사양 노트북 방송중 최저가"
    }

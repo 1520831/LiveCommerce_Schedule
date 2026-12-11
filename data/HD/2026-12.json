@@ -2,7 +2,7 @@
  "company": "HD",
  "channel": "showra",
  "month": "2026-12",
- "updated_at": "2026-12-11T10:27:46+09:00",
+ "updated_at": "2026-12-11T11:35:13+09:00",
  "days": {
   "2026-12-01": [
    {
@@ -3499,16 +3499,16 @@
     "start": "13:00",
     "end": "13:59",
     "brand": "다미아니",
-    "product": "다미아니 20104500 미모사 다이아몬드 18K 화이트골드 목걸이",
-    "price": 6290000,
-    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2259258010",
+    "product": "다미아니 20104950 미모사 다이아몬드 18K 화이트골드 팔찌",
+    "price": 5100000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2257728787",
     "slot_id": "202612106007",
     "items": [
      {
       "brand": "다미아니",
-      "product": "다미아니 20104500 미모사 다이아몬드 18K 화이트골드 목걸이",
-      "price": 6290000,
-      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2259258010"
+      "product": "다미아니 20104950 미모사 다이아몬드 18K 화이트골드 팔찌",
+      "price": 5100000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2257728787"
      }
     ],
     "title": "[다미아니] 다미아니 홀리데이 주얼리 ❤️",
@@ -3843,16 +3843,16 @@
     "start": "10:00",
     "end": "10:59",
     "brand": "더로우(the row)",
-    "product": "더로우 파크 토트 쓰리 토트백 W1272 L129 BLANS 블랙",
-    "price": 3790000,
-    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2255305420",
+    "product": "더로우 N/S Park 스몰 파크 레더 토트백 W1314 L129 BLK 블랙",
+    "price": 2890000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2252345740",
     "slot_id": "202612116003",
     "items": [
      {
       "brand": "더로우(the row)",
-      "product": "더로우 파크 토트 쓰리 토트백 W1272 L129 BLANS 블랙",
-      "price": 3790000,
-      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2255305420"
+      "product": "더로우 N/S Park 스몰 파크 레더 토트백 W1314 L129 BLK 블랙",
+      "price": 2890000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2252345740"
      }
     ],
     "title": "[투명쇼 스페셜]다미아니 목걸이 60개월 무이자 찬스!",
@@ -3862,17 +3862,11 @@
     "start": "11:00",
     "end": "11:59",
     "brand": "샤르보넬워커",
-    "product": "다크초콜릿 바",
-    "price": 18000,
-    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258814639",
+    "product": "[쇼라x샤르보넬워커] 미니 하트 트러플 셀렉션 + 유니언잭 틴케이스 +밀크바 +  쇼핑백",
+    "price": 126000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258813439",
     "slot_id": "202612116004",
     "items": [
-     {
-      "brand": "샤르보넬워커",
-      "product": "다크초콜릿 바",
-      "price": 18000,
-      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258814639"
-     },
      {
       "brand": "샤르보넬워커",
       "product": "[쇼라x샤르보넬워커] 미니 하트 트러플 셀렉션 + 유니언잭 틴케이스 +밀크바 +  쇼핑백",
@@ -4209,25 +4203,6 @@
     "pgm": "[재방] 노블리타 (노블레스)"
    },
    {
-    "start": "08:00",
-    "end": "08:59",
-    "brand": "헨리베글린",
-    "product": "베티나 S 램올드아이언 카멜",
-    "price": 787500,
-    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2256992104",
-    "slot_id": "202612126001",
-    "items": [
-     {
-      "brand": "헨리베글린",
-      "product": "베티나 S 램올드아이언 카멜",
-      "price": 787500,
-      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2256992104"
-     }
-    ],
-    "title": "[헨리베글린] 27SS 신상 쇼라 최초 공개✨",
-    "pgm": "[헨리베글린] 잡화 (멀티커머스)"
-   },
-   {
     "start": "09:00",
     "end": "09:59",
     "brand": "마쟈",
@@ -4513,6 +4488,25 @@
     ],
     "title": "[현명쇼] 버버리 신상패딩 69만▼ 곧 종료★",
     "pgm": "[재방] 현명쇼 (노블레스팀)"
+   },
+   {
+    "start": "10:00",
+    "end": "10:59",
+    "brand": "샤리올",
+    "product": "헥스 팔찌 옐로우 골드 [사전예약]",
+    "price": 610000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2259250021",
+    "slot_id": "202612136021",
+    "items": [
+     {
+      "brand": "샤리올",
+      "product": "헥스 팔찌 옐로우 골드 [사전예약]",
+      "price": 610000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2259250021"
+     }
+    ],
+    "title": "[샤리올] 스위스 브랜드 주얼리 쇼핑 찬스 ❤️",
+    "pgm": "[재방] 샤리올주얼리 (패션잡화)"
    },
    {
     "start": "12:00",
@@ -4823,12 +4817,18 @@
    {
     "start": "11:00",
     "end": "11:59",
-    "brand": "우노아레",
-    "product": "18K 디아나(Diana) 네크리스",
-    "price": 1999000,
-    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2252129583",
+    "brand": "스텔라밀라노",
+    "product": "18K 다이아 더블 H 스트레치 링",
+    "price": 1599000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2259753505",
     "slot_id": "202612146004",
     "items": [
+     {
+      "brand": "스텔라밀라노",
+      "product": "18K 다이아 더블 H 스트레치 링",
+      "price": 1599000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2259753505"
+     },
      {
       "brand": "우노아레",
       "product": "18K 디아나(Diana) 네크리스",
@@ -4843,14 +4843,14 @@
     "start": "12:00",
     "end": "12:59",
     "brand": "핏플랍",
-    "product": "[F모드] 여성 플랫폼 퍼프 부츠 2종 택1 FT59K2B303",
+    "product": "[FITFLOP][삼성물산공식] [F모드] 여성 플랫폼 퍼프 부츠 2종 택1 FT59K2B303 FT59K2B303",
     "price": 207200,
     "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258942001",
     "slot_id": "202612146005",
     "items": [
      {
       "brand": "핏플랍",
-      "product": "[F모드] 여성 플랫폼 퍼프 부츠 2종 택1 FT59K2B303",
+      "product": "[FITFLOP][삼성물산공식] [F모드] 여성 플랫폼 퍼프 부츠 2종 택1 FT59K2B303 FT59K2B303",
       "price": 207200,
       "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258942001"
      }
@@ -4863,14 +4863,14 @@
     "end": "14:59",
     "brand": "스페로스페라",
     "product": "[한정수량] 시그니처 크레이프 케이크 1개 (밀크/블루베리 택1)",
-    "price": 31900,
+    "price": 32900,
     "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2259217750",
     "slot_id": "202612146007",
     "items": [
      {
       "brand": "스페로스페라",
       "product": "[한정수량] 시그니처 크레이프 케이크 1개 (밀크/블루베리 택1)",
-      "price": 31900,
+      "price": 32900,
       "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2259217750"
      }
     ],
@@ -5280,6 +5280,25 @@
    }
   ],
   "2026-12-16": [
+   {
+    "start": "07:00",
+    "end": "07:59",
+    "brand": "로제도르",
+    "product": "에클로리아 랩다이아 펜던트(체인별도)_2C2600114",
+    "price": 595000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258517438",
+    "slot_id": "202612166021",
+    "items": [
+     {
+      "brand": "로제도르",
+      "product": "에클로리아 랩다이아 펜던트(체인별도)_2C2600114",
+      "price": 595000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258517438"
+     }
+    ],
+    "title": "[로제도르] 로제도르 주얼리 쇼핑 찬스✨",
+    "pgm": "[재방] 로제도르 주얼리 (패션잡화)"
+   },
    {
     "start": "08:00",
     "end": "08:59",
