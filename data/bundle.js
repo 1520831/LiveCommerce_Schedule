@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-11T12:20:28+09:00",
+ "generated_at": "2026-12-11T12:40:09+09:00",
  "today": "2026-12-11",
  "dates": [
   "2026-12-10",
@@ -10203,7 +10203,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "푸드",
-     "hot": 1
+     "hot": 2
     },
     {
      "start": "10:30",
@@ -25256,7 +25256,7 @@ window.SCHEDULE = {
      "pgm": "[앵콜]삼성 AI가전 세일페스타✨스마일캐시+구매인증추첨",
      "rerun": true,
      "category": "가전",
-     "hot": 2
+     "hot": 3
     },
     {
      "start": "11:00",
