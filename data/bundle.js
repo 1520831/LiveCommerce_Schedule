@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-11T09:00:08+09:00",
+ "generated_at": "2026-12-11T09:20:15+09:00",
  "today": "2026-12-11",
  "dates": [
   "2026-12-10",
@@ -23112,7 +23112,7 @@ window.SCHEDULE = {
      "pgm": "쿠오카 홀리데이 GIFT",
      "title": "와일드피치 핸드크림 선착증정",
      "category": "뷰티",
-     "hot": 7
+     "hot": 6
     },
     {
      "start": "08:30",
@@ -23162,7 +23162,7 @@ window.SCHEDULE = {
      "pgm": "든든한 한끼 CJ제일제당",
      "title": "고추바삭바삭 신제품 출시",
      "category": "식품",
-     "hot": 4
+     "hot": 3
     },
     {
      "start": "10:00",
