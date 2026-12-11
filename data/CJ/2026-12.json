@@ -2,7 +2,7 @@
  "company": "CJ",
  "channel": "liveshow",
  "month": "2026-12",
- "updated_at": "2026-12-11T11:35:19+09:00",
+ "updated_at": "2026-12-11T12:04:00+09:00",
  "days": {
   "2026-12-01": [
    {
@@ -6046,6 +6046,19 @@
    {
     "start": "11:00",
     "end": "11:59",
+    "brand": "오르시떼",
+    "product": "[남다부부PICK][택가 76000원]남성 I313 캔들릿 긴소매 파자마 세트",
+    "price": 33920,
+    "link": "https://item.cjonstyle.com/item/2098865472?channelCode=30002002",
+    "slot_id": "32815",
+    "title": "다시보는 오르시떼X남다리맥 가족 PICK🎄연말 패밀리 파자마 3만원대~",
+    "pgm": "남다른 스타일",
+    "pgm_cd": "1141",
+    "category": "여성패션"
+   },
+   {
+    "start": "11:00",
+    "end": "11:59",
     "brand": "스튜디오톰보이",
     "product": "우먼 스트링 야상 다운 점퍼 9166414883",
     "price": 279440,
@@ -6054,6 +6067,32 @@
     "title": "다시보는 스튜디오 톰보이 스페셜! 겨울 코트 초특가 SALE❤",
     "pgm": "스튜디오B",
     "pgm_cd": "1108",
+    "category": "여성패션"
+   },
+   {
+    "start": "12:00",
+    "end": "12:59",
+    "brand": "메종 드 위미에르",
+    "product": "캐비어 PDRN 스킨 리추얼 세트 (앰플미스트+크림)",
+    "price": 120650,
+    "link": "https://item.cjonstyle.com/item/2099532371?channelCode=30002002",
+    "slot_id": "32817",
+    "title": "다시보는 💫전무후무한 압도적 할인율! 메종드 위미에르 캐비어 크림&앰플",
+    "pgm": "겟잇스타일 프렌즈",
+    "pgm_cd": "1106",
+    "category": "뷰티"
+   },
+   {
+    "start": "12:00",
+    "end": "12:59",
+    "brand": "지오다노",
+    "product": "075926 변우석 목넥 패딩 푸퍼",
+    "price": 59760,
+    "link": "https://item.cjonstyle.com/item/2072708439?channelCode=30002002",
+    "slot_id": "32818",
+    "title": "다시보는 지오다노🩵 인기 패딩/플리스/니트 특가",
+    "pgm": "브랜디드 라이브쇼",
+    "pgm_cd": "1130",
     "category": "여성패션"
    },
    {

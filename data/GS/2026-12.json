@@ -2,7 +2,7 @@
  "company": "GS",
  "channel": "shoppy",
  "month": "2026-12",
- "updated_at": "2026-12-11T11:35:34+09:00",
+ "updated_at": "2026-12-11T12:04:25+09:00",
  "days": {
   "2026-12-01": [
    {
@@ -2454,7 +2454,7 @@
     "end": "11:59",
     "brand": "로보",
     "product": "26FW 리버시블 하이넥 숏 무스탕",
-    "price": 1090000,
+    "price": 1190000,
     "link": "https://m.gsshop.com/prd/prd.gs?prdid=1138635456",
     "slot_id": "49349",
     "pgm": "[로보] 리얼가죽 인기라인 12개월 무이자+10만원할인"
@@ -2816,9 +2816,9 @@
     "start": "22:00",
     "end": "22:59",
     "brand": "AGE20'S",
-    "product": "[AGE20'S] TV에선 못보는 구성, 혜택!",
-    "price": 0,
-    "link": "https://m.gsshop.com/shop/mobileLive/pgm?pgmId=49713",
+    "product": "[한정판홀리데이에디션]에이지투웨니스 골드볼륨샷 팩트 본품2+리필3+메이크업박스",
+    "price": 99000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1141681003",
     "slot_id": "49713",
     "pgm": "[AGE20'S] TV에선 못보는 구성, 혜택!"
    },
