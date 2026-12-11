@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-11T11:00:13+09:00",
+ "generated_at": "2026-12-11T11:20:08+09:00",
  "today": "2026-12-11",
  "dates": [
   "2026-12-10",
@@ -535,7 +535,7 @@ window.SCHEDULE = {
      ],
      "title": "[투명쇼 스페셜]다미아니 목걸이 60개월 무이자 찬스!",
      "pgm": "투명쇼 (패션잡화)",
-     "hot": 9
+     "hot": 10
     },
     {
      "start": "11:00",
@@ -2815,7 +2815,7 @@ window.SCHEDULE = {
      "pgm_cd": "1109",
      "category": "여성패션",
      "cast": "influencer",
-     "hot": 6
+     "hot": 5
     },
     {
      "start": "11:00",
@@ -9418,8 +9418,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크",
-     "hot": 10
+     "category": "테크"
     },
     {
      "start": "10:00",
@@ -27503,8 +27502,8 @@ window.SCHEDULE = {
    "2026-12-10",
    "2026-12-11"
   ],
-  "matched": 15,
-  "unmatched": 5
+  "matched": 14,
+  "unmatched": 6
  },
  "fixed": {
   "rows": [
