@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-11T16:00:09+09:00",
+ "generated_at": "2026-12-11T16:20:08+09:00",
  "today": "2026-12-11",
  "dates": [
   "2026-12-10",
@@ -9916,8 +9916,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "라이프",
-     "hot": 10
+     "category": "라이프"
     },
     {
      "start": "10:00",
@@ -28144,8 +28143,8 @@ window.SCHEDULE = {
    "2026-12-10",
    "2026-12-11"
   ],
-  "matched": 14,
-  "unmatched": 5
+  "matched": 13,
+  "unmatched": 6
  },
  "fixed": {
   "rows": [
