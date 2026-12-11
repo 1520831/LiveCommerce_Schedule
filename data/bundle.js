@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-11T13:40:21+09:00",
+ "generated_at": "2026-12-11T14:00:29+09:00",
  "today": "2026-12-11",
  "dates": [
   "2026-12-10",
@@ -11131,7 +11131,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 5
+     "hot": 4
     },
     {
      "start": "13:00",
@@ -26438,7 +26438,7 @@ window.SCHEDULE = {
      "pgm": "일리윤 인텐시브 로션 런칭",
      "title": "카카오단독 뷰티 파우치 증정",
      "category": "뷰티",
-     "hot": 4
+     "hot": 5
     },
     {
      "start": "08:30",
