@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-11T09:40:08+09:00",
+ "generated_at": "2026-12-11T10:00:09+09:00",
  "today": "2026-12-11",
  "dates": [
   "2026-12-10",
@@ -455,7 +455,7 @@ window.SCHEDULE = {
      ],
      "title": "[노블리타] 이탈리아 18K 주얼리 전 상품 최저가도전",
      "pgm": "[재방] 노블리타 (노블레스)",
-     "hot": 2
+     "hot": 3
     },
     {
      "start": "07:00",
@@ -9159,7 +9159,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 9
+     "hot": 10
     },
     {
      "start": "09:00",
@@ -9195,7 +9195,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 7
+     "hot": 2
     },
     {
      "start": "09:00",
@@ -23112,7 +23112,7 @@ window.SCHEDULE = {
      "pgm": "쿠오카 홀리데이 GIFT",
      "title": "와일드피치 핸드크림 선착증정",
      "category": "뷰티",
-     "hot": 6
+     "hot": 7
     },
     {
      "start": "08:30",
@@ -23124,8 +23124,7 @@ window.SCHEDULE = {
      "slot_id": "62264",
      "pgm": "캐스키드슨 어드밴트 캘린더",
      "title": "외 핸드&바디케어템 모음",
-     "category": "뷰티",
-     "hot": 10
+     "category": "뷰티"
     },
     {
      "start": "08:30",
@@ -23163,7 +23162,7 @@ window.SCHEDULE = {
      "pgm": "든든한 한끼 CJ제일제당",
      "title": "고추바삭바삭 신제품 출시",
      "category": "식품",
-     "hot": 4
+     "hot": 5
     },
     {
      "start": "10:00",
@@ -24566,8 +24565,8 @@ window.SCHEDULE = {
    "2026-12-10",
    "2026-12-11"
   ],
-  "matched": 15,
-  "unmatched": 4
+  "matched": 14,
+  "unmatched": 5
  },
  "fixed": {
   "rows": [
