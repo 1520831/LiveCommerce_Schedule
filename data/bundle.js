@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-11T09:20:15+09:00",
+ "generated_at": "2026-12-11T09:40:08+09:00",
  "today": "2026-12-11",
  "dates": [
   "2026-12-10",
@@ -493,8 +493,7 @@ window.SCHEDULE = {
       }
      ],
      "title": "[파슨스] 퀄리티UP✨ 겨울 데일리 아이템 득템찬스",
-     "pgm": "백화점 프리오픈쇼(멀티커머스)",
-     "hot": 9
+     "pgm": "백화점 프리오픈쇼(멀티커머스)"
     },
     {
      "start": "09:00",
@@ -9160,7 +9159,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 8
+     "hot": 9
     },
     {
      "start": "09:00",
@@ -9195,7 +9194,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크"
+     "category": "테크",
+     "hot": 7
     },
     {
      "start": "09:00",
@@ -23124,7 +23124,8 @@ window.SCHEDULE = {
      "slot_id": "62264",
      "pgm": "캐스키드슨 어드밴트 캘린더",
      "title": "외 핸드&바디케어템 모음",
-     "category": "뷰티"
+     "category": "뷰티",
+     "hot": 10
     },
     {
      "start": "08:30",
@@ -23162,7 +23163,7 @@ window.SCHEDULE = {
      "pgm": "든든한 한끼 CJ제일제당",
      "title": "고추바삭바삭 신제품 출시",
      "category": "식품",
-     "hot": 3
+     "hot": 4
     },
     {
      "start": "10:00",
@@ -24565,8 +24566,8 @@ window.SCHEDULE = {
    "2026-12-10",
    "2026-12-11"
   ],
-  "matched": 14,
-  "unmatched": 5
+  "matched": 15,
+  "unmatched": 4
  },
  "fixed": {
   "rows": [
