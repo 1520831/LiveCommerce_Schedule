@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-11T13:00:26+09:00",
+ "generated_at": "2026-12-11T13:20:13+09:00",
  "today": "2026-12-11",
  "dates": [
   "2026-12-10",
@@ -11130,7 +11130,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크"
+     "category": "테크",
+     "hot": 9
     },
     {
      "start": "13:00",
@@ -25280,7 +25281,7 @@ window.SCHEDULE = {
      "slot_id": "262122",
      "pgm": "🎁연말 선물 같은 혜택! LG가전페스타 특집🎄",
      "category": "가전",
-     "hot": 9
+     "hot": 10
     },
     {
      "start": "12:00",
@@ -28143,7 +28144,7 @@ window.SCHEDULE = {
    "2026-12-10",
    "2026-12-11"
   ],
-  "matched": 13,
+  "matched": 14,
   "unmatched": 5
  },
  "fixed": {
