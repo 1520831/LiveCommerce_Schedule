@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-11T13:20:13+09:00",
+ "generated_at": "2026-12-11T13:40:21+09:00",
  "today": "2026-12-11",
  "dates": [
   "2026-12-10",
@@ -2827,7 +2827,7 @@ window.SCHEDULE = {
      "pgm_cd": "1109",
      "category": "여성패션",
      "cast": "influencer",
-     "hot": 6
+     "hot": 7
     },
     {
      "start": "11:00",
@@ -9808,7 +9808,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 5
+     "hot": 6
     },
     {
      "start": "10:00",
@@ -9917,7 +9917,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "라이프",
-     "hot": 8
+     "hot": 9
     },
     {
      "start": "10:00",
@@ -11131,7 +11131,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 9
+     "hot": 5
     },
     {
      "start": "13:00",
