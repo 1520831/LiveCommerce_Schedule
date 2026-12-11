@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-11T10:40:17+09:00",
+ "generated_at": "2026-12-11T11:00:13+09:00",
  "today": "2026-12-11",
  "dates": [
   "2026-12-10",
@@ -458,8 +458,7 @@ window.SCHEDULE = {
       }
      ],
      "title": "[노블리타] 이탈리아 18K 주얼리 전 상품 최저가도전",
-     "pgm": "[재방] 노블리타 (노블레스)",
-     "hot": 10
+     "pgm": "[재방] 노블리타 (노블레스)"
     },
     {
      "start": "07:00",
@@ -535,7 +534,8 @@ window.SCHEDULE = {
       }
      ],
      "title": "[투명쇼 스페셜]다미아니 목걸이 60개월 무이자 찬스!",
-     "pgm": "투명쇼 (패션잡화)"
+     "pgm": "투명쇼 (패션잡화)",
+     "hot": 9
     },
     {
      "start": "11:00",
@@ -2815,7 +2815,7 @@ window.SCHEDULE = {
      "pgm_cd": "1109",
      "category": "여성패션",
      "cast": "influencer",
-     "hot": 5
+     "hot": 6
     },
     {
      "start": "11:00",
@@ -9140,8 +9140,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크",
-     "hot": 9
+     "category": "테크"
     },
     {
      "start": "09:00",
@@ -9419,7 +9418,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크"
+     "category": "테크",
+     "hot": 10
     },
     {
      "start": "10:00",
@@ -9649,7 +9649,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 3
+     "hot": 4
     },
     {
      "start": "10:00",
@@ -10046,7 +10046,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "푸드",
-     "hot": 6
+     "hot": 1
     },
     {
      "start": "10:30",
@@ -25833,7 +25833,7 @@ window.SCHEDULE = {
      "pgm": "일리윤 인텐시브 로션 런칭",
      "title": "카카오단독 뷰티 파우치 증정",
      "category": "뷰티",
-     "hot": 1
+     "hot": 3
     },
     {
      "start": "08:30",
