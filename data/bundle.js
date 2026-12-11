@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-11T10:00:09+09:00",
+ "generated_at": "2026-12-11T10:20:13+09:00",
  "today": "2026-12-11",
  "dates": [
   "2026-12-10",
@@ -18,6 +18,10 @@ window.SCHEDULE = {
   {
    "code": "CJ",
    "name": "CJ온스타일 라이브쇼"
+  },
+  {
+   "code": "GS",
+   "name": "GS샵 SHOPPY LIVE"
   },
   {
    "code": "NV",
@@ -455,7 +459,7 @@ window.SCHEDULE = {
      ],
      "title": "[노블리타] 이탈리아 18K 주얼리 전 상품 최저가도전",
      "pgm": "[재방] 노블리타 (노블레스)",
-     "hot": 3
+     "hot": 6
     },
     {
      "start": "07:00",
@@ -3813,6 +3817,7 @@ window.SCHEDULE = {
     }
    ]
   },
+  "GS": {},
   "NV": {
    "2026-12-10": [
     {
@@ -9158,8 +9163,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크",
-     "hot": 10
+     "category": "테크"
     },
     {
      "start": "09:00",
@@ -9195,7 +9199,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 2
+     "hot": 5
     },
     {
      "start": "09:00",
@@ -9701,7 +9705,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크"
+     "category": "테크",
+     "hot": 4
     },
     {
      "start": "10:00",
@@ -9811,7 +9816,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "라이프"
+     "category": "라이프",
+     "hot": 10
     },
     {
      "start": "10:00",
@@ -21918,7 +21924,8 @@ window.SCHEDULE = {
      "slot_id": "262125",
      "pgm": "[앵콜]삼성 AI가전 세일페스타✨스마일캐시+구매인증추첨",
      "rerun": true,
-     "category": "가전"
+     "category": "가전",
+     "hot": 3
     },
     {
      "start": "11:00",
@@ -23111,8 +23118,7 @@ window.SCHEDULE = {
      "slot_id": "62251",
      "pgm": "쿠오카 홀리데이 GIFT",
      "title": "와일드피치 핸드크림 선착증정",
-     "category": "뷰티",
-     "hot": 7
+     "category": "뷰티"
     },
     {
      "start": "08:30",
@@ -23162,7 +23168,7 @@ window.SCHEDULE = {
      "pgm": "든든한 한끼 CJ제일제당",
      "title": "고추바삭바삭 신제품 출시",
      "category": "식품",
-     "hot": 5
+     "hot": 8
     },
     {
      "start": "10:00",
@@ -24551,6 +24557,7 @@ window.SCHEDULE = {
  "updated_at": {
   "HD": "2026-12-10T18:01:14+09:00",
   "CJ": "2026-12-10T18:01:29+09:00",
+  "GS": null,
   "NV": "2026-12-10T18:03:26+09:00",
   "GM": "2026-12-11T08:23:10+09:00",
   "KA": "2026-12-10T18:01:45+09:00"
@@ -24565,7 +24572,7 @@ window.SCHEDULE = {
    "2026-12-10",
    "2026-12-11"
   ],
-  "matched": 14,
+  "matched": 15,
   "unmatched": 5
  },
  "fixed": {
@@ -26711,6 +26718,12 @@ window.SCHEDULE = {
     "from": "2026-11-04",
     "to": "2026-12-15",
     "auto": true
+   },
+   "GS": {
+    "span": 0,
+    "from": null,
+    "to": null,
+    "auto": false
    },
    "NV": {
     "span": 42,
