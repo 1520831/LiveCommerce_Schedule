@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-11T14:00:29+09:00",
+ "generated_at": "2026-12-11T14:20:11+09:00",
  "today": "2026-12-11",
  "dates": [
   "2026-12-10",
@@ -2827,7 +2827,7 @@ window.SCHEDULE = {
      "pgm_cd": "1109",
      "category": "여성패션",
      "cast": "influencer",
-     "hot": 7
+     "hot": 8
     },
     {
      "start": "11:00",
@@ -9808,7 +9808,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 6
+     "hot": 7
     },
     {
      "start": "10:00",
@@ -9917,7 +9917,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "라이프",
-     "hot": 9
+     "hot": 10
     },
     {
      "start": "10:00",
@@ -11244,7 +11244,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크"
+     "category": "테크",
+     "hot": 5
     },
     {
      "start": "14:20",
@@ -25280,8 +25281,7 @@ window.SCHEDULE = {
      "link": "https://m.gmarket.co.kr/vi/product/3638652478",
      "slot_id": "262122",
      "pgm": "🎁연말 선물 같은 혜택! LG가전페스타 특집🎄",
-     "category": "가전",
-     "hot": 10
+     "category": "가전"
     },
     {
      "start": "12:00",
@@ -26438,7 +26438,7 @@ window.SCHEDULE = {
      "pgm": "일리윤 인텐시브 로션 런칭",
      "title": "카카오단독 뷰티 파우치 증정",
      "category": "뷰티",
-     "hot": 5
+     "hot": 6
     },
     {
      "start": "08:30",
