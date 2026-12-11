@@ -1,0 +1,6660 @@
+{
+ "company": "GS",
+ "channel": "shoppy",
+ "month": "2026-09",
+ "updated_at": "2026-12-11T10:25:57+09:00",
+ "days": {
+  "2026-09-01": [
+   {
+    "start": "07:00",
+    "end": "07:59",
+    "brand": "카무트 효소",
+    "product": "골드카무트효소 11박스+파로 5봉",
+    "price": 172900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1104577423",
+    "slot_id": "45046",
+    "pgm": "[카무트 효소] 방송에서만 50% 반값 찬스!"
+   },
+   {
+    "start": "08:00",
+    "end": "08:59",
+    "brand": "산지애",
+    "product": "홍로 사과 5.4kg (2.7kg*2박스)",
+    "price": 79900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1092297884",
+    "slot_id": "45047",
+    "pgm": "[산지애] 1년만에 돌아온 홍로사과, 방송중에만 최저가"
+   },
+   {
+    "start": "09:00",
+    "end": "09:59",
+    "brand": "브루마스",
+    "product": "26FW 울 워킹화 여성 (울98%)",
+    "price": 59800,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1133072227",
+    "slot_id": "45048",
+    "pgm": "[브루마스] 26FW 최신상 최초공개+방송중 할인찬스"
+   },
+   {
+    "start": "09:00",
+    "end": "09:59",
+    "brand": "덴프스",
+    "product": "덴프스 LGG 덴마크 유산균이야기 6박스(12개월분)",
+    "price": 183000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=97883691",
+    "slot_id": "45049",
+    "pgm": "[덴프스] 덴마크유산균이야기 특급 찬스!"
+   },
+   {
+    "start": "10:00",
+    "end": "10:59",
+    "brand": "펠리체골드",
+    "product": "실버 925 글리터 클립체인 세트",
+    "price": 225420,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1129395030",
+    "slot_id": "45050",
+    "pgm": "[펠리체골드]가을맞이 역대급 혜택! 카드할인+적립금"
+   },
+   {
+    "start": "10:00",
+    "end": "10:59",
+    "brand": "코이",
+    "product": "NEW 고현정 단백질 리프팅 앰플 35ml 1+ 1 특별구성",
+    "price": 118000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1106041515",
+    "slot_id": "45051",
+    "pgm": "[코이] 방송에서만 15%할인!+적립금 10%"
+   },
+   {
+    "start": "11:00",
+    "end": "11:59",
+    "brand": "스케쳐스",
+    "product": "여성용 글라이드 스텝 프로 슬립인스 워킹화",
+    "price": 139000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1097682473",
+    "slot_id": "45052",
+    "pgm": "[스케쳐스] 26ss 인기라인 클리어런스 빅세일!"
+   },
+   {
+    "start": "11:00",
+    "end": "11:59",
+    "brand": "뷰",
+    "product": "유자 멜라토닝 세럼 30ml 2개 체험특가",
+    "price": 14900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1118407031",
+    "slot_id": "45053",
+    "pgm": "[뷰] 산뜻 여름 기미세럼 방송중 경품50명 2+1!"
+   },
+   {
+    "start": "12:00",
+    "end": "12:59",
+    "brand": "마이녹셀",
+    "product": "[총2L/GS1위]현대약품 독일산 맥주효모 로즈PDRN 탈모샴푸 대용량 1000ml 2개 (정가 100,000원)",
+    "price": 34900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1107351784",
+    "slot_id": "45054",
+    "pgm": "[마이녹셀]현대약품의 맥주효모샴푸 라이브 첫공개!"
+   },
+   {
+    "start": "13:00",
+    "end": "13:59",
+    "brand": "르네크루",
+    "product": "26FW 화이트캐시미어 100 하프 가디건",
+    "price": 129900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1130685562",
+    "slot_id": "45055",
+    "pgm": "[르네크루]TV보다, 26FW 최신상 선공개+최저가보장"
+   },
+   {
+    "start": "14:00",
+    "end": "14:59",
+    "brand": "지센",
+    "product": "서머 코튼 밴딩 숏 데님팬츠 LCDPQ524_BL",
+    "price": 35570,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1125788620",
+    "slot_id": "45056",
+    "pgm": "[지센] SS클리어런스&가을 신상 첫 공개!"
+   },
+   {
+    "start": "15:00",
+    "end": "15:59",
+    "brand": "에버콜라겐",
+    "product": "타임비오틴 GPH콜라겐 4개월분(4통)+10포 특별 추가구성",
+    "price": 140800,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1029147623",
+    "slot_id": "45057",
+    "pgm": "[뉴트리] 타임비오틴/지노마스터 외~ 방송중 최대혜택!"
+   },
+   {
+    "start": "16:00",
+    "end": "16:59",
+    "brand": "분트로이",
+    "product": "26FW 360스트레치 셔츠 2종[런칭 가격 79,900원]",
+    "price": 49900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1128106319",
+    "slot_id": "45058",
+    "pgm": "[분트로이]26FW 모바일라이브 선런칭 초특가!"
+   },
+   {
+    "start": "17:00",
+    "end": "17:59",
+    "brand": "고피자",
+    "product": "[GOPIZZA] 고피자 10팩 (불고기 3팩, 허니치즈 3팩, 페퍼로니 2팩, 포테이토앤베이컨 2팩)",
+    "price": 39900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1134187472",
+    "slot_id": "45059",
+    "pgm": "[고피자] 모바일라이브 단독! 10팩 39,900원"
+   },
+   {
+    "start": "18:00",
+    "end": "18:59",
+    "brand": "라플리",
+    "product": "26FW 핸드플리츠 블루종 재킷 [런칭 가격 149,900원]",
+    "price": 129900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1131696957",
+    "slot_id": "45060",
+    "pgm": "[라플리] 26 Fall 선런칭! GS 최초공개 최신상"
+   },
+   {
+    "start": "19:00",
+    "end": "19:59",
+    "brand": "에이지",
+    "product": "[26FW최신상]에이지투웨니스 골드볼륨샷 팩트 본품2+리필3+앰플",
+    "price": 99000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1134246291",
+    "slot_id": "45061",
+    "pgm": "[에이지] TV보다 먼저! 최신상  최초공개"
+   },
+   {
+    "start": "19:00",
+    "end": "19:59",
+    "brand": "산지애",
+    "product": "홍로 사과 5.4kg (2.7kg*2박스)",
+    "price": 79900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1092297884",
+    "slot_id": "45062",
+    "pgm": "[산지애] 1년만에 돌아온 홍로사과, 방송중에만 최저가"
+   },
+   {
+    "start": "20:00",
+    "end": "20:59",
+    "brand": "제이슨우",
+    "product": "26FW NEW Angela 캐시미어 홀가먼트 하프슬리브 터틀넥 3종",
+    "price": 79900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1128329431",
+    "slot_id": "45063",
+    "pgm": "[입고 또 입고 시즌3] NEW시즌! 모르간&제이슨우!"
+   },
+   {
+    "start": "20:00",
+    "end": "20:59",
+    "brand": "마이녹셀",
+    "product": "[총2L/GS1위]현대약품 독일산 맥주효모 로즈PDRN 탈모샴푸 대용량 1000ml 2개 (정가 100,000원)",
+    "price": 34900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1107351784",
+    "slot_id": "45064",
+    "pgm": "[마이녹셀]현대약품의 맥주효모샴푸 라이브 첫공개!"
+   },
+   {
+    "start": "21:00",
+    "end": "21:59",
+    "brand": "구찌",
+    "product": "GG 자카드 울 실크 스카프/머플러 165904 3G646 1000",
+    "price": 329990,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1132041590",
+    "slot_id": "45065",
+    "pgm": "[구찌 머플러] 방송중 할인+행사5% 즉시할인!"
+   },
+   {
+    "start": "22:00",
+    "end": "22:59",
+    "brand": "르네크루",
+    "product": "26FW 화이트캐시미어 100 하프 가디건",
+    "price": 129900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1130685562",
+    "slot_id": "45066",
+    "pgm": "[르네크루]TV보다, 26FW 최신상 선공개+최저가보장"
+   },
+   {
+    "start": "23:00",
+    "end": "23:59",
+    "brand": "메이필드호텔",
+    "product": "봉래헌 포기김치 9kg",
+    "price": 65900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1133166022",
+    "slot_id": "45067",
+    "pgm": "[메이필드 호텔 김치] 9kg 65,900원!"
+   }
+  ],
+  "2026-09-02": [
+   {
+    "start": "07:00",
+    "end": "07:59",
+    "brand": "험머",
+    "product": "남성 후드 탈부착 자켓 1종",
+    "price": 49000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1134192954",
+    "slot_id": "45068",
+    "pgm": "[험머] 후드자켓&아노락&시어서커셋업 특가!"
+   },
+   {
+    "start": "08:00",
+    "end": "08:59",
+    "brand": "깨끗한나라",
+    "product": "허브가든 데이지 30롤 3팩(총90롤)",
+    "price": 53900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1034479700",
+    "slot_id": "45069",
+    "pgm": "[깨끗한나라]GS 1등 화장지! 방송중에만 20% 할인"
+   },
+   {
+    "start": "09:00",
+    "end": "09:59",
+    "brand": "프리메로",
+    "product": "블루베리 리얼 100% 2박스 (1박스 30ml 10포) 1포당 블루베리 147알 함유",
+    "price": 39900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1123653253",
+    "slot_id": "45070",
+    "pgm": "[프리메로] 블루베리/토마토즙/레몬즙/올리브유 특가!"
+   },
+   {
+    "start": "09:00",
+    "end": "09:59",
+    "brand": "제이슨우",
+    "product": "26FW NEW Kaelin 어텀 세미 벌룬 크롭 팬츠 3종 [런칭 가격 79,900원]",
+    "price": 29950,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1117428656",
+    "slot_id": "45071",
+    "pgm": "[제이슨우] 26FW 쇼미보다 먼저! 최초공개"
+   },
+   {
+    "start": "10:00",
+    "end": "10:59",
+    "brand": "마데카",
+    "product": "마데카 골든앰플 대용량 본품 50ml 1 + 1",
+    "price": 19900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1120712916",
+    "slot_id": "45072",
+    "pgm": "[마데카] 하반기 단 한번 역대최저가"
+   },
+   {
+    "start": "10:00",
+    "end": "10:59",
+    "brand": "스튜디오디페",
+    "product": "26FW 레이어드 니트 원피스 2종[런칭 가격 89,900원]",
+    "price": 59900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1130685055",
+    "slot_id": "45073",
+    "pgm": "[스튜디오디페] 26FW최신상! 모라 최초공개상품까지!"
+   },
+   {
+    "start": "11:00",
+    "end": "11:59",
+    "brand": "칼로",
+    "product": "고주파 EMS 슬림메이커 프로+딥샷 바디 부스터젤",
+    "price": 198000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1134643231",
+    "slot_id": "45074",
+    "pgm": "[칼로EMS] SNS 화제의 슬림메이커 프로!"
+   },
+   {
+    "start": "11:00",
+    "end": "11:59",
+    "brand": "위닉스",
+    "product": "제습기 24L_DXWH248-PEK",
+    "price": 499000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1125224553",
+    "slot_id": "45075",
+    "pgm": "[위닉스 제습기] 방송중에만 5만원 할인 + 팬큘레이터"
+   },
+   {
+    "start": "12:00",
+    "end": "12:59",
+    "brand": "마데카",
+    "product": "마데카 골든앰플 대용량 본품 50ml 1 + 1",
+    "price": 19900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1120712916",
+    "slot_id": "45076",
+    "pgm": "[마데카] 앰플1+1 한병에 5천원? GS역대최저가"
+   },
+   {
+    "start": "13:00",
+    "end": "13:59",
+    "brand": "이연복 칠리새우",
+    "product": "이연복 칠리새우 3팩+칠리소스 3팩",
+    "price": 39900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1122319889",
+    "slot_id": "45077",
+    "pgm": "[이연복 칠리새우] 초특가 24,900원!"
+   },
+   {
+    "start": "14:00",
+    "end": "14:59",
+    "brand": "SJ와니",
+    "product": "에어울 판초 니트 베스트 1종 [런칭 가격 89,900원]",
+    "price": 49900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1088896515",
+    "slot_id": "45078",
+    "pgm": "[SJ와니] 클리어런스 초특가! 최대 73% 할인"
+   },
+   {
+    "start": "15:00",
+    "end": "15:59",
+    "brand": "헬렌스타인",
+    "product": "[헬렌스타인][2개 세트] 다이아퀼팅 양모베개 2P",
+    "price": 99000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1061707631",
+    "slot_id": "45079",
+    "pgm": "[헬렌스타인] 더위와 습기에 뽀송한 여름양모 균일가찬스"
+   },
+   {
+    "start": "16:00",
+    "end": "16:59",
+    "brand": "AT 캐리어",
+    "product": "아메리칸투어리스터 노블라이트 캐리어 3종 세트",
+    "price": 263200,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1020115882",
+    "slot_id": "45080",
+    "pgm": "[AT 캐리어] 방송중 8만원 할인 + 9종 구성!"
+   },
+   {
+    "start": "17:00",
+    "end": "17:59",
+    "brand": "마데카",
+    "product": "마데카 골든앰플 대용량 본품 50ml 1 + 1",
+    "price": 19900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1120712916",
+    "slot_id": "45081",
+    "pgm": "[마데카] 하반기 단 한번 역대최저가"
+   },
+   {
+    "start": "18:00",
+    "end": "18:59",
+    "brand": "쏘내추럴",
+    "product": "26FW 캐시미어 홀가먼트 V넥 니트 3종 [런칭 가격 79,900원]",
+    "price": 48930,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1129705164",
+    "slot_id": "45082",
+    "pgm": "[쏘내추럴] FW 최신상 방송중 15% 즉시할인"
+   },
+   {
+    "start": "19:00",
+    "end": "19:59",
+    "brand": "태.피.없",
+    "product": "이연복 뼈다귀탕 1.5kg 2팩",
+    "price": 29900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1128326944",
+    "slot_id": "45083",
+    "pgm": "[태.피.없] 이연복 뼈다귀탕 5천원 할인!"
+   },
+   {
+    "start": "19:00",
+    "end": "19:59",
+    "brand": "뷰",
+    "product": "레몬 포어리스 에센스 150ml 2개 체험특가",
+    "price": 15900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1134252920",
+    "slot_id": "45084",
+    "pgm": "[뷰]최신상 뷰 레몬 에센스 단 하루 이가격+경품찬스"
+   },
+   {
+    "start": "20:00",
+    "end": "20:59",
+    "brand": "코어 어센틱",
+    "product": "26FW 레이스 스웨트 3종",
+    "price": 47940,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1130085489",
+    "slot_id": "45085",
+    "pgm": "[코어]26FW 신상 미리보기! 방송에서만 10% 할인"
+   },
+   {
+    "start": "20:00",
+    "end": "20:59",
+    "brand": "에스까다스포츠",
+    "product": "에스카다스포츠 여성용 크링클 점퍼",
+    "price": 349000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1107901609",
+    "slot_id": "45086",
+    "pgm": "[에스까다스포츠] 모바일 첫 론칭! 얼리버드 단독 오픈"
+   },
+   {
+    "start": "21:00",
+    "end": "21:59",
+    "brand": "마데카",
+    "product": "마데카 골든앰플 대용량 본품 50ml 1 + 1",
+    "price": 19900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1120712916",
+    "slot_id": "45087",
+    "pgm": "[마데카] 하반기 단 한번 역대최저가"
+   },
+   {
+    "start": "22:00",
+    "end": "22:59",
+    "brand": "포지타노",
+    "product": "[페를레디솔레]포지타노 레몬즙 스틱 15포 x 4박스 (총 60포)",
+    "price": 90000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1132355817",
+    "slot_id": "45088",
+    "pgm": "[포지타노] 프리미엄 레몬사탕&레몬즙 임박특가찬스"
+   },
+   {
+    "start": "23:00",
+    "end": "23:59",
+    "brand": "휴롬",
+    "product": "요아이 초고속 파워블렌더 6종 패키지 YMB-232FWH",
+    "price": 47920,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1059627065",
+    "slot_id": "45089",
+    "pgm": "[휴롬 블렌더] 블렌더 6종이 4만원 대! 온라인최저가"
+   }
+  ],
+  "2026-09-03": [
+   {
+    "start": "07:00",
+    "end": "07:59",
+    "brand": "메디큐브",
+    "product": "메디큐브 최신상 디바이스  카드7%+적립10%",
+    "price": 269000,
+    "link": "https://m.gsshop.com/shop/mobileLive/pgm?pgmId=45090",
+    "slot_id": "45090",
+    "pgm": "[메디큐브] 최신상 물방울초음파 LDM 최초공개!"
+   },
+   {
+    "start": "08:00",
+    "end": "08:59",
+    "brand": "마데카 원데이",
+    "product": "2026 최신상 마데카 크림 에이징포커스 대용량 4통 & 최신상 멜라패드 2통 GS단독 초특가패키지",
+    "price": 79000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1132362077",
+    "slot_id": "45091",
+    "pgm": "[마데카 원데이] 초특급 패키지 마지막 방송!"
+   },
+   {
+    "start": "09:00",
+    "end": "09:59",
+    "brand": "AT 캐리어",
+    "product": "[AT]아메리칸투어리스터 오리진라이트 시즌2 수하물용 캐리어(+커버) (27인치)",
+    "price": 169000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1131681870",
+    "slot_id": "45092",
+    "pgm": "[AT 캐리어] 최신상 오리진라이트 시즌2 모바일 런칭"
+   },
+   {
+    "start": "09:00",
+    "end": "09:59",
+    "brand": "그레인온",
+    "product": "카사베르디 유기농 레드와인 비니거 500ml, 4개",
+    "price": 64510,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1104267564",
+    "slot_id": "45093",
+    "pgm": "[그레인온] 혈당 DOWN! 카사베르디 와인비니거 공개"
+   },
+   {
+    "start": "10:00",
+    "end": "10:59",
+    "brand": "찐친뷰티",
+    "product": "고현정 코이X찐친뷰티 단독혜택 7%카드+10%적립금",
+    "price": 256500,
+    "link": "https://m.gsshop.com/shop/mobileLive/pgm?pgmId=45094",
+    "slot_id": "45094",
+    "pgm": "[찐친뷰티] 코이 최신상 병당 역대 최저가 혜택!"
+   },
+   {
+    "start": "10:00",
+    "end": "10:59",
+    "brand": "덴프스",
+    "product": "덴프스 LGG 덴마크 유산균이야기 6박스(12개월분)",
+    "price": 183000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=97883691",
+    "slot_id": "45095",
+    "pgm": "[덴프스] 덴마크유산균이야기 특급 찬스!"
+   },
+   {
+    "start": "11:00",
+    "end": "11:59",
+    "brand": "마이크로킥보드",
+    "product": "[GS LIVE 1203] 미니 투고 디럭스 플러스 LED + 스쿠터 인형",
+    "price": 249000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1076742853",
+    "slot_id": "45096",
+    "pgm": "[마이크로킥보드] 단 하루 온라인 최저가 약속+사은품!"
+   },
+   {
+    "start": "11:00",
+    "end": "11:59",
+    "brand": "현대의료기 마사지베드",
+    "product": "현대의료기 EMS 마사지, 전신 안마베드 ~23%+사은품",
+    "price": 1791790,
+    "link": "https://m.gsshop.com/shop/mobileLive/pgm?pgmId=45097",
+    "slot_id": "45097",
+    "pgm": "[현대의료기 마사지베드] 런칭기념 방송중 23% 할인!"
+   },
+   {
+    "start": "12:00",
+    "end": "12:59",
+    "brand": "파로돈탁스",
+    "product": "[3종 택 1] 검케어 잇몸치약 100g x 4개 (잇몸케어 치약)",
+    "price": 26540,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1134512879",
+    "slot_id": "45098",
+    "pgm": "[오늘특가] 베베숲 물티슈,파로돈탁스 치약 온라인최저가"
+   },
+   {
+    "start": "13:00",
+    "end": "13:59",
+    "brand": "타파웨어",
+    "product": "타파웨어 베스트템 단 하루 특가+무료배송",
+    "price": 23900,
+    "link": "https://m.gsshop.com/shop/mobileLive/pgm?pgmId=45099",
+    "slot_id": "45099",
+    "pgm": "[타파웨어] 타파 브렌드데이 대특집!"
+   },
+   {
+    "start": "14:00",
+    "end": "14:59",
+    "brand": "깨끗한나라",
+    "product": "허브가든 데이지 30롤 3팩(총90롤)",
+    "price": 53900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1034479700",
+    "slot_id": "45100",
+    "pgm": "[깨끗한나라]GS 1등 화장지! 방송중에만 20% 할인"
+   },
+   {
+    "start": "15:00",
+    "end": "15:59",
+    "brand": "LG",
+    "product": "LG 에어컨/냉장고/노트북/공청기 카드7%+적립10%",
+    "price": 734700,
+    "link": "https://m.gsshop.com/shop/mobileLive/pgm?pgmId=45101",
+    "slot_id": "45101",
+    "pgm": "[LG] 20년 연속 1등 LG 통돌이 세탁기!"
+   },
+   {
+    "start": "16:00",
+    "end": "16:59",
+    "brand": "쿠쿠",
+    "product": "본사직영) 쿠쿠 미식 컬렉션 마스터셰프 트윈프레셔 밥솥 6인용 CRP-LHTAR0610FGI",
+    "price": 379630,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1134468425",
+    "slot_id": "45102",
+    "pgm": "[쿠쿠] 밥솥, 인덕션 | 오늘 하루 이 가격!"
+   },
+   {
+    "start": "16:00",
+    "end": "16:59",
+    "brand": "메이필드호텔",
+    "product": "봉래헌 포기김치 9kg",
+    "price": 65900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1133166022",
+    "slot_id": "45103",
+    "pgm": "[메이필드 호텔 김치] 9kg 65,900원!"
+   },
+   {
+    "start": "17:00",
+    "end": "17:59",
+    "brand": "산지애",
+    "product": "햇사과 8.1kg (2.7kg*3박스, 총 27~39과, 중과)",
+    "price": 99900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1134622533",
+    "slot_id": "45104",
+    "pgm": "[산지애] 가을 햇사과 홍로 초특가 찬스!"
+   },
+   {
+    "start": "17:00",
+    "end": "17:59",
+    "brand": "에버콜라겐",
+    "product": "에버콜라겐 x GS SHOP 모바일라이브 특집혜택",
+    "price": 247200,
+    "link": "https://m.gsshop.com/shop/mobileLive/pgm?pgmId=45105",
+    "slot_id": "45105",
+    "pgm": "[에버콜라겐] 오직 방송에서만 GS 단독 증정품 조건!"
+   },
+   {
+    "start": "18:00",
+    "end": "18:59",
+    "brand": "웰라쥬",
+    "product": "히알루론산 캡슐 앰플 시즌3 GS단독패키지 300회분",
+    "price": 409000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1102041424",
+    "slot_id": "45106",
+    "pgm": "[웰라쥬] 오직 방송에서만 2만원 추가할인! 최대혜택!"
+   },
+   {
+    "start": "18:00",
+    "end": "18:59",
+    "brand": "파로돈탁스",
+    "product": "[3종 택 1] 검케어 잇몸치약 100g x 4개 (잇몸케어 치약)",
+    "price": 26540,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1134512879",
+    "slot_id": "45107",
+    "pgm": "[오늘특가] 베베숲 물티슈,파로돈탁스 치약 온라인최저가"
+   },
+   {
+    "start": "19:00",
+    "end": "19:59",
+    "brand": "다우닝 소파",
+    "product": "[다우닝] 모바일라이브 방송중 상품권 5만원",
+    "price": 928000,
+    "link": "https://m.gsshop.com/shop/mobileLive/pgm?pgmId=45108",
+    "slot_id": "45108",
+    "pgm": "[다우닝 소파]가구는 딜데이에! 최대 8만원 상품권까지"
+   },
+   {
+    "start": "19:00",
+    "end": "19:59",
+    "brand": "모르간",
+    "product": "26FW 베이직 모달100 셔츠[런칭 가격 69,900원]",
+    "price": 47920,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1124126296",
+    "slot_id": "45109",
+    "pgm": "[모르간]26FW 그랜드 런칭! 최신상 앱할인10%!"
+   },
+   {
+    "start": "20:00",
+    "end": "20:59",
+    "brand": "신난다은",
+    "product": "20시 신난다은 단독구성 올록담 올리브3/글로3",
+    "price": 183000,
+    "link": "https://m.gsshop.com/shop/mobileLive/pgm?pgmId=45110",
+    "slot_id": "45110",
+    "pgm": "[신난다은] 올록담 단독 최저가! 방송중 적립금 20만"
+   },
+   {
+    "start": "20:00",
+    "end": "20:59",
+    "brand": "제이슨우",
+    "product": "26FW NEW Kaelin 어텀 세미 벌룬 크롭 팬츠 3종 [런칭 가격 79,900원]",
+    "price": 29950,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1117428656",
+    "slot_id": "45111",
+    "pgm": "[제이슨우] 26FW 쇼미보다 먼저! 최초공개"
+   },
+   {
+    "start": "21:00",
+    "end": "21:59",
+    "brand": "모큐락 플러스 탈모 예방 유산균",
+    "product": "[모발유산균] 모큐락 플러스 LB-P9 와이즈바이옴 4주분 + 모큐락 기능성 샴푸 1통",
+    "price": 69000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1132821728",
+    "slot_id": "45112",
+    "pgm": "[모큐락 플러스 탈모 예방 유산균] 모바일 단독 구성!"
+   },
+   {
+    "start": "21:00",
+    "end": "21:59",
+    "brand": "마이크로킥보드",
+    "product": "[GS LIVE 1203] 미니 투고 디럭스 플러스 LED + 스쿠터 인형",
+    "price": 249000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1076742853",
+    "slot_id": "45113",
+    "pgm": "[마이크로킥보드] 단 하루 온라인 최저가 약속+사은품!"
+   },
+   {
+    "start": "22:00",
+    "end": "22:59",
+    "brand": "찐친뷰티",
+    "product": "고현정 코이X찐친뷰티 단독혜택 7%카드+10%적립금",
+    "price": 256500,
+    "link": "https://m.gsshop.com/shop/mobileLive/pgm?pgmId=45114",
+    "slot_id": "45114",
+    "pgm": "[찐친뷰티] 코이 최신상 병당 역대 최저가 혜택!"
+   },
+   {
+    "start": "23:00",
+    "end": "23:59",
+    "brand": "파로돈탁스",
+    "product": "[3종 택 1] 검케어 잇몸치약 100g x 4개 (잇몸케어 치약)",
+    "price": 26540,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1134512879",
+    "slot_id": "45115",
+    "pgm": "[오늘특가] 베베숲 물티슈,파로돈탁스 치약 온라인최저가"
+   }
+  ],
+  "2026-09-04": [
+   {
+    "start": "07:00",
+    "end": "07:59",
+    "brand": "SJ와니",
+    "product": "에어울 판초 니트 베스트 1종 [런칭 가격 89,900원]",
+    "price": 49900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1088896515",
+    "slot_id": "45116",
+    "pgm": "[SJ와니] 클리어런스 초특가! 최대 73% 할인"
+   },
+   {
+    "start": "08:00",
+    "end": "08:59",
+    "brand": "스케쳐스",
+    "product": "26FW 최신상 여성용 릴랙스드 코지 슬립인스 워킹화",
+    "price": 129000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1116768061",
+    "slot_id": "45117",
+    "pgm": "[스케쳐스] 코지핏 슬립인스 방송중 10% 할인!"
+   },
+   {
+    "start": "09:00",
+    "end": "09:59",
+    "brand": "바로씀",
+    "product": "뽑아쓰는 3겹 키친타월 100매*9팩",
+    "price": 11900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1101874322",
+    "slot_id": "45118",
+    "pgm": "[바로씀] 키친타월&매직행주 단 하루 혜택!"
+   },
+   {
+    "start": "09:00",
+    "end": "09:59",
+    "brand": "에버콜라겐",
+    "product": "에버콜라겐 인앤업플러스 40주분 (4주*10병)  GPH 콜라겐",
+    "price": 247200,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1051506841",
+    "slot_id": "45119",
+    "pgm": "[에버콜라겐] 오직 방송에서만 GS 단독 증정품 조건!"
+   },
+   {
+    "start": "10:00",
+    "end": "10:59",
+    "brand": "제이슨우",
+    "product": "26FW NEW Kaelin 어텀 세미 벌룬 크롭 팬츠 3종 [런칭 가격 79,900원]",
+    "price": 29950,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1117428656",
+    "slot_id": "45120",
+    "pgm": "[제이슨우] 26FW 전격공개"
+   },
+   {
+    "start": "11:00",
+    "end": "11:59",
+    "brand": "위시",
+    "product": "[미국 직수입] 위시 ABC 매직 세럼 120ml* 3개",
+    "price": 198000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1134645723",
+    "slot_id": "45121",
+    "pgm": "[위시] 미국백화점 프리미엄 세럼 GS 첫 공개"
+   },
+   {
+    "start": "11:00",
+    "end": "11:59",
+    "brand": "코어 어센틱",
+    "product": "26FW 레이스 스웨트 3종",
+    "price": 47940,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1130085489",
+    "slot_id": "45122",
+    "pgm": "[코어]26FW 신상 미리보기! 방송에서만 10% 할인"
+   },
+   {
+    "start": "12:00",
+    "end": "12:59",
+    "brand": "오늘특가",
+    "product": "[신선연구소][GAP인증] 26년 햇 나주배 가정용 5kg 8-9과",
+    "price": 13210,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1005269403",
+    "slot_id": "45123",
+    "pgm": "[오늘특가] 멤버십 특가! 제철 나주 햇배"
+   },
+   {
+    "start": "13:00",
+    "end": "13:59",
+    "brand": "SJ와니",
+    "product": "에어울 판초 니트 베스트 1종 [런칭 가격 89,900원]",
+    "price": 49900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1088896515",
+    "slot_id": "45124",
+    "pgm": "[SJ와니] 클리어런스 초특가! 최대 73% 할인"
+   },
+   {
+    "start": "14:00",
+    "end": "14:59",
+    "brand": "깨끗한나라",
+    "product": "허브가든 데이지 30롤 3팩(총90롤)",
+    "price": 53900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1034479700",
+    "slot_id": "45125",
+    "pgm": "[깨끗한나라]GS 1등 화장지! 방송중에만 20% 할인"
+   },
+   {
+    "start": "15:00",
+    "end": "15:59",
+    "brand": "고피자",
+    "product": "[GOPIZZA] 고피자 10팩 (불고기 3팩, 허니치즈 3팩, 페퍼로니 2팩, 포테이토앤베이컨 2팩)",
+    "price": 39900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1134187472",
+    "slot_id": "45126",
+    "pgm": "[고피자] 모바일라이브 단독! 10팩 39,900원"
+   },
+   {
+    "start": "16:00",
+    "end": "16:59",
+    "brand": "쏘내추럴",
+    "product": "26FW 캐시미어 홀가먼트 V넥 니트 3종 [런칭 가격 79,900원]",
+    "price": 48930,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1129705164",
+    "slot_id": "45127",
+    "pgm": "[쏘내추럴] FW 최신상 방송중 15% 즉시할인"
+   },
+   {
+    "start": "17:00",
+    "end": "17:59",
+    "brand": "스케쳐스",
+    "product": "26FW 최신상 여성용 밥스스쿼드 슬립인스 워킹화",
+    "price": 119000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1116784915",
+    "slot_id": "45128",
+    "pgm": "[스케쳐스]26FW 밥스스쿼드 역대 최대혜택!"
+   },
+   {
+    "start": "18:00",
+    "end": "18:59",
+    "brand": "카무트 효소",
+    "product": "골드카무트효소 11박스+파로 5봉",
+    "price": 172900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1104577423",
+    "slot_id": "45129",
+    "pgm": "[카무트 효소] 방송에서만 50% 반값 찬스!"
+   },
+   {
+    "start": "19:00",
+    "end": "19:59",
+    "brand": "쏘울",
+    "product": "캐시 이중직 니트 스커트[런칭 가격89,900원]",
+    "price": 39900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1091484242",
+    "slot_id": "45130",
+    "pgm": "[모르간&쏘울&분트로이] 전상품 5만원 미만!"
+   },
+   {
+    "start": "19:00",
+    "end": "19:59",
+    "brand": "이연복 칠리새우",
+    "product": "이연복 칠리새우 3팩+칠리소스 3팩",
+    "price": 39900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1122319889",
+    "slot_id": "45131",
+    "pgm": "[이연복 칠리새우] 초특가 24,900원!"
+   },
+   {
+    "start": "20:00",
+    "end": "20:59",
+    "brand": "한국금거래소",
+    "product": "실버바 100g",
+    "price": 296690,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1084060391",
+    "slot_id": "45132",
+    "pgm": "[한국금거래소] 5%할인쿠폰+최대 무이자 15개월 혜택"
+   },
+   {
+    "start": "20:00",
+    "end": "20:59",
+    "brand": "코어 어센틱",
+    "product": "26FW 레이스 스웨트 3종",
+    "price": 47940,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1130085489",
+    "slot_id": "45133",
+    "pgm": "[코어]26FW 신상 미리보기! 방송에서만 10% 할인"
+   },
+   {
+    "start": "21:00",
+    "end": "21:59",
+    "brand": "교원투어",
+    "product": "전고객 5성급 힐튼호텔 오션뷰와 선택관광 없는 여행을 399,000원 균일가에",
+    "price": 399000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1135048438",
+    "slot_id": "45134",
+    "pgm": "[교원투어] 중국 연태 3일! 균일가 399,000원"
+   },
+   {
+    "start": "21:00",
+    "end": "21:59",
+    "brand": "산지애",
+    "product": "햇사과 8.1kg (2.7kg*3박스, 총 27~39과, 중과)",
+    "price": 99900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1134622533",
+    "slot_id": "45137",
+    "pgm": "[산지애] 가을 햇사과 홍로 초특가 찬스!"
+   },
+   {
+    "start": "22:00",
+    "end": "22:59",
+    "brand": "모르간",
+    "product": "26FW 베이직 모달100 셔츠[런칭 가격 69,900원]",
+    "price": 47920,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1124126296",
+    "slot_id": "45139",
+    "pgm": "[모르간]26FW 그랜드 런칭! 최신상 앱할인10%!"
+   },
+   {
+    "start": "23:00",
+    "end": "23:59",
+    "brand": "오늘특가",
+    "product": "[신선연구소][GAP인증] 26년 햇 나주배 가정용 5kg 8-9과",
+    "price": 13210,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1005269403",
+    "slot_id": "45140",
+    "pgm": "[오늘특가] 멤버십 특가! 제철 나주 햇배"
+   }
+  ],
+  "2026-09-05": [
+   {
+    "start": "07:00",
+    "end": "07:59",
+    "brand": "그레인온",
+    "product": "카사베르디 유기농 레드와인 비니거 500ml, 4개",
+    "price": 64510,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1104267564",
+    "slot_id": "45141",
+    "pgm": "[그레인온] 혈당 DOWN! 카사베르디 와인비니거 공개"
+   },
+   {
+    "start": "08:00",
+    "end": "08:59",
+    "brand": "덴프스",
+    "product": "덴프스 LGG 덴마크 유산균이야기 6박스(12개월분)",
+    "price": 183000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=97883691",
+    "slot_id": "45142",
+    "pgm": "[덴프스] 덴마크유산균이야기 특급 찬스!"
+   },
+   {
+    "start": "09:00",
+    "end": "09:59",
+    "brand": "마데카",
+    "product": "마데카 멜라토닝샷 앰플 대용량 6병 & 중용량 1병 & 최신상 멜라패드 1통 & 사은품 마스크팩 1박스",
+    "price": 149000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1134518530",
+    "slot_id": "45143",
+    "pgm": "[마데카]골든위크X오늘의 브랜드 역대 최저 체감가!"
+   },
+   {
+    "start": "09:00",
+    "end": "09:59",
+    "brand": "SJ와니",
+    "product": "에어울 판초 니트 베스트 1종 [런칭 가격 89,900원]",
+    "price": 49900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1088896515",
+    "slot_id": "45144",
+    "pgm": "[SJ와니] 클리어런스 초특가! 최대 73% 할인"
+   },
+   {
+    "start": "10:00",
+    "end": "10:59",
+    "brand": "뷰",
+    "product": "히알스파 모이스처 크림 50ml 2개 체험특가",
+    "price": 14900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1118408201",
+    "slot_id": "45145",
+    "pgm": "[VU]최신상 히알스파 크림 런칭! 단하루 70%OFF"
+   },
+   {
+    "start": "11:00",
+    "end": "11:59",
+    "brand": "하루틴",
+    "product": "리포좀 비타민C 프로 8+2박스+비타민C 스틱 2박스",
+    "price": 200000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1134624177",
+    "slot_id": "45146",
+    "pgm": "[하루틴] 비타민 방송중 초특가 세일"
+   },
+   {
+    "start": "11:00",
+    "end": "11:59",
+    "brand": "코어 어센틱",
+    "product": "26FW 레이스 스웨트 3종",
+    "price": 47940,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1130085489",
+    "slot_id": "45147",
+    "pgm": "[코어]26FW 신상 미리보기! 방송에서만 10% 할인"
+   },
+   {
+    "start": "12:00",
+    "end": "12:59",
+    "brand": "라삐아프",
+    "product": "라삐아프 26FW 실켓코튼 셔츠 2종(블랙 공통)(런칭 가격 69,900원)",
+    "price": 49900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1127664975",
+    "slot_id": "45148",
+    "pgm": "[라삐아프] 26FW 최신상으로만! 무료 교환반품 가능"
+   },
+   {
+    "start": "13:00",
+    "end": "13:59",
+    "brand": "에버콜라겐",
+    "product": "타임비오틴 GPH콜라겐 4개월분(4통)+10포 특별 추가구성",
+    "price": 140800,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1029147623",
+    "slot_id": "45149",
+    "pgm": "[뉴트리] 타임비오틴/지노마스터 외~ 방송중 최대혜택!"
+   },
+   {
+    "start": "14:00",
+    "end": "14:59",
+    "brand": "타파웨어",
+    "product": "스마트 주니어 키퍼 5KG",
+    "price": 78000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1047967850",
+    "slot_id": "45150",
+    "pgm": "[타파웨어] 타파 브렌드데이 대특집!"
+   },
+   {
+    "start": "15:00",
+    "end": "15:59",
+    "brand": "코어 어센틱",
+    "product": "26FW 레이스 스웨트 3종",
+    "price": 47940,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1130085489",
+    "slot_id": "45151",
+    "pgm": "[코어]26FW 신상 미리보기! 방송에서만 10% 할인"
+   },
+   {
+    "start": "16:00",
+    "end": "16:59",
+    "brand": "마데카",
+    "product": "마데카 멜라토닝샷 앰플 대용량 6병 & 중용량 1병 & 최신상 멜라패드 1통 & 사은품 마스크팩 1박스",
+    "price": 149000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1134518530",
+    "slot_id": "45152",
+    "pgm": "[마데카]골든위크X오늘의 브랜드 역대 최저 체감가!"
+   },
+   {
+    "start": "17:00",
+    "end": "17:59",
+    "brand": "한국금거래소",
+    "product": "실버바 100g",
+    "price": 296690,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1084060391",
+    "slot_id": "45153",
+    "pgm": "[한국금거래소] 5%할인쿠폰+최대 무이자 15개월 혜택"
+   },
+   {
+    "start": "18:00",
+    "end": "18:59",
+    "brand": "고피자",
+    "product": "[GOPIZZA] 고피자 10팩 (불고기 3팩, 허니치즈 3팩, 페퍼로니 2팩, 포테이토앤베이컨 2팩)",
+    "price": 39900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1134187472",
+    "slot_id": "45154",
+    "pgm": "[고피자] 모바일라이브 단독! 10팩 39,900원"
+   },
+   {
+    "start": "19:00",
+    "end": "19:59",
+    "brand": "스튜디오디페",
+    "product": "셔츠 블록 니트 [런칭 가격 59,900원]",
+    "price": 14900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1133385565",
+    "slot_id": "45155",
+    "pgm": "[패션아울렛]스튜디오디페 인기 간절기템, 방송중 빅세일"
+   },
+   {
+    "start": "19:00",
+    "end": "19:59",
+    "brand": "이연복 칠리새우",
+    "product": "이연복 칠리새우 3팩+칠리소스 3팩",
+    "price": 39900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1122319889",
+    "slot_id": "45156",
+    "pgm": "[이연복 칠리새우] 초특가 24,900원!"
+   },
+   {
+    "start": "20:00",
+    "end": "20:59",
+    "brand": "웰라쥬",
+    "product": "히알루론산 캡슐 앰플 시즌3 GS단독패키지 300회분",
+    "price": 409000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1102041424",
+    "slot_id": "45157",
+    "pgm": "[웰라쥬] 뷰티주말마켓 7%카드 할인+13%적립금!"
+   },
+   {
+    "start": "21:00",
+    "end": "21:59",
+    "brand": "르네크루",
+    "product": "26FW 단추포인트 니트 3종",
+    "price": 37990,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1131516122",
+    "slot_id": "45158",
+    "pgm": "[르네크루] TV보다, 26FW 신상 선공개+최저가"
+   },
+   {
+    "start": "21:00",
+    "end": "21:59",
+    "brand": "라플리",
+    "product": "26FW 핸드플리츠 블루종 재킷 [런칭 가격 149,900원]",
+    "price": 129900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1131696957",
+    "slot_id": "45159",
+    "pgm": "[라플리] 26 Fall 선런칭! GS 최초공개 최신상"
+   },
+   {
+    "start": "22:00",
+    "end": "22:59",
+    "brand": "에이지",
+    "product": "[26FW최신상]에이지투웨니스 골드볼륨샷 팩트 본품2+리필3+앰플",
+    "price": 99000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1134246291",
+    "slot_id": "45160",
+    "pgm": "[에이지] TV보다 먼저! 최신상  최초공개"
+   },
+   {
+    "start": "23:00",
+    "end": "23:59",
+    "brand": "분트로이",
+    "product": "26FW 360스트레치 셔츠 2종[런칭 가격 79,900원]",
+    "price": 49900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1128106319",
+    "slot_id": "45161",
+    "pgm": "[분트로이]26FW 모바일라이브 선런칭 초특가!"
+   }
+  ],
+  "2026-09-06": [
+   {
+    "start": "07:00",
+    "end": "07:59",
+    "brand": "SJ와니",
+    "product": "에어울 판초 니트 베스트 1종 [런칭 가격 89,900원]",
+    "price": 49900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1088896515",
+    "slot_id": "45162",
+    "pgm": "[SJ와니] 클리어런스 초특가! 최대 73% 할인"
+   },
+   {
+    "start": "08:00",
+    "end": "08:59",
+    "brand": "에버콜라겐",
+    "product": "에버콜라겐 인앤업플러스 40주분 (4주*10병)  GPH 콜라겐",
+    "price": 247200,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1051506841",
+    "slot_id": "45163",
+    "pgm": "[에버콜라겐] 오직 방송에서만 GS 단독 증정품 조건!"
+   },
+   {
+    "start": "09:00",
+    "end": "09:59",
+    "brand": "쏘내추럴",
+    "product": "26FW 스모킹 자수 블라우스",
+    "price": 39900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1127502006",
+    "slot_id": "45164",
+    "pgm": "[제이슨우X쏘내추럴X쏘울] 1시간 단독 전상품 15%!"
+   },
+   {
+    "start": "09:00",
+    "end": "09:59",
+    "brand": "AT 캐리어",
+    "product": "[AT]아메리칸투어리스터 오리진라이트 시즌2 수하물용 캐리어(+커버) (27인치)",
+    "price": 169000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1131681870",
+    "slot_id": "45165",
+    "pgm": "[AT 캐리어] 최신상 오리진라이트 시즌2 모바일 런칭"
+   },
+   {
+    "start": "10:00",
+    "end": "10:59",
+    "brand": "태.피.없",
+    "product": "[공식] 닌자 크리스피 에어프라이어(FN100KR)",
+    "price": 249900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1133740326",
+    "slot_id": "45166",
+    "pgm": "[태.피.없] 닌자 에어프라이어 온라인 최저가!"
+   },
+   {
+    "start": "11:00",
+    "end": "11:59",
+    "brand": "베라토",
+    "product": "24K순금 100년 황금산삼 골드바",
+    "price": 37100,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1094380763",
+    "slot_id": "45167",
+    "pgm": "[베라토] 나를위한 선물! 순금쥬얼리 특가전"
+   },
+   {
+    "start": "11:00",
+    "end": "11:59",
+    "brand": "카무트 효소",
+    "product": "골드카무트효소 11박스+파로 5봉",
+    "price": 172900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1104577423",
+    "slot_id": "45168",
+    "pgm": "[카무트 효소] 방송에서만 50% 반값 찬스!"
+   },
+   {
+    "start": "12:00",
+    "end": "12:59",
+    "brand": "엘로엘",
+    "product": "[빅] 엘로엘 파데프리 플러스 옐로우 빅 선쿠션 25g 본품2개+리필2개+클렌징티슈+퍼프2매 증정",
+    "price": 64710,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1121830376",
+    "slot_id": "45169",
+    "pgm": "[엘로엘] 썬쿠션 최대 66% 할인 방송중 경품 팡팡!"
+   },
+   {
+    "start": "13:00",
+    "end": "13:59",
+    "brand": "휴롬",
+    "product": "착즙기 H420 원액기 주서기 녹즙기",
+    "price": 424150,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1052720400",
+    "slot_id": "45170",
+    "pgm": "[휴롬착즙기] 오늘부터 건강루틴 리셋! 방송중 파격특가"
+   },
+   {
+    "start": "14:00",
+    "end": "14:59",
+    "brand": "메디큐브",
+    "product": "메디큐브 최신상 디바이스  카드7%+적립10%",
+    "price": 269000,
+    "link": "https://m.gsshop.com/shop/mobileLive/pgm?pgmId=45171",
+    "slot_id": "45171",
+    "pgm": "[메디큐브] 최신상 물방울초음파 LDM 최초공개!"
+   },
+   {
+    "start": "15:00",
+    "end": "15:59",
+    "brand": "알텐바흐",
+    "product": "디펜더스 프라이팬 인덕션 스테인레스 후라이팬 28팬",
+    "price": 113500,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1103147382",
+    "slot_id": "45172",
+    "pgm": "[알텐바흐] 셰프들의 선택! 팬,웍,밧드 최대 49%"
+   },
+   {
+    "start": "16:00",
+    "end": "16:59",
+    "brand": "구찌",
+    "product": "GG 자카드 울 실크 스카프/머플러 165904 3G646 1000",
+    "price": 329990,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1132041590",
+    "slot_id": "45173",
+    "pgm": "[구찌 머플러] 방송중 할인+행사5% 즉시할인!"
+   },
+   {
+    "start": "17:00",
+    "end": "17:59",
+    "brand": "모르간",
+    "product": "26FW 베이직 모달100 셔츠[런칭 가격 69,900원]",
+    "price": 47920,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1124126296",
+    "slot_id": "45174",
+    "pgm": "[모르간]26FW 그랜드 런칭! 최신상 앱할인10%!"
+   },
+   {
+    "start": "18:00",
+    "end": "18:59",
+    "brand": "뷰",
+    "product": "트러플 바이탈 세럼 150ml 2개 체험특가",
+    "price": 50000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1104752375",
+    "slot_id": "45175",
+    "pgm": "[뷰] 트러플 바이탈 세럼! 런칭 기념 원데이 혜택!"
+   },
+   {
+    "start": "19:00",
+    "end": "19:59",
+    "brand": "시스디자인",
+    "product": "[그레잇선데이] 시스디자인 LIVE 9/6(일) 저녁 7시_더블 사은품 특집",
+    "price": 2890660,
+    "link": "https://m.gsshop.com/shop/mobileLive/pgm?pgmId=45176",
+    "slot_id": "45176",
+    "pgm": "[시스디자인] 하루 24%쿠폰할인+카드7%+무료배송!"
+   },
+   {
+    "start": "19:00",
+    "end": "19:59",
+    "brand": "올레비다",
+    "product": "산도0.15 스페인 유기농 올리브유 스틱 6박스(10ml*72포) 최고스펙 올리브오일",
+    "price": 43900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1125386702",
+    "slot_id": "45177",
+    "pgm": "[올레비다] 유기농 올리브유 하루 1포! 방송중 할인"
+   },
+   {
+    "start": "20:00",
+    "end": "20:59",
+    "brand": "마데카",
+    "product": "마데카 멜라토닝샷 앰플 대용량 6병 & 중용량 1병 & 최신상 멜라패드 1통 & 사은품 마스크팩 1박스",
+    "price": 149000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1134518530",
+    "slot_id": "45178",
+    "pgm": "[마데카]골든위크X오늘의 브랜드 역대 최저 체감가!"
+   },
+   {
+    "start": "21:00",
+    "end": "21:59",
+    "brand": "제이슨우",
+    "product": "26FW Isabel 울100% 프릴 가디건 (3 COLORS)",
+    "price": 49900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1117012637",
+    "slot_id": "45179",
+    "pgm": "[제이슨우] 26FW 미리보기! 방송에서만 15% 할인"
+   },
+   {
+    "start": "21:00",
+    "end": "21:59",
+    "brand": "한국금거래소",
+    "product": "실버바 100g",
+    "price": 296690,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1084060391",
+    "slot_id": "45180",
+    "pgm": "[한국금거래소] 5%할인쿠폰+최대 무이자 15개월 혜택"
+   },
+   {
+    "start": "22:00",
+    "end": "22:59",
+    "brand": "금성침대",
+    "product": "[모바일라이브]금성침대X베드리움 단하루 빅세일, 사은품 100% 증정",
+    "price": 639200,
+    "link": "https://m.gsshop.com/shop/mobileLive/pgm?pgmId=45181",
+    "slot_id": "45181",
+    "pgm": "[금성침대] 단하루! 최대 20%할인+특별 사은품 까지"
+   },
+   {
+    "start": "23:00",
+    "end": "23:59",
+    "brand": "르네크루",
+    "product": "26FW 화이트캐시미어 100 하프 가디건",
+    "price": 129900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1130685562",
+    "slot_id": "45182",
+    "pgm": "[르네크루]TV보다, 26FW 최신상 선공개+최저가보장"
+   }
+  ],
+  "2026-09-07": [
+   {
+    "start": "07:00",
+    "end": "07:59",
+    "brand": "SJ와니",
+    "product": "에어울 판초 니트 베스트 1종 [런칭 가격 89,900원]",
+    "price": 49900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1088896515",
+    "slot_id": "45286",
+    "pgm": "[SJ와니] 클리어런스 초특가! 최대 73% 할인"
+   },
+   {
+    "start": "08:00",
+    "end": "08:59",
+    "brand": "그레인온",
+    "product": "카사베르디 유기농 레드와인 비니거 500ml, 4개",
+    "price": 64510,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1104267564",
+    "slot_id": "45287",
+    "pgm": "[그레인온] 혈당 DOWN! 카사베르디 와인비니거 공개"
+   },
+   {
+    "start": "09:00",
+    "end": "09:59",
+    "brand": "해운대암소갈비집",
+    "product": "양념갈비 2팩",
+    "price": 47610,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1134421821",
+    "slot_id": "45288",
+    "pgm": "[해운대암소갈비&불고기] 10%할인 빅찬스!"
+   },
+   {
+    "start": "09:00",
+    "end": "09:59",
+    "brand": "SJ와니",
+    "product": "에어울 판초 니트 베스트 1종 [런칭 가격 89,900원]",
+    "price": 49900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1088896515",
+    "slot_id": "45289",
+    "pgm": "[SJ와니] 클리어런스 초특가! 최대 73% 할인"
+   },
+   {
+    "start": "10:00",
+    "end": "10:59",
+    "brand": "테팔",
+    "product": "인덕션 SS 티타늄3X 퍼펙트 레지스트 후라이팬 20cm(+설거지 워싱바 증정)",
+    "price": 35150,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1101201604",
+    "slot_id": "45290",
+    "pgm": "[테팔] 오늘 하루 이 가격, 이 혜택! 테팔 DAY"
+   },
+   {
+    "start": "10:00",
+    "end": "10:59",
+    "brand": "웰라쥬",
+    "product": "NEW 웰라쥬 히알루론산 동결건조 캡슐 앰플 시즌4 최신상",
+    "price": 289000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1097069943",
+    "slot_id": "45291",
+    "pgm": "[웰라쥬] 시즌4 앰플 하나더 구성 전격 오픈!"
+   },
+   {
+    "start": "11:00",
+    "end": "11:59",
+    "brand": "이연복 누룽지탕",
+    "product": "이연복셰프 해물 누룽지탕 2팩 (소스/누룽지/해산물야채모둠)",
+    "price": 36900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1134551562",
+    "slot_id": "45292",
+    "pgm": "[이연복 누룽지탕] 무려 3년만의 업그레이드 귀환!"
+   },
+   {
+    "start": "11:00",
+    "end": "11:59",
+    "brand": "SJ와니",
+    "product": "에어울 판초 니트 베스트 1종 [런칭 가격 89,900원]",
+    "price": 49900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1088896515",
+    "slot_id": "45293",
+    "pgm": "[SJ와니] 클리어런스 초특가! 최대 73% 할인"
+   },
+   {
+    "start": "12:00",
+    "end": "12:59",
+    "brand": "오늘특가",
+    "product": "내게담다 선물세트 쑥스테라 호박인절미",
+    "price": 29900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1135281292",
+    "slot_id": "45294",
+    "pgm": "[오늘특가] 추석특집 내게담다 떡선물세트 방송중 이가격"
+   },
+   {
+    "start": "13:00",
+    "end": "13:59",
+    "brand": "카무트 효소",
+    "product": "골드카무트효소 11박스+파로 5봉",
+    "price": 172900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1104577423",
+    "slot_id": "45295",
+    "pgm": "[카무트 효소] 방송에서만 50% 반값 찬스!"
+   },
+   {
+    "start": "14:00",
+    "end": "14:59",
+    "brand": "바로씀",
+    "product": "뽑아쓰는 3겹 키친타월 100매*9팩",
+    "price": 11900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1101874322",
+    "slot_id": "45296",
+    "pgm": "[바로씀] 키친타월&매직행주 단 하루 혜택!"
+   },
+   {
+    "start": "15:00",
+    "end": "15:59",
+    "brand": "고피자",
+    "product": "[GOPIZZA] 고피자 10팩 (불고기 3팩, 허니치즈 3팩, 페퍼로니 2팩, 포테이토앤베이컨 2팩)",
+    "price": 39900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1134187472",
+    "slot_id": "45297",
+    "pgm": "[고피자] 모바일라이브 단독! 10팩 39,900원"
+   },
+   {
+    "start": "16:00",
+    "end": "16:59",
+    "brand": "타파웨어",
+    "product": "스마트 주니어 키퍼 5KG",
+    "price": 78000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1047967850",
+    "slot_id": "45298",
+    "pgm": "[타파웨어] 타파 브렌드데이 대특집!"
+   },
+   {
+    "start": "17:00",
+    "end": "17:59",
+    "brand": "제이슨우",
+    "product": "26FW Isabel 울100% 프릴 가디건 (3 COLORS)",
+    "price": 49900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1117012637",
+    "slot_id": "45299",
+    "pgm": "[제이슨우] 26FW 미리보기! 방송에서만 15% 할인"
+   },
+   {
+    "start": "18:00",
+    "end": "18:59",
+    "brand": "코어 어센틱",
+    "product": "26FW 레이스 스웨트 3종",
+    "price": 47940,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1130085489",
+    "slot_id": "45300",
+    "pgm": "[코어]26FW 신상 미리보기! 방송에서만 10% 할인"
+   },
+   {
+    "start": "19:00",
+    "end": "19:59",
+    "brand": "김영주",
+    "product": "여성 골프웨어 스판 9부 배기 팬츠",
+    "price": 23200,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1053337758",
+    "slot_id": "45301",
+    "pgm": "[김영주&빌트모아] 골프웨어 온라인 최저가 약속!"
+   },
+   {
+    "start": "19:00",
+    "end": "19:59",
+    "brand": "덴프스",
+    "product": "덴프스 LGG 덴마크 유산균이야기 6박스(12개월분)",
+    "price": 183000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=97883691",
+    "slot_id": "45302",
+    "pgm": "[덴프스] 덴마크유산균이야기 특급 찬스!"
+   },
+   {
+    "start": "20:00",
+    "end": "20:59",
+    "brand": "엔니튜드",
+    "product": "26FW 하프 니트 4종",
+    "price": 47920,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1129232032",
+    "slot_id": "45303",
+    "pgm": "[라벨톡X엔니튜드] MD가 직접 말하는 앤니튜드 모든것"
+   },
+   {
+    "start": "20:00",
+    "end": "20:59",
+    "brand": "산지애",
+    "product": "햇사과 8.1kg (2.7kg*3박스, 총 27~39과, 중과)",
+    "price": 99900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1134622533",
+    "slot_id": "45304",
+    "pgm": "[산지애] 가을 햇사과 홍로 초특가 찬스!"
+   },
+   {
+    "start": "21:00",
+    "end": "21:59",
+    "brand": "에이지",
+    "product": "[26FW최신상]에이지투웨니스 골드볼륨샷 팩트 본품2+리필3+앰플",
+    "price": 99000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1134246291",
+    "slot_id": "45305",
+    "pgm": "[에이지] 최신상 골드 볼륨샷 공개!"
+   },
+   {
+    "start": "22:00",
+    "end": "22:59",
+    "brand": "스케쳐스",
+    "product": "26FW 최신상 여성용 릴랙스드 코지 슬립인스 워킹화",
+    "price": 129000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1116768061",
+    "slot_id": "45306",
+    "pgm": "[스케쳐스] 코지핏 슬립인스 방송중 10% 할인!"
+   },
+   {
+    "start": "23:00",
+    "end": "23:59",
+    "brand": "카무트 효소",
+    "product": "골드카무트효소 11박스+파로 5봉",
+    "price": 172900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1104577423",
+    "slot_id": "45307",
+    "pgm": "[카무트 효소] 방송에서만 50% 반값 찬스!"
+   }
+  ],
+  "2026-09-08": [
+   {
+    "start": "07:00",
+    "end": "07:59",
+    "brand": "카무트 효소",
+    "product": "골드카무트효소 11박스+파로 5봉",
+    "price": 172900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1104577423",
+    "slot_id": "45308",
+    "pgm": "[카무트 효소] 방송에서만 50% 반값 찬스!"
+   },
+   {
+    "start": "08:00",
+    "end": "08:59",
+    "brand": "브루마스",
+    "product": "26FW 울 워킹화 여성 (울98%)",
+    "price": 59800,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1133072227",
+    "slot_id": "45309",
+    "pgm": "[브루마스] 26FW 최신상 최초공개+방송중 할인찬스"
+   },
+   {
+    "start": "09:00",
+    "end": "09:59",
+    "brand": "정관장",
+    "product": "[GS ONLY]정관장 홍삼정 마일드 센스 3박스",
+    "price": 129000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1134449366",
+    "slot_id": "45310",
+    "pgm": "[정관장] GS단독조건! 단 하루 박스당 3만원대"
+   },
+   {
+    "start": "09:00",
+    "end": "09:59",
+    "brand": "고피자",
+    "product": "[GOPIZZA] 고피자 10팩 (불고기 3팩, 허니치즈 3팩, 페퍼로니 2팩, 포테이토앤베이컨 2팩)",
+    "price": 39900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1134187472",
+    "slot_id": "45311",
+    "pgm": "[고피자] 모바일라이브 단독! 10팩 39,900원"
+   },
+   {
+    "start": "10:00",
+    "end": "10:59",
+    "brand": "라이브박스",
+    "product": "브이스팀 진공스팀다리미",
+    "price": 159000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1135269387",
+    "slot_id": "45312",
+    "pgm": "[라이브박스 스팀다리미] 런칭 기념 최저가! 적립금까지"
+   },
+   {
+    "start": "10:00",
+    "end": "10:59",
+    "brand": "제이슨우",
+    "product": "26FW Isabel 울100% 프릴 가디건 (3 COLORS)",
+    "price": 49900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1117012637",
+    "slot_id": "45313",
+    "pgm": "[제이슨우] 26FW 미리보기! 방송에서만 15% 할인"
+   },
+   {
+    "start": "11:00",
+    "end": "11:59",
+    "brand": "쏘울",
+    "product": "26FW 멜팅 캐시 100 니트 숄 머플러 [런칭 가격 119,900원]",
+    "price": 84920,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1133314362",
+    "slot_id": "45314",
+    "pgm": "[쏘울] 26F/W 최초공개! 방송에서만 이가격"
+   },
+   {
+    "start": "11:00",
+    "end": "11:59",
+    "brand": "제메이스",
+    "product": "1번) [제메이스] 실버925 모링가 컷팅 클립 목걸이 + 팔찌 세트",
+    "price": 498000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1132152720",
+    "slot_id": "45315",
+    "pgm": "[제메이스] 모바일라이브 전격 공개 특집!"
+   },
+   {
+    "start": "12:00",
+    "end": "12:59",
+    "brand": "오늘특가",
+    "product": "[GS ONLY] 안국건강 아이원 루테인지아잔틴미니 90캡슐 1박스(3개월분)",
+    "price": 15900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=37244534",
+    "slot_id": "45316",
+    "pgm": "[오늘특가]안국건강 루테인 3개월 13,900원"
+   },
+   {
+    "start": "13:00",
+    "end": "13:59",
+    "brand": "글라스락",
+    "product": "클래식 정사각 10조 세트 (퍼플/화이트/옐로우)",
+    "price": 56200,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1134111579",
+    "slot_id": "45317",
+    "pgm": "[오늘특가] 글라스락 온라인 최저가 약속!"
+   },
+   {
+    "start": "14:00",
+    "end": "14:59",
+    "brand": "깨끗한나라",
+    "product": "허브가든 데이지 30롤 3팩(총90롤)",
+    "price": 53900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1034479700",
+    "slot_id": "45318",
+    "pgm": "[깨끗한나라]GS 1등 화장지! 방송중에만 20% 할인"
+   },
+   {
+    "start": "15:00",
+    "end": "15:59",
+    "brand": "지센",
+    "product": "서머 코튼 밴딩 숏 데님팬츠 LCDPQ524_BL",
+    "price": 35570,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1125788620",
+    "slot_id": "45319",
+    "pgm": "[지센] SS클리어런스&가을 신상 첫 공개!"
+   },
+   {
+    "start": "16:00",
+    "end": "16:59",
+    "brand": "뷰",
+    "product": "밀크 모이스처 클렌저 150ml 2개 구성 체험특가",
+    "price": 15900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1120629153",
+    "slot_id": "45320",
+    "pgm": "[뷰클렌저] 모이스처 클렌저 최대 64% 할인"
+   },
+   {
+    "start": "17:00",
+    "end": "17:59",
+    "brand": "쿠쿠",
+    "product": "마스터셰프 트윈프레셔 사일런스 어반 10인용 CRP-UT1010FGW/FGG",
+    "price": 375000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1085860061",
+    "slot_id": "45321",
+    "pgm": "[쿠쿠] 사일런스 어반 특가! 전고객 스텐냄비 사은품"
+   },
+   {
+    "start": "18:00",
+    "end": "18:59",
+    "brand": "에버콜라겐",
+    "product": "에버콜라겐 인앤업플러스 40주분 (4주*10병)  GPH 콜라겐",
+    "price": 247200,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1051506841",
+    "slot_id": "45322",
+    "pgm": "[에버콜라겐] 오직 방송에서만 GS 단독 증정품 조건!"
+   },
+   {
+    "start": "19:00",
+    "end": "19:59",
+    "brand": "정관장",
+    "product": "[GS ONLY]정관장 홍삼정 마일드 센스 3박스",
+    "price": 129000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1134449366",
+    "slot_id": "45323",
+    "pgm": "[정관장] GS단독조건! 단 하루 박스당 3만원대!"
+   },
+   {
+    "start": "19:00",
+    "end": "19:59",
+    "brand": "산지애",
+    "product": "햇사과 8.1kg (2.7kg*3박스, 총 27~39과, 중과)",
+    "price": 99900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1134622533",
+    "slot_id": "45324",
+    "pgm": "[산지애] 가을 햇사과 홍로 초특가 찬스!"
+   },
+   {
+    "start": "20:00",
+    "end": "20:59",
+    "brand": "코어 어센틱",
+    "product": "26FW 하이넥 FAUX 레더 블루종 [런칭 가격 99,900원]",
+    "price": 63920,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1130178987",
+    "slot_id": "45325",
+    "pgm": "[입고 또 입고 시즌3] 코어&라삐아프 베스트 공개!"
+   },
+   {
+    "start": "20:00",
+    "end": "20:59",
+    "brand": "이지듀",
+    "product": "최신상 메쉬쿠션 본품18g*1개 + 리필18g*2개 + 시카겔패치1박스(4매입)",
+    "price": 79000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1127500502",
+    "slot_id": "45326",
+    "pgm": "[이지듀] 굿바이 썸머! 오직 방송에서만 이 조건!"
+   },
+   {
+    "start": "21:00",
+    "end": "21:59",
+    "brand": "위시",
+    "product": "[미국 직수입] 위시 ABC 매직 세럼 120ml* 3개",
+    "price": 198000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1134645723",
+    "slot_id": "45327",
+    "pgm": "[위시] 미국백화점 프리미엄 세럼 GS 첫 공개"
+   },
+   {
+    "start": "22:00",
+    "end": "22:59",
+    "brand": "오늘특가",
+    "product": "[GS ONLY] 안국건강 아이원 루테인지아잔틴미니 90캡슐 1박스(3개월분)",
+    "price": 15900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=37244534",
+    "slot_id": "45328",
+    "pgm": "[오늘특가]안국건강 루테인 3개월 13,900원"
+   },
+   {
+    "start": "23:00",
+    "end": "23:59",
+    "brand": "정관장",
+    "product": "[GS ONLY]정관장 홍삼정 마일드 센스 3박스",
+    "price": 129000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1134449366",
+    "slot_id": "45329",
+    "pgm": "[정관장] GS단독조건! 단 하루 박스당 3만원대"
+   }
+  ],
+  "2026-09-09": [
+   {
+    "start": "07:00",
+    "end": "07:59",
+    "brand": "라이필",
+    "product": "더마콜라겐 시그니처RN 초저분자 어린콜라겐 4병 + 와인비니거 4박스",
+    "price": 129000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1133081119",
+    "slot_id": "45330",
+    "pgm": "[라이필] 최신상 더마콜라겐 방송에서만 최대혜택!"
+   },
+   {
+    "start": "08:00",
+    "end": "08:59",
+    "brand": "뷰",
+    "product": "트러플 바이탈 세럼 150ml 2개 체험특가",
+    "price": 50000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1104752375",
+    "slot_id": "45331",
+    "pgm": "[뷰] 트러플 바이탈 세럼! 원데이 혜택!"
+   },
+   {
+    "start": "09:00",
+    "end": "09:59",
+    "brand": "센트룸",
+    "product": "[모바일라이브] 센트룸 추석 명절 선물 특가전",
+    "price": 119000,
+    "link": "https://m.gsshop.com/shop/mobileLive/pgm?pgmId=45332",
+    "slot_id": "45332",
+    "pgm": "[센트룸] 세계판매1위 온가족 비타민! 방송중 최대혜택"
+   },
+   {
+    "start": "09:00",
+    "end": "09:59",
+    "brand": "해운대암소갈비집",
+    "product": "양념갈비 2팩",
+    "price": 47610,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1134421821",
+    "slot_id": "45333",
+    "pgm": "[해운대암소갈비&불고기] 10%할인 빅찬스!"
+   },
+   {
+    "start": "10:00",
+    "end": "10:59",
+    "brand": "종가",
+    "product": "알뜰맘 포기김치 10kg",
+    "price": 61900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=14281471",
+    "slot_id": "45334",
+    "pgm": "[태.피.없] 종가 사상 최초! 20% 쿠폰! 최저가!"
+   },
+   {
+    "start": "10:00",
+    "end": "10:59",
+    "brand": "그레인온",
+    "product": "카사베르디 유기농 레드와인 비니거 500ml, 4개",
+    "price": 64510,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1104267564",
+    "slot_id": "45335",
+    "pgm": "[그레인온] 혈당 DOWN! 카사베르디 와인비니거 공개"
+   },
+   {
+    "start": "11:00",
+    "end": "11:59",
+    "brand": "르네크루",
+    "product": "26FW 레이스 시어 풀오버 3종 [런칭 가격 69,900원]",
+    "price": 39900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1130661886",
+    "slot_id": "45336",
+    "pgm": "[르네크루] GS단독 방송에서만 이 가격!"
+   },
+   {
+    "start": "11:00",
+    "end": "11:59",
+    "brand": "라플리",
+    "product": "26FW 핸드플리츠 블루종 재킷 [런칭 가격 149,900원]",
+    "price": 129900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1131696957",
+    "slot_id": "45337",
+    "pgm": "[라플리] 26 Fall 최신상!"
+   },
+   {
+    "start": "12:00",
+    "end": "12:59",
+    "brand": "오늘특가",
+    "product": "[글래드]매직랩 일반 2개+늘어나는 매직백 냉동 중형 (15매) 1개",
+    "price": 20900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1132014476",
+    "slot_id": "45338",
+    "pgm": "[오늘특가] 글래드 매직랩 & 플로캄 디퓨저 초특가!"
+   },
+   {
+    "start": "13:00",
+    "end": "13:59",
+    "brand": "깨끗한나라",
+    "product": "순수 프리미엄 30m 30롤 2팩 (총60롤)",
+    "price": 33210,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1105253018",
+    "slot_id": "45339",
+    "pgm": "[깨끗한나라] GS1등 화장지 방송중에만 초특가 찬스!"
+   },
+   {
+    "start": "14:00",
+    "end": "14:59",
+    "brand": "르네크루",
+    "product": "26FW 단추포인트 니트 3종",
+    "price": 37990,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1131516122",
+    "slot_id": "45340",
+    "pgm": "[르네크루] 26FW 신상 최저가"
+   },
+   {
+    "start": "15:00",
+    "end": "15:59",
+    "brand": "올레비다",
+    "product": "산도0.15 스페인 유기농 올리브유 스틱 6박스(10ml*72포) 최고스펙 올리브오일",
+    "price": 43900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1125386702",
+    "slot_id": "45341",
+    "pgm": "[올레비다] 유기농 올리브유 하루 1포! 방송중 할인"
+   },
+   {
+    "start": "16:00",
+    "end": "16:59",
+    "brand": "금성침대",
+    "product": "[모바일라이브]금성침대X베드리움 단하루 빅세일, 사은품 100% 증정",
+    "price": 639200,
+    "link": "https://m.gsshop.com/shop/mobileLive/pgm?pgmId=45342",
+    "slot_id": "45342",
+    "pgm": "[금성침대] 단하루! 최대 20%할인+특별 사은품 까지"
+   },
+   {
+    "start": "17:00",
+    "end": "17:59",
+    "brand": "종가",
+    "product": "알뜰맘 포기김치 10kg",
+    "price": 61900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=14281471",
+    "slot_id": "45343",
+    "pgm": "[다시보기태.피.없]종가 사상최초! 20%쿠폰! 최저가",
+    "rerun": true
+   },
+   {
+    "start": "18:00",
+    "end": "18:59",
+    "brand": "",
+    "product": "[글래드]매직랩 일반 2개+늘어나는 매직백 냉동 중형 (15매) 1개",
+    "price": 20900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1132014476",
+    "slot_id": "45344",
+    "pgm": "[다시보기 오늘특가]글래드 매직랩&플로캄디퓨저 초특가!",
+    "rerun": true
+   },
+   {
+    "start": "19:00",
+    "end": "19:59",
+    "brand": "해피콜",
+    "product": "국내생산 오닉스 다이아몬드코팅 인덕션 프라이팬 24cm",
+    "price": 20900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1126756767",
+    "slot_id": "45345",
+    "pgm": "[해피콜] 추석맞이 주방용품 총출동"
+   },
+   {
+    "start": "19:00",
+    "end": "19:59",
+    "brand": "해운대암소갈비집",
+    "product": "양념갈비 2팩",
+    "price": 47610,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1134421821",
+    "slot_id": "45346",
+    "pgm": "[해운대암소갈비&불고기] 10%할인 빅찬스!"
+   },
+   {
+    "start": "20:00",
+    "end": "20:59",
+    "brand": "오야니",
+    "product": "[오야니]26FW 보트 토트 ODFBTT15",
+    "price": 202320,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1133798570",
+    "slot_id": "45347",
+    "pgm": "[오야니] 가을특집! 단독신상품&베스트 아이템!"
+   },
+   {
+    "start": "20:00",
+    "end": "20:59",
+    "brand": "모르간",
+    "product": "26FW 베이직 모달100 셔츠[런칭 가격 69,900원]",
+    "price": 47920,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1124126296",
+    "slot_id": "45348",
+    "pgm": "[모르간]26FW 최신상 앱할인10%!"
+   },
+   {
+    "start": "21:00",
+    "end": "21:59",
+    "brand": "고피자",
+    "product": "[GOPIZZA] 고피자 10팩 (불고기 3팩, 허니치즈 3팩, 페퍼로니 2팩, 포테이토앤베이컨 2팩)",
+    "price": 39900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1134187472",
+    "slot_id": "45349",
+    "pgm": "[고피자] 모바일라이브 단독! 10팩 39,900원"
+   },
+   {
+    "start": "22:00",
+    "end": "22:59",
+    "brand": "에이지",
+    "product": "[26FW최신상]에이지투웨니스 골드볼륨샷 팩트 본품2+리필3+앰플",
+    "price": 99000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1134246291",
+    "slot_id": "45350",
+    "pgm": "[에이지] 최신상 전격 공개!"
+   },
+   {
+    "start": "23:00",
+    "end": "23:59",
+    "brand": "덴프스",
+    "product": "덴프스 LGG 덴마크 유산균이야기 6박스(12개월분)",
+    "price": 183000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=97883691",
+    "slot_id": "45351",
+    "pgm": "[덴프스] 덴마크유산균이야기 특급 찬스!"
+   }
+  ],
+  "2026-09-10": [
+   {
+    "start": "07:00",
+    "end": "07:59",
+    "brand": "카무트 효소",
+    "product": "골드카무트효소 11박스+파로 5봉",
+    "price": 172900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1104577423",
+    "slot_id": "45352",
+    "pgm": "[카무트 효소] 방송에서만 50% 반값 찬스!"
+   },
+   {
+    "start": "08:00",
+    "end": "08:59",
+    "brand": "베라토",
+    "product": "베라토 24K순금 샤인 골든볼 천연원석 물고기 팔찌",
+    "price": 73500,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1132753223",
+    "slot_id": "45353",
+    "pgm": "[베라토] 가을맞이 24K 순금 컬렉션 충격 할인!"
+   },
+   {
+    "start": "09:00",
+    "end": "09:59",
+    "brand": "에스트라",
+    "product": "에스트라 모바일라이브",
+    "price": 99000,
+    "link": "https://m.gsshop.com/shop/mobileLive/pgm?pgmId=45354",
+    "slot_id": "45354",
+    "pgm": "[에스트라] 9월 단 한 번 최다구성+최저가 찬스!"
+   },
+   {
+    "start": "09:00",
+    "end": "09:59",
+    "brand": "타파웨어",
+    "product": "스마트 주니어 키퍼 5KG",
+    "price": 78000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1047967850",
+    "slot_id": "45355",
+    "pgm": "[타파웨어] 타파 브렌드데이 대특집!"
+   },
+   {
+    "start": "10:00",
+    "end": "10:59",
+    "brand": "찐친뷰티",
+    "product": "헤라X찐친뷰티 NEW 글로우 파우더 런칭",
+    "price": 47700,
+    "link": "https://m.gsshop.com/shop/mobileLive/pgm?pgmId=45356",
+    "slot_id": "45356",
+    "pgm": "[찐친뷰티] 헤라 블랙쿠션&NEW 글로우 파우더 공개!"
+   },
+   {
+    "start": "10:00",
+    "end": "10:59",
+    "brand": "산지애",
+    "product": "햇사과 8.1kg (2.7kg*3박스, 총 27~39과, 중과)",
+    "price": 99900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1134622533",
+    "slot_id": "45357",
+    "pgm": "[산지애] 가을 햇사과 홍로 초특가 찬스!"
+   },
+   {
+    "start": "11:00",
+    "end": "11:59",
+    "brand": "비에날씬",
+    "product": "비에날씬 1등 다이어트 유산균 10%추가 쿠폰",
+    "price": 338400,
+    "link": "https://m.gsshop.com/shop/mobileLive/pgm?pgmId=45358",
+    "slot_id": "45358",
+    "pgm": "[비에날씬] 판타지추석특집! 추석전 다이어트유산균!"
+   },
+   {
+    "start": "11:00",
+    "end": "11:59",
+    "brand": "종가",
+    "product": "알뜰맘 포기김치 10kg",
+    "price": 61900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=14281471",
+    "slot_id": "45359",
+    "pgm": "[태.피.없] 종가 사상 최초! 20% 쿠폰! 최저가!"
+   },
+   {
+    "start": "12:00",
+    "end": "12:59",
+    "brand": "라네즈",
+    "product": "래디언씨 크림 30ml+10ml",
+    "price": 32000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=56608129",
+    "slot_id": "45360",
+    "pgm": "[오늘특가] 라네즈 래디언씨크림 전무후무 파격가"
+   },
+   {
+    "start": "13:00",
+    "end": "13:59",
+    "brand": "빈폴",
+    "product": "빈폴레이디스 단독 라이브 베스트 상품 +최대쿠폰",
+    "price": 84550,
+    "link": "https://m.gsshop.com/shop/mobileLive/pgm?pgmId=45361",
+    "slot_id": "45361",
+    "pgm": "[빈폴] FW 캐주얼 가디건~패딩까지, 최대 66%할인"
+   },
+   {
+    "start": "13:00",
+    "end": "13:59",
+    "brand": "LG",
+    "product": "LG 에어컨/냉장고/노트북/공청기 카드7%+적립10%",
+    "price": 2587200,
+    "link": "https://m.gsshop.com/shop/mobileLive/pgm?pgmId=45362",
+    "slot_id": "45362",
+    "pgm": "[LG] 20년 연속 1등 LG 통돌이 세탁기!"
+   },
+   {
+    "start": "14:00",
+    "end": "14:59",
+    "brand": "고등어밥상",
+    "product": "가시제거연구소 고등어밥상/가자미밥상 외",
+    "price": 37900,
+    "link": "https://m.gsshop.com/shop/mobileLive/pgm?pgmId=45363",
+    "slot_id": "45363",
+    "pgm": "[고등어밥상] 요즘 귀한 고등어! 균일가 37,900원"
+   },
+   {
+    "start": "15:00",
+    "end": "15:59",
+    "brand": "라코스테",
+    "product": "라코스테 26FW 베스트 아이템",
+    "price": 179100,
+    "link": "https://m.gsshop.com/shop/mobileLive/pgm?pgmId=45364",
+    "slot_id": "45364",
+    "pgm": "[라코스테]26FW 신상 런칭기념, 10%+10% 할인"
+   },
+   {
+    "start": "15:00",
+    "end": "15:59",
+    "brand": "쿠쿠",
+    "product": "본사직영) 쿠쿠 미식 컬렉션 마스터셰프 트윈프레셔 밥솥 6인용 CRP-LHTAR0610FGI",
+    "price": 379630,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1134468425",
+    "slot_id": "45365",
+    "pgm": "[쿠쿠] 밥솥, 인덕션 | 오늘 하루 이 가격!"
+   },
+   {
+    "start": "16:00",
+    "end": "16:59",
+    "brand": "소니",
+    "product": "[모바일 라이브] 소니 풀프레임 미러리스 카메라 A7M5 바디 단품",
+    "price": 3560000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1101952932",
+    "slot_id": "45366",
+    "pgm": "[소니] 디지털 카메라 방송중 최대 혜택 찬스!"
+   },
+   {
+    "start": "16:00",
+    "end": "16:59",
+    "brand": "웰라쥬",
+    "product": "히알루론산 캡슐 앰플 시즌3 GS단독패키지 300회분",
+    "price": 409000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1102041424",
+    "slot_id": "45367",
+    "pgm": "[웰라쥬] 모바일 1시간만 보여드리는 시즌3 최저가찬스"
+   },
+   {
+    "start": "17:00",
+    "end": "17:59",
+    "brand": "닥스 가방&머플러",
+    "product": "닥스 액세서리 26FW DD로고 소가죽 숄더 크로스백 DCBA6F911BK",
+    "price": 217490,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1134809798",
+    "slot_id": "45368",
+    "pgm": "[닥스 가방&머플러] 단 하루 최대 48%+행사7%할인"
+   },
+   {
+    "start": "17:00",
+    "end": "17:59",
+    "brand": "에버콜라겐",
+    "product": "에버콜라겐 인앤업플러스 40주분 (4주*10병)  GPH 콜라겐",
+    "price": 247200,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1051506841",
+    "slot_id": "45369",
+    "pgm": "[에버콜라겐] 오직 방송에서만 GS 단독 증정품 조건!"
+   },
+   {
+    "start": "18:00",
+    "end": "18:59",
+    "brand": "정관장",
+    "product": "정관장 모바일라이브",
+    "price": 356400,
+    "link": "https://m.gsshop.com/shop/mobileLive/pgm?pgmId=45370",
+    "slot_id": "45370",
+    "pgm": "[정관장] 방송중 5% 쿠폰 +카드 7%+적립금 10%"
+   },
+   {
+    "start": "18:00",
+    "end": "18:59",
+    "brand": "코이",
+    "product": "고현정 코이 NEW 리프팅 앰플 7%카드+10%적립금",
+    "price": 9900,
+    "link": "https://m.gsshop.com/shop/mobileLive/pgm?pgmId=45371",
+    "slot_id": "45371",
+    "pgm": "[코이] 방송중 15%할인 + 카드7% + 적립 10%"
+   },
+   {
+    "start": "19:00",
+    "end": "19:59",
+    "brand": "버버리",
+    "product": "뉴 BIRLEY 벌리 드로스트링 여성 체크 후드 바람막이 자켓 81136541",
+    "price": 949500,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1106212149",
+    "slot_id": "45372",
+    "pgm": "[버버리] 추석 전 쏟아지는 혜택! 10%에  5%추가"
+   },
+   {
+    "start": "19:00",
+    "end": "19:59",
+    "brand": "비에날씬",
+    "product": "비에날씬 1등 다이어트 유산균 10%추가 쿠폰",
+    "price": 338400,
+    "link": "https://m.gsshop.com/shop/mobileLive/pgm?pgmId=45373",
+    "slot_id": "45373",
+    "pgm": "[비에날씬] 판타지추석특집! 추석전 다이어트유산균!"
+   },
+   {
+    "start": "20:00",
+    "end": "20:59",
+    "brand": "",
+    "product": "차원이 다른 기술력 아모레 x카이스트 LED 마스크",
+    "price": 1399000,
+    "link": "https://m.gsshop.com/shop/mobileLive/pgm?pgmId=45374",
+    "slot_id": "45374",
+    "pgm": "메이크온 온페이스 LED 마스크"
+   },
+   {
+    "start": "20:00",
+    "end": "20:59",
+    "brand": "자코모 소파",
+    "product": "자코모 9/10(목) 오후8시 최대 혜택 앵콜재방송",
+    "price": 1681000,
+    "link": "https://m.gsshop.com/shop/mobileLive/pgm?pgmId=45375",
+    "slot_id": "45375",
+    "pgm": "[자코모 소파] 딜데이 기념 최대혜택! 3가지 라인업!"
+   },
+   {
+    "start": "21:00",
+    "end": "21:59",
+    "brand": "포트메리온",
+    "product": "보타닉가든 디너세트 6인42p",
+    "price": 629000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1086528952",
+    "slot_id": "45376",
+    "pgm": "[포트메리온] 영국왕실의 식기! 모바일에서만 70%특가"
+   },
+   {
+    "start": "21:00",
+    "end": "21:59",
+    "brand": "유로모피",
+    "product": "[유로모피] [택가 898,000원] 휘메일 풀스킨 바토넥 밍크 자켓",
+    "price": 599000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1089121878",
+    "slot_id": "45377",
+    "pgm": "[유로모피] 역시즌 최대 68% 한정수량"
+   },
+   {
+    "start": "22:00",
+    "end": "22:59",
+    "brand": "찐친뷰티",
+    "product": "헤라X찐친뷰티 NEW 글로우 파우더 런칭",
+    "price": 47700,
+    "link": "https://m.gsshop.com/shop/mobileLive/pgm?pgmId=45378",
+    "slot_id": "45378",
+    "pgm": "[찐친뷰티] 헤라 블랙쿠션&NEW 글로우 파우더 공개!"
+   },
+   {
+    "start": "23:00",
+    "end": "23:59",
+    "brand": "비에날씬",
+    "product": "비에날씬 1등 다이어트 유산균 10%추가 쿠폰",
+    "price": 338400,
+    "link": "https://m.gsshop.com/shop/mobileLive/pgm?pgmId=45379",
+    "slot_id": "45379",
+    "pgm": "[비에날씬] 판타지추석특집! 추석전 다이어트유산균!"
+   }
+  ],
+  "2026-09-11": [
+   {
+    "start": "07:00",
+    "end": "07:59",
+    "brand": "덴프스",
+    "product": "덴프스 LGG 덴마크 유산균이야기 6박스(12개월분)",
+    "price": 183000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=97883691",
+    "slot_id": "45380",
+    "pgm": "[덴프스] 덴마크유산균이야기 특급 찬스!"
+   },
+   {
+    "start": "08:00",
+    "end": "08:59",
+    "brand": "락앤락",
+    "product": "퍼펙트씰 보온텀블러 4종 풀세트 (텀블러 3종+죽통 1종)",
+    "price": 181900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1127764604",
+    "slot_id": "45381",
+    "pgm": "[락앤락] 최신상 텀블러 4종이 5만원대? 방송에서만"
+   },
+   {
+    "start": "09:00",
+    "end": "09:59",
+    "brand": "완도전복",
+    "product": "완도전복 특특대 6-7미 1kg 산소포장_국내양식산",
+    "price": 55000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=20259853",
+    "slot_id": "45382",
+    "pgm": "[완도전복] 특특대 전복, 추석전 단하루 파격특가!"
+   },
+   {
+    "start": "09:00",
+    "end": "09:59",
+    "brand": "산지애",
+    "product": "햇사과 8.1kg (2.7kg*3박스, 총 27~39과, 중과)",
+    "price": 99900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1134622533",
+    "slot_id": "45383",
+    "pgm": "[산지애] 가을 햇사과 홍로 초특가 찬스!"
+   },
+   {
+    "start": "10:00",
+    "end": "10:59",
+    "brand": "해피콜",
+    "product": "플렉스팬 IH 와이드 인덕션 후라이팬 22cm(매트블랙)",
+    "price": 18900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=54617950",
+    "slot_id": "45384",
+    "pgm": "[GS 키친페어] 주방 베스트셀러 총출동"
+   },
+   {
+    "start": "10:00",
+    "end": "10:59",
+    "brand": "카무트 효소",
+    "product": "골드카무트효소 11박스+파로 5봉",
+    "price": 172900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1104577423",
+    "slot_id": "45385",
+    "pgm": "[카무트 효소] 방송에서만 50% 반값 찬스!"
+   },
+   {
+    "start": "11:00",
+    "end": "11:59",
+    "brand": "에코센스밀폐용기",
+    "product": "[에코센스][GS단독]뉴히트락 스카이블루에디션 14종 세트 트라이탄 밀폐용기(350ml 4개+660ml 4개+700ml 2개+1.2L 2개+2.5L 2개)",
+    "price": 89900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1133306915",
+    "slot_id": "45386",
+    "pgm": "[에코센스밀폐용기] 김용빈에디션 최초공개+콘서트티켓까지"
+   },
+   {
+    "start": "11:00",
+    "end": "11:59",
+    "brand": "해피콜",
+    "product": "국내생산 오닉스 다이아몬드코팅 인덕션 프라이팬 24cm",
+    "price": 20900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1126756767",
+    "slot_id": "45387",
+    "pgm": "[해피콜] 추석맞이 주방용품 총출동"
+   },
+   {
+    "start": "12:00",
+    "end": "12:59",
+    "brand": "기본에",
+    "product": "행주티슈 플러스케어 80매*6팩 + 고무장갑 2팩세트",
+    "price": 18900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1076111531",
+    "slot_id": "45388",
+    "pgm": "[오늘특가] 기본에 행주티슈 오늘만 온라인최저가"
+   },
+   {
+    "start": "13:00",
+    "end": "13:59",
+    "brand": "라삐아프",
+    "product": "라삐아프 26FW 실켓코튼 셔츠 2종(블랙 공통)(런칭 가격 69,900원)",
+    "price": 49900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1127664975",
+    "slot_id": "45389",
+    "pgm": "[라삐아프] 26FW 최신상으로만! 무료 교환반품 가능"
+   },
+   {
+    "start": "14:00",
+    "end": "14:59",
+    "brand": "타파웨어",
+    "product": "피콜로보울 5개",
+    "price": 31500,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1047968023",
+    "slot_id": "45390",
+    "pgm": "[타파웨어] 타파 브렌드데이 대특집!"
+   },
+   {
+    "start": "15:00",
+    "end": "15:59",
+    "brand": "올레비다",
+    "product": "산도0.15 스페인 유기농 올리브유 스틱 6박스(10ml*72포) 최고스펙 올리브오일",
+    "price": 43900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1125386702",
+    "slot_id": "45391",
+    "pgm": "[올레비다] 유기농 올리브유 하루 1포! 방송중 할인"
+   },
+   {
+    "start": "16:00",
+    "end": "16:59",
+    "brand": "휴롬",
+    "product": "요아이 초고속 파워블렌더 6종 패키지 YMB-232FWH",
+    "price": 47920,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1059627065",
+    "slot_id": "45392",
+    "pgm": "[휴롬 블렌더] 블렌더 6종이 4만원 대! 온라인최저가"
+   },
+   {
+    "start": "17:00",
+    "end": "17:59",
+    "brand": "기본에",
+    "product": "행주티슈 플러스케어 80매*6팩 + 고무장갑 2팩세트",
+    "price": 18900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1076111531",
+    "slot_id": "45393",
+    "pgm": "[오늘특가] 기본에 행주티슈 오늘만 온라인최저가"
+   },
+   {
+    "start": "18:00",
+    "end": "18:59",
+    "brand": "정관장",
+    "product": "[GS ONLY]정관장 홍삼정 마일드 센스 3박스",
+    "price": 129000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1134449366",
+    "slot_id": "45394",
+    "pgm": "[정관장] GS단독조건! 단 하루 박스당 3만원대"
+   },
+   {
+    "start": "19:00",
+    "end": "19:59",
+    "brand": "분트로이",
+    "product": "26FW 360스트레치 셔츠 2종[런칭 가격 79,900원]",
+    "price": 49900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1128106319",
+    "slot_id": "45395",
+    "pgm": "[분트로이] 가을 최신상! 모바일 최대할인 중!"
+   },
+   {
+    "start": "19:00",
+    "end": "19:59",
+    "brand": "해피콜",
+    "product": "플렉스팬 IH 와이드 인덕션 후라이팬 22cm(매트블랙)",
+    "price": 18900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=54617950",
+    "slot_id": "45396",
+    "pgm": "[GS 키친페어] 주방 베스트셀러 총출동"
+   },
+   {
+    "start": "20:00",
+    "end": "20:59",
+    "brand": "참좋은여행",
+    "product": "상해 4일. NO 선택관광. NO 단체쇼핑. 월드체인 호텔 3연박.  VIP 리무진 버스",
+    "price": 799000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1134505398",
+    "slot_id": "45397",
+    "pgm": "[참좋은여행]상해 낭만 4일 여행 초특가 찬스!"
+   },
+   {
+    "start": "20:00",
+    "end": "20:59",
+    "brand": "종가",
+    "product": "알뜰맘 포기김치 10kg",
+    "price": 61900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=14281471",
+    "slot_id": "45398",
+    "pgm": "[다시보기 태.피.없] 종가 사상 최초! 20% 할인!",
+    "rerun": true
+   },
+   {
+    "start": "21:00",
+    "end": "21:59",
+    "brand": "에코센스밀폐용기",
+    "product": "[에코센스][GS단독]뉴히트락 스카이블루에디션 14종 세트 트라이탄 밀폐용기(350ml 4개+660ml 4개+700ml 2개+1.2L 2개+2.5L 2개)",
+    "price": 89900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1133306915",
+    "slot_id": "45399",
+    "pgm": "[에코센스밀폐용기] 김용빈에디션 최초공개+콘서트티켓까지"
+   },
+   {
+    "start": "22:00",
+    "end": "22:59",
+    "brand": "기본에",
+    "product": "행주티슈 플러스케어 80매*6팩 + 고무장갑 2팩세트",
+    "price": 18900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1076111531",
+    "slot_id": "45400",
+    "pgm": "[오늘특가] 기본에 행주티슈 오늘만 온라인최저가"
+   },
+   {
+    "start": "23:00",
+    "end": "23:59",
+    "brand": "에버콜라겐",
+    "product": "에버콜라겐 인앤업플러스 40주분 (4주*10병)  GPH 콜라겐",
+    "price": 247200,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1051506841",
+    "slot_id": "45401",
+    "pgm": "[에버콜라겐] 오직 방송에서만 GS 단독 증정품 조건!"
+   }
+  ],
+  "2026-09-12": [
+   {
+    "start": "07:00",
+    "end": "07:59",
+    "brand": "라이필",
+    "product": "더마콜라겐 시그니처RN 초저분자 어린콜라겐 4병 + 와인비니거 4박스",
+    "price": 129000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1133081119",
+    "slot_id": "45402",
+    "pgm": "[라이필] 최신상 더마콜라겐 방송에서만 최대혜택!"
+   },
+   {
+    "start": "08:00",
+    "end": "08:59",
+    "brand": "휴롬",
+    "product": "착즙기 H420 원액기 주서기 녹즙기",
+    "price": 424150,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1052720400",
+    "slot_id": "45403",
+    "pgm": "[휴롬착즙기] 오늘부터 건강루틴 리셋! 방송중 파격특가"
+   },
+   {
+    "start": "09:00",
+    "end": "09:59",
+    "brand": "벤시몽&핏앤베이직",
+    "product": "[벤시몽] 여성 간절기 코튼 스트라이프 7부 티셔츠 5종 택1",
+    "price": 12900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1083683570",
+    "slot_id": "45404",
+    "pgm": "[벤시몽&핏앤베이직]FW 아이템 1~2만원 대!"
+   },
+   {
+    "start": "09:00",
+    "end": "09:59",
+    "brand": "깨끗한나라",
+    "product": "순수 프리미엄 30m 30롤 2팩 (총60롤)",
+    "price": 33210,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1105253018",
+    "slot_id": "45405",
+    "pgm": "[깨끗한나라] GS1등 화장지 방송중에만 초특가 찬스!"
+   },
+   {
+    "start": "10:00",
+    "end": "10:59",
+    "brand": "찐친뷰티",
+    "product": "[라이브] 헤라X찐친뷰티 NEW 글로우 파우더 런칭",
+    "price": 89100,
+    "link": "https://m.gsshop.com/shop/mobileLive/pgm?pgmId=45406",
+    "slot_id": "45406",
+    "pgm": "[찐친뷰티] 헤라 블랙쿠션&NEW 글로우 파우더 공개!"
+   },
+   {
+    "start": "11:00",
+    "end": "11:59",
+    "brand": "베카 무쇠팬",
+    "product": "독일 베카 무쇠팬&냄비 단독 최저가 + 무료배송",
+    "price": 165000,
+    "link": "https://m.gsshop.com/shop/mobileLive/pgm?pgmId=45407",
+    "slot_id": "45407",
+    "pgm": "[베카 무쇠팬] 8개월만에 돌아왔다! 65% 할인!"
+   },
+   {
+    "start": "11:00",
+    "end": "11:59",
+    "brand": "SJ와니",
+    "product": "에어울 판초 니트 베스트 1종 [런칭 가격 89,900원]",
+    "price": 49900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1088896515",
+    "slot_id": "45408",
+    "pgm": "[SJ와니] 클리어런스 초특가! 최대 73% 할인"
+   },
+   {
+    "start": "12:00",
+    "end": "12:59",
+    "brand": "바로씀",
+    "product": "뽑아쓰는 3겹 키친타월 100매*9팩",
+    "price": 11900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1101874322",
+    "slot_id": "45409",
+    "pgm": "[바로씀] 키친타월&매직행주 단 하루 혜택!"
+   },
+   {
+    "start": "13:00",
+    "end": "13:59",
+    "brand": "제이슨우",
+    "product": "26FW Isabel 울100% 프릴 가디건 (3 COLORS)",
+    "price": 49900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1117012637",
+    "slot_id": "45410",
+    "pgm": "[제이슨우] 26FW 미리보기! 방송에서만 15% 할인"
+   },
+   {
+    "start": "14:00",
+    "end": "14:59",
+    "brand": "산지애",
+    "product": "햇사과 8.1kg (2.7kg*3박스, 총 27~39과, 중과)",
+    "price": 99900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1134622533",
+    "slot_id": "45411",
+    "pgm": "[산지애] 가을 햇사과 홍로 초특가 찬스!"
+   },
+   {
+    "start": "15:00",
+    "end": "15:59",
+    "brand": "고등어밥상",
+    "product": "가시제거연구소 고등어밥상 노르웨이 순살고등어 550g 2봉",
+    "price": 37900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1108240312",
+    "slot_id": "45412",
+    "pgm": "[고등어밥상] 요즘 귀한 고등어! 균일가 37,900원"
+   },
+   {
+    "start": "16:00",
+    "end": "16:59",
+    "brand": "종가",
+    "product": "알뜰맘 포기김치 10kg",
+    "price": 61900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=14281471",
+    "slot_id": "45413",
+    "pgm": "[다시보기 태.피.없]종가 사상최초!20%쿠폰최저가",
+    "rerun": true
+   },
+   {
+    "start": "17:00",
+    "end": "17:59",
+    "brand": "김영주",
+    "product": "여성 골프웨어 스판 9부 배기 팬츠",
+    "price": 23200,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1053337758",
+    "slot_id": "45414",
+    "pgm": "[김영주&빌트모아] 골프웨어 온라인 최저가 약속!"
+   },
+   {
+    "start": "18:00",
+    "end": "18:59",
+    "brand": "뷰",
+    "product": "유자 멜라토닝 세럼 30ml 2개 체험특가",
+    "price": 14900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1118407031",
+    "slot_id": "45415",
+    "pgm": "[뷰] 산뜻 여름 기미세럼 방송중 경품50명 2+1!"
+   },
+   {
+    "start": "19:00",
+    "end": "19:59",
+    "brand": "라삐아프",
+    "product": "데님 워크자켓 1종[런칭 가격 109,000원]",
+    "price": 69000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1103153373",
+    "slot_id": "45416",
+    "pgm": "[GS패션아울렛] 라삐아프 26FW 리오더 물량 비상!"
+   },
+   {
+    "start": "19:00",
+    "end": "19:59",
+    "brand": "에버콜라겐",
+    "product": "에버콜라겐 인앤업플러스 40주분 (4주*10병)  GPH 콜라겐",
+    "price": 247200,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1051506841",
+    "slot_id": "45417",
+    "pgm": "[에버콜라겐] 오직 방송에서만 GS 단독 증정품 조건!"
+   },
+   {
+    "start": "20:00",
+    "end": "20:59",
+    "brand": "위시",
+    "product": "[미국 직수입] 위시 ABC 매직 세럼 120ml* 3개",
+    "price": 198000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1134645723",
+    "slot_id": "45418",
+    "pgm": "[위시] 미국백화점 프리미엄 세럼"
+   },
+   {
+    "start": "21:00",
+    "end": "21:59",
+    "brand": "나인식스뉴욕&보니스팍스",
+    "product": "[나인식스뉴욕]데일리 넥 셔링 버튼업 긴팔 블라우스 (NQ3BA012L0)",
+    "price": 22900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1134792252",
+    "slot_id": "45419",
+    "pgm": "[나인식스뉴욕&보니스팍스] 최대 75% 할인!"
+   },
+   {
+    "start": "21:00",
+    "end": "21:59",
+    "brand": "카무트 효소",
+    "product": "골드카무트효소 11박스+파로 5봉",
+    "price": 172900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1104577423",
+    "slot_id": "45420",
+    "pgm": "[카무트 효소] 방송에서만 50% 반값 찬스!"
+   },
+   {
+    "start": "22:00",
+    "end": "22:59",
+    "brand": "코어 어센틱",
+    "product": "소프트핏 브라탑 3종 [런칭 가격 69,900원]",
+    "price": 39920,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1103613632",
+    "slot_id": "45421",
+    "pgm": "[코어] 굿바이 26SS 클리어런스 특집!"
+   },
+   {
+    "start": "23:00",
+    "end": "23:59",
+    "brand": "르네크루",
+    "product": "26FW 레이스 시어 풀오버 3종 [런칭 가격 69,900원]",
+    "price": 39900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1130661886",
+    "slot_id": "45422",
+    "pgm": "[르네크루] GS단독 방송에서만 이 가격!"
+   }
+  ],
+  "2026-09-13": [
+   {
+    "start": "07:00",
+    "end": "07:59",
+    "brand": "깨끗한나라",
+    "product": "순수 프리미엄 30m 30롤 2팩 (총60롤)",
+    "price": 33210,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1105253018",
+    "slot_id": "45423",
+    "pgm": "[깨끗한나라] GS1등 화장지 방송중에만 초특가 찬스!"
+   },
+   {
+    "start": "08:00",
+    "end": "08:59",
+    "brand": "고등어밥상",
+    "product": "가시제거연구소 고등어밥상 노르웨이 순살고등어 550g 2봉",
+    "price": 37900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1108240312",
+    "slot_id": "45424",
+    "pgm": "[고등어밥상] 요즘 귀한 고등어! 균일가 37,900원"
+   },
+   {
+    "start": "09:00",
+    "end": "09:59",
+    "brand": "쿠쿠",
+    "product": "파워클론 무선청소기 (CVC-NHS10EG)",
+    "price": 249000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1135990252",
+    "slot_id": "45425",
+    "pgm": "[쿠쿠청소기] 6월 최신상! 방송에서만 9만원대?!"
+   },
+   {
+    "start": "09:00",
+    "end": "09:59",
+    "brand": "종가",
+    "product": "알뜰맘 포기김치 10kg",
+    "price": 61900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=14281471",
+    "slot_id": "45426",
+    "pgm": "[다시보기 태.피.없]종가 사상 최초!20%쿠폰최저가",
+    "rerun": true
+   },
+   {
+    "start": "10:00",
+    "end": "10:59",
+    "brand": "포트메리온",
+    "product": "보타닉가든 디너세트 6인42p",
+    "price": 629000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1086528952",
+    "slot_id": "45427",
+    "pgm": "[포트메리온] 영국왕실의 식기! 모바일에서만 70%특가"
+   },
+   {
+    "start": "11:00",
+    "end": "11:59",
+    "brand": "쏘내추럴",
+    "product": "26FW 엑스트라 파인 울100 니트 2종",
+    "price": 99900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1128882857",
+    "slot_id": "45428",
+    "pgm": "[쏘내추럴] 26FW 방송에서만 15% 할인"
+   },
+   {
+    "start": "11:00",
+    "end": "11:59",
+    "brand": "바로씀",
+    "product": "뽑아쓰는 극세사 매직행주 50매 (25X25cm)",
+    "price": 8900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1133315853",
+    "slot_id": "45429",
+    "pgm": "[바로씀] 키친타월&매직행주 단 하루 혜택!"
+   },
+   {
+    "start": "12:00",
+    "end": "12:59",
+    "brand": "그레인온",
+    "product": "카사베르디 유기농 레드와인 비니거 500ml, 4개",
+    "price": 64510,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1104267564",
+    "slot_id": "45430",
+    "pgm": "[그레인온] 혈당 DOWN! 카사베르디 와인비니거 공개"
+   },
+   {
+    "start": "13:00",
+    "end": "13:59",
+    "brand": "휴롬",
+    "product": "착즙기 H420 원액기 주서기 녹즙기",
+    "price": 424150,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1052720400",
+    "slot_id": "45431",
+    "pgm": "[휴롬착즙기] 오늘부터 건강루틴 리셋! 방송중 파격특가"
+   },
+   {
+    "start": "14:00",
+    "end": "14:59",
+    "brand": "에버콜라겐",
+    "product": "에버콜라겐 인앤업플러스 40주분 (4주*10병)  GPH 콜라겐",
+    "price": 247200,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1051506841",
+    "slot_id": "45432",
+    "pgm": "[에버콜라겐] 오직 방송에서만 GS 단독 증정품 조건!"
+   },
+   {
+    "start": "15:00",
+    "end": "15:59",
+    "brand": "뷰",
+    "product": "진주알 글로우 톤업 선크림 50ml 2개 체험특가",
+    "price": 14900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1120723268",
+    "slot_id": "45433",
+    "pgm": "[뷰] 뷰 선크림 2종 특별전! 개당 6천원대 찬스~"
+   },
+   {
+    "start": "16:00",
+    "end": "16:59",
+    "brand": "한경희 음식물처리기",
+    "product": "2026년형 NEW 한경희 음식물처리기 AI 미니큐브 가정용 음쓰처리기 음식물 분쇄건조형 건조기 분쇄기 3L",
+    "price": 369000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1122037255",
+    "slot_id": "45434",
+    "pgm": "[한경희 음식물처리기] 런칭 21%할인+카드7%+사은품"
+   },
+   {
+    "start": "17:00",
+    "end": "17:59",
+    "brand": "SJ와니",
+    "product": "에어울 판초 니트 베스트 1종 [런칭 가격 89,900원]",
+    "price": 49900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1088896515",
+    "slot_id": "45435",
+    "pgm": "[SJ와니] 클리어런스 초특가! 최대 73% 할인"
+   },
+   {
+    "start": "18:00",
+    "end": "18:59",
+    "brand": "코어 어센틱",
+    "product": "소프트핏 브라탑 3종 [런칭 가격 69,900원]",
+    "price": 39920,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1103613632",
+    "slot_id": "45436",
+    "pgm": "[코어] 굿바이 26SS 클리어런스 특집!"
+   },
+   {
+    "start": "19:00",
+    "end": "19:59",
+    "brand": "스타우브",
+    "product": "꼬꼬떼 원형냄비 18CM 화이트트러플",
+    "price": 209000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1093809403",
+    "slot_id": "45437",
+    "pgm": "[스타우브] 꼬꼬떼/시스테라 단하루 최대 64% 할인"
+   },
+   {
+    "start": "19:00",
+    "end": "19:59",
+    "brand": "종가",
+    "product": "알뜰맘 포기김치 10kg",
+    "price": 61900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=14281471",
+    "slot_id": "45438",
+    "pgm": "[다시보기 태.피.없]종가 20% 쿠폰최저가",
+    "rerun": true
+   },
+   {
+    "start": "20:00",
+    "end": "20:59",
+    "brand": "제이슨우",
+    "product": "26FW Isabel 울100% 프릴 가디건 (3 COLORS)",
+    "price": 49900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1117012637",
+    "slot_id": "45439",
+    "pgm": "[제이슨우] 26FW 미리보기! 방송에서만 15% 할인"
+   },
+   {
+    "start": "21:00",
+    "end": "21:59",
+    "brand": "비에날씬",
+    "product": "비에날씬 다이어트 모유유래 유산균 24주(6박스)",
+    "price": 357200,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1135343739",
+    "slot_id": "45440",
+    "pgm": "[비에날씬] 유일! 모바일 단독 혜택! 추석전 다이어트"
+   },
+   {
+    "start": "21:00",
+    "end": "21:59",
+    "brand": "구찌",
+    "product": "GG 자카드 울 실크 스카프/머플러 165904 3G646 1000",
+    "price": 329990,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1132041590",
+    "slot_id": "45441",
+    "pgm": "[구찌 머플러] 방송중 할인+행사5% 즉시할인!"
+   },
+   {
+    "start": "22:00",
+    "end": "22:59",
+    "brand": "에이지",
+    "product": "[26FW최신상]에이지투웨니스 골드볼륨샷 팩트 본품2+리필3+앰플",
+    "price": 99000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1134246291",
+    "slot_id": "45442",
+    "pgm": "[에이지] 최신상 전격 공개"
+   },
+   {
+    "start": "23:00",
+    "end": "23:59",
+    "brand": "김영주",
+    "product": "여성 골프웨어 스판 9부 배기 팬츠",
+    "price": 23200,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1053337758",
+    "slot_id": "45443",
+    "pgm": "[김영주&빌트모아] 골프웨어 온라인 최저가 약속!"
+   }
+  ],
+  "2026-09-14": [
+   {
+    "start": "07:00",
+    "end": "07:59",
+    "brand": "메디큐브",
+    "product": "[뷰티페스타] 메디큐브 최신상 디바이스  카드7%+적립10%",
+    "price": 269000,
+    "link": "https://m.gsshop.com/shop/mobileLive/pgm?pgmId=45444",
+    "slot_id": "45444",
+    "pgm": "[메디큐브] 최신상 물방울초음파 LDM"
+   },
+   {
+    "start": "08:00",
+    "end": "08:59",
+    "brand": "AHC",
+    "product": "2026 최신상 풀리프트 아이크림 핵심구성(밀도세럼2)",
+    "price": 109000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1105965843",
+    "slot_id": "45445",
+    "pgm": "[AHC 아이크림] 방송에서만 구매 가능! 적립금10%"
+   },
+   {
+    "start": "09:00",
+    "end": "09:59",
+    "brand": "GNC",
+    "product": "비피도 핏 다이어트 유산균 3박스",
+    "price": 237000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1135176317",
+    "slot_id": "45446",
+    "pgm": "[GNC] 추석전 역대 최저가! 선물용 건강식품 모음전"
+   },
+   {
+    "start": "09:00",
+    "end": "09:59",
+    "brand": "센트룸",
+    "product": "[모바일라이브] 센트룸 추석 명절 선물 특가전",
+    "price": 119000,
+    "link": "https://m.gsshop.com/shop/mobileLive/pgm?pgmId=45447",
+    "slot_id": "45447",
+    "pgm": "[센트룸] 세계판매1위 온가족 비타민! 방송중 최대혜택"
+   },
+   {
+    "start": "10:00",
+    "end": "10:59",
+    "brand": "코이",
+    "product": "NEW 고현정 단백질 리프팅 앰플 10ml+2ml 3매",
+    "price": 9900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1101165887",
+    "slot_id": "45448",
+    "pgm": "[코이X뷰티페스타] 방송중에만 최저가!"
+   },
+   {
+    "start": "10:00",
+    "end": "10:59",
+    "brand": "덴프스",
+    "product": "덴프스 LGG 덴마크 유산균이야기 6박스(12개월분)",
+    "price": 183000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=97883691",
+    "slot_id": "45449",
+    "pgm": "[덴프스] 덴마크유산균이야기 특급 찬스!"
+   },
+   {
+    "start": "11:00",
+    "end": "11:59",
+    "brand": "라벨톡 X 스노우피크",
+    "product": "스노우피크(택가 159,000) 에어리 여성 라운드넥 경량 다운 자켓 3종 택 1 (S25WWTDJ59)",
+    "price": 120840,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1135803797",
+    "slot_id": "45450",
+    "pgm": "[라벨톡 X 스노우피크] FW 아웃도어 의류 최초공개!"
+   },
+   {
+    "start": "11:00",
+    "end": "11:59",
+    "brand": "궁키친 이상민",
+    "product": "손질 킹 낙지 400g*3팩 총 1.2kg + 만능 매콤 양념 소스 1팩",
+    "price": 37800,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1099067718",
+    "slot_id": "45451",
+    "pgm": "[궁키친 손질 킹낙지] GS런칭! 방송에서만 할인!"
+   },
+   {
+    "start": "12:00",
+    "end": "12:59",
+    "brand": "산지애",
+    "product": "햇사과 6kg (3kg*2박스, 총 16~24과, 대과)",
+    "price": 89900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1039407717",
+    "slot_id": "45452",
+    "pgm": "[오늘특가] 추석특집 산지애! 홍로 2026 햇사과"
+   },
+   {
+    "start": "13:00",
+    "end": "13:59",
+    "brand": "고등어밥상",
+    "product": "가시제거연구소 고등어밥상 노르웨이 순살고등어 550g 2봉",
+    "price": 37900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1108240312",
+    "slot_id": "45453",
+    "pgm": "[고등어밥상] 요즘 귀한 고등어! 균일가 37,900원"
+   },
+   {
+    "start": "14:00",
+    "end": "14:59",
+    "brand": "코어 어센틱",
+    "product": "26FW 레이스 스웨트 3종",
+    "price": 47940,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1130085489",
+    "slot_id": "45454",
+    "pgm": "[코어]26FW 신상 미리보기! 방송에서만 10% 할인"
+   },
+   {
+    "start": "15:00",
+    "end": "15:59",
+    "brand": "헤드스파",
+    "product": "헤드스파7 시즌5 트리트먼트 쿨 혼합(트리플210ml 4개+쿨210ml 4개)+양우산증정",
+    "price": 149000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1133315604",
+    "slot_id": "45455",
+    "pgm": "[헤드스파] 모바일 단독구성 방송중 10% +양우산증정"
+   },
+   {
+    "start": "16:00",
+    "end": "16:59",
+    "brand": "코어 어센틱",
+    "product": "26FW 레이스 스웨트 3종",
+    "price": 47940,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1130085489",
+    "slot_id": "45456",
+    "pgm": "[코어]26FW 신상 미리보기! 방송에서만 10% 할인"
+   },
+   {
+    "start": "17:00",
+    "end": "17:59",
+    "brand": "김영주",
+    "product": "여성 골프웨어 스판 9부 배기 팬츠",
+    "price": 23200,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1053337758",
+    "slot_id": "45457",
+    "pgm": "[김영주&빌트모아] 골프웨어 온라인 최저가 약속!"
+   },
+   {
+    "start": "18:00",
+    "end": "18:59",
+    "brand": "카무트 효소",
+    "product": "골드카무트효소 11박스+파로 5봉",
+    "price": 172900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1104577423",
+    "slot_id": "45458",
+    "pgm": "[카무트 효소] 방송에서만 50% 반값 찬스!"
+   },
+   {
+    "start": "19:00",
+    "end": "19:59",
+    "brand": "정관장",
+    "product": "[추석 특집 구성] 정관장 홍삼진고 (250g x 2병)/ 3박스+ 1박스 (쇼핑백 4장)",
+    "price": 336600,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1073417482",
+    "slot_id": "45459",
+    "pgm": "[정관장] 추석전 마지막 라이브! 방송에서만 이 가격"
+   },
+   {
+    "start": "19:00",
+    "end": "19:59",
+    "brand": "리파 카사M1",
+    "product": "[싱글세트] 경락괄사마사지 리파 카사M1 + 가히 바운싱크림 1개(50ml)",
+    "price": 119000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1084355723",
+    "slot_id": "45460",
+    "pgm": "[리파 카사M1] 더블구성 방송에서만 역대최대혜택"
+   },
+   {
+    "start": "20:00",
+    "end": "20:59",
+    "brand": "에이지투웨니스",
+    "product": "[26FW최신상]에이지투웨니스 골드볼륨샷 팩트 본품2+리필3+앰플",
+    "price": 99000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1134246291",
+    "slot_id": "45461",
+    "pgm": "[에이지투웨니스] 다이아 물광샷 뷰티페스타 대특집!"
+   },
+   {
+    "start": "20:00",
+    "end": "20:59",
+    "brand": "궁키친 이상민",
+    "product": "손질 킹 낙지 400g*3팩 총 1.2kg + 만능 매콤 양념 소스 1팩",
+    "price": 37800,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1099067718",
+    "slot_id": "45462",
+    "pgm": "[궁키친 손질 킹낙지] GS 방송에서만 할인!"
+   },
+   {
+    "start": "21:00",
+    "end": "21:59",
+    "brand": "산지애",
+    "product": "햇사과 6kg (3kg*2박스, 총 16~24과, 대과)",
+    "price": 89900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1039407717",
+    "slot_id": "45463",
+    "pgm": "[오늘특가] 추석특집 산지애! 홍로 2026 햇사과"
+   },
+   {
+    "start": "22:00",
+    "end": "22:59",
+    "brand": "마데카",
+    "product": "마데카 멜라토닝샷 앰플 대용량 6병 & 중용량 1병 & 최신상 멜라패드 1통",
+    "price": 149000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1133506394",
+    "slot_id": "45464",
+    "pgm": "[마데카]오늘의 브랜드 행사카드7%+적립금20%+13%"
+   },
+   {
+    "start": "23:00",
+    "end": "23:59",
+    "brand": "엔니튜드",
+    "product": "26FW 하프 니트 4종",
+    "price": 47920,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1129232032",
+    "slot_id": "45465",
+    "pgm": "[라벨톡X엔니튜드] MD가 직접 말하는 앤니튜드 모든것"
+   }
+  ],
+  "2026-09-15": [
+   {
+    "start": "07:00",
+    "end": "07:59",
+    "brand": "그레인온",
+    "product": "카사베르디 유기농 레드와인 비니거 500ml, 4개",
+    "price": 64510,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1104267564",
+    "slot_id": "45466",
+    "pgm": "[그레인온] 혈당 DOWN! 카사베르디 와인비니거 공개"
+   },
+   {
+    "start": "08:00",
+    "end": "08:59",
+    "brand": "뷰",
+    "product": "트러플 바이탈 세럼 150ml 2개 체험특가",
+    "price": 50000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1104752375",
+    "slot_id": "45467",
+    "pgm": "[뷰] 트러플 바이탈 세럼! 런칭 기념 원데이 혜택!"
+   },
+   {
+    "start": "09:00",
+    "end": "09:59",
+    "brand": "포레스트핏",
+    "product": "(노컷진4탄) 밴딩 스판 일자핏 배기 청바지",
+    "price": 29610,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1039830195",
+    "slot_id": "45468",
+    "pgm": "[포레스트핏] 가을 인기 팬츠 특집전"
+   },
+   {
+    "start": "09:00",
+    "end": "09:59",
+    "brand": "오키뷰티",
+    "product": "흑진주 흑효모 클렌징 3개+미스트 3개",
+    "price": 112000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1103097213",
+    "slot_id": "45469",
+    "pgm": "[오키뷰티] 흑진주 클렌징/미스트 약국입점 품절대란템!"
+   },
+   {
+    "start": "10:00",
+    "end": "10:59",
+    "brand": "웰라쥬",
+    "product": "히알루론산 캡슐 앰플 시즌3 GS단독패키지 300회분",
+    "price": 409000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1102041424",
+    "slot_id": "45470",
+    "pgm": "[웰라쥬 시즌3] 9월 최대축제 뷰티페스타! 역대최저가"
+   },
+   {
+    "start": "10:00",
+    "end": "10:59",
+    "brand": "산지애",
+    "product": "햇사과 6kg (3kg*2박스, 총 16~24과, 대과)",
+    "price": 89900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1039407717",
+    "slot_id": "45471",
+    "pgm": "[오늘특가] 추석특집 산지애! 홍로 2026 햇사과"
+   },
+   {
+    "start": "11:00",
+    "end": "11:59",
+    "brand": "타파웨어",
+    "product": "피콜로보울 5개",
+    "price": 31500,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1047968023",
+    "slot_id": "45472",
+    "pgm": "[타파웨어] 베스트템 단하루 최저가"
+   },
+   {
+    "start": "11:00",
+    "end": "11:59",
+    "brand": "센트룸",
+    "product": "[모바일라이브] 센트룸 추석 명절 선물 특가전",
+    "price": 119000,
+    "link": "https://m.gsshop.com/shop/mobileLive/pgm?pgmId=45473",
+    "slot_id": "45473",
+    "pgm": "[센트룸] 세계판매1위 온가족 비타민! 방송중 최대혜택"
+   },
+   {
+    "start": "12:00",
+    "end": "12:59",
+    "brand": "오늘특가",
+    "product": "[1 + 1] 뮬라웨어 [택가 158,000원] 컴포트 숏 슬리프 TOP (패드타입) 6 Color 종 택2",
+    "price": 20960,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1133024179",
+    "slot_id": "45474",
+    "pgm": "[오늘특가] 추석선물대전! 뮬라웨어X로즈맘 초특가전"
+   },
+   {
+    "start": "13:00",
+    "end": "13:59",
+    "brand": "에버콜라겐",
+    "product": "에버콜라겐 인앤업플러스 40주분 (4주*10병)  GPH 콜라겐",
+    "price": 247200,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1051506841",
+    "slot_id": "45475",
+    "pgm": "[에버콜라겐] 오직 방송에서만 GS 단독 증정품 조건!"
+   },
+   {
+    "start": "14:00",
+    "end": "14:59",
+    "brand": "엔니튜드",
+    "product": "26FW 하프 니트 4종",
+    "price": 47920,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1129232032",
+    "slot_id": "45476",
+    "pgm": "[라벨톡X엔니튜드] MD가 직접 말하는 앤니튜드 모든것"
+   },
+   {
+    "start": "15:00",
+    "end": "15:59",
+    "brand": "칼로",
+    "product": "고주파 EMS 슬림메이커 프로+딥샷 바디 부스터젤",
+    "price": 198000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1134643231",
+    "slot_id": "45477",
+    "pgm": "[칼로EMS] SNS 화제의 슬림메이커 프로!"
+   },
+   {
+    "start": "16:00",
+    "end": "16:59",
+    "brand": "테팔",
+    "product": "인덕션 SS 티타늄3X 퍼펙트 레지스트 후라이팬 20cm(+설거지 워싱바 증정)",
+    "price": 35150,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1101201604",
+    "slot_id": "45478",
+    "pgm": "[테팔] 오늘 하루 이 가격, 이 혜택! 테팔 DAY"
+   },
+   {
+    "start": "17:00",
+    "end": "17:59",
+    "brand": "쏘내추럴",
+    "product": "26FW 엑스트라 파인 울100 니트 2종",
+    "price": 99900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1128882857",
+    "slot_id": "45479",
+    "pgm": "[쏘내추럴] 26FW 방송에서만 15% 할인"
+   },
+   {
+    "start": "18:00",
+    "end": "18:59",
+    "brand": "깨끗한나라",
+    "product": "순수 프리미엄 30m 30롤 2팩 (총60롤)",
+    "price": 33210,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1105253018",
+    "slot_id": "45480",
+    "pgm": "[깨끗한나라] GS1등 화장지 방송중에만 초특가 찬스!"
+   },
+   {
+    "start": "19:00",
+    "end": "19:59",
+    "brand": "쿠쿠",
+    "product": "IH 마스터셰프 10인용 CRP-LHTR1010FGI/FGB/FW",
+    "price": 528000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1038322729",
+    "slot_id": "45481",
+    "pgm": "[쿠쿠] 마스터쉐프! 방송에서만 6만원 뚝!"
+   },
+   {
+    "start": "19:00",
+    "end": "19:59",
+    "brand": "덴프스",
+    "product": "덴프스 LGG 덴마크 유산균이야기 6박스(12개월분)",
+    "price": 183000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=97883691",
+    "slot_id": "45482",
+    "pgm": "[덴프스] 덴마크유산균이야기 특급 찬스!"
+   },
+   {
+    "start": "20:00",
+    "end": "20:59",
+    "brand": "산지애",
+    "product": "햇사과 6kg (3kg*2박스, 총 16~24과, 대과)",
+    "price": 89900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1039407717",
+    "slot_id": "45484",
+    "pgm": "[오늘특가] 추석특집 산지애! 홍로 2026 햇사과"
+   },
+   {
+    "start": "20:00",
+    "end": "21:39",
+    "brand": "코어 어센틱",
+    "product": "26FW 레이스 스웨트 3종",
+    "price": 47940,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1130085489",
+    "slot_id": "45966",
+    "pgm": "[입고 또 입고] 코어&스케쳐스, 100분 특집 생방송"
+   },
+   {
+    "start": "21:00",
+    "end": "21:59",
+    "brand": "하루틴",
+    "product": "리포좀 비타민C 프로 8+2박스+비타민C 스틱 2박스",
+    "price": 200000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1134624177",
+    "slot_id": "45486",
+    "pgm": "[하루틴] 비타민 방송중 초특가 세일"
+   },
+   {
+    "start": "22:00",
+    "end": "22:59",
+    "brand": "구찌",
+    "product": "GG 자카드 울 실크 스카프/머플러 165904 3G646 1000",
+    "price": 329990,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1132041590",
+    "slot_id": "45487",
+    "pgm": "[구찌 머플러] 방송중 할인+행사5% 즉시할인!"
+   },
+   {
+    "start": "23:00",
+    "end": "23:59",
+    "brand": "고등어밥상",
+    "product": "가시제거연구소 고등어밥상 노르웨이 순살고등어 550g 2봉",
+    "price": 37900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1108240312",
+    "slot_id": "45494",
+    "pgm": "[고등어밥상] 요즘 귀한 고등어! 균일가 37,900원"
+   }
+  ],
+  "2026-09-16": [
+   {
+    "start": "07:00",
+    "end": "07:59",
+    "brand": "센트룸",
+    "product": "[모바일라이브] 센트룸 추석 명절 선물 특가전",
+    "price": 119000,
+    "link": "https://m.gsshop.com/shop/mobileLive/pgm?pgmId=45495",
+    "slot_id": "45495",
+    "pgm": "[센트룸] 세계판매1위 온가족 비타민! 방송중 최대혜택"
+   },
+   {
+    "start": "08:00",
+    "end": "08:59",
+    "brand": "카무트 효소",
+    "product": "골드카무트효소 11박스+파로 5봉",
+    "price": 172900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1104577423",
+    "slot_id": "45496",
+    "pgm": "[카무트 효소] 방송에서만 50% 반값 찬스!"
+   },
+   {
+    "start": "09:00",
+    "end": "09:59",
+    "brand": "덴티스테",
+    "product": "인기구성 기획팩 (플러스화이트 프로 200g 3개 + 시트러스 후레쉬 200g 1개 + 뉴센서티브케어 200g 1개) + 플러스화이트 프로 20g 2개증정",
+    "price": 60210,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1083510060",
+    "slot_id": "45497",
+    "pgm": "[덴티스테] 베스트픽 방송 중 최대혜택!+경품"
+   },
+   {
+    "start": "09:00",
+    "end": "09:59",
+    "brand": "궁키친 이상민",
+    "product": "손질 킹 낙지 400g*3팩 총 1.2kg + 만능 매콤 양념 소스 1팩",
+    "price": 37800,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1099067718",
+    "slot_id": "45498",
+    "pgm": "[궁키친 손질 킹낙지] GS런칭! 방송에서만 할인!"
+   },
+   {
+    "start": "10:00",
+    "end": "10:59",
+    "brand": "태.피.없",
+    "product": "GAP인증 나주배 햇배 고급 선물세트 5kg 6-8과 보자기동봉",
+    "price": 29500,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1024576921",
+    "slot_id": "45499",
+    "pgm": "[태.피.없]명절과일세트 단하루 초특가 할인! 무료배송"
+   },
+   {
+    "start": "10:00",
+    "end": "10:59",
+    "brand": "덴프스",
+    "product": "덴프스 LGG 덴마크 유산균이야기 6박스(12개월분)",
+    "price": 183000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=97883691",
+    "slot_id": "45500",
+    "pgm": "[덴프스] 덴마크유산균이야기 특급 찬스!"
+   },
+   {
+    "start": "11:00",
+    "end": "11:59",
+    "brand": "토리든",
+    "product": "[NEW] [100세트한정] 토리든 다이브인 저분자 히알루론산 세럼 50ml * 3개 + 수딩크림 * 2개 + 마스크 20매 (정가 174,000원)",
+    "price": 174000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1135769523",
+    "slot_id": "45501",
+    "pgm": "[토리든] 올영1위! 수분명가 토리든 최대 57%할인"
+   },
+   {
+    "start": "11:00",
+    "end": "11:59",
+    "brand": "산지애",
+    "product": "햇사과 6kg (3kg*2박스, 총 16~24과, 대과)",
+    "price": 89900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1039407717",
+    "slot_id": "45502",
+    "pgm": "[오늘특가] 추석특집 산지애! 홍로 2026 햇사과"
+   },
+   {
+    "start": "12:00",
+    "end": "12:59",
+    "brand": "산과들에",
+    "product": "하루견과 원데이발란스그린 30봉 견과선물세트",
+    "price": 16500,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1134436378",
+    "slot_id": "45503",
+    "pgm": "[오늘특가] 추석맞이 산과들에 견과류 멤버십 특가!"
+   },
+   {
+    "start": "13:00",
+    "end": "13:59",
+    "brand": "에버콜라겐",
+    "product": "에버콜라겐 인앤업플러스 40주분 (4주*10병)  GPH 콜라겐",
+    "price": 247200,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1051506841",
+    "slot_id": "45504",
+    "pgm": "[에버콜라겐] 오직 방송에서만 GS 단독 증정품 조건!"
+   },
+   {
+    "start": "14:00",
+    "end": "14:59",
+    "brand": "고등어밥상",
+    "product": "가시제거연구소 고등어밥상 노르웨이 순살고등어 550g 2봉",
+    "price": 37900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1108240312",
+    "slot_id": "45505",
+    "pgm": "[고등어밥상] 요즘 귀한 고등어! 균일가 37,900원"
+   },
+   {
+    "start": "15:00",
+    "end": "15:59",
+    "brand": "코어 어센틱",
+    "product": "26FW 레이스 스웨트 3종",
+    "price": 47940,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1130085489",
+    "slot_id": "45506",
+    "pgm": "[코어]26FW 신상 미리보기! 방송에서만 10% 할인"
+   },
+   {
+    "start": "16:00",
+    "end": "16:59",
+    "brand": "완도전복",
+    "product": "완도전복 특특대 6-7미 1kg 산소포장_국내양식산",
+    "price": 55000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=20259853",
+    "slot_id": "45507",
+    "pgm": "[완도전복] 특특대 전복, 추석전 단하루 파격특가!"
+   },
+   {
+    "start": "17:00",
+    "end": "17:59",
+    "brand": "산지애",
+    "product": "햇사과 6kg (3kg*2박스, 총 16~24과, 대과)",
+    "price": 89900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1039407717",
+    "slot_id": "45508",
+    "pgm": "[오늘특가] 추석특집 산지애! 홍로 2026 햇사과"
+   },
+   {
+    "start": "18:00",
+    "end": "18:59",
+    "brand": "토리든",
+    "product": "[NEW] [100세트한정] 토리든 다이브인 저분자 히알루론산 세럼 50ml * 3개 + 수딩크림 * 2개 + 마스크 20매 (정가 174,000원)",
+    "price": 174000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1135769523",
+    "slot_id": "45509",
+    "pgm": "[토리든] 올영1위! 수분명가 토리든 최대 57%할인"
+   },
+   {
+    "start": "19:00",
+    "end": "19:59",
+    "brand": "컨버스",
+    "product": "[컨버스공식] 척테일러 올스타 클래식 블랙 M9166C",
+    "price": 55200,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1032983383",
+    "slot_id": "45510",
+    "pgm": "[컨버스] GS단독! 온라인 최저가 약속!"
+   },
+   {
+    "start": "19:00",
+    "end": "19:59",
+    "brand": "산과들에",
+    "product": "하루견과 원데이발란스그린 30봉 견과선물세트",
+    "price": 16500,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1134436378",
+    "slot_id": "45511",
+    "pgm": "[오늘특가] 추석맞이 산과들에 견과류 멤버십 특가!"
+   },
+   {
+    "start": "20:00",
+    "end": "20:59",
+    "brand": "삼성금거래소",
+    "product": "말 실버바 Silver Bar 100g",
+    "price": 304000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1133812390",
+    "slot_id": "45512",
+    "pgm": "[삼성 금거래소] 금 구매 적기! 최대 60개월 할부!"
+   },
+   {
+    "start": "20:00",
+    "end": "20:59",
+    "brand": "금성침대",
+    "product": "[모바일라이브]금성침대X베드리움 단하루 빅세일, 사은품 100% 증정",
+    "price": 639200,
+    "link": "https://m.gsshop.com/shop/mobileLive/pgm?pgmId=45513",
+    "slot_id": "45513",
+    "pgm": "[금성침대] 단하루! 최대 20%할인+특별 사은품 까지"
+   },
+   {
+    "start": "21:00",
+    "end": "21:59",
+    "brand": "뷰",
+    "product": "히알스파 모이스처 크림 50ml 2개 체험특가",
+    "price": 14900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1118408201",
+    "slot_id": "45514",
+    "pgm": "[VU]최신상 히알스파 크림 런칭! 단하루 70%OFF"
+   },
+   {
+    "start": "22:00",
+    "end": "22:59",
+    "brand": "에이지투웨니스",
+    "product": "[26FW최신상]에이지투웨니스 골드볼륨샷 팩트 본품2+리필3+앰플",
+    "price": 99000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1134246291",
+    "slot_id": "45515",
+    "pgm": "[에이지투웨니스] 다이아 물광샷 뷰티페스타 대특집!"
+   },
+   {
+    "start": "22:00",
+    "end": "22:59",
+    "brand": "덴티스테",
+    "product": "인기구성 기획팩 (플러스화이트 프로 200g 3개 + 시트러스 후레쉬 200g 1개 + 뉴센서티브케어 200g 1개) + 플러스화이트 프로 20g 2개증정",
+    "price": 60210,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1083510060",
+    "slot_id": "46026",
+    "pgm": "[덴티스테] 베스트픽 방송 중 최대혜택!+경품"
+   },
+   {
+    "start": "23:00",
+    "end": "23:59",
+    "brand": "궁키친 이상민",
+    "product": "손질 킹 낙지 400g*3팩 총 1.2kg + 만능 매콤 양념 소스 1팩",
+    "price": 37800,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1099067718",
+    "slot_id": "45516",
+    "pgm": "[궁키친 손질 킹낙지] GS런칭! 방송에서만 할인!"
+   }
+  ],
+  "2026-09-17": [
+   {
+    "start": "07:00",
+    "end": "07:59",
+    "brand": "메디큐브",
+    "product": "메디큐브 최신상 디바이스  카드7%+적립10%",
+    "price": 269000,
+    "link": "https://m.gsshop.com/shop/mobileLive/pgm?pgmId=45517",
+    "slot_id": "45517",
+    "pgm": "[메디큐브] 최신상 물방울초음파 LDM!"
+   },
+   {
+    "start": "08:00",
+    "end": "08:59",
+    "brand": "LG",
+    "product": "LG 에어컨/냉장고/노트북/공청기 카드7%+적립10%",
+    "price": 2587200,
+    "link": "https://m.gsshop.com/shop/mobileLive/pgm?pgmId=45518",
+    "slot_id": "45518",
+    "pgm": "[LG] 20년 연속 1등 LG 통돌이 세탁기!"
+   },
+   {
+    "start": "09:00",
+    "end": "09:59",
+    "brand": "스케쳐스",
+    "product": "TV 스케쳐스 최신상 포함 최대 50% 할인",
+    "price": 69500,
+    "link": "https://m.gsshop.com/shop/mobileLive/pgm?pgmId=45519",
+    "slot_id": "45519",
+    "pgm": "[스케쳐스] 26FW 베스트셀러 방송에서만 깜짝 특가"
+   },
+   {
+    "start": "09:00",
+    "end": "09:59",
+    "brand": "버버리",
+    "product": "뉴 BIRLEY 벌리 드로스트링 여성 체크 후드 바람막이 자켓 81136541",
+    "price": 949500,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1106212149",
+    "slot_id": "45520",
+    "pgm": "[버버리] 추석 전 쏟아지는 혜택! 10%에  5%추가"
+   },
+   {
+    "start": "10:00",
+    "end": "10:59",
+    "brand": "라비앙",
+    "product": "화이트콜라겐 1박스+ 콜라겐미스트1개",
+    "price": 98000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1134816072",
+    "slot_id": "45521",
+    "pgm": "[찐친뷰티] 라비앙 베스트라인 1시간 온라인최저가!"
+   },
+   {
+    "start": "10:00",
+    "end": "10:59",
+    "brand": "닥스 가방&머플러",
+    "product": "닥스 액세서리 26FW DD로고 소가죽 숄더 크로스백 DCBA6F911BK",
+    "price": 217490,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1134809798",
+    "slot_id": "45522",
+    "pgm": "[닥스 가방&머플러] 단 하루 최대 48%+행사7%할인"
+   },
+   {
+    "start": "11:00",
+    "end": "11:59",
+    "brand": "놋담",
+    "product": "방짜유기 행운 주걱",
+    "price": 59000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1100285480",
+    "slot_id": "45523",
+    "pgm": "[놋담]추석 특집 최저가 특별전"
+   },
+   {
+    "start": "11:00",
+    "end": "11:59",
+    "brand": "코이",
+    "product": "고현정 코이 NEW 리프팅 앰플 7%카드+10%적립금",
+    "price": 9900,
+    "link": "https://m.gsshop.com/shop/mobileLive/pgm?pgmId=45524",
+    "slot_id": "45524",
+    "pgm": "[코이] 방송중 15%할인 + 카드7% + 적립 10%"
+   },
+   {
+    "start": "12:00",
+    "end": "12:59",
+    "brand": "기본에",
+    "product": "스탠딩 슬라이드 지퍼백 6팩 총102매 +추가 셀룰로오스 수세미1팩 (특대12+대30+중40+소20)",
+    "price": 16900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1009578664",
+    "slot_id": "45525",
+    "pgm": "[기본에] 추석 기름자글, 복잡주방을 위한 초특가"
+   },
+   {
+    "start": "13:00",
+    "end": "13:59",
+    "brand": "LG그램",
+    "product": "LG 그램 초특가",
+    "price": 2587200,
+    "link": "https://m.gsshop.com/shop/mobileLive/pgm?pgmId=45526",
+    "slot_id": "45526",
+    "pgm": "[LG그램] 방송에서만 이 가격, 이 혜택!"
+   },
+   {
+    "start": "13:00",
+    "end": "13:59",
+    "brand": "라삐아프",
+    "product": "데님 워크자켓 1종[런칭 가격 109,000원]",
+    "price": 69000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1103153373",
+    "slot_id": "45527",
+    "pgm": "[다시보기 패션아울렛]라삐아프 26FW리오더 물량비상",
+    "rerun": true
+   },
+   {
+    "start": "14:00",
+    "end": "14:59",
+    "brand": "웰라쥬",
+    "product": "히알루론산 캡슐 앰플 시즌3 GS단독패키지 300회분",
+    "price": 409000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1102041424",
+    "slot_id": "45528",
+    "pgm": "[웰라쥬] 오직 방송에서만 2만원 추가할인! 최대혜택!"
+   },
+   {
+    "start": "15:00",
+    "end": "15:59",
+    "brand": "AHC",
+    "product": "AHC BEST상품 특가 할인+구매금액별사은품",
+    "price": 21930,
+    "link": "https://m.gsshop.com/shop/mobileLive/pgm?pgmId=45529",
+    "slot_id": "45529",
+    "pgm": "[AHC] 2026 최초 AHC 추석 기프트 패키지공개"
+   },
+   {
+    "start": "15:00",
+    "end": "15:59",
+    "brand": "다우닝 소파",
+    "product": "[다우닝] 리클라이너 특집 모바일라이브",
+    "price": 928000,
+    "link": "https://m.gsshop.com/shop/mobileLive/pgm?pgmId=45530",
+    "slot_id": "45530",
+    "pgm": "[다우닝 소파]가구는 딜데이에! 최대 8만원 상품권까지"
+   },
+   {
+    "start": "16:00",
+    "end": "16:59",
+    "brand": "중고명품",
+    "product": "샤넬 캐비어 체인 WOC 미니크로스-",
+    "price": 2458600,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1023293468",
+    "slot_id": "45531",
+    "pgm": "[중고명품] 샤넬, 루이비통, 디올 온라인 최저가 약속"
+   },
+   {
+    "start": "16:00",
+    "end": "16:59",
+    "brand": "쿠쿠",
+    "product": "IH 마스터셰프 10인용 CRP-LHTR1010FGI/FGB/FW",
+    "price": 528000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1038322729",
+    "slot_id": "45532",
+    "pgm": "[쿠쿠] 마스터쉐프! 방송에서만 6만원 뚝!"
+   },
+   {
+    "start": "17:00",
+    "end": "17:59",
+    "brand": "쿼드쎄라",
+    "product": "펜타 실속패키지",
+    "price": 1090000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1129475203",
+    "slot_id": "45533",
+    "pgm": "[쿼드쎄라 디바이스] 단 1시간동안 이가격+카드5%할인"
+   },
+   {
+    "start": "17:00",
+    "end": "17:59",
+    "brand": "스케쳐스",
+    "product": "TV 스케쳐스 최신상 포함 최대 50% 할인",
+    "price": 69500,
+    "link": "https://m.gsshop.com/shop/mobileLive/pgm?pgmId=45534",
+    "slot_id": "45534",
+    "pgm": "[스케쳐스] 26FW 베스트셀러 방송에서만 깜짝 특가"
+   },
+   {
+    "start": "18:00",
+    "end": "18:59",
+    "brand": "에버콜라겐",
+    "product": "에버콜라겐 x GS SHOP 모바일라이브 특집혜택",
+    "price": 247200,
+    "link": "https://m.gsshop.com/shop/mobileLive/pgm?pgmId=45535",
+    "slot_id": "45535",
+    "pgm": "[에버콜라겐] 명절 선물 특집 최저가 찬스!"
+   },
+   {
+    "start": "18:00",
+    "end": "18:59",
+    "brand": "기본에",
+    "product": "스탠딩 슬라이드 지퍼백 6팩 총102매 +추가 셀룰로오스 수세미1팩 (특대12+대30+중40+소20)",
+    "price": 16900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1009578664",
+    "slot_id": "45536",
+    "pgm": "[기본에] 추석 기름자글, 복잡주방을 위한 초특가"
+   },
+   {
+    "start": "19:00",
+    "end": "19:59",
+    "brand": "펠리체골드",
+    "product": "실버 925 글리터 클립체인 세트",
+    "price": 225420,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1129395030",
+    "slot_id": "45537",
+    "pgm": "[펠리체골드] 순금라인 최초공개! 무이자 12개월까지!"
+   },
+   {
+    "start": "19:00",
+    "end": "19:59",
+    "brand": "시스디자인 소파",
+    "product": "시스디자인 LIVE 9/17(목) 저녁 7시_특집 방송",
+    "price": 2890660,
+    "link": "https://m.gsshop.com/shop/mobileLive/pgm?pgmId=45538",
+    "slot_id": "45538",
+    "pgm": "[시스디자인 소파] 전국최저가! 딜데이 혜택!"
+   },
+   {
+    "start": "20:00",
+    "end": "20:59",
+    "brand": "신난다은",
+    "product": "드시모네 쇼핑은 신난다은 모바일라이브 특집",
+    "price": 38400,
+    "link": "https://m.gsshop.com/shop/mobileLive/pgm?pgmId=45539",
+    "slot_id": "45539",
+    "pgm": "[신난다은] 드시모네 GS 단독구성+역대급 최대 혜택!"
+   },
+   {
+    "start": "20:00",
+    "end": "20:59",
+    "brand": "놋담",
+    "product": "방짜유기 행운 주걱",
+    "price": 59000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1100285480",
+    "slot_id": "45540",
+    "pgm": "[놋담]추석 특집 최저가 특별전"
+   },
+   {
+    "start": "21:00",
+    "end": "21:59",
+    "brand": "금성침대",
+    "product": "금성침대X베드리움 단하루 빅세일, 사은품 100% 증정",
+    "price": 639200,
+    "link": "https://m.gsshop.com/shop/mobileLive/pgm?pgmId=45541",
+    "slot_id": "45541",
+    "pgm": "[금성침대] 초대박 온라최저가! 딜데이 혜택까지!"
+   },
+   {
+    "start": "21:00",
+    "end": "21:59",
+    "brand": "기본에",
+    "product": "스탠딩 슬라이드 지퍼백 6팩 총102매 +추가 셀룰로오스 수세미1팩 (특대12+대30+중40+소20)",
+    "price": 16900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1009578664",
+    "slot_id": "45542",
+    "pgm": "[기본에] 추석 기름자글, 복잡주방을 위한 초특가"
+   },
+   {
+    "start": "22:00",
+    "end": "22:59",
+    "brand": "라비앙",
+    "product": "화이트콜라겐 1박스+ 콜라겐미스트1개",
+    "price": 98000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1134816072",
+    "slot_id": "45543",
+    "pgm": "[찐친뷰티] 라비앙 베스트라인 1시간 온라인최저가!"
+   },
+   {
+    "start": "23:00",
+    "end": "23:59",
+    "brand": "구찌",
+    "product": "GG 자카드 울 실크 스카프/머플러 165904 3G646 1000",
+    "price": 329990,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1132041590",
+    "slot_id": "45544",
+    "pgm": "[구찌 머플러] 방송중 할인+행사5% 즉시할인!"
+   }
+  ],
+  "2026-09-18": [
+   {
+    "start": "07:00",
+    "end": "07:59",
+    "brand": "카무트 효소",
+    "product": "골드카무트효소 11박스+파로 5봉",
+    "price": 172900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1104577423",
+    "slot_id": "45545",
+    "pgm": "[카무트 효소] 방송에서만 50% 반값 찬스!"
+   },
+   {
+    "start": "08:00",
+    "end": "08:59",
+    "brand": "오늘특가",
+    "product": "내게담다 선물세트 쑥스테라 호박인절미",
+    "price": 29900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1135281292",
+    "slot_id": "45546",
+    "pgm": "[오늘특가] 추석특집 내게담다 떡선물세트 방송중 이가격"
+   },
+   {
+    "start": "09:00",
+    "end": "09:59",
+    "brand": "산지애",
+    "product": "햇사과 아리수 6kg (3kg*2박스)",
+    "price": 99900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1135147861",
+    "slot_id": "45547",
+    "pgm": "[산지애] 추석특집 햇사과 방송 최저가 찬스!"
+   },
+   {
+    "start": "09:00",
+    "end": "09:59",
+    "brand": "뷰",
+    "product": "유자 멜라토닝 세럼 30ml 2개 체험특가",
+    "price": 14900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1118407031",
+    "slot_id": "45548",
+    "pgm": "[뷰] 산뜻 여름 기미세럼 방송중 경품50명 2+1!"
+   },
+   {
+    "start": "10:00",
+    "end": "10:59",
+    "brand": "시슬리뷰티",
+    "product": "[시슬리 라이브]에뮐씨옹 에꼴로지끄 에센스 로션 125ml 기획세트",
+    "price": 420000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1082482702",
+    "slot_id": "45549",
+    "pgm": "[시슬리뷰티] 베스트 라인업 방송중 최대 혜택!"
+   },
+   {
+    "start": "10:00",
+    "end": "10:59",
+    "brand": "스케쳐스",
+    "product": "26FW 최신상 여성용 릴랙스드 코지 슬립인스 워킹화",
+    "price": 129000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1116768061",
+    "slot_id": "45550",
+    "pgm": "[스케쳐스] 코지핏 슬립인스 방송중 10% 할인!"
+   },
+   {
+    "start": "11:00",
+    "end": "11:59",
+    "brand": "제메이스",
+    "product": "1번) [제메이스] 실버925 이태리 오메가 목걸이&팔찌 세트",
+    "price": 768000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1136358408",
+    "slot_id": "45551",
+    "pgm": "[제메이스] 방송에서만 사은품+무료교환반품까지"
+   },
+   {
+    "start": "11:00",
+    "end": "11:59",
+    "brand": "에이지투웨니스",
+    "product": "에이지투웨니스 FW최신상 팩트&쿠션 카드7%+최대20%적립",
+    "price": 99000,
+    "link": "https://m.gsshop.com/shop/mobileLive/pgm?pgmId=45552",
+    "slot_id": "45552",
+    "pgm": "[에이지투웨니스] 다이아 물광샷 뷰티페스타 대특집!"
+   },
+   {
+    "start": "12:00",
+    "end": "12:59",
+    "brand": "오늘특가",
+    "product": "(본사직영) 뉴케어 당플랜 노스파이크 아몬드피스타치오 (240mlx18팩) 1박스",
+    "price": 51900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1132171498",
+    "slot_id": "45553",
+    "pgm": "[오늘특가] 성인영양식 1등 뉴케어 당플랜!노스파이크!"
+   },
+   {
+    "start": "13:00",
+    "end": "13:59",
+    "brand": "깨끗한나라",
+    "product": "순수 프리미엄 30m 30롤 2팩 (총60롤)",
+    "price": 33210,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1105253018",
+    "slot_id": "45554",
+    "pgm": "[깨끗한나라] GS1등 화장지 방송중에만 초특가 찬스!"
+   },
+   {
+    "start": "14:00",
+    "end": "14:59",
+    "brand": "산지애",
+    "product": "햇사과 아리수 6kg (3kg*2박스)",
+    "price": 99900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1135147861",
+    "slot_id": "45555",
+    "pgm": "[산지애] 추석특집 햇사과 방송 최저가 찬스!"
+   },
+   {
+    "start": "15:00",
+    "end": "15:59",
+    "brand": "롤리타 렘피카",
+    "product": "EDP 50ML",
+    "price": 39800,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=65670284",
+    "slot_id": "45556",
+    "pgm": "[롤리타렘피카] 공식수입 정품! 최대 77%할인!"
+   },
+   {
+    "start": "16:00",
+    "end": "16:59",
+    "brand": "나인식스뉴욕&보니스팍스",
+    "product": "[나인식스뉴욕]데일리 넥 셔링 버튼업 긴팔 블라우스 (NQ3BA012L0)",
+    "price": 22900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1134792252",
+    "slot_id": "45557",
+    "pgm": "[나인식스뉴욕&보니스팍스] 최대 75% 할인!"
+   },
+   {
+    "start": "17:00",
+    "end": "17:59",
+    "brand": "시슬리뷰티",
+    "product": "[시슬리 라이브]에뮐씨옹 에꼴로지끄 에센스 로션 125ml 기획세트",
+    "price": 420000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1082482702",
+    "slot_id": "45558",
+    "pgm": "[시슬리뷰티] 베스트 라인업 방송중 최대 혜택!"
+   },
+   {
+    "start": "18:00",
+    "end": "18:59",
+    "brand": "고등어밥상",
+    "product": "가시제거연구소 고등어밥상 노르웨이 순살고등어 550g 2봉",
+    "price": 37900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1108240312",
+    "slot_id": "45559",
+    "pgm": "[고등어밥상] 요즘 귀한 고등어! 균일가 37,900원"
+   },
+   {
+    "start": "19:00",
+    "end": "19:59",
+    "brand": "에이지투웨니스",
+    "product": "에이지투웨니스 FW최신상 팩트&쿠션 카드7%+최대20%적립",
+    "price": 99000,
+    "link": "https://m.gsshop.com/shop/mobileLive/pgm?pgmId=45560",
+    "slot_id": "45560",
+    "pgm": "[에이지투웨니스] 카드7%+적립 20% 초특급 가격!"
+   },
+   {
+    "start": "19:00",
+    "end": "19:59",
+    "brand": "코어 어센틱",
+    "product": "26FW 하이넥 FAUX 레더 블루종 [런칭 가격 99,900원]",
+    "price": 63920,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1130178987",
+    "slot_id": "45561",
+    "pgm": "[입고 또 입고 시즌3] 코어&라삐아프 베스트 공개!"
+   },
+   {
+    "start": "20:00",
+    "end": "20:59",
+    "brand": "플레이텍스속옷",
+    "product": "26신상 BEST 플레이텍스 크로스유어하트 브라팬티 4세트+팬티 4종",
+    "price": 98950,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1105155116",
+    "slot_id": "45562",
+    "pgm": "[플레이텍스속옷]1등라인! 크로스유어하트 에디션 첫공개"
+   },
+   {
+    "start": "20:00",
+    "end": "20:59",
+    "brand": "베카",
+    "product": "시즈닝 30cm무쇠그리들+키친툴 2p세트",
+    "price": 257000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1033057914",
+    "slot_id": "45563",
+    "pgm": "[베카 무쇠팬] 8개월만에 돌아왔다! 65% 할인!"
+   },
+   {
+    "start": "21:00",
+    "end": "21:59",
+    "brand": "시슬리뷰티",
+    "product": "[시슬리 라이브]에뮐씨옹 에꼴로지끄 에센스 로션 125ml 기획세트",
+    "price": 420000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1082482702",
+    "slot_id": "45564",
+    "pgm": "[시슬리뷰티] 베스트 라인업 방송중 최대 혜택!"
+   },
+   {
+    "start": "22:00",
+    "end": "22:59",
+    "brand": "르네크루",
+    "product": "26FW 레이스 시어 풀오버 3종 [런칭 가격 69,900원]",
+    "price": 39900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1130661886",
+    "slot_id": "45565",
+    "pgm": "[르네크루] GS단독 방송에서만 이 가격!"
+   },
+   {
+    "start": "23:00",
+    "end": "23:59",
+    "brand": "산지애",
+    "product": "햇사과 아리수 6kg (3kg*2박스)",
+    "price": 99900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1135147861",
+    "slot_id": "45566",
+    "pgm": "[산지애] 추석특집 햇사과 방송 최저가 찬스!"
+   }
+  ],
+  "2026-09-19": [
+   {
+    "start": "07:00",
+    "end": "07:59",
+    "brand": "AT 캐리어",
+    "product": "아메리칸투어리스터 노블라이트 캐리어 3종 세트",
+    "price": 263200,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1020115882",
+    "slot_id": "45567",
+    "pgm": "[AT 캐리어] 방송중 8만원 할인 + 9종 구성!"
+   },
+   {
+    "start": "08:00",
+    "end": "08:59",
+    "brand": "SJ와니",
+    "product": "26FW 백 밴딩 커브드 볼륨 팬츠 1종",
+    "price": 80910,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1130686307",
+    "slot_id": "45568",
+    "pgm": "[SJ와니] 오늘의 브랜드! 26FW 최신상 최초공개!"
+   },
+   {
+    "start": "09:00",
+    "end": "09:59",
+    "brand": "오키뷰티",
+    "product": "흑진주 흑효모 클렌징 3개+미스트 3개",
+    "price": 112000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1103097213",
+    "slot_id": "45569",
+    "pgm": "[오키뷰티] 화제의 흑진주 클렌징/미스트! 팩 최초공개"
+   },
+   {
+    "start": "09:00",
+    "end": "09:59",
+    "brand": "뷰",
+    "product": "진주알 글로우 톤업 선크림 50ml 2개 체험특가",
+    "price": 14900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1120723268",
+    "slot_id": "45570",
+    "pgm": "[뷰] 뷰 선크림 2종 특별전! 개당 6천원대 찬스~"
+   },
+   {
+    "start": "10:00",
+    "end": "10:59",
+    "brand": "고등어밥상",
+    "product": "가시제거연구소 고등어밥상 노르웨이 순살고등어 550g 2봉",
+    "price": 37900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1108240312",
+    "slot_id": "45571",
+    "pgm": "[고등어밥상] 요즘 귀한 고등어! 균일가 37,900원"
+   },
+   {
+    "start": "11:00",
+    "end": "11:59",
+    "brand": "세인트프랑",
+    "product": "[2026단하루]세인트프랑 링클케어 트리트먼트 크림 150ml*3 + 250ml*1 + 50ml*1 + 팩브러쉬*1",
+    "price": 249000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1135932985",
+    "slot_id": "45572",
+    "pgm": "[세인트프랑] 최초! 최다! TV 동일구성 대용량크림"
+   },
+   {
+    "start": "11:00",
+    "end": "11:59",
+    "brand": "스케쳐스",
+    "product": "26FW 최신상 여성용 릴랙스드 코지 슬립인스 워킹화",
+    "price": 129000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1116768061",
+    "slot_id": "45573",
+    "pgm": "[스케쳐스] 코지핏 슬립인스 방송중 10% 할인!"
+   },
+   {
+    "start": "12:00",
+    "end": "12:59",
+    "brand": "베카",
+    "product": "시즈닝 30cm무쇠그리들+키친툴 2p세트",
+    "price": 257000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1033057914",
+    "slot_id": "45574",
+    "pgm": "[베카 무쇠팬] 8개월만에 돌아왔다! 65% 할인!"
+   },
+   {
+    "start": "13:00",
+    "end": "13:59",
+    "brand": "바로씀",
+    "product": "뽑아쓰는 3겹 키친타월 100매 18팩",
+    "price": 15900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1134538181",
+    "slot_id": "45575",
+    "pgm": "[바로씀] 키친타월&매직행주 단 하루 혜택!"
+   },
+   {
+    "start": "14:00",
+    "end": "14:59",
+    "brand": "나인식스뉴욕&보니스팍스",
+    "product": "[나인식스뉴욕]데일리 넥 셔링 버튼업 긴팔 블라우스 (NQ3BA012L0)",
+    "price": 22900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1134792252",
+    "slot_id": "45576",
+    "pgm": "[나인식스뉴욕&보니스팍스] 최대 75% 할인!"
+   },
+   {
+    "start": "15:00",
+    "end": "15:59",
+    "brand": "코어 어센틱",
+    "product": "26FW 레이스 스웨트 3종",
+    "price": 47940,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1130085489",
+    "slot_id": "45577",
+    "pgm": "[코어]26FW 신상 미리보기! 방송에서만 10% 할인"
+   },
+   {
+    "start": "16:00",
+    "end": "16:59",
+    "brand": "쏘내추럴",
+    "product": "26FW 엑스트라 파인 울100 니트 2종",
+    "price": 99900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1128882857",
+    "slot_id": "45578",
+    "pgm": "[쏘내추럴] 26FW 방송에서만 15% 할인"
+   },
+   {
+    "start": "17:00",
+    "end": "17:59",
+    "brand": "쿠쿠",
+    "product": "IH 마스터셰프 10인용 CRP-LHTR1010FGI/FGB/FW",
+    "price": 528000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1038322729",
+    "slot_id": "45579",
+    "pgm": "[쿠쿠] 마스터쉐프! 방송에서만 6만원 뚝!"
+   },
+   {
+    "start": "18:00",
+    "end": "18:59",
+    "brand": "깨끗한나라",
+    "product": "순수 프리미엄 30m 30롤 2팩 (총60롤)",
+    "price": 33210,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1105253018",
+    "slot_id": "45580",
+    "pgm": "[깨끗한나라] GS1등 화장지 방송중에만 초특가 찬스!"
+   },
+   {
+    "start": "19:00",
+    "end": "19:59",
+    "brand": "로보",
+    "product": "26FW 스웨이드 테일러드 하프 재킷 [런칭 가격 69만]",
+    "price": 549900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1134989626",
+    "slot_id": "45581",
+    "pgm": "[로보] 26FW 최신상 선공개! 방송중에만 10%할인"
+   },
+   {
+    "start": "19:00",
+    "end": "19:59",
+    "brand": "헬렌스타인",
+    "product": "호주산 양모 2in1 똑딱 가을~사계절 이불 S",
+    "price": 98450,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1097431252",
+    "slot_id": "45582",
+    "pgm": "[헬렌스타인] 더위와 습기에 뽀송한 여름양모 균일가찬스"
+   },
+   {
+    "start": "20:00",
+    "end": "20:59",
+    "brand": "제이슨우",
+    "product": "26FW Isabel 울100% 프릴 가디건 (3 COLORS)",
+    "price": 49900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1117012637",
+    "slot_id": "45583",
+    "pgm": "[제이슨우] 26FW 미리보기! 방송에서만 15% 할인"
+   },
+   {
+    "start": "21:00",
+    "end": "21:59",
+    "brand": "마데카 앰플",
+    "product": "마데카 멜라토닝샷 앰플 대용량 6병 & 중용량 1병 & 골든마데카크림",
+    "price": 149000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1136302663",
+    "slot_id": "45584",
+    "pgm": "[마데카 앰플] 골드크림 최초! GS 단독 구성 공개!"
+   },
+   {
+    "start": "21:00",
+    "end": "21:59",
+    "brand": "스케쳐스",
+    "product": "26FW 최신상 여성용 릴랙스드 코지 슬립인스 워킹화",
+    "price": 129000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1116768061",
+    "slot_id": "45585",
+    "pgm": "[스케쳐스] 코지핏 슬립인스 방송중 10% 할인!"
+   },
+   {
+    "start": "22:00",
+    "end": "22:59",
+    "brand": "에이지",
+    "product": "[26FW최신상]에이지투웨니스 골드볼륨샷 팩트 본품2+리필3+앰플",
+    "price": 99000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1134246291",
+    "slot_id": "45586",
+    "pgm": "[에이지] TV보다 먼저! 최신상  최초공개"
+   },
+   {
+    "start": "23:00",
+    "end": "23:59",
+    "brand": "모르간",
+    "product": "26FW 베이직 모달100 셔츠[런칭 가격 69,900원]",
+    "price": 47920,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1124126296",
+    "slot_id": "45587",
+    "pgm": "[모르간]26FW 그랜드 런칭! 최신상 앱할인10%!"
+   }
+  ],
+  "2026-09-20": [
+   {
+    "start": "07:00",
+    "end": "07:59",
+    "brand": "코어 어센틱",
+    "product": "캐시울 핸드메이드 판초 숏코트 [런칭 가격 129,900원]",
+    "price": 59900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1088232091",
+    "slot_id": "45588",
+    "pgm": "[다시보기패션아울렛]코어 25fw26ss까지!역대최저가",
+    "rerun": true
+   },
+   {
+    "start": "08:00",
+    "end": "08:59",
+    "brand": "AT 캐리어",
+    "product": "[AT]아메리칸투어리스터 오리진라이트 시즌2 수하물용 캐리어(+커버) (27인치)",
+    "price": 169000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1131681870",
+    "slot_id": "45589",
+    "pgm": "[AT 캐리어] 최신상 오리진라이트 시즌2 모바일 런칭"
+   },
+   {
+    "start": "09:00",
+    "end": "09:59",
+    "brand": "아디다스",
+    "product": "남성 하이드로 5.0 퍼포먼스 수트 4종",
+    "price": 149000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1132023781",
+    "slot_id": "45590",
+    "pgm": "[아디다스 하이드로 수트] 카드7%+적립금14,900원"
+   },
+   {
+    "start": "09:00",
+    "end": "09:59",
+    "brand": "뷰",
+    "product": "레몬 포어리스 에센스 150ml 2개 체험특가",
+    "price": 15900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1134252920",
+    "slot_id": "45591",
+    "pgm": "[뷰]최신상 뷰 레몬 에센스 단 하루 이가격+경품찬스"
+   },
+   {
+    "start": "10:00",
+    "end": "10:59",
+    "brand": "쿠쿠",
+    "product": "IH 마스터셰프 10인용 CRP-LHTR1010FGI/FGB/FW",
+    "price": 528000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1038322729",
+    "slot_id": "45592",
+    "pgm": "[쿠쿠] 마스터쉐프! 방송에서만 6만원 뚝!"
+   },
+   {
+    "start": "11:00",
+    "end": "11:59",
+    "brand": "베라토",
+    "product": "베라토 24K순금 인피니티 팔찌",
+    "price": 115600,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1124168018",
+    "slot_id": "45593",
+    "pgm": "[베라토] 추석맞이 특집 24K순금 주얼리 특별전!"
+   },
+   {
+    "start": "11:00",
+    "end": "11:59",
+    "brand": "AT 캐리어",
+    "product": "아메리칸투어리스터 노블라이트 캐리어 3종 세트",
+    "price": 263200,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1020115882",
+    "slot_id": "45594",
+    "pgm": "[AT 캐리어] 방송중 8만원 할인 + 9종 구성!"
+   },
+   {
+    "start": "12:00",
+    "end": "12:59",
+    "brand": "락앤락",
+    "product": "퍼펙트씰 보온텀블러 4종 풀세트 (텀블러 3종+죽통 1종)",
+    "price": 181900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1127764604",
+    "slot_id": "45595",
+    "pgm": "[락앤락] 최신상 텀블러 4종이 5만원대? 방송에서만"
+   },
+   {
+    "start": "13:00",
+    "end": "13:59",
+    "brand": "코어 어센틱",
+    "product": "26FW 하이넥 FAUX 레더 블루종 [런칭 가격 99,900원]",
+    "price": 63920,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1130178987",
+    "slot_id": "45596",
+    "pgm": "[다시보기 입또입시즌3] 코어&라삐아프 베스트 공개!",
+    "rerun": true
+   },
+   {
+    "start": "14:00",
+    "end": "14:59",
+    "brand": "스케쳐스",
+    "product": "26FW 최신상 여성용 모던 디럭스 슬립인스 워킹화",
+    "price": 139000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1116782421",
+    "slot_id": "45597",
+    "pgm": "[스케쳐스] 26FW 베스트셀러 방송에서만 깜짝 특가"
+   },
+   {
+    "start": "15:00",
+    "end": "15:59",
+    "brand": "쿠쿠",
+    "product": "파워클론 무선청소기 (CVC-NHS10EG)",
+    "price": 249000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1135990252",
+    "slot_id": "45598",
+    "pgm": "[쿠쿠청소기] 6월 최신상! 방송에서만 9만원대?!"
+   },
+   {
+    "start": "16:00",
+    "end": "16:59",
+    "brand": "쏘내추럴",
+    "product": "26FW 엑스트라 파인 울100 니트 2종",
+    "price": 99900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1128882857",
+    "slot_id": "45599",
+    "pgm": "[쏘내추럴] 26FW 방송에서만 15% 할인"
+   },
+   {
+    "start": "17:00",
+    "end": "17:59",
+    "brand": "베카",
+    "product": "시즈닝 30cm무쇠그리들+키친툴 2p세트",
+    "price": 257000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1033057914",
+    "slot_id": "45600",
+    "pgm": "[베카 무쇠팬] 8개월만에 돌아왔다! 65% 할인!"
+   },
+   {
+    "start": "18:00",
+    "end": "18:59",
+    "brand": "나인식스뉴욕&보니스팍스",
+    "product": "[나인식스뉴욕]데일리 넥 셔링 버튼업 긴팔 블라우스 (NQ3BA012L0)",
+    "price": 22900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1134792252",
+    "slot_id": "45601",
+    "pgm": "[나인식스뉴욕&보니스팍스] 최대 75% 할인!"
+   },
+   {
+    "start": "19:00",
+    "end": "19:59",
+    "brand": "SJ와니",
+    "product": "26FW 커프 디테일 리브드 티셔츠 3종 [런칭 가격 89,900원]",
+    "price": 69900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1130688099",
+    "slot_id": "45602",
+    "pgm": "[SJ와니] 26FW 최신상! 최초 SALE 특집전!"
+   },
+   {
+    "start": "19:00",
+    "end": "19:59",
+    "brand": "제이슨우",
+    "product": "26FW Isabel 울100% 프릴 가디건 (3 COLORS)",
+    "price": 49900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1117012637",
+    "slot_id": "45603",
+    "pgm": "[제이슨우] 26FW 미리보기! 방송에서만 15% 할인"
+   },
+   {
+    "start": "20:00",
+    "end": "20:59",
+    "brand": "구찌",
+    "product": "GG 자카드 울 실크 스카프/머플러 165904 3G646 1000",
+    "price": 329990,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1132041590",
+    "slot_id": "45604",
+    "pgm": "[구찌 머플러] 방송중 할인+행사5% 즉시할인!"
+   },
+   {
+    "start": "21:00",
+    "end": "21:59",
+    "brand": "한국금거래소",
+    "product": "실버바 100g",
+    "price": 296690,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1084060391",
+    "slot_id": "45605",
+    "pgm": "[한국금거래소] 추석 전 마지막 생방송! 역대급 조건!"
+   },
+   {
+    "start": "21:00",
+    "end": "21:59",
+    "brand": "한경희 음식물처리기",
+    "product": "2026년형 NEW 한경희 음식물처리기 AI 미니큐브 가정용 음쓰처리기 음식물 분쇄건조형 건조기 분쇄기 3L",
+    "price": 369000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1122037255",
+    "slot_id": "45606",
+    "pgm": "[한경희 음식물처리기] 런칭 21%할인+카드7%+사은품"
+   },
+   {
+    "start": "22:00",
+    "end": "22:59",
+    "brand": "르네크루",
+    "product": "26FW 레이스 시어 풀오버 3종 [런칭 가격 69,900원]",
+    "price": 39900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1130661886",
+    "slot_id": "45607",
+    "pgm": "[르네크루] GS단독 방송에서만 이 가격!"
+   },
+   {
+    "start": "23:00",
+    "end": "23:59",
+    "brand": "스케쳐스",
+    "product": "26FW 최신상 여성용 밥스스쿼드 슬립인스 워킹화",
+    "price": 119000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1116784915",
+    "slot_id": "45608",
+    "pgm": "[스케쳐스]26FW 밥스스쿼드 역대 최대혜택!"
+   }
+  ],
+  "2026-09-21": [
+   {
+    "start": "07:00",
+    "end": "07:59",
+    "brand": "산지애",
+    "product": "햇사과 아리수 6kg (3kg*2박스)",
+    "price": 99900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1135147861",
+    "slot_id": "45746",
+    "pgm": "[산지애] 추석특집 햇사과 방송 최저가 찬스!"
+   },
+   {
+    "start": "08:00",
+    "end": "08:59",
+    "brand": "코어 어센틱",
+    "product": "26FW 레이스 스웨트 3종",
+    "price": 47940,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1130085489",
+    "slot_id": "45747",
+    "pgm": "[코어]26FW 신상 미리보기! 방송에서만 10% 할인"
+   },
+   {
+    "start": "09:00",
+    "end": "09:59",
+    "brand": "스케쳐스",
+    "product": "26FW 최신상 여성용 밀리언에어 키높이 슬립인스 워킹화",
+    "price": 139000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1116792698",
+    "slot_id": "45748",
+    "pgm": "[스케쳐스]최신상 방송에서만 10%할인+적립금 10%"
+   },
+   {
+    "start": "09:00",
+    "end": "09:59",
+    "brand": "모르간",
+    "product": "26FW 베이직 모달100 셔츠[런칭 가격 69,900원]",
+    "price": 47920,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1124126296",
+    "slot_id": "45749",
+    "pgm": "[모르간]26FW 그랜드 런칭! 최신상 앱할인10%!"
+   },
+   {
+    "start": "10:00",
+    "end": "10:59",
+    "brand": "덴프스 유산균",
+    "product": "덴프스 GS 1등 유산균이야기/트루바이타민 특가전",
+    "price": 89000,
+    "link": "https://m.gsshop.com/shop/mobileLive/pgm?pgmId=45750",
+    "slot_id": "45750",
+    "pgm": "[덴프스 유산균] 방송중 할인+카드7%+적립금10%"
+   },
+   {
+    "start": "10:00",
+    "end": "10:59",
+    "brand": "코이",
+    "product": "고현정 코이 NEW 리프팅 앰플 7%카드+10%적립금",
+    "price": 9900,
+    "link": "https://m.gsshop.com/shop/mobileLive/pgm?pgmId=45751",
+    "slot_id": "45751",
+    "pgm": "[코이] 방송중 15%할인 + 카드7% + 적립 10%"
+   },
+   {
+    "start": "11:00",
+    "end": "11:59",
+    "brand": "바스키아",
+    "product": "여성 브리즈 시어 홑겹 라이트 재킷 1종",
+    "price": 39920,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1110384551",
+    "slot_id": "45752",
+    "pgm": "[바스키아] 클리어런스 특집! 소장가치 초특가 방송"
+   },
+   {
+    "start": "11:00",
+    "end": "11:59",
+    "brand": "정관장",
+    "product": "[GS ONLY]정관장 홍삼정 마일드 센스 3박스",
+    "price": 129000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1134449366",
+    "slot_id": "45753",
+    "pgm": "[정관장] GS단독조건! 단 하루 박스당 3만원대"
+   },
+   {
+    "start": "12:00",
+    "end": "12:59",
+    "brand": "오늘특가",
+    "product": "바로씀 뽑아쓰는 키친타올 / 붉은빛깔 햇고춧가루",
+    "price": 14900,
+    "link": "https://m.gsshop.com/shop/mobileLive/pgm?pgmId=45754",
+    "slot_id": "45754",
+    "pgm": "[오늘특가]바로씀, 예천 고춧가루 역대급 최저가 공개!"
+   },
+   {
+    "start": "13:00",
+    "end": "13:59",
+    "brand": "뷰",
+    "product": "밀크 모이스처 클렌저 150ml 2개 구성 체험특가",
+    "price": 15900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1120629153",
+    "slot_id": "45755",
+    "pgm": "[뷰클렌저] 모이스처 클렌저 최대 64% 할인"
+   },
+   {
+    "start": "14:00",
+    "end": "14:59",
+    "brand": "고등어밥상",
+    "product": "가시제거연구소 고등어밥상/가자미밥상 외",
+    "price": 59900,
+    "link": "https://m.gsshop.com/shop/mobileLive/pgm?pgmId=45756",
+    "slot_id": "45756",
+    "pgm": "[고등어밥상] 요즘 귀한 고등어! 균일가 37,900원"
+   },
+   {
+    "start": "15:00",
+    "end": "15:59",
+    "brand": "포레스트핏",
+    "product": "(노컷진4탄) 밴딩 스판 일자핏 배기 청바지",
+    "price": 29610,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1039830195",
+    "slot_id": "45757",
+    "pgm": "[포레스트핏] 가을 인기 팬츠 특집전"
+   },
+   {
+    "start": "16:00",
+    "end": "16:59",
+    "brand": "스튜디오디페",
+    "product": "26FW 레이어드 니트 원피스 2종[런칭 가격 89,900원]",
+    "price": 59900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1130685055",
+    "slot_id": "45758",
+    "pgm": "[스튜디오디페] 26FW최신상! 모라 최초공개상품까지!"
+   },
+   {
+    "start": "17:00",
+    "end": "17:59",
+    "brand": "덴프스 유산균",
+    "product": "덴프스 GS 1등 유산균이야기/트루바이타민 특가전",
+    "price": 89000,
+    "link": "https://m.gsshop.com/shop/mobileLive/pgm?pgmId=45759",
+    "slot_id": "45759",
+    "pgm": "[덴프스 유산균] 방송중 할인+카드7%+적립금10%"
+   },
+   {
+    "start": "18:00",
+    "end": "18:59",
+    "brand": "오늘특가",
+    "product": "바로씀 뽑아쓰는 키친타올 / 붉은빛깔 햇고춧가루",
+    "price": 14900,
+    "link": "https://m.gsshop.com/shop/mobileLive/pgm?pgmId=45760",
+    "slot_id": "45760",
+    "pgm": "[오늘특가]바로씀, 예천 고춧가루 역대급 최저가 공개!"
+   },
+   {
+    "start": "19:00",
+    "end": "19:59",
+    "brand": "코어 어센틱",
+    "product": "26FW 배럴 레그 데님",
+    "price": 48930,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1130082736",
+    "slot_id": "45761",
+    "pgm": "[코어] 26FW최신상! 오직 방송중 10% 할인!"
+   },
+   {
+    "start": "19:00",
+    "end": "19:59",
+    "brand": "AT 캐리어",
+    "product": "[AT]아메리칸투어리스터 오리진라이트 시즌2 수하물용 캐리어(+커버) (27인치)",
+    "price": 169000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1131681870",
+    "slot_id": "45762",
+    "pgm": "[AT 캐리어] 최신상 오리진라이트 시즌2 모바일 런칭"
+   },
+   {
+    "start": "20:00",
+    "end": "20:59",
+    "brand": "덴프스 유산균",
+    "product": "덴프스 GS 1등 유산균이야기/트루바이타민 특가전",
+    "price": 89000,
+    "link": "https://m.gsshop.com/shop/mobileLive/pgm?pgmId=45763",
+    "slot_id": "45763",
+    "pgm": "[덴프스 유산균] 방송중 할인+카드7%+적립금10%"
+   },
+   {
+    "start": "20:00",
+    "end": "20:59",
+    "brand": "오늘특가",
+    "product": "바로씀 뽑아쓰는 키친타올 / 붉은빛깔 햇고춧가루",
+    "price": 14900,
+    "link": "https://m.gsshop.com/shop/mobileLive/pgm?pgmId=45764",
+    "slot_id": "45764",
+    "pgm": "[오늘특가]바로씀, 예천 고춧가루 역대급 최저가 공개!"
+   },
+   {
+    "start": "21:00",
+    "end": "21:59",
+    "brand": "프리메로",
+    "product": "블루베리 리얼 100% 2박스 (1박스 30ml 10포) 1포당 블루베리 147알 함유",
+    "price": 39900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1123653253",
+    "slot_id": "45765",
+    "pgm": "[프리메로] 블루베리/토마토즙/레몬즙/올리브유 특가!"
+   },
+   {
+    "start": "22:00",
+    "end": "22:59",
+    "brand": "에이지",
+    "product": "[26FW최신상]에이지투웨니스 골드볼륨샷 팩트 본품2+리필3+앰플",
+    "price": 99000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1134246291",
+    "slot_id": "45766",
+    "pgm": "[에이지] TV보다 먼저! 최신상  최초공개"
+   },
+   {
+    "start": "23:00",
+    "end": "23:59",
+    "brand": "덴프스 유산균",
+    "product": "덴프스 GS 1등 유산균이야기/트루바이타민 특가전",
+    "price": 89000,
+    "link": "https://m.gsshop.com/shop/mobileLive/pgm?pgmId=45767",
+    "slot_id": "45767",
+    "pgm": "[덴프스 유산균] 방송중 할인+카드7%+적립금10%"
+   }
+  ],
+  "2026-09-22": [
+   {
+    "start": "07:00",
+    "end": "07:59",
+    "brand": "오키뷰티",
+    "product": "흑진주 흑효모 클렌징 3개+미스트 3개",
+    "price": 112000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1103097213",
+    "slot_id": "45768",
+    "pgm": "[오키뷰티] 흑진주 클렌징/미스트 약국입점 품절대란템!"
+   },
+   {
+    "start": "08:00",
+    "end": "08:59",
+    "brand": "뷰",
+    "product": "유자 멜라토닝 세럼 30ml 2개 체험특가",
+    "price": 14900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1118407031",
+    "slot_id": "45769",
+    "pgm": "[뷰] 산뜻 여름 기미세럼 방송중 경품50명 2+1!"
+   },
+   {
+    "start": "09:00",
+    "end": "09:59",
+    "brand": "웰라쥬",
+    "product": "히알루론산 캡슐 앰플 시즌3 GS단독패키지 300회분",
+    "price": 409000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1102041424",
+    "slot_id": "45770",
+    "pgm": "[웰라쥬앰플] 시즌3 전무후무 카드 10% 할인 찬스!"
+   },
+   {
+    "start": "09:00",
+    "end": "09:59",
+    "brand": "AHC",
+    "product": "2026 최신상 풀리프트 아이크림 핵심구성(밀도세럼2)",
+    "price": 109000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1105965843",
+    "slot_id": "45771",
+    "pgm": "[AHC 아이크림] 방송에서만 구매 가능! 적립금10%"
+   },
+   {
+    "start": "10:00",
+    "end": "10:59",
+    "brand": "알텐바흐",
+    "product": "알텐바흐 디펜더스S 프라이팬 인덕션 스테인레스 후라이팬 24팬",
+    "price": 70900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1085356217",
+    "slot_id": "45772",
+    "pgm": "[알텐바흐] 디펜더스S/큐라이네 단하루 온라인 최저가!"
+   },
+   {
+    "start": "10:00",
+    "end": "10:59",
+    "brand": "고등어밥상",
+    "product": "가시제거연구소 고등어밥상 노르웨이 순살고등어 550g 2봉",
+    "price": 37900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1108240312",
+    "slot_id": "45773",
+    "pgm": "[고등어밥상] 요즘 귀한 고등어! 균일가 37,900원"
+   },
+   {
+    "start": "11:00",
+    "end": "11:59",
+    "brand": "코이",
+    "product": "코이 NEW 고현정 단백질 리프팅 앰플 10ml",
+    "price": 8900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1136438320",
+    "slot_id": "45774",
+    "pgm": "[코이] 모바일 특집 10%쿠폰+카드5%+적립금10%"
+   },
+   {
+    "start": "11:00",
+    "end": "11:59",
+    "brand": "모르간",
+    "product": "26FW 베이직 모달100 셔츠[런칭 가격 69,900원]",
+    "price": 47920,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1124126296",
+    "slot_id": "45775",
+    "pgm": "[모르간]26FW 그랜드 런칭! 최신상 앱할인10%!"
+   },
+   {
+    "start": "12:00",
+    "end": "12:59",
+    "brand": "오색칠콩두유",
+    "product": "국산콩두유 무가당 190mLX40팩",
+    "price": 19800,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1105686209",
+    "slot_id": "45776",
+    "pgm": "[오늘특가] 심플바이오 비타민&오색칠콩두유 특가찬스!"
+   },
+   {
+    "start": "13:00",
+    "end": "13:59",
+    "brand": "올레비다",
+    "product": "산도0.15 스페인 유기농 올리브유 스틱 6박스(10ml*72포) 최고스펙 올리브오일",
+    "price": 43900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1125386702",
+    "slot_id": "45777",
+    "pgm": "[올레비다] 유기농 올리브유 하루 1포! 방송중 할인"
+   },
+   {
+    "start": "14:00",
+    "end": "14:59",
+    "brand": "AT 캐리어",
+    "product": "아메리칸투어리스터 노블라이트 캐리어 3종 세트",
+    "price": 263200,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1020115882",
+    "slot_id": "45778",
+    "pgm": "[AT 캐리어] 방송중 8만원 할인 + 9종 구성!"
+   },
+   {
+    "start": "15:00",
+    "end": "15:59",
+    "brand": "깨끗한나라",
+    "product": "순수 프리미엄 30m 30롤 2팩 (총60롤)",
+    "price": 33210,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1105253018",
+    "slot_id": "45779",
+    "pgm": "[깨끗한나라] GS1등 화장지 방송중에만 초특가 찬스!"
+   },
+   {
+    "start": "16:00",
+    "end": "16:59",
+    "brand": "쿠쿠",
+    "product": "IH 마스터셰프 10인용 CRP-LHTR1010FGI/FGB/FW",
+    "price": 528000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1038322729",
+    "slot_id": "45780",
+    "pgm": "[쿠쿠] 마스터쉐프! 방송에서만 6만원 뚝!"
+   },
+   {
+    "start": "17:00",
+    "end": "17:59",
+    "brand": "웰라쥬",
+    "product": "히알루론산 캡슐 앰플 시즌3 GS단독패키지 300회분",
+    "price": 409000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1102041424",
+    "slot_id": "45781",
+    "pgm": "[웰라쥬앰플] 시즌3 전무후무 카드 10% 할인 찬스!"
+   },
+   {
+    "start": "18:00",
+    "end": "18:59",
+    "brand": "오색칠콩두유",
+    "product": "국산콩두유 무가당 190mLX40팩",
+    "price": 19800,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1105686209",
+    "slot_id": "45782",
+    "pgm": "[오늘특가] 심플바이오 비타민&오색칠콩두유 특가찬스!"
+   },
+   {
+    "start": "19:00",
+    "end": "19:59",
+    "brand": "위시",
+    "product": "[미국 직수입] 위시 ABC 매직 세럼 120ml* 3개",
+    "price": 198000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1134645723",
+    "slot_id": "45783",
+    "pgm": "[위시] 화제의 미국 항산화 세럼 앵콜 2차 방송"
+   },
+   {
+    "start": "19:00",
+    "end": "19:59",
+    "brand": "나인식스뉴욕&보니스팍스",
+    "product": "[나인식스뉴욕]데일리 넥 셔링 버튼업 긴팔 블라우스 (NQ3BA012L0)",
+    "price": 22900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1134792252",
+    "slot_id": "45784",
+    "pgm": "[나인식스뉴욕&보니스팍스] 최대 75% 할인!"
+   },
+   {
+    "start": "20:00",
+    "end": "20:59",
+    "brand": "제이슨우",
+    "product": "26FW NEW Delia 페디드 코튼 체크 셔츠 2종",
+    "price": 39900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1117716441",
+    "slot_id": "45785",
+    "pgm": "[입고 또 입고] 베스트 브랜드 제이슨우&분트로이!"
+   },
+   {
+    "start": "20:00",
+    "end": "20:59",
+    "brand": "알텐바흐",
+    "product": "알텐바흐 디펜더스S 프라이팬 인덕션 스테인레스 후라이팬 24팬",
+    "price": 70900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1085356217",
+    "slot_id": "45786",
+    "pgm": "[알텐바흐] 디펜더스S/큐라이네 단하루 온라인 최저가!"
+   },
+   {
+    "start": "21:00",
+    "end": "21:59",
+    "brand": "웰라쥬",
+    "product": "히알루론산 캡슐 앰플 시즌3 GS단독패키지 300회분",
+    "price": 409000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1102041424",
+    "slot_id": "45787",
+    "pgm": "[웰라쥬앰플] 시즌3 전무후무 카드 10% 할인 찬스!"
+   },
+   {
+    "start": "22:00",
+    "end": "22:59",
+    "brand": "헤드스파",
+    "product": "헤드스파7 시즌5 트리트먼트 쿨 혼합(트리플210ml 4개+쿨210ml 4개)+양우산증정",
+    "price": 149000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1133315604",
+    "slot_id": "45788",
+    "pgm": "[헤드스파] 모바일 단독구성 방송중 10% +양우산증정"
+   },
+   {
+    "start": "23:00",
+    "end": "23:59",
+    "brand": "카무트 효소",
+    "product": "골드카무트효소 11박스+파로 5봉",
+    "price": 172900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1104577423",
+    "slot_id": "45789",
+    "pgm": "[카무트 효소] 방송에서만 50% 반값 찬스!"
+   }
+  ],
+  "2026-09-23": [
+   {
+    "start": "07:00",
+    "end": "07:59",
+    "brand": "그레인온",
+    "product": "카사베르디 유기농 레드와인 비니거 500ml, 4개",
+    "price": 64510,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1104267564",
+    "slot_id": "45790",
+    "pgm": "[그레인온] 혈당 DOWN! 카사베르디 와인비니거 공개"
+   },
+   {
+    "start": "08:00",
+    "end": "08:59",
+    "brand": "포레스트핏",
+    "product": "(노컷진4탄) 밴딩 스판 일자핏 배기 청바지",
+    "price": 29610,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1039830195",
+    "slot_id": "45791",
+    "pgm": "[포레스트핏] 가을 인기 팬츠 특집전"
+   },
+   {
+    "start": "09:00",
+    "end": "09:59",
+    "brand": "이지듀",
+    "product": "기미 메쉬쿠션 본품*1개 + 리필*2개 + 포스트레이저크림40ml*1",
+    "price": 79000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1136309385",
+    "slot_id": "45792",
+    "pgm": "[이지듀]최신상 기미쿠션 방송에서만 600만원 상당경품"
+   },
+   {
+    "start": "09:00",
+    "end": "09:59",
+    "brand": "모르간",
+    "product": "26FW 베이직 모달100 셔츠[런칭 가격 69,900원]",
+    "price": 47920,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1124126296",
+    "slot_id": "45793",
+    "pgm": "[모르간]26FW 그랜드 런칭! 최신상 앱할인10%!"
+   },
+   {
+    "start": "10:00",
+    "end": "10:59",
+    "brand": "태.피.없",
+    "product": "[50세트 한정]아디다스 The New Black 드로즈 8종",
+    "price": 89100,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1074680151",
+    "slot_id": "45794",
+    "pgm": "[태.피.없] 아디다스 드로즈 8종 59,000원!"
+   },
+   {
+    "start": "10:00",
+    "end": "10:59",
+    "brand": "프리메로",
+    "product": "블루베리 리얼 100% 2박스 (1박스 30ml 10포) 1포당 블루베리 147알 함유",
+    "price": 39900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1123653253",
+    "slot_id": "45795",
+    "pgm": "[프리메로] 블루베리/토마토즙/레몬즙/올리브유 특가!"
+   },
+   {
+    "start": "11:00",
+    "end": "11:59",
+    "brand": "SJ와니",
+    "product": "볼륨핏 워시드 데님 1종",
+    "price": 49900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1103487403",
+    "slot_id": "45796",
+    "pgm": "[SJ와니] 창고 대개방! 방송중 최대 60% 할인"
+   },
+   {
+    "start": "11:00",
+    "end": "11:59",
+    "brand": "뷰",
+    "product": "히알스파 모이스처 크림 50ml 2개 체험특가",
+    "price": 14900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1118408201",
+    "slot_id": "45797",
+    "pgm": "[VU]최신상 히알스파 크림 런칭! 단하루 70%OFF"
+   },
+   {
+    "start": "12:00",
+    "end": "12:59",
+    "brand": "리벤스",
+    "product": "사선컷팅 돌돌이 밀대세트 13종/ 리필형 15입 중 택1",
+    "price": 15900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1026372559",
+    "slot_id": "45798",
+    "pgm": "[오늘특가] 리벤스 돌돌이클리너 13종 10,900원!"
+   },
+   {
+    "start": "13:00",
+    "end": "13:59",
+    "brand": "AT 캐리어",
+    "product": "[AT]아메리칸투어리스터 오리진라이트 시즌2 수하물용 캐리어(+커버) (27인치)",
+    "price": 169000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1131681870",
+    "slot_id": "45799",
+    "pgm": "[AT 캐리어] 최신상 오리진라이트 시즌2 모바일 런칭"
+   },
+   {
+    "start": "14:00",
+    "end": "14:59",
+    "brand": "카무트 효소",
+    "product": "골드카무트효소 11박스+파로 5봉",
+    "price": 172900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1104577423",
+    "slot_id": "45800",
+    "pgm": "[카무트 효소] 방송에서만 50% 반값 찬스!"
+   },
+   {
+    "start": "15:00",
+    "end": "15:59",
+    "brand": "제메이스",
+    "product": "1번) [제메이스] 실버925 이태리 오메가 목걸이&팔찌 세트",
+    "price": 768000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1136358408",
+    "slot_id": "45801",
+    "pgm": "[제메이스] 방송에서만 사은품+무료교환반품까지"
+   },
+   {
+    "start": "16:00",
+    "end": "16:59",
+    "brand": "고피자",
+    "product": "[GOPIZZA] 고피자 10팩 (불고기 3팩, 허니치즈 3팩, 페퍼로니 2팩, 포테이토앤베이컨 2팩)",
+    "price": 39900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1134187472",
+    "slot_id": "45802",
+    "pgm": "[고피자] 모바일라이브 단독! 10팩 39,900원"
+   },
+   {
+    "start": "17:00",
+    "end": "17:59",
+    "brand": "헬렌스타인",
+    "product": "호주산 양모 2in1 똑딱 가을~사계절 이불 S",
+    "price": 98450,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1097431252",
+    "slot_id": "45803",
+    "pgm": "[헬렌스타인] 더위와 습기에 뽀송한 여름양모 균일가찬스"
+   },
+   {
+    "start": "18:00",
+    "end": "18:59",
+    "brand": "리벤스",
+    "product": "사선컷팅 돌돌이 밀대세트 13종/ 리필형 15입 중 택1",
+    "price": 15900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1026372559",
+    "slot_id": "45804",
+    "pgm": "[오늘특가] 리벤스 돌돌이클리너 13종 10,900원!"
+   },
+   {
+    "start": "19:00",
+    "end": "19:59",
+    "brand": "버버리",
+    "product": "파크게이트 퀼팅 자켓 (8121467)",
+    "price": 1180000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1132173914",
+    "slot_id": "45805",
+    "pgm": "[버버리/구찌] 추석전 명품 특가  생방송"
+   },
+   {
+    "start": "19:00",
+    "end": "19:59",
+    "brand": "고등어밥상",
+    "product": "가시제거연구소 고등어밥상 노르웨이 순살고등어 550g 2봉",
+    "price": 37900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1108240312",
+    "slot_id": "45806",
+    "pgm": "[고등어밥상] 요즘 귀한 고등어! 균일가 37,900원"
+   },
+   {
+    "start": "20:00",
+    "end": "20:59",
+    "brand": "LG",
+    "product": "스타일러 오브제컬렉션 슈케어 4컬례 SS4RWS60E 화이트",
+    "price": 1490000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1135944059",
+    "slot_id": "45807",
+    "pgm": "[LG스타일러 슈케어] 19%할인쿠폰+행사카드5%"
+   },
+   {
+    "start": "20:00",
+    "end": "20:59",
+    "brand": "모르간",
+    "product": "26FW 베이직 모달100 셔츠[런칭 가격 69,900원]",
+    "price": 47920,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1124126296",
+    "slot_id": "45808",
+    "pgm": "[모르간]26FW 그랜드 런칭! 최신상 앱할인10%!"
+   },
+   {
+    "start": "21:00",
+    "end": "21:59",
+    "brand": "포레스트핏",
+    "product": "(노컷진4탄) 밴딩 스판 일자핏 배기 청바지",
+    "price": 29610,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1039830195",
+    "slot_id": "45809",
+    "pgm": "[포레스트핏] 가을 인기 팬츠 특집전"
+   },
+   {
+    "start": "22:00",
+    "end": "22:59",
+    "brand": "에이지",
+    "product": "[26FW최신상]에이지투웨니스 골드볼륨샷 팩트 본품2+리필3+앰플",
+    "price": 99000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1134246291",
+    "slot_id": "45810",
+    "pgm": "[에이지] TV보다 먼저! 최신상  최초공개"
+   },
+   {
+    "start": "23:00",
+    "end": "23:59",
+    "brand": "리벤스",
+    "product": "사선컷팅 돌돌이 밀대세트 13종/ 리필형 15입 중 택1",
+    "price": 15900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1026372559",
+    "slot_id": "45811",
+    "pgm": "[오늘특가] 리벤스 돌돌이클리너 13종 10,900원!"
+   }
+  ],
+  "2026-09-24": [
+   {
+    "start": "07:00",
+    "end": "07:59",
+    "brand": "나인식스뉴욕&보니스팍스",
+    "product": "[나인식스뉴욕]데일리 넥 셔링 버튼업 긴팔 블라우스 (NQ3BA012L0)",
+    "price": 22900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1134792252",
+    "slot_id": "45812",
+    "pgm": "[나인식스뉴욕&보니스팍스] 최대 75% 할인!"
+   },
+   {
+    "start": "08:00",
+    "end": "08:59",
+    "brand": "스케쳐스",
+    "product": "26FW 최신상 여성용 밀리언에어 키높이 슬립인스 워킹화",
+    "price": 139000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1116792698",
+    "slot_id": "45813",
+    "pgm": "[스케쳐스]최신상 방송에서만 10%할인+적립금 10%"
+   },
+   {
+    "start": "09:00",
+    "end": "09:59",
+    "brand": "모르간",
+    "product": "26FW 베이직 모달100 셔츠[런칭 가격 69,900원]",
+    "price": 47920,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1124126296",
+    "slot_id": "45814",
+    "pgm": "[모르간]26FW 그랜드 런칭! 최신상 앱할인10%!"
+   },
+   {
+    "start": "10:00",
+    "end": "10:59",
+    "brand": "제이슨우",
+    "product": "26FW NEW Laurel 컬러 트림 가디건 3종 [런칭 가격 79,900원]",
+    "price": 47920,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1118861635",
+    "slot_id": "45815",
+    "pgm": "[제이슨우] 추석 깜짝라이브! 인기상품 방송중15%할인"
+   },
+   {
+    "start": "10:00",
+    "end": "10:59",
+    "brand": "카무트 효소",
+    "product": "골드카무트효소 11박스+파로 5봉",
+    "price": 172900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1104577423",
+    "slot_id": "45816",
+    "pgm": "[카무트 효소] 방송에서만 50% 반값 찬스!"
+   },
+   {
+    "start": "11:00",
+    "end": "11:59",
+    "brand": "헤르츠아뜰리에",
+    "product": "오브제 고체형 탈취제 6P 구성",
+    "price": 89000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1122661220",
+    "slot_id": "45817",
+    "pgm": "[헤르츠아뜰리에] 프리미엄 고체 탈취제 초특가!"
+   },
+   {
+    "start": "12:00",
+    "end": "12:59",
+    "brand": "코어 어센틱",
+    "product": "26FW 싱글 블레이저 [런칭 가격 89,900원]",
+    "price": 55920,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1130177116",
+    "slot_id": "45818",
+    "pgm": "[코어]추석 깜짝라이브! 인기상품 방송중 최초15%할인"
+   },
+   {
+    "start": "12:00",
+    "end": "12:59",
+    "brand": "고피자",
+    "product": "[GOPIZZA] 고피자 10팩 (불고기 3팩, 허니치즈 3팩, 페퍼로니 2팩, 포테이토앤베이컨 2팩)",
+    "price": 39900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1134187472",
+    "slot_id": "45819",
+    "pgm": "[고피자] 모바일라이브 단독! 10팩 39,900원"
+   },
+   {
+    "start": "13:00",
+    "end": "13:59",
+    "brand": "리파 카사M1",
+    "product": "[싱글세트] 경락괄사마사지 리파 카사M1 + 가히 바운싱크림 1개(50ml)",
+    "price": 119000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1084355723",
+    "slot_id": "45820",
+    "pgm": "[리파 카사M1] 더블구성 방송에서만 역대최대혜택"
+   },
+   {
+    "start": "14:00",
+    "end": "14:59",
+    "brand": "깨끗한나라",
+    "product": "순수 프리미엄 30m 30롤 2팩 (총60롤)",
+    "price": 33210,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1105253018",
+    "slot_id": "45821",
+    "pgm": "[깨끗한나라] GS1등 화장지 방송중에만 초특가 찬스!"
+   },
+   {
+    "start": "15:00",
+    "end": "15:59",
+    "brand": "쏘내추럴",
+    "product": "26FW 엑스트라 파인 울100 니트 2종",
+    "price": 99900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1128882857",
+    "slot_id": "45822",
+    "pgm": "[쏘내추럴] 26FW 방송에서만 15% 할인"
+   },
+   {
+    "start": "16:00",
+    "end": "16:59",
+    "brand": "바로씀",
+    "product": "뽑아쓰는 3겹 키친타월 100매 18팩",
+    "price": 15900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1134538181",
+    "slot_id": "45823",
+    "pgm": "[바로씀] 키친타월&매직행주 단 하루 혜택!"
+   },
+   {
+    "start": "17:00",
+    "end": "17:59",
+    "brand": "에버콜라겐",
+    "product": "에버콜라겐 인앤업플러스 40주분 (4주*10병)  GPH 콜라겐",
+    "price": 247200,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1051506841",
+    "slot_id": "45824",
+    "pgm": "[에버콜라겐] 오직 방송에서만 GS 단독 증정품 조건!"
+   },
+   {
+    "start": "18:00",
+    "end": "18:59",
+    "brand": "스케쳐스",
+    "product": "26FW 최신상 여성용 릴랙스드 코지 슬립인스 워킹화",
+    "price": 129000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1116768061",
+    "slot_id": "45825",
+    "pgm": "[스케쳐스] 코지핏 슬립인스 방송중 10% 할인!"
+   },
+   {
+    "start": "19:00",
+    "end": "19:59",
+    "brand": "고등어밥상",
+    "product": "가시제거연구소 고등어밥상 노르웨이 순살고등어 550g 2봉",
+    "price": 37900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1108240312",
+    "slot_id": "45826",
+    "pgm": "[고등어밥상] 요즘 귀한 고등어! 균일가 37,900원"
+   },
+   {
+    "start": "20:00",
+    "end": "20:59",
+    "brand": "베카",
+    "product": "시즈닝 30cm무쇠그리들+키친툴 2p세트",
+    "price": 257000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1033057914",
+    "slot_id": "45827",
+    "pgm": "[베카 무쇠팬] 8개월만에 돌아왔다! 65% 할인!"
+   },
+   {
+    "start": "21:00",
+    "end": "21:59",
+    "brand": "제이슨우",
+    "product": "26FW NEW Delia 페디드 코튼 체크 셔츠 2종",
+    "price": 39900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1117716441",
+    "slot_id": "45828",
+    "pgm": "[다시보기 입또입] 베스트 브랜드 제이슨우&분트로이!",
+    "rerun": true
+   },
+   {
+    "start": "22:00",
+    "end": "22:59",
+    "brand": "그레인온",
+    "product": "카사베르디 유기농 레드와인 비니거 500ml, 4개",
+    "price": 64510,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1104267564",
+    "slot_id": "45829",
+    "pgm": "[그레인온] 혈당 DOWN! 카사베르디 와인비니거 공개"
+   },
+   {
+    "start": "23:00",
+    "end": "23:59",
+    "brand": "나인식스뉴욕&보니스팍스",
+    "product": "[나인식스뉴욕]데일리 넥 셔링 버튼업 긴팔 블라우스 (NQ3BA012L0)",
+    "price": 22900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1134792252",
+    "slot_id": "45830",
+    "pgm": "[나인식스뉴욕&보니스팍스] 최대 75% 할인!"
+   }
+  ],
+  "2026-09-25": [
+   {
+    "start": "07:00",
+    "end": "07:59",
+    "brand": "카무트 효소",
+    "product": "골드카무트효소 11박스+파로 5봉",
+    "price": 172900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1104577423",
+    "slot_id": "45831",
+    "pgm": "[카무트 효소] 방송에서만 50% 반값 찬스!"
+   },
+   {
+    "start": "08:00",
+    "end": "08:59",
+    "brand": "스케쳐스",
+    "product": "26FW 최신상 여성용 릴랙스드 코지 슬립인스 워킹화",
+    "price": 129000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1116768061",
+    "slot_id": "45832",
+    "pgm": "[스케쳐스] 코지핏 슬립인스 방송중 10% 할인!"
+   },
+   {
+    "start": "09:00",
+    "end": "09:59",
+    "brand": "제이슨우",
+    "product": "26FW NEW Delia 페디드 코튼 체크 셔츠 2종",
+    "price": 39900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1117716441",
+    "slot_id": "45833",
+    "pgm": "[입고 또 입고] 베스트 브랜드 제이슨우&분트로이!"
+   },
+   {
+    "start": "10:00",
+    "end": "10:59",
+    "brand": "고등어밥상",
+    "product": "가시제거연구소 고등어밥상 노르웨이 순살고등어 550g 2봉",
+    "price": 37900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1108240312",
+    "slot_id": "45834",
+    "pgm": "[고등어밥상] 요즘 귀한 고등어! 균일가 37,900원"
+   },
+   {
+    "start": "11:00",
+    "end": "11:59",
+    "brand": "쏘내추럴",
+    "product": "26FW 엑스트라 파인 울100 니트 2종",
+    "price": 99900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1128882857",
+    "slot_id": "45835",
+    "pgm": "[쏘내추럴] 26FW 방송에서만 15% 할인"
+   },
+   {
+    "start": "12:00",
+    "end": "12:59",
+    "brand": "깨끗한나라",
+    "product": "순수 프리미엄 30m 30롤 2팩 (총60롤)",
+    "price": 33210,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1105253018",
+    "slot_id": "45836",
+    "pgm": "[깨끗한나라] GS1등 화장지 방송중에만 초특가 찬스!"
+   },
+   {
+    "start": "13:00",
+    "end": "13:59",
+    "brand": "스튜디오디페",
+    "product": "26FW 레이어드 니트 원피스 2종[런칭 가격 89,900원]",
+    "price": 59900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1130685055",
+    "slot_id": "45837",
+    "pgm": "[스튜디오디페] 26FW최신상! 모라 최초공개상품까지!"
+   },
+   {
+    "start": "14:00",
+    "end": "14:59",
+    "brand": "고피자",
+    "product": "[GOPIZZA] 고피자 10팩 (불고기 3팩, 허니치즈 3팩, 페퍼로니 2팩, 포테이토앤베이컨 2팩)",
+    "price": 39900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1134187472",
+    "slot_id": "45838",
+    "pgm": "[고피자] 모바일라이브 단독! 10팩 39,900원"
+   },
+   {
+    "start": "15:00",
+    "end": "15:59",
+    "brand": "나인식스뉴욕&보니스팍스",
+    "product": "[나인식스뉴욕]데일리 넥 셔링 버튼업 긴팔 블라우스 (NQ3BA012L0)",
+    "price": 22900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1134792252",
+    "slot_id": "45839",
+    "pgm": "[나인식스뉴욕&보니스팍스] 최대 75% 할인!"
+   },
+   {
+    "start": "16:00",
+    "end": "16:59",
+    "brand": "SJ와니",
+    "product": "26FW 커프 디테일 리브드 티셔츠 3종 [런칭 가격 89,900원]",
+    "price": 69900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1130688099",
+    "slot_id": "45840",
+    "pgm": "[SJ와니] 클리어런스 초특가! 최대 73% 할인"
+   },
+   {
+    "start": "17:00",
+    "end": "17:59",
+    "brand": "쿠쿠",
+    "product": "IH 마스터셰프 10인용 CRP-LHTR1010FGI/FGB/FW",
+    "price": 528000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1038322729",
+    "slot_id": "45841",
+    "pgm": "[쿠쿠] 마스터쉐프! 방송에서만 6만원 뚝!"
+   },
+   {
+    "start": "18:00",
+    "end": "18:59",
+    "brand": "코어 어센틱",
+    "product": "26FW 레이스 스웨트 3종",
+    "price": 47940,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1130085489",
+    "slot_id": "45842",
+    "pgm": "[코어]26FW 신상 미리보기! 방송에서만 10% 할인"
+   },
+   {
+    "start": "19:00",
+    "end": "19:59",
+    "brand": "스케쳐스",
+    "product": "26FW 최신상 여성용 밀리언에어 키높이 슬립인스 워킹화",
+    "price": 139000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1116792698",
+    "slot_id": "45843",
+    "pgm": "[스케쳐스]최신상 방송에서만 10%할인+적립금 10%"
+   },
+   {
+    "start": "20:00",
+    "end": "20:59",
+    "brand": "고등어밥상",
+    "product": "가시제거연구소 고등어밥상 노르웨이 순살고등어 550g 2봉",
+    "price": 37900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1108240312",
+    "slot_id": "45844",
+    "pgm": "[고등어밥상] 요즘 귀한 고등어! 균일가 37,900원"
+   },
+   {
+    "start": "21:00",
+    "end": "21:59",
+    "brand": "쏘내추럴",
+    "product": "26FW 엑스트라 파인 울100 니트 2종",
+    "price": 99900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1128882857",
+    "slot_id": "45845",
+    "pgm": "[쏘내추럴] 26FW 방송에서만 15% 할인"
+   },
+   {
+    "start": "22:00",
+    "end": "22:59",
+    "brand": "그레인온",
+    "product": "카사베르디 유기농 레드와인 비니거 500ml, 4개",
+    "price": 64510,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1104267564",
+    "slot_id": "45846",
+    "pgm": "[그레인온] 혈당 DOWN! 카사베르디 와인비니거 공개"
+   },
+   {
+    "start": "23:00",
+    "end": "23:59",
+    "brand": "제이슨우",
+    "product": "26FW NEW Delia 페디드 코튼 체크 셔츠 2종",
+    "price": 39900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1117716441",
+    "slot_id": "45847",
+    "pgm": "[입고 또 입고] 베스트 브랜드 제이슨우&분트로이!"
+   }
+  ],
+  "2026-09-26": [
+   {
+    "start": "07:00",
+    "end": "07:59",
+    "brand": "포레스트핏",
+    "product": "(노컷진4탄) 밴딩 스판 일자핏 배기 청바지",
+    "price": 29610,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1039830195",
+    "slot_id": "45848",
+    "pgm": "[포레스트핏] 가을 인기 팬츠 특집전"
+   },
+   {
+    "start": "08:00",
+    "end": "08:59",
+    "brand": "AHC",
+    "product": "2026 최신상 풀리프트 아이크림 아이크림만 구성",
+    "price": 89000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1105254201",
+    "slot_id": "45849",
+    "pgm": "[AHC 아이크림] 모바일 첫공개 구성! 6만원 대!"
+   },
+   {
+    "start": "09:00",
+    "end": "09:59",
+    "brand": "카무트 효소",
+    "product": "골드카무트효소 11박스+파로 5봉",
+    "price": 172900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1104577423",
+    "slot_id": "45850",
+    "pgm": "[카무트 효소] 방송에서만 50% 반값 찬스!"
+   },
+   {
+    "start": "10:00",
+    "end": "10:59",
+    "brand": "제이슨우",
+    "product": "26FW NEW Delia 페디드 코튼 체크 셔츠 2종",
+    "price": 39900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1117716441",
+    "slot_id": "45851",
+    "pgm": "[다시보기 입고또입고]베스트브랜드 제이슨우&분트로이",
+    "rerun": true
+   },
+   {
+    "start": "11:00",
+    "end": "11:59",
+    "brand": "고등어밥상",
+    "product": "가시제거연구소 고등어밥상 노르웨이 순살고등어 550g 2봉",
+    "price": 37900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1108240312",
+    "slot_id": "45852",
+    "pgm": "[고등어밥상] 요즘 귀한 고등어! 균일가 37,900원"
+   },
+   {
+    "start": "12:00",
+    "end": "12:59",
+    "brand": "고피자",
+    "product": "[GOPIZZA] 고피자 10팩 (불고기 3팩, 허니치즈 3팩, 페퍼로니 2팩, 포테이토앤베이컨 2팩)",
+    "price": 39900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1134187472",
+    "slot_id": "45853",
+    "pgm": "[고피자] 모바일라이브 단독! 10팩 39,900원"
+   },
+   {
+    "start": "13:00",
+    "end": "13:59",
+    "brand": "깨끗한나라",
+    "product": "순수 프리미엄 30m 30롤 2팩 (총60롤)",
+    "price": 33210,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1105253018",
+    "slot_id": "45854",
+    "pgm": "[깨끗한나라] GS1등 화장지 방송중에만 초특가 찬스!"
+   },
+   {
+    "start": "14:00",
+    "end": "14:59",
+    "brand": "프리메로",
+    "product": "블루베리 리얼 100% 2박스 (1박스 30ml 10포) 1포당 블루베리 147알 함유",
+    "price": 39900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1123653253",
+    "slot_id": "45855",
+    "pgm": "[프리메로] 블루베리/토마토즙/레몬즙/올리브유 특가!"
+   },
+   {
+    "start": "15:00",
+    "end": "15:59",
+    "brand": "스케쳐스",
+    "product": "26FW 최신상 여성용 릴랙스드 코지 슬립인스 워킹화",
+    "price": 129000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1116768061",
+    "slot_id": "45856",
+    "pgm": "[스케쳐스] 코지핏 슬립인스 방송중 10% 할인!"
+   },
+   {
+    "start": "16:00",
+    "end": "16:59",
+    "brand": "쿠쿠",
+    "product": "파워클론 무선청소기 (CVC-NHS10EG)",
+    "price": 249000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1135990252",
+    "slot_id": "45857",
+    "pgm": "[쿠쿠청소기] 6월 최신상! 방송에서만 9만원대?!"
+   },
+   {
+    "start": "17:00",
+    "end": "17:59",
+    "brand": "에몬스 소파",
+    "product": "[에몬스] 위브릭 3인 듀얼스윙H 기능성 패브릭 소파",
+    "price": 1499000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1133661758",
+    "slot_id": "45858",
+    "pgm": "[에몬스 소파] 오직 방송중 이 가격!"
+   },
+   {
+    "start": "17:00",
+    "end": "17:59",
+    "brand": "코어 어센틱",
+    "product": "26FW 레이스 스웨트 3종",
+    "price": 47940,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1130085489",
+    "slot_id": "45859",
+    "pgm": "[코어]26FW 신상 미리보기! 방송에서만 10% 할인"
+   },
+   {
+    "start": "18:00",
+    "end": "18:59",
+    "brand": "쏘내추럴",
+    "product": "26FW 엑스트라 파인 울100 니트 2종",
+    "price": 99900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1128882857",
+    "slot_id": "45860",
+    "pgm": "[쏘내추럴] 26FW 방송에서만 15% 할인"
+   },
+   {
+    "start": "19:00",
+    "end": "19:59",
+    "brand": "르네크루",
+    "product": "26FW 레이스 시어 풀오버 3종 [런칭 가격 69,900원]",
+    "price": 39900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1130661886",
+    "slot_id": "45861",
+    "pgm": "[GS패션아울렛]  르네크루 최대 30% 할인 특집!"
+   },
+   {
+    "start": "19:00",
+    "end": "19:59",
+    "brand": "스케쳐스",
+    "product": "26FW 최신상 여성용 밀리언에어 키높이 슬립인스 워킹화",
+    "price": 139000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1116792698",
+    "slot_id": "45862",
+    "pgm": "[스케쳐스]최신상 방송에서만 10%할인+적립금 10%"
+   },
+   {
+    "start": "20:00",
+    "end": "20:59",
+    "brand": "에버콜라겐",
+    "product": "에버콜라겐 인앤업플러스 40주분 (4주*10병)  GPH 콜라겐",
+    "price": 247200,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1051506841",
+    "slot_id": "45863",
+    "pgm": "[에버콜라겐] 오직 방송에서만 GS 단독 증정품 조건!"
+   },
+   {
+    "start": "21:00",
+    "end": "21:59",
+    "brand": "포레스트핏",
+    "product": "(노컷진4탄) 밴딩 스판 일자핏 배기 청바지",
+    "price": 29610,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1039830195",
+    "slot_id": "45864",
+    "pgm": "[포레스트핏] 가을 인기 팬츠 특집전"
+   },
+   {
+    "start": "22:00",
+    "end": "22:59",
+    "brand": "모르간",
+    "product": "26FW 베이직 모달100 셔츠[런칭 가격 69,900원]",
+    "price": 47920,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1124126296",
+    "slot_id": "45865",
+    "pgm": "[모르간]26FW 그랜드 런칭! 최신상 앱할인10%!"
+   },
+   {
+    "start": "23:00",
+    "end": "23:59",
+    "brand": "카무트 효소",
+    "product": "골드카무트효소 11박스+파로 5봉",
+    "price": 172900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1104577423",
+    "slot_id": "45866",
+    "pgm": "[카무트 효소] 방송에서만 50% 반값 찬스!"
+   }
+  ],
+  "2026-09-27": [
+   {
+    "start": "07:00",
+    "end": "07:59",
+    "brand": "에버콜라겐",
+    "product": "에버콜라겐 인앤업플러스 40주분 (4주*10병)  GPH 콜라겐",
+    "price": 247200,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1051506841",
+    "slot_id": "45867",
+    "pgm": "[에버콜라겐] 오직 방송에서만 GS 단독 증정품 조건!"
+   },
+   {
+    "start": "08:00",
+    "end": "08:59",
+    "brand": "제이슨우",
+    "product": "26FW NEW Delia 페디드 코튼 체크 셔츠 2종",
+    "price": 39900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1117716441",
+    "slot_id": "45868",
+    "pgm": "[입고 또 입고] 베스트 브랜드 제이슨우&분트로이!"
+   },
+   {
+    "start": "09:00",
+    "end": "09:59",
+    "brand": "웰라쥬",
+    "product": "NEW 웰라쥬 히알루론산 동결건조 캡슐 앰플 시즌4 최신상",
+    "price": 289000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1097069943",
+    "slot_id": "45869",
+    "pgm": "[웰라쥬] 최신상 시즌4 방송중 온라인 최저가!"
+   },
+   {
+    "start": "09:00",
+    "end": "09:59",
+    "brand": "카무트 효소",
+    "product": "골드카무트효소 11박스+파로 5봉",
+    "price": 172900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1104577423",
+    "slot_id": "45870",
+    "pgm": "[카무트 효소] 방송에서만 50% 반값 찬스!"
+   },
+   {
+    "start": "10:00",
+    "end": "10:59",
+    "brand": "메디큐브",
+    "product": "[ 메디큐브 ] 최신상 디바이스  카드7%+적립10%",
+    "price": 269000,
+    "link": "https://m.gsshop.com/shop/mobileLive/pgm?pgmId=45871",
+    "slot_id": "45871",
+    "pgm": "[메디큐브] 최신상 물방울초음파 LDM 최초공개!"
+   },
+   {
+    "start": "11:00",
+    "end": "11:59",
+    "brand": "",
+    "product": "타린로즈/엘르 1만원대~ FW 인기상품모음",
+    "price": 152100,
+    "link": "https://m.gsshop.com/shop/mobileLive/pgm?pgmId=45872",
+    "slot_id": "45872",
+    "pgm": "그 유명한 [타린로즈] GS 최초공개! 단하루 가격!"
+   },
+   {
+    "start": "11:00",
+    "end": "11:59",
+    "brand": "쏘내추럴",
+    "product": "26FW 엑스트라 파인 울100 니트 2종",
+    "price": 99900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1128882857",
+    "slot_id": "45873",
+    "pgm": "[쏘내추럴] 26FW 방송에서만 15% 할인"
+   },
+   {
+    "start": "12:00",
+    "end": "12:59",
+    "brand": "포레스트핏",
+    "product": "(노컷진4탄) 밴딩 스판 일자핏 배기 청바지",
+    "price": 29610,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1039830195",
+    "slot_id": "45874",
+    "pgm": "[포레스트핏] 가을 인기 팬츠 특집전"
+   },
+   {
+    "start": "13:00",
+    "end": "13:59",
+    "brand": "프리메로",
+    "product": "블루베리 리얼 100% 2박스 (1박스 30ml 10포) 1포당 블루베리 147알 함유",
+    "price": 39900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1123653253",
+    "slot_id": "45875",
+    "pgm": "[프리메로] 블루베리/토마토즙/레몬즙/올리브유 특가!"
+   },
+   {
+    "start": "14:00",
+    "end": "14:59",
+    "brand": "깨끗한나라",
+    "product": "순수 프리미엄 30m 30롤 2팩 (총60롤)",
+    "price": 33210,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1105253018",
+    "slot_id": "45876",
+    "pgm": "[깨끗한나라] GS1등 화장지 방송중에만 초특가 찬스!"
+   },
+   {
+    "start": "15:00",
+    "end": "15:59",
+    "brand": "뷰",
+    "product": "트러플 바이탈 세럼 150ml 2개 체험특가",
+    "price": 50000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1104752375",
+    "slot_id": "45877",
+    "pgm": "[뷰] 트러플 바이탈 세럼! 원데이 혜택!"
+   },
+   {
+    "start": "16:00",
+    "end": "16:59",
+    "brand": "헤르츠아뜰리에",
+    "product": "오브제 고체형 탈취제 6P 구성",
+    "price": 89000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1122661220",
+    "slot_id": "45878",
+    "pgm": "[헤르츠아뜰리에] 프리미엄 고체 탈취제 초특가!"
+   },
+   {
+    "start": "17:00",
+    "end": "17:59",
+    "brand": "쿠쿠",
+    "product": "IH 마스터셰프 10인용 CRP-LHTR1010FGI/FGB/FW",
+    "price": 528000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1038322729",
+    "slot_id": "45879",
+    "pgm": "[쿠쿠] 마스터쉐프! 방송에서만 6만원 뚝!"
+   },
+   {
+    "start": "18:00",
+    "end": "18:59",
+    "brand": "고등어밥상",
+    "product": "가시제거연구소 고등어밥상 노르웨이 순살고등어 550g 2봉",
+    "price": 37900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1108240312",
+    "slot_id": "45880",
+    "pgm": "[고등어밥상] 요즘 귀한 고등어! 균일가 37,900원"
+   },
+   {
+    "start": "19:00",
+    "end": "19:59",
+    "brand": "유로모피",
+    "product": "호주산 시어링 무스탕 자켓",
+    "price": 199000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1093848592",
+    "slot_id": "45881",
+    "pgm": "[유로모피] 마지막 생방송! 수량있을때 선점하세요"
+   },
+   {
+    "start": "19:00",
+    "end": "19:59",
+    "brand": "코어 어센틱",
+    "product": "캐시울 핸드메이드 판초 숏코트 [런칭 가격 129,900원]",
+    "price": 59900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1088232091",
+    "slot_id": "45882",
+    "pgm": "[패션아울렛] 코어 25fw~26ss까지! 역대최저가"
+   },
+   {
+    "start": "20:00",
+    "end": "20:59",
+    "brand": "",
+    "product": "타린로즈/엘르 1만원대~ FW 인기상품모음",
+    "price": 152100,
+    "link": "https://m.gsshop.com/shop/mobileLive/pgm?pgmId=45883",
+    "slot_id": "45883",
+    "pgm": "그 유명한 [타린로즈] GS 최초공개! 단하루 가격!"
+   },
+   {
+    "start": "21:00",
+    "end": "21:59",
+    "brand": "에코따숨",
+    "product": "마스터 파라핀베스 가정용 (병원용왁스4+1증정/왁스평생할인)",
+    "price": 129000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1136896659",
+    "slot_id": "45884",
+    "pgm": "[에코따숨] 가정용 파라핀베스 방송중 최대혜택!"
+   },
+   {
+    "start": "21:00",
+    "end": "21:59",
+    "brand": "스케쳐스",
+    "product": "26FW 최신상 여성용 릴랙스드 코지 슬립인스 워킹화",
+    "price": 129000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1116768061",
+    "slot_id": "45885",
+    "pgm": "[스케쳐스] 코지핏 슬립인스 방송중 10% 할인!"
+   },
+   {
+    "start": "22:00",
+    "end": "22:59",
+    "brand": "에이지",
+    "product": "[26FW최신상]에이지투웨니스 골드볼륨샷 팩트 본품2+리필3+앰플",
+    "price": 99000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1134246291",
+    "slot_id": "45886",
+    "pgm": "[에이지] TV보다 먼저! 최신상  최초공개"
+   },
+   {
+    "start": "23:00",
+    "end": "23:59",
+    "brand": "르네크루",
+    "product": "26FW 레이스 시어 풀오버 3종 [런칭 가격 69,900원]",
+    "price": 39900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1130661886",
+    "slot_id": "45887",
+    "pgm": "[르네크루] GS단독 방송에서만 이 가격!"
+   }
+  ],
+  "2026-09-28": [
+   {
+    "start": "07:00",
+    "end": "07:59",
+    "brand": "컨버스",
+    "product": "[컨버스공식] 척테일러 올스타 무브 570256C",
+    "price": 68000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1032480517",
+    "slot_id": "45888",
+    "pgm": "[컨버스] GS단독! 온라인 최저가 약속!"
+   },
+   {
+    "start": "08:00",
+    "end": "08:59",
+    "brand": "코이",
+    "product": "코이 NEW 고현정 단백질 리프팅 앰플 10ml",
+    "price": 8900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1136438320",
+    "slot_id": "45889",
+    "pgm": "[코이] 모바일 특집 10%쿠폰+카드5%+적립금10%"
+   },
+   {
+    "start": "09:00",
+    "end": "09:59",
+    "brand": "데니스골프",
+    "product": "[DENNIS] 26FW신상 여성 헤라시 레이어드 니트_블랙_HD5FLSP993",
+    "price": 36900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1134212493",
+    "slot_id": "45890",
+    "pgm": "[데니스골프] 단 하루! 온라인 최저가 약속!"
+   },
+   {
+    "start": "09:00",
+    "end": "09:59",
+    "brand": "카무트 효소",
+    "product": "골드카무트효소 11박스+파로 5봉",
+    "price": 172900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1104577423",
+    "slot_id": "45891",
+    "pgm": "[카무트 효소] 방송에서만 50% 반값 찬스!"
+   },
+   {
+    "start": "10:00",
+    "end": "10:59",
+    "brand": "우아 소고기칩",
+    "product": "우아소고기칩 30g x 5봉",
+    "price": 57900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1135999905",
+    "slot_id": "45892",
+    "pgm": "[우아 소고기칩] 첫 런칭! 모바일 특가!"
+   },
+   {
+    "start": "10:00",
+    "end": "10:59",
+    "brand": "락앤락",
+    "product": "퍼펙트씰 보온텀블러 4종 풀세트 (텀블러 3종+죽통 1종)",
+    "price": 181900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1127764604",
+    "slot_id": "45893",
+    "pgm": "[락앤락] 최신상 텀블러 4종이 5만원대? 방송에서만"
+   },
+   {
+    "start": "11:00",
+    "end": "11:59",
+    "brand": "베베숲",
+    "product": "아기물티슈 시그니처 위드블루 70매 캡 10팩",
+    "price": 17990,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1101571254",
+    "slot_id": "45894",
+    "pgm": "[베베숲] 단 하루! 온라인 최저가 약속!"
+   },
+   {
+    "start": "11:00",
+    "end": "11:59",
+    "brand": "스케쳐스",
+    "product": "26FW 최신상 여성용 밀리언에어 키높이 슬립인스 워킹화",
+    "price": 139000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1116792698",
+    "slot_id": "45895",
+    "pgm": "[스케쳐스]최신상 방송에서만 10%할인+적립금 10%"
+   },
+   {
+    "start": "12:00",
+    "end": "12:59",
+    "brand": "산지애",
+    "product": "황금 사과 시나노골드 햇사과 9kg (3kg*3박스)",
+    "price": 79900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1136455733",
+    "slot_id": "45896",
+    "pgm": "[산지애] 지금 가장 맛있는 품종! 황금사과 시나노골드"
+   },
+   {
+    "start": "13:00",
+    "end": "13:59",
+    "brand": "SJ와니",
+    "product": "에어울 판초 니트 베스트 1종 [런칭 가격 89,900원]",
+    "price": 49900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1088896515",
+    "slot_id": "45897",
+    "pgm": "[SJ와니] 클리어런스 초특가! 최대 73% 할인"
+   },
+   {
+    "start": "14:00",
+    "end": "14:59",
+    "brand": "모르간",
+    "product": "26FW 베이직 모달100 셔츠[런칭 가격 69,900원]",
+    "price": 47920,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1124126296",
+    "slot_id": "45898",
+    "pgm": "[모르간]26FW 그랜드 런칭! 최신상 앱할인10%!"
+   },
+   {
+    "start": "15:00",
+    "end": "15:59",
+    "brand": "스튜디오디페",
+    "product": "26FW 레이어드 니트 원피스 2종[런칭 가격 89,900원]",
+    "price": 59900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1130685055",
+    "slot_id": "45899",
+    "pgm": "[스튜디오디페] 26FW최신상!"
+   },
+   {
+    "start": "16:00",
+    "end": "16:59",
+    "brand": "쿠쿠",
+    "product": "파워클론 무선청소기 (CVC-NHS10EG)",
+    "price": 249000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1135990252",
+    "slot_id": "45900",
+    "pgm": "[쿠쿠청소기] 6월 최신상! 방송에서만 9만원대?!"
+   },
+   {
+    "start": "17:00",
+    "end": "17:59",
+    "brand": "에이지투웨니스",
+    "product": "[26FW최신상]에이지투웨니스 골드볼륨샷 팩트 본품2+리필3+앰플",
+    "price": 99000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1134246291",
+    "slot_id": "45901",
+    "pgm": "[에이지투웨니스] 카드7%+적립 20% 초특급 가격!"
+   },
+   {
+    "start": "18:00",
+    "end": "18:59",
+    "brand": "프리메로",
+    "product": "블루베리 리얼 100% 2박스 (1박스 30ml 10포) 1포당 블루베리 147알 함유",
+    "price": 39900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1123653253",
+    "slot_id": "45902",
+    "pgm": "[프리메로] 블루베리/토마토즙/레몬즙/올리브유 특가!"
+   },
+   {
+    "start": "19:00",
+    "end": "19:59",
+    "brand": "코어 어센틱",
+    "product": "26FW 레이스 스웨트 3종",
+    "price": 47940,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1130085489",
+    "slot_id": "45903",
+    "pgm": "[코어]26FW 신상 미리보기! 방송에서만 10% 할인"
+   },
+   {
+    "start": "20:00",
+    "end": "20:59",
+    "brand": "파르페by알레르망",
+    "product": "[파르페by알레르망][GS단독]레이즈 알러지케어 패드 S/SS",
+    "price": 34900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1134641611",
+    "slot_id": "45904",
+    "pgm": "[파르페by알레르망] 특가+카드할인+사은품+경품"
+   },
+   {
+    "start": "20:00",
+    "end": "20:59",
+    "brand": "위시",
+    "product": "[미국 직수입] 위시 ABC 매직 세럼 120ml* 3개",
+    "price": 198000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1134645723",
+    "slot_id": "45905",
+    "pgm": "[위시] 미국백화점 프리미엄 세럼 GS 첫 공개"
+   },
+   {
+    "start": "21:00",
+    "end": "21:39",
+    "brand": "고피자",
+    "product": "[GOPIZZA] 고피자 10팩 (불고기 3팩, 허니치즈 3팩, 페퍼로니 2팩, 포테이토앤베이컨 2팩)",
+    "price": 39900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1134187472",
+    "slot_id": "45986",
+    "pgm": "[고피자] 모바일라이브 단독! 10팩 39,900원"
+   },
+   {
+    "start": "21:40",
+    "end": "22:39",
+    "brand": "제이슨우",
+    "product": "26FW NEW Laurel 컬러 트림 가디건 3종 [런칭 가격 79,900원]",
+    "price": 47920,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1118861635",
+    "slot_id": "45987",
+    "pgm": "[제이슨우 릴레이라이브] 오늘의 브랜드 대특집!!"
+   },
+   {
+    "start": "21:40",
+    "end": "22:39",
+    "brand": "AT 캐리어",
+    "product": "아메리칸투어리스터 노블라이트 캐리어 3종 세트",
+    "price": 263200,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1020115882",
+    "slot_id": "45989",
+    "pgm": "[AT 캐리어] 방송중 8만원 할인 + 9종 구성!"
+   },
+   {
+    "start": "22:40",
+    "end": "23:39",
+    "brand": "르네크루",
+    "product": "26FW 레이스 시어 풀오버 3종 [런칭 가격 69,900원]",
+    "price": 39900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1130661886",
+    "slot_id": "45988",
+    "pgm": "[르네크루] GS단독 방송에서만 이 가격!"
+   }
+  ],
+  "2026-09-29": [
+   {
+    "start": "07:00",
+    "end": "07:59",
+    "brand": "데니스골프",
+    "product": "[DENNIS] 26FW신상 여성 헤라시 레이어드 니트_블랙_HD5FLSP993",
+    "price": 36900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1134212493",
+    "slot_id": "45910",
+    "pgm": "[데니스골프] 단 하루! 온라인 최저가 약속!"
+   },
+   {
+    "start": "08:00",
+    "end": "08:59",
+    "brand": "컨버스",
+    "product": "[컨버스공식] 척테일러 올스타 무브 570256C",
+    "price": 68000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1032480517",
+    "slot_id": "45911",
+    "pgm": "[컨버스] GS단독! 온라인 최저가 약속!"
+   },
+   {
+    "start": "09:00",
+    "end": "09:59",
+    "brand": "잇몸유산균 오라틱스",
+    "product": "국내최초 잇몸유산균 오라틱스 오늘 하루 ~7% 쿠폰",
+    "price": 195300,
+    "link": "https://m.gsshop.com/shop/mobileLive/pgm?pgmId=45912",
+    "slot_id": "45912",
+    "pgm": "[잇몸유산균 오라틱스] 모바일라이브 런칭기념 혜택 공개"
+   },
+   {
+    "start": "09:00",
+    "end": "09:59",
+    "brand": "스케쳐스",
+    "product": "26FW 최신상 여성용 모던 디럭스 슬립인스 워킹화",
+    "price": 139000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1116782421",
+    "slot_id": "45913",
+    "pgm": "[스케쳐스] 26FW 베스트셀러 방송에서만 깜짝 특가"
+   },
+   {
+    "start": "10:00",
+    "end": "10:59",
+    "brand": "모르간",
+    "product": "26FW 아틀리에 트윌 울 재킷 [런칭 가격 99,900원]",
+    "price": 79900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1126682755",
+    "slot_id": "45914",
+    "pgm": "[모르간] 오늘의브랜드 특집 가을 빅 세일!"
+   },
+   {
+    "start": "10:00",
+    "end": "10:59",
+    "brand": "리파 카사M1",
+    "product": "[싱글세트] 경락괄사마사지 리파 카사M1 + 가히 바운싱크림 1개(50ml)",
+    "price": 119000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1084355723",
+    "slot_id": "45915",
+    "pgm": "[리파 카사M1] 더블구성 방송에서만 역대최대혜택"
+   },
+   {
+    "start": "11:00",
+    "end": "11:59",
+    "brand": "비키/베스띠벨리",
+    "product": "FW 특가 GS BEST 자켓/가디건/블라우스 外",
+    "price": 78800,
+    "link": "https://m.gsshop.com/shop/mobileLive/pgm?pgmId=45916",
+    "slot_id": "45916",
+    "pgm": "[비키/베스띠벨리] 26FW 단 하루 GS 단독 특가"
+   },
+   {
+    "start": "11:00",
+    "end": "11:59",
+    "brand": "고등어밥상",
+    "product": "가시제거연구소 고등어밥상 노르웨이 순살고등어 550g 2봉",
+    "price": 37900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1108240312",
+    "slot_id": "45917",
+    "pgm": "[고등어밥상] 요즘 귀한 고등어! 균일가 37,900원"
+   },
+   {
+    "start": "12:00",
+    "end": "12:59",
+    "brand": "오늘특가",
+    "product": "리얼프라이스 3겹 화장지 27m 30롤 x 1팩",
+    "price": 12900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1134512880",
+    "slot_id": "45918",
+    "pgm": "[오늘특가] 화장지&고구마 라이브 특가+쿠폰 할인까지!"
+   },
+   {
+    "start": "13:00",
+    "end": "13:59",
+    "brand": "에코따숨",
+    "product": "마스터 파라핀베스 가정용 (병원용왁스4+1증정/왁스평생할인)",
+    "price": 129000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1136896659",
+    "slot_id": "45919",
+    "pgm": "[에코따숨] 가정용 파라핀베스 방송중 최대혜택!"
+   },
+   {
+    "start": "14:00",
+    "end": "14:59",
+    "brand": "쏘내추럴",
+    "product": "26FW 엑스트라 파인 울100 니트 2종",
+    "price": 99900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1128882857",
+    "slot_id": "45920",
+    "pgm": "[쏘내추럴] 26FW 방송에서만 15% 할인"
+   },
+   {
+    "start": "15:00",
+    "end": "15:59",
+    "brand": "제메이스",
+    "product": "1번) [제메이스] 실버925 이태리 오메가 목걸이&팔찌 세트",
+    "price": 768000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1136358408",
+    "slot_id": "45921",
+    "pgm": "[제메이스] 방송에서만 사은품+무료교환반품까지"
+   },
+   {
+    "start": "16:00",
+    "end": "16:59",
+    "brand": "그레인온",
+    "product": "카사베르디 유기농 레드와인 비니거 500ml, 4개",
+    "price": 64510,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1104267564",
+    "slot_id": "45922",
+    "pgm": "[그레인온] 혈당 DOWN! 카사베르디 와인비니거 공개"
+   },
+   {
+    "start": "17:00",
+    "end": "17:59",
+    "brand": "AT 캐리어",
+    "product": "[AT]아메리칸투어리스터 오리진라이트 시즌2 수하물용 캐리어(+커버) (27인치)",
+    "price": 169000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1131681870",
+    "slot_id": "45923",
+    "pgm": "[AT 캐리어] 최신상 오리진라이트 시즌2"
+   },
+   {
+    "start": "18:00",
+    "end": "18:59",
+    "brand": "버버리",
+    "product": "파크게이트 퀼팅 자켓 (8121467)",
+    "price": 1180000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1132173914",
+    "slot_id": "45924",
+    "pgm": "[버버리/구찌] 명품 특가  생방송"
+   },
+   {
+    "start": "19:00",
+    "end": "19:59",
+    "brand": "헤리든",
+    "product": "LK_클라우드 모달 침구(이불 겸 패드 1개 + 베개커버 1개)",
+    "price": 121800,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1135917759",
+    "slot_id": "45925",
+    "pgm": "[헤리든] 모달100 침구 최초공개! GS 침구 브랜드"
+   },
+   {
+    "start": "20:00",
+    "end": "20:59",
+    "brand": "입고 또 입고",
+    "product": "라삐아프 26FW 핀턱 볼륨 블라우스 2종(깅엄체크+블랙)(런칭 가격 79,900원)",
+    "price": 59900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1127667513",
+    "slot_id": "45927",
+    "pgm": "[입고 또 입고] 라삐아프X로보, 가장 핫한 아이템!"
+   },
+   {
+    "start": "20:00",
+    "end": "20:59",
+    "brand": "자코모 소파",
+    "product": "자코모 9/29(화) 20시 최대 혜택 앵콜재방송",
+    "price": 1681000,
+    "link": "https://m.gsshop.com/shop/mobileLive/pgm?pgmId=45928",
+    "slot_id": "45928",
+    "pgm": "[자코모 소파] 딜데이 기념 최대혜택! 3가지 라인업!"
+   },
+   {
+    "start": "21:00",
+    "end": "21:59",
+    "brand": "버버리",
+    "product": "파크게이트 퀼팅 자켓 (8121467)",
+    "price": 1180000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1132173914",
+    "slot_id": "45929",
+    "pgm": "[버버리/구찌] 명품 특가  생방송"
+   },
+   {
+    "start": "22:00",
+    "end": "22:59",
+    "brand": "에이지투웨니스",
+    "product": "[26FW최신상]에이지투웨니스 골드볼륨샷 팩트 본품2+리필3+앰플",
+    "price": 99000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1134246291",
+    "slot_id": "45930",
+    "pgm": "[에이지투웨니스] 26FW 최신상 쿠션!!"
+   },
+   {
+    "start": "23:00",
+    "end": "23:59",
+    "brand": "쏘내추럴",
+    "product": "26FW 엑스트라 파인 울100 니트 2종",
+    "price": 99900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1128882857",
+    "slot_id": "45931",
+    "pgm": "[쏘내추럴] 26FW 방송에서만 15% 할인"
+   }
+  ],
+  "2026-09-30": [
+   {
+    "start": "07:00",
+    "end": "07:59",
+    "brand": "카무트 효소",
+    "product": "골드카무트효소 11박스+파로 5봉",
+    "price": 172900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1104577423",
+    "slot_id": "45932",
+    "pgm": "[카무트 효소] 방송에서만 50% 반값 찬스!"
+   },
+   {
+    "start": "08:00",
+    "end": "08:59",
+    "brand": "라벨톡 X 스노우피크",
+    "product": "스노우피크(택가 159,000) 에어리 여성 라운드넥 경량 다운 자켓 3종 택 1 (S25WWTDJ59)",
+    "price": 120840,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1135803797",
+    "slot_id": "45933",
+    "pgm": "[라벨톡 X 스노우피크] FW 아웃도어 의류 최초공개!"
+   },
+   {
+    "start": "09:00",
+    "end": "09:59",
+    "brand": "셀폰즈",
+    "product": "녹는실 앰플 마스크 8+2BOX (10주분) + 마스크팩 2장",
+    "price": 168000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1136818501",
+    "slot_id": "45934",
+    "pgm": "[셀폰즈] 녹는실 앰플+체험특가 최초 최다구성"
+   },
+   {
+    "start": "09:00",
+    "end": "09:59",
+    "brand": "모르간",
+    "product": "26FW 아틀리에 트윌 울 재킷 [런칭 가격 99,900원]",
+    "price": 79900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1126682755",
+    "slot_id": "45935",
+    "pgm": "[모르간] 오늘의브랜드 특집 가을 빅 세일!"
+   },
+   {
+    "start": "10:00",
+    "end": "10:59",
+    "brand": "뷰",
+    "product": "히알스파 모이스처 크림 50ml 2개 체험특가",
+    "price": 14900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1118408201",
+    "slot_id": "45936",
+    "pgm": "[태.피.없] 뷰 브랜드 멤버십 특가 방송! 무료배송!"
+   },
+   {
+    "start": "10:00",
+    "end": "10:59",
+    "brand": "AT 캐리어",
+    "product": "[AT]아메리칸투어리스터 오리진라이트 시즌2 수하물용 캐리어(+커버) (27인치)",
+    "price": 169000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1131681870",
+    "slot_id": "45937",
+    "pgm": "[AT 캐리어] 최신상 오리진라이트 시즌2 모바일 런칭"
+   },
+   {
+    "start": "11:00",
+    "end": "11:59",
+    "brand": "플로라",
+    "product": "리프온 프리미엄 극세사 착번아웃 차렵이불 베개세트 SS (SS이불+베개커버1장)",
+    "price": 59400,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1098648581",
+    "slot_id": "45938",
+    "pgm": "[플로라] 극세사 리프온 침구 방송에서 최대혜택!"
+   },
+   {
+    "start": "11:00",
+    "end": "11:59",
+    "brand": "SJ와니",
+    "product": "에어울 판초 니트 베스트 1종 [런칭 가격 89,900원]",
+    "price": 49900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1088896515",
+    "slot_id": "45939",
+    "pgm": "[SJ와니] 클리어런스 초특가! 최대 73% 할인"
+   },
+   {
+    "start": "12:00",
+    "end": "12:59",
+    "brand": "뷰",
+    "product": "트러플 바이탈 세럼 150ml 2개 체험특가",
+    "price": 14900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1136158132",
+    "slot_id": "45940",
+    "pgm": "[뷰 트러플 세럼] 멤버십 특가! 2통 11,900원!"
+   },
+   {
+    "start": "13:00",
+    "end": "13:59",
+    "brand": "브루마스",
+    "product": "26FW 울 워킹화 여성 (울98%)",
+    "price": 59800,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1133072227",
+    "slot_id": "45941",
+    "pgm": "[브루마스] 26FW 최신상 최초공개+방송중 할인찬스"
+   },
+   {
+    "start": "14:00",
+    "end": "14:59",
+    "brand": "쏘내추럴",
+    "product": "26FW 엑스트라 파인 울100 니트 2종",
+    "price": 99900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1128882857",
+    "slot_id": "45942",
+    "pgm": "[쏘내추럴] 26FW 방송에서만 15% 할인"
+   },
+   {
+    "start": "15:00",
+    "end": "15:59",
+    "brand": "고등어밥상",
+    "product": "가시제거연구소 고등어밥상 노르웨이 순살고등어 550g 2봉",
+    "price": 37900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1108240312",
+    "slot_id": "45943",
+    "pgm": "[고등어밥상] 요즘 귀한 고등어! 균일가 37,900원"
+   },
+   {
+    "start": "16:00",
+    "end": "16:59",
+    "brand": "라삐아프",
+    "product": "데님 워크자켓 1종[런칭 가격 109,000원]",
+    "price": 69000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1103153373",
+    "slot_id": "45944",
+    "pgm": "[GS패션아울렛] 라삐아프 26FW 리오더 물량 비상!"
+   },
+   {
+    "start": "17:00",
+    "end": "17:59",
+    "brand": "산지애",
+    "product": "황금 사과 시나노골드 햇사과 9kg (3kg*3박스)",
+    "price": 79900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1136455733",
+    "slot_id": "45945",
+    "pgm": "[산지애] 지금 가장 맛있는 품종! 황금사과 시나노골드"
+   },
+   {
+    "start": "18:00",
+    "end": "18:59",
+    "brand": "스케쳐스",
+    "product": "26FW 최신상 여성용 릴랙스드 코지 슬립인스 워킹화",
+    "price": 129000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1116768061",
+    "slot_id": "45946",
+    "pgm": "[스케쳐스] 코지핏 슬립인스 방송중 10% 할인!"
+   },
+   {
+    "start": "19:00",
+    "end": "19:59",
+    "brand": "마리끌레르",
+    "product": "니트 카라 퀼팅 패딩 베스트 2종 택1(MAGDVT01M)",
+    "price": 36300,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1136661836",
+    "slot_id": "45947",
+    "pgm": "[마리끌레르] 26FW 최신상 단독! 경량패딩 2만원대"
+   },
+   {
+    "start": "19:00",
+    "end": "19:59",
+    "brand": "버버리",
+    "product": "파크게이트 퀼팅 자켓 (8121467)",
+    "price": 1180000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1132173914",
+    "slot_id": "45948",
+    "pgm": "[버버리/구찌] 추석전 명품 특가  생방송"
+   },
+   {
+    "start": "20:00",
+    "end": "20:59",
+    "brand": "삼성금거래소",
+    "product": "말 실버바 Silver Bar 100g",
+    "price": 304000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1133812390",
+    "slot_id": "45949",
+    "pgm": "[삼성 금거래소] 금 구매 적기! 최대 60개월 할부!"
+   },
+   {
+    "start": "20:00",
+    "end": "20:59",
+    "brand": "뷰",
+    "product": "히알스파 모이스처 크림 50ml 2개 체험특가",
+    "price": 14900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1118408201",
+    "slot_id": "45950",
+    "pgm": "[다시보기 태피없] 뷰 브랜드 멤버십 특가 방송!",
+    "rerun": true
+   },
+   {
+    "start": "21:00",
+    "end": "21:59",
+    "brand": "뷰",
+    "product": "트러플 바이탈 세럼 150ml 2개 체험특가",
+    "price": 14900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1136158132",
+    "slot_id": "45951",
+    "pgm": "[뷰 트러플 세럼] 멤버십 특가! 2통 11,900원!"
+   },
+   {
+    "start": "22:00",
+    "end": "22:59",
+    "brand": "코어 어센틱",
+    "product": "캐시울 핸드메이드 판초 숏코트 [런칭 가격 129,900원]",
+    "price": 59900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1088232091",
+    "slot_id": "45952",
+    "pgm": "[패션아울렛] 코어 25fw~26ss까지! 역대최저가"
+   },
+   {
+    "start": "23:00",
+    "end": "23:59",
+    "brand": "깨끗한나라",
+    "product": "허브가든 데이지 30롤 3팩(총90롤)",
+    "price": 53900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1034479700",
+    "slot_id": "45953",
+    "pgm": "[깨끗한나라]GS 1등 화장지! 방송중에만 20% 할인"
+   }
+  ]
+ }
+}

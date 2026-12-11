@@ -70,6 +70,12 @@
        청록(180°) 사이에서 가장 넓게 빈 자리가 파랑(215°)이라 거기를 썼다. */
     --nv:        #1A62C7;
     --nv-bg:     #F1F5FC;
+    /* GS 브랜드색은 파랑인데 바로 옆 열 네이버가 파랑이다. 기본으로 보이는 네
+       열(빨강 350°·보라 272°·GS·파랑 215°)에서 가장 멀리 떨어진 연두(82°)를
+       썼다. 올리브(카카오 47°)·초록(G마켓 120°) 사이지만 그 둘은 '기타 채널'
+       로 접혀 있어 기본 화면에서는 나란히 서지 않는다. 흰 글씨 대비 5.1:1. */
+    --gs:        #4D7A00;
+    --gs-bg:     #F4F8EC;
     /* 머리글 칸 전체를 채우는 파스텔. 네 색의 **밝기를 0.78 로 맞춰** 한 채널만
        무거워 보이지 않게 했다(흰색에 14~18% 섞은 값이라 비율은 색마다 다르다).
        슬롯 틴트(0.91~0.92)보다 진해서 머리글이 표 본문과 구분된다. */
@@ -78,6 +84,7 @@
     --ka-head:   #EAE5D1;
     --gm-head:   #D6EAD5;
     --nv-head:   #DAE6F6;
+    --gs-head:   #E1EBCF;
     /* 브랜드명 전용. 채널색(빨강·보라·올리브·초록) 어느 것과도 안 겹쳐야, 같은
        슬롯 안에서 시간(채널색)과 브랜드가 서로 다른 정보라는 게 색으로 드러난다.
        어느 채널이든 브랜드는 이 색이라 세로로 훑을 때 브랜드만 따로 읽힌다.
@@ -305,7 +312,8 @@
   .head .ch-ka { --c: var(--ka); --cbg: var(--ka-head); }
   .head .ch-gm { --c: var(--gm); --cbg: var(--gm-head); }
   .head .ch-nv { --c: var(--nv); --cbg: var(--nv-head); }
-  .head .ch-hd, .head .ch-cj, .head .ch-ka, .head .ch-gm, .head .ch-nv {
+  .head .ch-gs { --c: var(--gs); --cbg: var(--gs-head); }
+  .head .ch-hd, .head .ch-cj, .head .ch-ka, .head .ch-gm, .head .ch-nv, .head .ch-gs {
     background: var(--cbg); border-left: 3px solid var(--c);
     /* **이름만** 칸 가운데에 두고 건수는 그 오른쪽에 매단다.
        둘을 한 덩어리로 가운데 정렬하면 건수 폭만큼 이름이 왼쪽으로 밀린다.
@@ -372,6 +380,7 @@
   .logo-ka { background-image: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAB10lEQVR42u1XP0gCURz+3p0UBdJBQ9BkS0FLkY6B2hYIQks4iVS2NdjQJuXWIo5hhOlSjZJrpHuWjtqQLUnQcHERLfprOC89PS3PPzfkBw8ev/d83/d+v+/9DoER/juYMhHAsxg3dyCAnxm6AAE8u+UWLpbZ5OawM8AZSQ4A7IFbvDSKHAAY8TZSRZbmAbcDSFwDpbJ6t9sOCGYgmQH2PEAmKw8FXhcwZQYSKXm9Gc37AYB4G6nGUZSIiGhtl1rWiIjSd0TTzvq8eT1XkH+rhY39ljNNuvImSkC+CNit9Zgyb7xh6BQIRTubUHfxFCK3vb2Av7wC3QKSGTWxfaUm4F7tiZsTeYQDA8rAjwCrHBOlNmX70AybenpDmaxMrJSh8fYAEE8N0AONhEG/rvp3zkA4oE5nIKzhgzQQ3JF7h5YAr6vuDUDuD/HULwKeX7Rv8i7VGklDmvPF+t58Uf1Mtc7Q8EdrJxwicvR5xRlJ7qwWPJyR5CIqZEqTFOnlMAsbs1kwvqpFIqJSbrEBKq++6tOxiEp/Sn/IzTqaPzAxzrI1+FbcBuf0tu2rls4MEdAteV8FpEmKdEsOAHyvxA5mtgjgJ9arj/4vGNBSHMwsCODZ6B/OCHrxDTNzBicnMxhgAAAAAElFTkSuQmCC"); }
   .logo-nv { background-image: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAABy0lEQVR42u2Wv0vVURTAP+fe7+MJiUkQlYougltL/4DR4uTQFkUoiENIq1vi7JIRRA05hNiciw5OuTQUBC2KgzqEmIhEj3r1/d7T4I94+m7n9Z75HZ4HDny533vPPfdzftwr7vXAIxnomSQH0YWNCfG7o0qOkpBBvg4EbXYHstwJnOeA4UBIaaelYqjET36JgMhBQQfaKYJW2trjB7ikwRCkgZ2+FxVDb7695/bnx+ALBw7ATu/zk8ZX7sHf98cRFFOPyWDrDR603YI0jc7Zp2fbdgQwtYpMXbnL9aQTshCdU4ttm4BWP11RCsx1PeRC8ERLWWsi8O8hOJS+4jWmr96HkNUdAjsJjf9Dl/pZ+vopvlYaLkO7TzzrHomvFTWqQPfLKKoRAqVQPvpudS1xAoZ9RxBMrSJj6y/tNleDbZtAhOD83geebi0aT57/SAD1jG/O8bG00SABq1lo/HTlELiz8oRSVo4TsBtRnQQyAfWsfv/C2NrM2efA0QnF82p7mdnt5bpyQPzbYbWuY/R4LQo4D+L+7JSlJ70VdwrXMUn1blZBR0AKdXXSJBrjM3sRqTT9o7TpCeScA156L6t0XLxZU0M6ZdV3mxO/AW50oeTaFJuvAAAAAElFTkSuQmCC"); }
   .logo-gm { background-image: url("data:image/png;base64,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"); }
+  .logo-gs { background-image: url("data:image/png;base64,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"); }
   /* 파스텔 바탕에서는 --muted(회색)가 2.67:1 밖에 안 나와 안 읽힌다.
      한 단계 진한 --ink-soft 로 올리면 6.89:1 이다. */
   .head .cnt { font-size: 11.5px; color: var(--ink-soft); font-variant-numeric: tabular-nums; }
@@ -401,6 +410,7 @@
   .cell-ka .slot { background: var(--ka-bg); border-left-color: var(--ka); }
   .cell-gm .slot { background: var(--gm-bg); border-left-color: var(--gm); }
   .cell-nv .slot { background: var(--nv-bg); border-left-color: var(--nv); }
+  .cell-gs .slot { background: var(--gs-bg); border-left-color: var(--gs); }
   .slot:hover { filter: brightness(.975); }
 
   .slot .t {
@@ -413,6 +423,7 @@
   .cell-ka .slot .t .rng { color: var(--ka); }
   .cell-gm .slot .t .rng { color: var(--gm); }
   .cell-nv .slot .t .rng { color: var(--nv); }
+  .cell-gs .slot .t .rng { color: var(--gs); }
   .slot .t .dur { color: var(--muted); }
 
   /* 세 줄(방송명 -> 소구 문구 -> 브랜드·상품)의 읽는 순서는 크기가 아니라
@@ -630,6 +641,7 @@
   .fx-ka { --c: var(--ka); --cbg: var(--ka-bg); }
   .fx-gm { --c: var(--gm); --cbg: var(--gm-bg); }
   .fx-nv { --c: var(--nv); --cbg: var(--nv-bg); }
+  .fx-gs { --c: var(--gs); --cbg: var(--gs-bg); }
   .fx .nm {
     font-size: 12px; font-weight: 700; color: var(--ink); line-height: 16px;
     overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
@@ -733,6 +745,7 @@
     .cell-ka::before { background: var(--ka); }
     .cell-gm::before { background: var(--gm); }
     .cell-nv::before { background: var(--nv); }
+    .cell-gs::before { background: var(--gs); }
 
     .slot { padding: 8px 12px 10px; }
     .slot .pgm { font-size: 12.5px; line-height: 18px; min-height: 18px; }
@@ -772,6 +785,7 @@
       <label class="cal" id="calBtn" title="달력에서 날짜 고르기"></label>
     </div>
     <div class="seg" id="segCh"></div>
+    <button class="ghost" id="toggleOther" type="button" title="G마켓·카카오 열을 펴고 접습니다">+ 기타 채널</button>
     <div class="seg" id="segKind"></div>
     <div class="right">
       <button class="ghost" id="toggleHot" type="button">랭킹 상위</button>
@@ -802,6 +816,11 @@
         <td><b>CJ</b> CJ온스타일 라이브쇼</td>
         <td>회차 제목</td>
         <td>제목이 <code>다시보는</code> 으로 시작</td>
+      </tr>
+      <tr>
+        <td><b>GS</b> GS샵 SHOPPY LIVE</td>
+        <td>방송명</td>
+        <td>방송명이 <code>[다시보기 …]</code> 로 시작</td>
       </tr>
       <tr>
         <td><b>KA</b> 카카오 쇼핑라이브</td>
@@ -935,6 +954,10 @@
   // 그래서 기본은 기획만 보여주고 버튼으로 전부 펼 수 있게 한다.
   // 데이터는 업체 방송까지 다 모아 둔다 - 나중에 기준이 바뀌어도 되살릴 수 있게.
   var nvPlannedOnly = true;
+  // 기본 화면은 현대·CJ·GS·네이버 네 열이다. G마켓·카카오는 '기타 채널' 버튼으로
+  // 편다(2026-12-11 사용자 결정). 데이터는 그대로 모으고 화면에서만 접는다.
+  var OTHER_CH = { GM: 1, KA: 1 };
+  var showOther = false;
   var current = null;
 
   if (!S) {
@@ -1037,8 +1060,12 @@
     return kindFilter === "RERUN" ? rerun : !rerun;
   }
 
+  function shownChannels() {
+    return S.channels.filter(function (c) { return showOther || !OTHER_CH[c.code]; });
+  }
+
   function channels() {
-    return S.channels.filter(function (c) { return chFilter === "ALL" || c.code === chFilter; });
+    return shownChannels().filter(function (c) { return chFilter === "ALL" || c.code === chFilter; });
   }
 
   // ---------- segmented controls ----------
@@ -1056,7 +1083,7 @@
 
   function renderControls() {
     var chItems = [{ label: "전체", value: "ALL" }];
-    S.channels.forEach(function (c) { chItems.push({ label: c.code, value: c.code }); });
+    shownChannels().forEach(function (c) { chItems.push({ label: c.code, value: c.code }); });
     seg(document.getElementById("segCh"), chItems, chFilter, function (v) { chFilter = v; });
     seg(document.getElementById("segKind"), [
       { label: "전체", value: "ALL" },
@@ -1354,7 +1381,7 @@
   // 로고를 가진 채널.
   // 네이버는 쇼핑라이브 파비콘이 카카오와 똑같은 빨간 LIVE 말풍선이라
   // 16px 에서 구분이 안 된다. 그래서 네이버 초록 N 을 쓴다.
-  var CH_LOGO = { HD: 1, CJ: 1, KA: 1, GM: 1, NV: 1 };
+  var CH_LOGO = { HD: 1, CJ: 1, GS: 1, KA: 1, GM: 1, NV: 1 };
 
   // ---------- board ----------
   /* 랭킹은 방송이 끝나야 집계된다. 그래서 미래 날짜에는 없는 것이 정상이고,
@@ -1875,6 +1902,16 @@
   document.getElementById("toggleNv").addEventListener("click", function () {
     nvPlannedOnly = !nvPlannedOnly;
     this.textContent = nvPlannedOnly ? "네이버 기획만" : "네이버 전체";
+    render();
+  });
+
+  document.getElementById("toggleOther").addEventListener("click", function () {
+    showOther = !showOther;
+    // 접을 때 G마켓·카카오 하나만 골라 보고 있었으면 전체로 돌린다. 안 그러면
+    // 버튼은 사라졌는데 표는 빈 채로 남는다.
+    if (!showOther && OTHER_CH[chFilter]) chFilter = "ALL";
+    this.classList.toggle("on", showOther);
+    this.textContent = showOther ? "− 기타 채널" : "+ 기타 채널";
     render();
   });
 
