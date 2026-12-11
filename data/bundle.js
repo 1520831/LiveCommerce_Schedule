@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-11T14:20:11+09:00",
+ "generated_at": "2026-12-11T14:40:10+09:00",
  "today": "2026-12-11",
  "dates": [
   "2026-12-10",
@@ -11131,7 +11131,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 4
+     "hot": 5
     },
     {
      "start": "13:00",
@@ -11245,7 +11245,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 5
+     "hot": 3
     },
     {
      "start": "14:20",
@@ -25258,7 +25258,7 @@ window.SCHEDULE = {
      "pgm": "[앵콜]삼성 AI가전 세일페스타✨스마일캐시+구매인증추첨",
      "rerun": true,
      "category": "가전",
-     "hot": 3
+     "hot": 4
     },
     {
      "start": "11:00",
