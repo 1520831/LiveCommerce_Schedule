@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-11T10:29:31+09:00",
+ "generated_at": "2026-12-11T10:40:17+09:00",
  "today": "2026-12-11",
  "dates": [
   "2026-12-10",
@@ -459,7 +459,7 @@ window.SCHEDULE = {
      ],
      "title": "[노블리타] 이탈리아 18K 주얼리 전 상품 최저가도전",
      "pgm": "[재방] 노블리타 (노블레스)",
-     "hot": 8
+     "hot": 10
     },
     {
      "start": "07:00",
@@ -9141,7 +9141,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 7
+     "hot": 9
     },
     {
      "start": "09:00",
@@ -9465,7 +9465,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "키즈"
+     "category": "키즈",
+     "hot": 8
     },
     {
      "start": "10:00",
@@ -9648,7 +9649,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 4
+     "hot": 3
     },
     {
      "start": "10:00",
@@ -9757,7 +9758,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "라이프",
-     "hot": 6
+     "hot": 7
     },
     {
      "start": "10:00",
@@ -10044,7 +10045,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "푸드"
+     "category": "푸드",
+     "hot": 6
     },
     {
      "start": "10:30",
@@ -24651,7 +24653,7 @@ window.SCHEDULE = {
      "pgm": "[앵콜]삼성 AI가전 세일페스타✨스마일캐시+구매인증추첨",
      "rerun": true,
      "category": "가전",
-     "hot": 3
+     "hot": 2
     },
     {
      "start": "11:00",
@@ -25843,8 +25845,7 @@ window.SCHEDULE = {
      "slot_id": "62443",
      "pgm": "든든한 한끼 CJ제일제당",
      "title": "고추바삭바삭 신제품 출시",
-     "category": "식품",
-     "hot": 10
+     "category": "식품"
     },
     {
      "start": "10:00",
@@ -27502,8 +27503,8 @@ window.SCHEDULE = {
    "2026-12-10",
    "2026-12-11"
   ],
-  "matched": 14,
-  "unmatched": 6
+  "matched": 15,
+  "unmatched": 5
  },
  "fixed": {
   "rows": [
