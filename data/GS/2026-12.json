@@ -2,7 +2,7 @@
  "company": "GS",
  "channel": "shoppy",
  "month": "2026-12",
- "updated_at": "2026-12-11T18:01:29+09:00",
+ "updated_at": "2026-12-12T09:26:38+09:00",
  "days": {
   "2026-12-01": [
    {
@@ -2414,7 +2414,7 @@
     "end": "09:59",
     "brand": "쿠쿠",
     "product": "트윈프레셔 더라이트 10인용 CRP-ST1095FGW/FGB",
-    "price": 288000,
+    "price": 338000,
     "link": "https://m.gsshop.com/prd/prd.gs?prdid=1109231746",
     "slot_id": "49345",
     "pgm": "[쿠쿠] 트윈프레셔 라이트! 방송중 전고객 가습기사은품"
@@ -2424,7 +2424,7 @@
     "end": "09:59",
     "brand": "모르간",
     "product": "26FW 스탠딩 울 하프코트 [런칭 가격 119,900원]",
-    "price": 99900,
+    "price": 84920,
     "link": "https://m.gsshop.com/prd/prd.gs?prdid=1126625006",
     "slot_id": "49346",
     "pgm": "[모르간] 시즌오프 특집! 최대 47% 할인 찬스"
@@ -2453,7 +2453,7 @@
     "start": "11:00",
     "end": "11:59",
     "brand": "로보",
-    "product": "26FW 리버시블 하이넥 숏 무스탕",
+    "product": "로보 26FW 리버시블 하이넥 숏 무스탕",
     "price": 1190000,
     "link": "https://m.gsshop.com/prd/prd.gs?prdid=1138635456",
     "slot_id": "49349",
@@ -2464,7 +2464,7 @@
     "end": "11:59",
     "brand": "뷰",
     "product": "트러플 바이탈 세럼 150ml 2개 체험특가",
-    "price": 14900,
+    "price": 15900,
     "link": "https://m.gsshop.com/prd/prd.gs?prdid=1136158132",
     "slot_id": "49350",
     "pgm": "[뷰] 트러플 바이탈 세럼! 런칭 기념 원데이 혜택!"
@@ -2505,7 +2505,7 @@
     "end": "14:59",
     "brand": "깨끗한나라",
     "product": "허브가든 데이지 30롤 3팩(총90롤)",
-    "price": 53900,
+    "price": 43120,
     "link": "https://m.gsshop.com/prd/prd.gs?prdid=1034479700",
     "slot_id": "49354",
     "pgm": "[깨끗한나라] 프리미엄 3겹 데이지! GS단독 최저가"
@@ -2515,7 +2515,7 @@
     "end": "15:59",
     "brand": "쿠쿠",
     "product": "트윈프레셔 더라이트 10인용 CRP-ST1095FGW/FGB",
-    "price": 288000,
+    "price": 338000,
     "link": "https://m.gsshop.com/prd/prd.gs?prdid=1109231746",
     "slot_id": "49355",
     "pgm": "[쿠쿠] 트윈프레셔 라이트! 방송중 전고객 가습기사은품"
@@ -2535,7 +2535,7 @@
     "end": "17:59",
     "brand": "스케쳐스",
     "product": "26FW 최신상 여성용 이지고잉 슬립인스 로퍼",
-    "price": 116100,
+    "price": 103200,
     "link": "https://m.gsshop.com/prd/prd.gs?prdid=1116907979",
     "slot_id": "49357",
     "pgm": "[스케쳐스] 오늘의 브랜드 선정, 역대급 혜택!"
@@ -2545,7 +2545,7 @@
     "end": "18:59",
     "brand": "쿠쿠",
     "product": "트윈프레셔 더라이트 10인용 CRP-ST1095FGW/FGB",
-    "price": 288000,
+    "price": 338000,
     "link": "https://m.gsshop.com/prd/prd.gs?prdid=1109231746",
     "slot_id": "49358",
     "pgm": "[쿠쿠] 트윈프레셔 라이트! 방송중 전고객 가습기사은품"
@@ -2605,7 +2605,7 @@
     "end": "21:59",
     "brand": "스케쳐스",
     "product": "26FW 최신상 여성용 우노 웨지 키높이 워킹화",
-    "price": 129000,
+    "price": 116100,
     "link": "https://m.gsshop.com/prd/prd.gs?prdid=1116794476",
     "slot_id": "49735",
     "pgm": "[스케쳐스] 방송중10%+적립금10%카드7%"
@@ -2647,7 +2647,7 @@
     "end": "08:59",
     "brand": "코어 어센틱",
     "product": "26FW 샤이니 하프 다운",
-    "price": 111930,
+    "price": 109900,
     "link": "https://m.gsshop.com/prd/prd.gs?prdid=1132139548",
     "slot_id": "49368",
     "pgm": "[입고 또 입고] 코어 최신상! 입또입 최초! 최저가!"
@@ -2667,7 +2667,7 @@
     "end": "09:59",
     "brand": "모르간",
     "product": "26FW 스탠딩 울 하프코트 [런칭 가격 119,900원]",
-    "price": 99900,
+    "price": 84920,
     "link": "https://m.gsshop.com/prd/prd.gs?prdid=1126625006",
     "slot_id": "49370",
     "pgm": "[모르간] 시즌오프 특집! 최대 47% 할인 찬스"
@@ -2687,7 +2687,7 @@
     "end": "11:59",
     "brand": "포레스트핏",
     "product": "(겨울찐스판1탄) 기모 밴딩와이드 데님팬츠",
-    "price": 31960,
+    "price": 29720,
     "link": "https://m.gsshop.com/prd/prd.gs?prdid=1067063548",
     "slot_id": "49372",
     "pgm": "[포레스트핏]FW팬츠 단 하루 최대 특가"
@@ -2707,7 +2707,7 @@
     "end": "12:59",
     "brand": "깨끗한나라",
     "product": "순수 프리미엄 30m 30롤 2팩 (총60롤)",
-    "price": 33210,
+    "price": 31370,
     "link": "https://m.gsshop.com/prd/prd.gs?prdid=1105253018",
     "slot_id": "49374",
     "pgm": "[깨끗한나라] GS1등 화장지 방송중에만 초특가 찬스!"
@@ -2757,7 +2757,7 @@
     "end": "17:59",
     "brand": "라이브박스",
     "product": "브이스팀 진공스팀다리미",
-    "price": 159000,
+    "price": 149000,
     "link": "https://m.gsshop.com/prd/prd.gs?prdid=1135269387",
     "slot_id": "49379",
     "pgm": "[라이브박스] 뽀송 스팀다리미 원데이 특가!"
@@ -2777,7 +2777,7 @@
     "end": "19:59",
     "brand": "아키클래식",
     "product": "아이슬린 여성 패딩 방한 부츠 아이보리 [4.5cm]",
-    "price": 92650,
+    "price": 65400,
     "link": "https://m.gsshop.com/prd/prd.gs?prdid=1067096058",
     "slot_id": "49381",
     "pgm": "[아키클래식] 운동화, 부츠, 가방 할인! 최대 40%"
@@ -2837,7 +2837,7 @@
     "end": "23:59",
     "brand": "코어 어센틱",
     "product": "26FW 샤이니 하프 다운",
-    "price": 111930,
+    "price": 109900,
     "link": "https://m.gsshop.com/prd/prd.gs?prdid=1132139548",
     "slot_id": "49386",
     "pgm": "[다시보기 입고또입고]코어 최신상! 입또입 최초 최저가",
@@ -2950,7 +2950,7 @@
     "end": "14:59",
     "brand": "깨끗한나라",
     "product": "허브가든 데이지 30롤 3팩(총90롤)",
-    "price": 53900,
+    "price": 43120,
     "link": "https://m.gsshop.com/prd/prd.gs?prdid=1034479700",
     "slot_id": "49396",
     "pgm": "[깨끗한나라] 프리미엄 3겹 데이지! GS단독 최저가"
@@ -3082,7 +3082,7 @@
     "end": "08:59",
     "brand": "깨끗한나라",
     "product": "허브가든 데이지 30롤 3팩(총90롤)",
-    "price": 53900,
+    "price": 43120,
     "link": "https://m.gsshop.com/prd/prd.gs?prdid=1034479700",
     "slot_id": "49491",
     "pgm": "[깨끗한나라] 프리미엄 3겹 데이지! GS단독 최저가"
@@ -3122,7 +3122,7 @@
     "end": "10:59",
     "brand": "모르간",
     "product": "26FW 스탠딩 울 하프코트 [런칭 가격 119,900원]",
-    "price": 99900,
+    "price": 84920,
     "link": "https://m.gsshop.com/prd/prd.gs?prdid=1126625006",
     "slot_id": "49495",
     "pgm": "[모르간] 시즌오프 특집! 최대 47% 할인 찬스"
@@ -3162,7 +3162,7 @@
     "end": "13:29",
     "brand": "스케쳐스",
     "product": "26FW 최신상 여성용 릴랙스드 코지 슬립인스 워킹화",
-    "price": 129000,
+    "price": 103200,
     "link": "https://m.gsshop.com/prd/prd.gs?prdid=1116768061",
     "slot_id": "49733",
     "pgm": "[스케쳐스] 포토 리뷰 시 적립금 2만원!"
@@ -3172,7 +3172,7 @@
     "end": "13:59",
     "brand": "락앤락",
     "product": "퍼펙트씰 보온텀블러 4종 풀세트 (텀블러 3종+죽통 1종)",
-    "price": 70700,
+    "price": 55800,
     "link": "https://m.gsshop.com/prd/prd.gs?prdid=1140973654",
     "slot_id": "49734",
     "pgm": "[락앤락] 최신상 텀블러 4종이 5만원대? 방송에서만"
@@ -3342,8 +3342,8 @@
    {
     "start": "20:00",
     "end": "20:59",
-    "brand": "로보",
-    "product": "26FW 리버시블 하이넥 숏 무스탕",
+    "brand": "입고 또 입고",
+    "product": "로보 26FW 리버시블 하이넥 숏 무스탕",
     "price": 1190000,
     "link": "https://m.gsshop.com/prd/prd.gs?prdid=1138635456",
     "slot_id": "49530",
