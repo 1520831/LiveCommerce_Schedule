@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-12T10:00:10+09:00",
+ "generated_at": "2026-12-12T10:20:09+09:00",
  "today": "2026-12-12",
  "dates": [
   "2026-12-11",
@@ -419,8 +419,7 @@ window.SCHEDULE = {
       }
      ],
      "title": "컬러테라피 스노야❤️ 인기 상품 특별가!",
-     "pgm": "[재방] 스노야 (패션3Lab)",
-     "hot": 8
+     "pgm": "[재방] 스노야 (패션3Lab)"
     },
     {
      "start": "07:00",
@@ -440,7 +439,7 @@ window.SCHEDULE = {
      ],
      "title": "[노블리타] 11월 골드피날레 전 상품 사상 최저가도전",
      "pgm": "[재방] 노블리타 (노블레스)",
-     "hot": 5
+     "hot": 9
     },
     {
      "start": "08:00",
@@ -459,7 +458,7 @@ window.SCHEDULE = {
       }
      ],
      "title": "[헨리베글린] 27SS 신상 쇼라 최초 공개✨",
-     "hot": 1
+     "hot": 2
     },
     {
      "start": "09:00",
@@ -497,7 +496,8 @@ window.SCHEDULE = {
       }
      ],
      "title": "[현명쇼 S] 버버리 구스다운 월2만원대 25점 선착순",
-     "pgm": "현명쇼(노블레스)"
+     "pgm": "현명쇼(노블레스)",
+     "hot": 1
     },
     {
      "start": "11:00",
@@ -2594,7 +2594,7 @@ window.SCHEDULE = {
      "title": "다시보는 겨울방학은 깨봉수학과 함께🎄CJ 단독 공구 +추가 기간권 증정",
      "pgm": "은아쌤의 맘스클래스",
      "pgm_cd": "1115",
-     "hot": 3
+     "hot": 7
     },
     {
      "start": "09:00",
@@ -5015,8 +5015,7 @@ window.SCHEDULE = {
      "price": 109900,
      "link": "https://m.gsshop.com/prd/prd.gs?prdid=1132139548",
      "slot_id": "49368",
-     "pgm": "[입고 또 입고] 코어 최신상! 입또입 최초! 최저가!",
-     "hot": 9
+     "pgm": "[입고 또 입고] 코어 최신상! 입또입 최초! 최저가!"
     },
     {
      "start": "09:00",
@@ -5037,7 +5036,7 @@ window.SCHEDULE = {
      "link": "https://m.gsshop.com/prd/prd.gs?prdid=1126625006",
      "slot_id": "49370",
      "pgm": "[모르간] 시즌오프 특집! 최대 47% 할인 찬스",
-     "hot": 6
+     "hot": 10
     },
     {
      "start": "10:00",
@@ -8869,7 +8868,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 2
+     "hot": 6
     },
     {
      "start": "09:00",
@@ -25913,7 +25912,8 @@ window.SCHEDULE = {
      "slot_id": "62467",
      "pgm": "프로티원 전품목 할인",
      "title": "가격인상 전 최대혜택가",
-     "category": "식품"
+     "category": "식품",
+     "hot": 4
     },
     {
      "start": "10:00",
