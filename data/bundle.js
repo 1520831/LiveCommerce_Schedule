@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-12T09:28:19+09:00",
+ "generated_at": "2026-12-12T09:40:10+09:00",
  "today": "2026-12-12",
  "dates": [
   "2026-12-11",
@@ -5016,7 +5016,7 @@ window.SCHEDULE = {
      "link": "https://m.gsshop.com/prd/prd.gs?prdid=1132139548",
      "slot_id": "49368",
      "pgm": "[입고 또 입고] 코어 최신상! 입또입 최초! 최저가!",
-     "hot": 7
+     "hot": 8
     },
     {
      "start": "09:00",
