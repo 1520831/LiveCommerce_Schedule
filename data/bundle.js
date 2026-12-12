@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-12T09:40:10+09:00",
+ "generated_at": "2026-12-12T10:00:10+09:00",
  "today": "2026-12-12",
  "dates": [
   "2026-12-11",
@@ -420,7 +420,7 @@ window.SCHEDULE = {
      ],
      "title": "컬러테라피 스노야❤️ 인기 상품 특별가!",
      "pgm": "[재방] 스노야 (패션3Lab)",
-     "hot": 6
+     "hot": 8
     },
     {
      "start": "07:00",
@@ -440,7 +440,7 @@ window.SCHEDULE = {
      ],
      "title": "[노블리타] 11월 골드피날레 전 상품 사상 최저가도전",
      "pgm": "[재방] 노블리타 (노블레스)",
-     "hot": 4
+     "hot": 5
     },
     {
      "start": "08:00",
@@ -5016,7 +5016,7 @@ window.SCHEDULE = {
      "link": "https://m.gsshop.com/prd/prd.gs?prdid=1132139548",
      "slot_id": "49368",
      "pgm": "[입고 또 입고] 코어 최신상! 입또입 최초! 최저가!",
-     "hot": 8
+     "hot": 9
     },
     {
      "start": "09:00",
@@ -5037,7 +5037,7 @@ window.SCHEDULE = {
      "link": "https://m.gsshop.com/prd/prd.gs?prdid=1126625006",
      "slot_id": "49370",
      "pgm": "[모르간] 시즌오프 특집! 최대 47% 할인 찬스",
-     "hot": 9
+     "hot": 6
     },
     {
      "start": "10:00",
