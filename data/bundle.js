@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-15T08:30:04+09:00",
+ "generated_at": "2026-12-15T08:40:09+09:00",
  "today": "2026-12-15",
  "dates": [
   "2026-12-14",
@@ -434,7 +434,7 @@ window.SCHEDULE = {
       }
      ],
      "title": "[메타다이아몬드]골드바/18K/다이아 주얼리 특별혜택전",
-     "hot": 5
+     "hot": 7
     },
     {
      "start": "07:00",
@@ -473,7 +473,7 @@ window.SCHEDULE = {
      ],
      "title": "요이츠 윈터 최대 혜택! 쇼라 1만원대부터❤️",
      "pgm": "백화점 프리오픈쇼(멀티커머스)",
-     "hot": 6
+     "hot": 3
     },
     {
      "start": "09:00",
@@ -7290,8 +7290,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크",
-     "hot": 9
+     "category": "테크"
     },
     {
      "start": "01:10",
@@ -7535,8 +7534,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크",
-     "hot": 10
+     "category": "테크"
     },
     {
      "start": "08:00",
@@ -20577,7 +20575,8 @@ window.SCHEDULE = {
      "slot_id": "62519",
      "pgm": "매일유업 식단관리템",
      "title": "아몬드브리즈 콩물두유 외",
-     "category": "식품"
+     "category": "식품",
+     "hot": 8
     },
     {
      "start": "08:30",
@@ -20589,7 +20588,8 @@ window.SCHEDULE = {
      "slot_id": "62695",
      "pgm": "프로쉬 식기세척기 액체세제",
      "title": "세제/섬유유연제/클리너 외",
-     "category": "리빙"
+     "category": "리빙",
+     "hot": 5
     },
     {
      "start": "10:00",
