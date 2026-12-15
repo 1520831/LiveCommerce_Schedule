@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-15T08:40:09+09:00",
+ "generated_at": "2026-12-15T09:00:09+09:00",
  "today": "2026-12-15",
  "dates": [
   "2026-12-14",
@@ -434,7 +434,7 @@ window.SCHEDULE = {
       }
      ],
      "title": "[메타다이아몬드]골드바/18K/다이아 주얼리 특별혜택전",
-     "hot": 7
+     "hot": 9
     },
     {
      "start": "07:00",
@@ -473,7 +473,7 @@ window.SCHEDULE = {
      ],
      "title": "요이츠 윈터 최대 혜택! 쇼라 1만원대부터❤️",
      "pgm": "백화점 프리오픈쇼(멀티커머스)",
-     "hot": 3
+     "hot": 4
     },
     {
      "start": "09:00",
@@ -2315,7 +2315,7 @@ window.SCHEDULE = {
      "pgm": "라이브쇼",
      "pgm_cd": "0146",
      "category": "여성패션",
-     "hot": 1
+     "hot": 2
     },
     {
      "start": "09:00",
@@ -7685,7 +7685,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "푸드"
+     "category": "푸드",
+     "hot": 10
     },
     {
      "start": "09:00",
@@ -20563,7 +20564,8 @@ window.SCHEDULE = {
      "slot_id": "62268",
      "pgm": "러쉬 크리스마스 특집 라이브",
      "title": "방송중 깜짝 선물!",
-     "category": "뷰티"
+     "category": "뷰티",
+     "hot": 5
     },
     {
      "start": "08:30",
@@ -20576,7 +20578,7 @@ window.SCHEDULE = {
      "pgm": "매일유업 식단관리템",
      "title": "아몬드브리즈 콩물두유 외",
      "category": "식품",
-     "hot": 8
+     "hot": 3
     },
     {
      "start": "08:30",
@@ -20589,7 +20591,7 @@ window.SCHEDULE = {
      "pgm": "프로쉬 식기세척기 액체세제",
      "title": "세제/섬유유연제/클리너 외",
      "category": "리빙",
-     "hot": 5
+     "hot": 1
     },
     {
      "start": "10:00",
@@ -22086,8 +22088,8 @@ window.SCHEDULE = {
    "2026-12-14",
    "2026-12-15"
   ],
-  "matched": 10,
-  "unmatched": 10
+  "matched": 12,
+  "unmatched": 8
  },
  "fixed": {
   "rows": [
