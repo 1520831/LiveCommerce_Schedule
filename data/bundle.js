@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-15T10:00:10+09:00",
+ "generated_at": "2026-12-15T10:20:10+09:00",
  "today": "2026-12-15",
  "dates": [
   "2026-12-14",
@@ -471,8 +471,7 @@ window.SCHEDULE = {
       }
      ],
      "title": "요이츠 윈터 최대 혜택! 쇼라 1만원대부터❤️",
-     "pgm": "백화점 프리오픈쇼(멀티커머스)",
-     "hot": 8
+     "pgm": "백화점 프리오픈쇼(멀티커머스)"
     },
     {
      "start": "09:00",
@@ -491,8 +490,7 @@ window.SCHEDULE = {
       }
      ],
      "title": "[슈콤마보니] 최대 50% ▼ 겨울슈즈 쇼핑찬스",
-     "pgm": "백화점 프리오픈쇼(멀티커머스)",
-     "hot": 5
+     "pgm": "백화점 프리오픈쇼(멀티커머스)"
     },
     {
      "start": "10:00",
@@ -2314,8 +2312,7 @@ window.SCHEDULE = {
      "title": "다시보는 💕베라왕 26FW 윈터세일",
      "pgm": "라이브쇼",
      "pgm_cd": "0146",
-     "category": "여성패션",
-     "hot": 4
+     "category": "여성패션"
     },
     {
      "start": "09:00",
@@ -2367,7 +2364,8 @@ window.SCHEDULE = {
      "title": "[맘만하니] 팸퍼스 기저귀 2027 업그레이드 버전 구매 찬스❤️",
      "pgm": "맘만하니",
      "pgm_cd": "1100",
-     "category": "유아동"
+     "category": "유아동",
+     "hot": 7
     },
     {
      "start": "10:00",
@@ -7743,8 +7741,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "푸드",
-     "hot": 10
+     "category": "푸드"
     },
     {
      "start": "10:00",
@@ -8176,7 +8173,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "키즈"
+     "category": "키즈",
+     "hot": 1
     },
     {
      "start": "10:00",
@@ -8296,7 +8294,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크"
+     "category": "테크",
+     "hot": 10
     },
     {
      "start": "10:00",
@@ -8410,7 +8409,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "푸드"
+     "category": "푸드",
+     "hot": 2
     },
     {
      "start": "10:00",
@@ -8599,7 +8599,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "뷰티"
+     "category": "뷰티",
+     "hot": 9
     },
     {
      "start": "10:00",
@@ -20565,7 +20566,7 @@ window.SCHEDULE = {
      "pgm": "러쉬 크리스마스 특집 라이브",
      "title": "방송중 깜짝 선물!",
      "category": "뷰티",
-     "hot": 2
+     "hot": 8
     },
     {
      "start": "08:30",
@@ -20577,8 +20578,7 @@ window.SCHEDULE = {
      "slot_id": "62519",
      "pgm": "매일유업 식단관리템",
      "title": "아몬드브리즈 콩물두유 외",
-     "category": "식품",
-     "hot": 3
+     "category": "식품"
     },
     {
      "start": "08:30",
@@ -20591,7 +20591,7 @@ window.SCHEDULE = {
      "pgm": "프로쉬 식기세척기 액체세제",
      "title": "세제/섬유유연제/클리너 외",
      "category": "리빙",
-     "hot": 1
+     "hot": 4
     },
     {
      "start": "10:00",
