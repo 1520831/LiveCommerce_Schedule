@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-15T19:00:09+09:00",
+ "generated_at": "2026-12-15T20:00:09+09:00",
  "today": "2026-12-15",
  "dates": [
   "2026-12-14",
@@ -8449,8 +8449,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "뷰티",
-     "hot": 10
+     "category": "뷰티"
     },
     {
      "start": "11:00",
@@ -8693,7 +8692,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 6
+     "hot": 10
     },
     {
      "start": "11:00",
@@ -9052,7 +9051,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "푸드",
-     "hot": 4
+     "hot": 6
     },
     {
      "start": "11:00",
@@ -9085,7 +9084,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 2
+     "hot": 3
     },
     {
      "start": "11:00",
@@ -10123,8 +10122,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크",
-     "hot": 7
+     "category": "테크"
     },
     {
      "start": "12:00",
@@ -10401,7 +10399,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 3
+     "hot": 5
     },
     {
      "start": "14:00",
@@ -11776,7 +11774,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크"
+     "category": "테크",
+     "hot": 1
     },
     {
      "start": "19:00",
@@ -11875,7 +11874,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "뷰티"
+     "category": "뷰티",
+     "hot": 4
     },
     {
      "start": "19:00",
@@ -12276,7 +12276,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크"
+     "category": "테크",
+     "hot": 9
     },
     {
      "start": "19:00",
@@ -26145,8 +26146,7 @@ window.SCHEDULE = {
      "slot_id": "62695",
      "pgm": "프로쉬 식기세척기 액체세제",
      "title": "세제/섬유유연제/클리너 외",
-     "category": "리빙",
-     "hot": 8
+     "category": "리빙"
     },
     {
      "start": "10:00",
@@ -26350,7 +26350,8 @@ window.SCHEDULE = {
      "slot_id": "62377",
      "pgm": "스타벅스 앳홈 머신&캡슐",
      "title": "라이브 중 특별사은품 증정",
-     "category": "테크"
+     "category": "테크",
+     "hot": 7
     },
     {
      "start": "19:00",
@@ -27727,7 +27728,7 @@ window.SCHEDULE = {
    "2026-12-14",
    "2026-12-15"
   ],
-  "matched": 12,
+  "matched": 13,
   "unmatched": 7
  },
  "fixed": {
