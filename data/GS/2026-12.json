@@ -2,7 +2,7 @@
  "company": "GS",
  "channel": "shoppy",
  "month": "2026-12",
- "updated_at": "2026-12-15T23:30:56+09:00",
+ "updated_at": "2026-12-16T07:01:36+09:00",
  "days": {
   "2026-12-01": [
    {
@@ -3334,7 +3334,7 @@
     "end": "09:59",
     "brand": "락앤락",
     "product": "락앤락 온더테이블 트라이탄 밀폐용기 18종 풀세트",
-    "price": 59000,
+    "price": 78200,
     "link": "https://m.gsshop.com/prd/prd.gs?prdid=1140533897",
     "slot_id": "49515",
     "pgm": "[락앤락]방송에서만 50% 반값세일 + 적립금 5천원!"
@@ -3344,7 +3344,7 @@
     "end": "09:59",
     "brand": "모르간",
     "product": "26FW 스탠딩 울 하프코트 [런칭 가격 119,900원]",
-    "price": 99900,
+    "price": 84920,
     "link": "https://m.gsshop.com/prd/prd.gs?prdid=1126625006",
     "slot_id": "49516",
     "pgm": "[모르간] 시즌오프 특집! 최대 47% 할인 찬스"
@@ -3364,7 +3364,7 @@
     "end": "10:59",
     "brand": "마이녹셀",
     "product": "현대약품 맥주효모 로즈PDRN 브러쉬 탈모앰플 80ml (정가 40,000원)",
-    "price": 14900,
+    "price": 17500,
     "link": "https://m.gsshop.com/prd/prd.gs?prdid=1140932047",
     "slot_id": "49518",
     "pgm": "[마이녹셀] 맥주효모 앰플 GS단독 최초공개!"
@@ -3404,7 +3404,7 @@
     "end": "13:59",
     "brand": "식도락상점",
     "product": "식도락푸드 꽃게액젓 500ml x 4병",
-    "price": 37900,
+    "price": 39900,
     "link": "https://m.gsshop.com/prd/prd.gs?prdid=1142250415",
     "slot_id": "49522",
     "pgm": "[식도락상점] 꽃게액젓 최초공개! 단 하루 특가"
@@ -3414,7 +3414,7 @@
     "end": "14:59",
     "brand": "AHC",
     "product": "2026 최신상 풀리프트 아이크림 핵심구성 펩타이드토너 2병 구성",
-    "price": 108000,
+    "price": 109000,
     "link": "https://m.gsshop.com/prd/prd.gs?prdid=1125334016",
     "slot_id": "49523",
     "pgm": "[AHC아이크림] 대용량토너 2통구성 특가!"
@@ -3454,7 +3454,7 @@
     "end": "18:59",
     "brand": "코어 어센틱",
     "product": "26FW 샤이니 하프 다운",
-    "price": 109900,
+    "price": 99900,
     "link": "https://m.gsshop.com/prd/prd.gs?prdid=1132139548",
     "slot_id": "49527",
     "pgm": "[입고 또 입고] 코어 최신상! 입또입 최초! 최저가!"
@@ -3464,7 +3464,7 @@
     "end": "19:59",
     "brand": "상일리베가구",
     "product": "[모바일라이브]상일리베가구 [방송중]무료설치 매트리스/침대",
-    "price": 1061650,
+    "price": 1124100,
     "link": "https://m.gsshop.com/shop/mobileLive/pgm?pgmId=49528",
     "slot_id": "49528",
     "pgm": "[상일리베가구] 단하루 최대할인! 모션 매트리스 공개!"
@@ -3524,7 +3524,7 @@
     "end": "23:59",
     "brand": "깨끗한나라",
     "product": "허브가든 데이지 30롤 3팩(총90롤)",
-    "price": 43120,
+    "price": 53900,
     "link": "https://m.gsshop.com/prd/prd.gs?prdid=1034479700",
     "slot_id": "49534",
     "pgm": "[깨끗한나라] 프리미엄 3겹 데이지! GS단독 최저가"
@@ -3536,7 +3536,7 @@
     "end": "07:59",
     "brand": "모르간",
     "product": "26FW 스탠딩 울 하프코트 [런칭 가격 119,900원]",
-    "price": 99900,
+    "price": 84920,
     "link": "https://m.gsshop.com/prd/prd.gs?prdid=1126625006",
     "slot_id": "49535",
     "pgm": "[모르간] 시즌오프 특집! 최대 47% 할인 찬스"
@@ -3546,7 +3546,7 @@
     "end": "08:59",
     "brand": "코어 어센틱",
     "product": "26FW 샤이니 하프 다운",
-    "price": 109900,
+    "price": 99900,
     "link": "https://m.gsshop.com/prd/prd.gs?prdid=1132139548",
     "slot_id": "49536",
     "pgm": "[코어어센틱] 방송중 전상품 15% OFF"
@@ -3596,7 +3596,7 @@
     "end": "11:59",
     "brand": "어그",
     "product": "[공식 UGG/헌터] 26FW 신상 양털부츠 외 이월 GS추가 쿠폰 혜택",
-    "price": 198000,
+    "price": 138600,
     "link": "https://m.gsshop.com/shop/mobileLive/pgm?pgmId=49541",
     "slot_id": "49541",
     "pgm": "[어그] 신상30% 특가! 오늘이 지나면 가격 상승!"
@@ -3616,7 +3616,7 @@
     "end": "12:59",
     "brand": "바로씀",
     "product": "촉촉한 햇밥용기 300ml 4조 세트 (색상선택)",
-    "price": 14800,
+    "price": 13900,
     "link": "https://m.gsshop.com/prd/prd.gs?prdid=1141401292",
     "slot_id": "49543",
     "pgm": "[바로씀 & 마녀바스켓] 멤버십 초특가!"
@@ -3636,7 +3636,7 @@
     "end": "13:59",
     "brand": "제메이스",
     "product": "1번 [골드피아] 24K 순금 파인 골드바 0.5g",
-    "price": 223250,
+    "price": 119990,
     "link": "https://m.gsshop.com/prd/prd.gs?prdid=1142210380",
     "slot_id": "49545",
     "pgm": "[제메이스] 24K 골드바 & 주얼리 방송에서만 혜택!"
@@ -3646,7 +3646,7 @@
     "end": "14:59",
     "brand": "라이브박스",
     "product": "브이스팀 진공스팀다리미",
-    "price": 179000,
+    "price": 149000,
     "link": "https://m.gsshop.com/prd/prd.gs?prdid=1135269387",
     "slot_id": "49546",
     "pgm": "[라이브박스] 뽀송 스팀다리미 원데이 특가!"
@@ -3686,7 +3686,7 @@
     "end": "18:59",
     "brand": "바로씀",
     "product": "촉촉한 햇밥용기 300ml 4조 세트 (색상선택)",
-    "price": 14800,
+    "price": 13900,
     "link": "https://m.gsshop.com/prd/prd.gs?prdid=1141401292",
     "slot_id": "49550",
     "pgm": "[바로씀 & 마녀바스켓] 멤버십 초특가!"
@@ -3696,7 +3696,7 @@
     "end": "19:59",
     "brand": "네파",
     "product": "네파 여성 램블러 코듀로이 다운자켓 7L82068",
-    "price": 96000,
+    "price": 74800,
     "link": "https://m.gsshop.com/prd/prd.gs?prdid=1100616160",
     "slot_id": "49551",
     "pgm": "[네파] 26년 연말결산 GS 모바일 특집 생방송!"
@@ -3726,7 +3726,7 @@
     "end": "20:59",
     "brand": "코어 어센틱",
     "product": "26FW 샤이니 하프 다운",
-    "price": 109900,
+    "price": 99900,
     "link": "https://m.gsshop.com/prd/prd.gs?prdid=1132139548",
     "slot_id": "49554",
     "pgm": "[입고 또 입고] 코어 최신상! 입또입 최초! 최저가!"
@@ -3746,7 +3746,7 @@
     "end": "22:59",
     "brand": "바로씀",
     "product": "촉촉한 햇밥용기 300ml 4조 세트 (색상선택)",
-    "price": 14800,
+    "price": 13900,
     "link": "https://m.gsshop.com/prd/prd.gs?prdid=1141401292",
     "slot_id": "49556",
     "pgm": "[바로씀 & 마녀바스켓] 멤버십 초특가!"
