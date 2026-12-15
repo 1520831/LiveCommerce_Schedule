@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-15T09:00:09+09:00",
+ "generated_at": "2026-12-15T09:20:09+09:00",
  "today": "2026-12-15",
  "dates": [
   "2026-12-14",
@@ -433,8 +433,7 @@ window.SCHEDULE = {
        "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258510011"
       }
      ],
-     "title": "[메타다이아몬드]골드바/18K/다이아 주얼리 특별혜택전",
-     "hot": 9
+     "title": "[메타다이아몬드]골드바/18K/다이아 주얼리 특별혜택전"
     },
     {
      "start": "07:00",
@@ -473,7 +472,7 @@ window.SCHEDULE = {
      ],
      "title": "요이츠 윈터 최대 혜택! 쇼라 1만원대부터❤️",
      "pgm": "백화점 프리오픈쇼(멀티커머스)",
-     "hot": 4
+     "hot": 5
     },
     {
      "start": "09:00",
@@ -492,7 +491,8 @@ window.SCHEDULE = {
       }
      ],
      "title": "[슈콤마보니] 최대 50% ▼ 겨울슈즈 쇼핑찬스",
-     "pgm": "백화점 프리오픈쇼(멀티커머스)"
+     "pgm": "백화점 프리오픈쇼(멀티커머스)",
+     "hot": 9
     },
     {
      "start": "10:00",
@@ -2315,7 +2315,7 @@ window.SCHEDULE = {
      "pgm": "라이브쇼",
      "pgm_cd": "0146",
      "category": "여성패션",
-     "hot": 2
+     "hot": 3
     },
     {
      "start": "09:00",
@@ -7685,8 +7685,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "푸드",
-     "hot": 10
+     "category": "푸드"
     },
     {
      "start": "09:00",
@@ -20565,7 +20564,7 @@ window.SCHEDULE = {
      "pgm": "러쉬 크리스마스 특집 라이브",
      "title": "방송중 깜짝 선물!",
      "category": "뷰티",
-     "hot": 5
+     "hot": 2
     },
     {
      "start": "08:30",
@@ -20578,7 +20577,7 @@ window.SCHEDULE = {
      "pgm": "매일유업 식단관리템",
      "title": "아몬드브리즈 콩물두유 외",
      "category": "식품",
-     "hot": 3
+     "hot": 4
     },
     {
      "start": "08:30",
@@ -22088,8 +22087,8 @@ window.SCHEDULE = {
    "2026-12-14",
    "2026-12-15"
   ],
-  "matched": 12,
-  "unmatched": 8
+  "matched": 11,
+  "unmatched": 9
  },
  "fixed": {
   "rows": [
