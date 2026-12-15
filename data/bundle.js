@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-15T10:20:10+09:00",
+ "generated_at": "2026-12-15T10:40:23+09:00",
  "today": "2026-12-15",
  "dates": [
   "2026-12-14",
@@ -2365,7 +2365,7 @@ window.SCHEDULE = {
      "pgm": "맘만하니",
      "pgm_cd": "1100",
      "category": "유아동",
-     "hot": 7
+     "hot": 6
     },
     {
      "start": "10:00",
@@ -7970,7 +7970,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "푸드"
+     "category": "푸드",
+     "hot": 9
     },
     {
      "start": "10:00",
@@ -8295,7 +8296,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 10
+     "hot": 7
     },
     {
      "start": "10:00",
@@ -8600,7 +8601,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "뷰티",
-     "hot": 9
+     "hot": 10
     },
     {
      "start": "10:00",
@@ -20565,8 +20566,7 @@ window.SCHEDULE = {
      "slot_id": "62268",
      "pgm": "러쉬 크리스마스 특집 라이브",
      "title": "방송중 깜짝 선물!",
-     "category": "뷰티",
-     "hot": 8
+     "category": "뷰티"
     },
     {
      "start": "08:30",
