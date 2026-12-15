@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-15T14:20:10+09:00",
+ "generated_at": "2026-12-15T14:40:09+09:00",
  "today": "2026-12-15",
  "dates": [
   "2026-12-14",
@@ -10577,7 +10577,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 5
+     "hot": 6
     },
     {
      "start": "11:00",
@@ -10936,7 +10936,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "푸드",
-     "hot": 3
+     "hot": 4
     },
     {
      "start": "11:00",
@@ -11999,7 +11999,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 6
+     "hot": 7
     },
     {
      "start": "12:00",
@@ -12277,7 +12277,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 8
+     "hot": 3
     },
     {
      "start": "14:00",
@@ -25745,7 +25745,7 @@ window.SCHEDULE = {
      "pgm": "프로쉬 식기세척기 액체세제",
      "title": "세제/섬유유연제/클리너 외",
      "category": "리빙",
-     "hot": 7
+     "hot": 8
     },
     {
      "start": "10:00",
