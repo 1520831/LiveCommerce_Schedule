@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-15T11:20:12+09:00",
+ "generated_at": "2026-12-15T11:40:15+09:00",
  "today": "2026-12-15",
  "dates": [
   "2026-12-14",
@@ -9855,7 +9855,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "키즈",
-     "hot": 7
+     "hot": 8
     },
     {
      "start": "11:00",
@@ -9974,7 +9974,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "푸드",
-     "hot": 10
+     "hot": 7
     },
     {
      "start": "11:00",
@@ -20590,8 +20590,7 @@ window.SCHEDULE = {
      "slot_id": "62695",
      "pgm": "프로쉬 식기세척기 액체세제",
      "title": "세제/섬유유연제/클리너 외",
-     "category": "리빙",
-     "hot": 8
+     "category": "리빙"
     },
     {
      "start": "10:00",
@@ -22088,8 +22087,8 @@ window.SCHEDULE = {
    "2026-12-14",
    "2026-12-15"
   ],
-  "matched": 12,
-  "unmatched": 8
+  "matched": 11,
+  "unmatched": 9
  },
  "fixed": {
   "rows": [
