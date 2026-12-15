@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-16T08:00:08+09:00",
+ "generated_at": "2026-12-16T08:20:09+09:00",
  "today": "2026-12-16",
  "dates": [
   "2026-12-15",
@@ -4036,7 +4036,7 @@ window.SCHEDULE = {
      "link": "https://m.gsshop.com/prd/prd.gs?prdid=1126625006",
      "slot_id": "49535",
      "pgm": "[모르간] 시즌오프 특집! 최대 47% 할인 찬스",
-     "hot": 4
+     "hot": 5
     },
     {
      "start": "08:00",
@@ -7498,7 +7498,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 7
+     "hot": 9
     },
     {
      "start": "03:20",
