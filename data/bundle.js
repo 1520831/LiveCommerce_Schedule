@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-15T09:40:12+09:00",
+ "generated_at": "2026-12-15T10:00:10+09:00",
  "today": "2026-12-15",
  "dates": [
   "2026-12-14",
@@ -472,7 +472,7 @@ window.SCHEDULE = {
      ],
      "title": "요이츠 윈터 최대 혜택! 쇼라 1만원대부터❤️",
      "pgm": "백화점 프리오픈쇼(멀티커머스)",
-     "hot": 7
+     "hot": 8
     },
     {
      "start": "09:00",
@@ -7743,7 +7743,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "푸드"
+     "category": "푸드",
+     "hot": 10
     },
     {
      "start": "10:00",
@@ -22087,8 +22088,8 @@ window.SCHEDULE = {
    "2026-12-14",
    "2026-12-15"
   ],
-  "matched": 11,
-  "unmatched": 9
+  "matched": 12,
+  "unmatched": 8
  },
  "fixed": {
   "rows": [
