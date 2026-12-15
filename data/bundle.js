@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-15T13:40:15+09:00",
+ "generated_at": "2026-12-15T14:00:14+09:00",
  "today": "2026-12-15",
  "dates": [
   "2026-12-14",
@@ -8831,7 +8831,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "키즈",
-     "hot": 2
+     "hot": 1
     },
     {
      "start": "10:00",
@@ -9143,7 +9143,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "푸드"
+     "category": "푸드",
+     "hot": 10
     },
     {
      "start": "10:00",
@@ -10055,8 +10056,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "푸드",
-     "hot": 1
+     "category": "푸드"
     },
     {
      "start": "11:00",
@@ -10335,7 +10335,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "뷰티",
-     "hot": 4
+     "hot": 9
     },
     {
      "start": "11:00",
@@ -10578,7 +10578,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 10
+     "hot": 5
     },
     {
      "start": "11:00",
@@ -10614,8 +10614,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "키즈",
-     "hot": 6
+     "category": "키즈"
     },
     {
      "start": "11:00",
@@ -10733,8 +10732,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "푸드",
-     "hot": 5
+     "category": "푸드"
     },
     {
      "start": "11:00",
@@ -10939,7 +10937,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "푸드",
-     "hot": 7
+     "hot": 3
     },
     {
      "start": "11:00",
@@ -10972,7 +10970,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 3
+     "hot": 2
     },
     {
      "start": "11:00",
@@ -12001,7 +11999,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크"
+     "category": "테크",
+     "hot": 6
     },
     {
      "start": "12:00",
@@ -25745,7 +25744,8 @@ window.SCHEDULE = {
      "slot_id": "62695",
      "pgm": "프로쉬 식기세척기 액체세제",
      "title": "세제/섬유유연제/클리너 외",
-     "category": "리빙"
+     "category": "리빙",
+     "hot": 7
     },
     {
      "start": "10:00",
@@ -27279,7 +27279,7 @@ window.SCHEDULE = {
    "2026-12-15"
   ],
   "matched": 13,
-  "unmatched": 7
+  "unmatched": 6
  },
  "fixed": {
   "rows": [
