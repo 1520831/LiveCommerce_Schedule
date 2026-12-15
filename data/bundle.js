@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-15T22:00:11+09:00",
+ "generated_at": "2026-12-15T23:00:10+09:00",
  "today": "2026-12-15",
  "dates": [
   "2026-12-14",
@@ -9049,7 +9049,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "푸드"
+     "category": "푸드",
+     "hot": 10
     },
     {
      "start": "11:00",
@@ -10397,7 +10398,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 8
+     "hot": 7
     },
     {
      "start": "14:00",
@@ -11873,7 +11874,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "뷰티",
-     "hot": 6
+     "hot": 5
     },
     {
      "start": "19:00",
@@ -13039,7 +13040,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "뷰티",
-     "hot": 7
+     "hot": 6
     },
     {
      "start": "20:00",
@@ -13225,8 +13226,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "뷰티",
-     "hot": 5
+     "category": "뷰티"
     },
     {
      "start": "20:00",
@@ -13759,7 +13759,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "라이프",
-     "hot": 9
+     "hot": 8
     }
    ],
    "2026-12-16": [
@@ -26351,7 +26351,7 @@ window.SCHEDULE = {
      "pgm": "스타벅스 앳홈 머신&캡슐",
      "title": "라이브 중 특별사은품 증정",
      "category": "테크",
-     "hot": 10
+     "hot": 9
     },
     {
      "start": "19:00",
