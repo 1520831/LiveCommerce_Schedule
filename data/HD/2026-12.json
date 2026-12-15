@@ -2,7 +2,7 @@
  "company": "HD",
  "channel": "showra",
  "month": "2026-12",
- "updated_at": "2026-12-15T12:01:11+09:00",
+ "updated_at": "2026-12-15T18:00:55+09:00",
  "days": {
   "2026-12-01": [
    {
@@ -4799,14 +4799,14 @@
     "end": "00:59",
     "brand": "한민금거래소",
     "product": "[LIVE.한민금거래소] 사랑 카드 골드바 24K 순금 3.75g",
-    "price": 810400,
+    "price": 810900,
     "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2251967998",
     "slot_id": "202612146018",
     "items": [
      {
       "brand": "한민금거래소",
       "product": "[LIVE.한민금거래소] 사랑 카드 골드바 24K 순금 3.75g",
-      "price": 810400,
+      "price": 810900,
       "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2251967998"
      }
     ],
@@ -4969,14 +4969,14 @@
     "end": "16:59",
     "brand": "주크",
     "product": "[LIVE무료반품][ZOOC] 알파카 블렌디드 더블 하프 코트 Z264MSG205",
-    "price": 379000,
+    "price": 249600,
     "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2257361744",
     "slot_id": "202612146009",
     "items": [
      {
       "brand": "주크",
       "product": "[LIVE무료반품][ZOOC] 알파카 블렌디드 더블 하프 코트 Z264MSG205",
-      "price": 379000,
+      "price": 249600,
       "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2257361744"
      }
     ],
@@ -5384,15 +5384,15 @@
     "start": "18:00",
     "end": "18:59",
     "brand": "오일칠",
-    "product": "데일리오일듀오 16박스",
-    "price": 318400,
+    "product": "데일리오일듀오 16박스(224포)+증정 국산참기름200ml+선물박스4개",
+    "price": 174400,
     "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2259173600",
     "slot_id": "202612156018",
     "items": [
      {
       "brand": "오일칠",
-      "product": "데일리오일듀오 16박스",
-      "price": 318400,
+      "product": "데일리오일듀오 16박스(224포)+증정 국산참기름200ml+선물박스4개",
+      "price": 174400,
       "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2259173600"
      }
     ],
@@ -5438,6 +5438,25 @@
     "pgm": "[어그] 슈즈 (패션잡화)"
    },
    {
+    "start": "19:00",
+    "end": "19:59",
+    "brand": "주크",
+    "product": "[LIVE무료반품][ZOOC] 알파카 블렌디드 더블 하프 코트 Z264MSG205",
+    "price": 249600,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2257361744",
+    "slot_id": "202612156023",
+    "items": [
+     {
+      "brand": "주크",
+      "product": "[LIVE무료반품][ZOOC] 알파카 블렌디드 더블 하프 코트 Z264MSG205",
+      "price": 249600,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2257361744"
+     }
+    ],
+    "title": "🔥ZOOC 역대급 겨울 특별가 LIVE ~73%OFF",
+    "pgm": "[재방] 쥬크 의류 (패션1Lab)"
+   },
+   {
     "start": "20:00",
     "end": "20:59",
     "brand": "도로시",
@@ -5457,23 +5476,61 @@
     "pgm": "[도로시] 주얼리 (패션잡화)"
    },
    {
+    "start": "20:00",
+    "end": "20:59",
+    "brand": "요이츠",
+    "product": "오버핏 사파리 롱 점퍼 2colors_YK11WODCT30 YK11WODCT30BK1",
+    "price": 199000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2257541101",
+    "slot_id": "202612156024",
+    "items": [
+     {
+      "brand": "요이츠",
+      "product": "오버핏 사파리 롱 점퍼 2colors_YK11WODCT30 YK11WODCT30BK1",
+      "price": 199000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2257541101"
+     }
+    ],
+    "title": "요이츠 윈터 최대 혜택! 쇼라 1만원대부터❤️",
+    "pgm": "[재방] 요이츠 여성의류 (멀티커머스)"
+   },
+   {
     "start": "21:00",
     "end": "21:59",
     "brand": "삼성금거래소",
     "product": "말 실버바 Silver Bar 100g",
-    "price": 301000,
+    "price": 294000,
     "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2247975417",
     "slot_id": "202612156014",
     "items": [
      {
       "brand": "삼성금거래소",
       "product": "말 실버바 Silver Bar 100g",
-      "price": 301000,
+      "price": 294000,
       "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2247975417"
      }
     ],
     "title": "[삼성금거래소] 크리스마스/홍양 골드바 핫딜",
     "pgm": "[삼성금거래소] 순금 (패션잡화)"
+   },
+   {
+    "start": "21:00",
+    "end": "21:59",
+    "brand": "헤지스",
+    "product": "[헤지스 여성] [26FW] HSCO6DC02K1 밍크 캐시미어 혼방 핸드메이드 벨티드 하프코",
+    "price": 639200,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2254475134",
+    "slot_id": "202612156025",
+    "items": [
+     {
+      "brand": "헤지스",
+      "product": "[헤지스 여성] [26FW] HSCO6DC02K1 밍크 캐시미어 혼방 핸드메이드 벨티드 하프코",
+      "price": 639200,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2254475134"
+     }
+    ],
+    "title": "🔥[헤지스] 시즌오프 LIVE!, 20%쿠폰혜택",
+    "pgm": "[재방] 헤지스 의류 (패션4팀)"
    },
    {
     "start": "22:00",
@@ -5786,14 +5843,14 @@
     "end": "21:59",
     "brand": "한국금거래소",
     "product": "X 현대홈쇼핑 VIP 골드바 3.75g",
-    "price": 817800,
+    "price": 822200,
     "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2239425835",
     "slot_id": "202612166014",
     "items": [
      {
       "brand": "한국금거래소",
       "product": "X 현대홈쇼핑 VIP 골드바 3.75g",
-      "price": 817800,
+      "price": 822200,
       "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2239425835"
      }
     ],
@@ -5804,16 +5861,16 @@
     "start": "22:00",
     "end": "22:59",
     "brand": "내셔널지오그래픽",
-    "product": "N254UFT060\t변형 플리스 하이넥 집업 N254UFT060",
-    "price": 111300,
-    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2259848780",
+    "product": "N243UFT010\t핀테일 트레이닝 후드 집업 N243UFT010",
+    "price": 80000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2259848823",
     "slot_id": "202612166015",
     "items": [
      {
       "brand": "내셔널지오그래픽",
-      "product": "N254UFT060\t변형 플리스 하이넥 집업 N254UFT060",
-      "price": 111300,
-      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2259848780"
+      "product": "N243UFT010\t핀테일 트레이닝 후드 집업 N243UFT010",
+      "price": 80000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2259848823"
      }
     ],
     "title": "[내셔널지오그픽] 방송 중 특별가! 쿠폰 + 카드 할인",
@@ -6035,14 +6092,14 @@
     "end": "18:59",
     "brand": "한민금거래소",
     "product": "[LIVE.한민금거래소] 골드바 24K 순금 3.75g",
-    "price": 810400,
+    "price": 810900,
     "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2251967937",
     "slot_id": "202612176011",
     "items": [
      {
       "brand": "한민금거래소",
       "product": "[LIVE.한민금거래소] 골드바 24K 순금 3.75g",
-      "price": 810400,
+      "price": 810900,
       "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2251967937"
      }
     ],
@@ -6318,6 +6375,25 @@
     "pgm": "[앤드윈] 엘바 와인셀러 (편성)"
    },
    {
+    "start": "18:00",
+    "end": "18:59",
+    "brand": "에고이스트",
+    "product": "레터링 프리팅 포인트 미니 원피스 EQ4WO260 EQ4WO260",
+    "price": 119400,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2260072741",
+    "slot_id": "202612186011",
+    "items": [
+     {
+      "brand": "에고이스트",
+      "product": "레터링 프리팅 포인트 미니 원피스 EQ4WO260 EQ4WO260",
+      "price": 119400,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2260072741"
+     }
+    ],
+    "title": "김포현대아울렛 에고이스트💙 UP TO 70%▼",
+    "pgm": "[에고이스트] 의류 (멀티커머스)"
+   },
+   {
     "start": "19:00",
     "end": "19:59",
     "brand": "아서앤그레이스",
@@ -6392,6 +6468,25 @@
     ],
     "title": "김포현대아울렛 듀엘💙 아우터 UP TO 50%▼",
     "pgm": "[듀엘] 여성의류 (멀티커머스)"
+   },
+   {
+    "start": "23:00",
+    "end": "23:59",
+    "brand": "리스트",
+    "product": "[아울렛] 하이넥 래글런 덕다운 점퍼 TSDJPP82110  TSDJPP82110",
+    "price": 159000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2260077435",
+    "slot_id": "202612186016",
+    "items": [
+     {
+      "brand": "리스트",
+      "product": "[아울렛] 하이넥 래글런 덕다운 점퍼 TSDJPP82110  TSDJPP82110",
+      "price": 159000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2260077435"
+     }
+    ],
+    "title": "김포현대아울렛 리스트💙 UP TO 82%▼",
+    "pgm": "현대렐라쇼 (멀티커머스)"
    }
   ],
   "2026-12-19": [
@@ -6437,16 +6532,16 @@
     "start": "09:00",
     "end": "10:59",
     "brand": "버버리",
-    "product": "클래식 체크 캐시미어 머플러(8076576)",
-    "price": 849000,
-    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2248783529",
+    "product": "켄트 하프 다운 패딩(8131874)",
+    "price": 2399000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2252371008",
     "slot_id": "202612196002",
     "items": [
      {
       "brand": "버버리",
-      "product": "클래식 체크 캐시미어 머플러(8076576)",
-      "price": 849000,
-      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2248783529"
+      "product": "켄트 하프 다운 패딩(8131874)",
+      "price": 2399000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2252371008"
      }
     ],
     "title": "[현명쇼 S] 버버리 11만▼ 현대백화점 상품권 추첨중",
@@ -6533,14 +6628,14 @@
     "end": "15:59",
     "brand": "밋앤밀",
     "product": "보성 산지직송 무농약 국내산 바나나 1.5kg",
-    "price": 22100,
+    "price": 22700,
     "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2229120299",
     "slot_id": "202612196003",
     "items": [
      {
       "brand": "밋앤밀",
       "product": "보성 산지직송 무농약 국내산 바나나 1.5kg",
-      "price": 22100,
+      "price": 22700,
       "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2229120299"
      }
     ],
@@ -6588,6 +6683,63 @@
   ],
   "2026-12-20": [
    {
+    "start": "00:00",
+    "end": "00:59",
+    "brand": "스노야",
+    "product": "[SNOYA]스노야 울캐시 컬러 집업니트",
+    "price": 189000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2243276524",
+    "slot_id": "202612206011",
+    "items": [
+     {
+      "brand": "스노야",
+      "product": "[SNOYA]스노야 울캐시 컬러 집업니트",
+      "price": 189000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2243276524"
+     }
+    ],
+    "title": "[스노야] 컬러테라피 브랜드 스노야! 최대 56%▼",
+    "pgm": "[재방] 스노야 (패션3Lab)"
+   },
+   {
+    "start": "10:00",
+    "end": "10:59",
+    "brand": "예본모피",
+    "product": "반후드 베스트",
+    "price": 2870000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2253961266",
+    "slot_id": "202612206002",
+    "items": [
+     {
+      "brand": "예본모피",
+      "product": "반후드 베스트",
+      "price": 2870000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2253961266"
+     }
+    ],
+    "title": "[예본모피] 겨울을 위한 프리미엄 모피",
+    "pgm": "[예본모피] 모피 (패션1Lab)"
+   },
+   {
+    "start": "11:00",
+    "end": "11:59",
+    "brand": "밋앤밀",
+    "product": "제주 산지직송 신품종 우리향 2kg 8∼14과",
+    "price": 39100,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2260047965",
+    "slot_id": "202612206003",
+    "items": [
+     {
+      "brand": "밋앤밀",
+      "product": "제주 산지직송 신품종 우리향 2kg 8∼14과",
+      "price": 39100,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2260047965"
+     }
+    ],
+    "title": "[밋앤밀] 제주 산지직송 신품종 우리향 론칭 특가",
+    "pgm": "[잭슨코리아] 가을향"
+   },
+   {
     "start": "12:00",
     "end": "12:59",
     "brand": "에이스침대",
@@ -6607,6 +6759,25 @@
     "pgm": "[재방] 에이스침대 침대 (리빙)"
    },
    {
+    "start": "18:00",
+    "end": "18:59",
+    "brand": "장폴클라리쎄",
+    "product": "프로스트 크리스탈 스크런치 JP-26-145S",
+    "price": 59000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258827160",
+    "slot_id": "202612206004",
+    "items": [
+     {
+      "brand": "장폴클라리쎄",
+      "product": "프로스트 크리스탈 스크런치 JP-26-145S",
+      "price": 59000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258827160"
+     }
+    ],
+    "title": "[장폴클라리쎄] 핸드 메이드 고급 헤어 주얼리 핫딜",
+    "pgm": "[장폴클라리쎄] 주얼리 (패션잡화)"
+   },
+   {
     "start": "19:00",
     "end": "19:59",
     "brand": "에바큐브",
@@ -6624,6 +6795,25 @@
     ],
     "title": "에바큐브 캐시미어&플리츠 특가전",
     "pgm": "현대쇼룸 (패션)"
+   },
+   {
+    "start": "21:00",
+    "end": "22:59",
+    "brand": "삼성",
+    "product": "[삼성전자] Mini LED AI TV 85형 [KU85MH80AFXKR] (사은품 : 삼성 사운드바)",
+    "price": 3690000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2250415506",
+    "slot_id": "202612206001",
+    "items": [
+     {
+      "brand": "삼성",
+      "product": "[삼성전자] Mini LED AI TV 85형 [KU85MH80AFXKR] (사은품 : 삼성 사운드바)",
+      "price": 3690000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2250415506"
+     }
+    ],
+    "title": "[삼성] 85형 티비 + 905L 냉장고",
+    "pgm": "[삼성] 삼성 특별전 (가전)"
    },
    {
     "start": "23:00",

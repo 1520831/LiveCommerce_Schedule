@@ -2,7 +2,7 @@
  "company": "KA",
  "channel": "shoppinglive",
  "month": "2026-12",
- "updated_at": "2026-12-15T12:01:43+09:00",
+ "updated_at": "2026-12-15T18:01:28+09:00",
  "days": {
   "2026-12-01": [
    {
@@ -2980,18 +2980,6 @@
    {
     "start": "11:30",
     "end": "12:30",
-    "brand": "남양 직영스토어",
-    "product": "[첫 100일] 아이엠마더/임페리얼분유XO/산양분유 모음전 + 마더드롭스(기획세트)",
-    "price": 61500,
-    "link": "https://store.kakao.com/namyangi/products/764035179",
-    "slot_id": "62463",
-    "pgm": "[남양] 2026 연말결산",
-    "title": "인기맘마 라이브 ~44%",
-    "category": "키즈"
-   },
-   {
-    "start": "11:30",
-    "end": "12:30",
     "brand": "GNC",
     "product": "GNC 제로슈가 멀티비타민/유산균 이뮨 구미 (총 60구미)+10구미 추가증정 외 밀크시슬,루테인 등 모음전",
     "price": 39000,
@@ -3235,7 +3223,7 @@
     "start": "10:00",
     "end": "11:02",
     "brand": "그레인온",
-    "product": "[LIVE/그레인온] 골드 파로효소 캡슐레이션 3개월(+선물포장)+쇼핑백+떠먹는아박+파로고단백질바 증정",
+    "product": "[그레인온] 골드 파로효소 캡슐레이션 3개월(+선물포장)+쇼핑백+10포 추가+유기농파로저당뻥튀기 증정",
     "price": 53900,
     "link": "https://gift.kakao.com/product/13255641?url=product&cId=13255641",
     "slot_id": "62342",
@@ -3293,7 +3281,7 @@
    },
    {
     "start": "11:30",
-    "end": "13:00",
+    "end": "12:30",
     "brand": "CJ웰케어",
     "product": "무직타이거 흑삼 호랑이진생 자몽 10g * 14포 1박스",
     "price": 10900,
@@ -3305,7 +3293,7 @@
    },
    {
     "start": "11:30",
-    "end": "13:00",
+    "end": "12:31",
     "brand": "헤이미니",
     "product": "[헤이미니] 겨울 클리어런스 연말세일 카카오 특가 모음 (상하복/원피스/기모맨투맨/패딩점퍼/스키복/크리스마스템)",
     "price": 85900,
@@ -3317,7 +3305,7 @@
    },
    {
     "start": "11:30",
-    "end": "13:00",
+    "end": "12:31",
     "brand": "도로시주얼리",
     "product": "[12/15 화 카쇼라][카카오단독]14k 18k 라운드 랩 다이아몬드 목걸이_1부,3부",
     "price": 299000,
@@ -3328,8 +3316,20 @@
     "category": "패션"
    },
    {
+    "start": "13:00",
+    "end": "14:02",
+    "brand": "생활양식",
+    "product": "[15온스] 그래핀 한일의료기 탄소매트 1인용 전기 장판 한일 싱글 온열매트",
+    "price": 139000,
+    "link": "https://store.kakao.com/sengsiik/products/635998245",
+    "slot_id": "63023",
+    "pgm": "한일의료기 27년형 탄소매트",
+    "title": "전자파 차단",
+    "category": "테크"
+   },
+   {
     "start": "17:00",
-    "end": "18:30",
+    "end": "18:01",
     "brand": "홍익상회",
     "product": "[홍익상회] 홍익 닭갈비 떡볶이 900g x 3팩 대용량 밀키트 춘천 닭갈비 캠핑 요리",
     "price": 72700,
@@ -3356,7 +3356,7 @@
     "end": "18:30",
     "brand": "홍천한우마을",
     "product": "[HC한우마을] 1등급 한우꽃등심500g 1팩 외 로스모음",
-    "price": 39900,
+    "price": 59900,
     "link": "https://store.kakao.com/hanukorea01/products/143317065",
     "slot_id": "62736",
     "pgm": "HC한우마을 1등급",
@@ -3365,7 +3365,7 @@
    },
    {
     "start": "17:00",
-    "end": "18:30",
+    "end": "18:00",
     "brand": "명태잡는날",
     "product": "노르웨이 순살 고등어구이 70g 5팩 (350g) 생선구이 가시제거 반찬",
     "price": 19900,
@@ -3380,7 +3380,7 @@
     "end": "19:30",
     "brand": "순수식품",
     "product": "순수식품 골드 카무트 효소 플러스 1박스(100포)+콤부차 30포 증정",
-    "price": 24900,
+    "price": 80000,
     "link": "https://store.kakao.com/soonsoofood/products/387712223",
     "slot_id": "62696",
     "pgm": "순수식품 메인톡딜 어워즈",
@@ -3440,7 +3440,7 @@
     "end": "20:30",
     "brand": "풀리오",
     "product": "풀리오 종아리 마사지기 V3+카카오파우치+카카오쇼핑백M 증정",
-    "price": 159000,
+    "price": 248000,
     "link": "https://store.kakao.com/pulio/products/361704724",
     "slot_id": "62625",
     "pgm": "해피 풀리오 크리스마스",
@@ -3475,9 +3475,9 @@
     "start": "20:30",
     "end": "22:00",
     "brand": "럽미",
-    "product": "[1위슬랙스/20만장돌파] 베러 히든밴딩 부츠컷슬랙스 (숏/롱)",
+    "product": "베러 히든밴딩 부츠컷슬랙스 (숏/롱)",
     "price": 31000,
-    "link": "https://store.kakao.com/loveme/products/810736377",
+    "link": "https://store.kakao.com/loveme/products/830416385",
     "slot_id": "62432",
     "pgm": "[럽미X강예빈] 연말룩코디",
     "title": "인기의류 라이브 특가",
@@ -3642,6 +3642,18 @@
     "category": "식품"
    },
    {
+    "start": "11:00",
+    "end": "12:30",
+    "brand": "퓨어잇",
+    "product": "한봉부터 골라담는 유기농 떡뻥 쌀과자 과일칩 아기간식 모음전",
+    "price": 2500,
+    "link": "https://store.kakao.com/pureat/products/36508405",
+    "slot_id": "63038",
+    "pgm": "한봉부터 골라담는",
+    "title": "[특가데이] 간식 LIVE!",
+    "category": "키즈"
+   },
+   {
     "start": "11:30",
     "end": "13:00",
     "brand": "밀크베이비",
@@ -3741,7 +3753,7 @@
     "start": "20:30",
     "end": "22:00",
     "brand": "춘천 감자밭",
-    "product": "\"전국에서 줄 서서 먹는\" 감자밭 오리지널 감자빵 10개입외 모음전",
+    "product": "\"전국에서 줄 서서 먹는\" 감자밭 오리지널 감자빵 모음전 + 바로먹는감자빵 증정",
     "price": 38000,
     "link": "https://store.kakao.com/gamzabatt/products/99477001",
     "slot_id": "62409",
@@ -3983,7 +3995,7 @@
     "start": "18:30",
     "end": "20:00",
     "brand": "라디셀 스토어",
-    "product": "[라디셀] 겨울에도 들뜸 ZERO! 수분광 톤업크림 특가  (악어겔팩 증정)",
+    "product": "[라디셀] 겨울에도 들뜸 ZERO! 수분광 톤업크림 특가  (악어겔팩 1매 증정)",
     "price": 34000,
     "link": "https://store.kakao.com/radicell/products/11335370",
     "slot_id": "62966",
@@ -4098,6 +4110,18 @@
     "pgm": "닥터블릿 약속 많은 연말",
     "title": "다이어트는 푸응과 함께!",
     "category": "식품"
+   },
+   {
+    "start": "20:30",
+    "end": "22:00",
+    "brand": "라돌프",
+    "product": "[라돌프] 퓨어파지크림RX 80g",
+    "price": 46000,
+    "link": "https://store.kakao.com/ladolf/products/274576321",
+    "slot_id": "63029",
+    "pgm": "라돌프 모공크림 최대 48%",
+    "title": "모공 브러쉬 단품 67%",
+    "category": "뷰티"
    }
   ],
   "2026-12-18": [
@@ -4231,6 +4255,18 @@
     "slot_id": "62527",
     "pgm": "안드로스 프랑스 땅콩버터",
     "title": "100%/크리미/크런치",
+    "category": "식품"
+   },
+   {
+    "start": "17:30",
+    "end": "19:00",
+    "brand": "신선하랑",
+    "product": "[신선하랑] 맥반석 파손보상 구운계란 중란 대란 + 소금증정",
+    "price": 10900,
+    "link": "https://store.kakao.com/ssharang/products/347698927",
+    "slot_id": "63049",
+    "pgm": "앵콜 특가! 맥반석 구운계란",
+    "title": "대란 30구 9900원",
     "category": "식품"
    },
    {
@@ -4590,7 +4626,7 @@
     "end": "13:00",
     "brand": "탑헬스",
     "product": "[쇼핑라이브] 닥터라인 헤모키즈 징크키즈 칼디케이키즈 모음전",
-    "price": 25000,
+    "price": 38000,
     "link": "https://store.kakao.com/toph100/products/819907358",
     "slot_id": "62798",
     "pgm": "닥터라인 키즈 영양제",
@@ -4625,7 +4661,7 @@
     "start": "19:00",
     "end": "22:00",
     "brand": "웹투어(주)",
-    "product": "[켄싱턴 설악비치_2인 PKG]",
+    "product": "[켄싱턴 설악비치 2인 PKG] 객실 1박+조식뷔페 2인+웰컴드링크 2잔_주중 레이트 체크아웃&주중 투숙시 오션사우나 2인",
     "price": 139900,
     "link": "https://store.kakao.com/webtour/products/829816095",
     "slot_id": "62603",
