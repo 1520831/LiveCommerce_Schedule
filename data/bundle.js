@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-15T11:00:12+09:00",
+ "generated_at": "2026-12-15T11:20:12+09:00",
  "today": "2026-12-15",
  "dates": [
   "2026-12-14",
@@ -2364,8 +2364,7 @@ window.SCHEDULE = {
      "title": "[맘만하니] 팸퍼스 기저귀 2027 업그레이드 버전 구매 찬스❤️",
      "pgm": "맘만하니",
      "pgm_cd": "1100",
-     "category": "유아동",
-     "hot": 6
+     "category": "유아동"
     },
     {
      "start": "10:00",
@@ -7970,8 +7969,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "푸드",
-     "hot": 9
+     "category": "푸드"
     },
     {
      "start": "10:00",
@@ -8200,8 +8198,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "푸드",
-     "hot": 8
+     "category": "푸드"
     },
     {
      "start": "10:00",
@@ -8296,8 +8293,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크",
-     "hot": 7
+     "category": "테크"
     },
     {
      "start": "10:00",
@@ -8601,8 +8597,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "뷰티",
-     "hot": 10
+     "category": "뷰티"
     },
     {
      "start": "10:00",
@@ -9580,7 +9575,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "뷰티"
+     "category": "뷰티",
+     "hot": 6
     },
     {
      "start": "11:00",
@@ -9858,7 +9854,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "키즈"
+     "category": "키즈",
+     "hot": 7
     },
     {
      "start": "11:00",
@@ -9976,7 +9973,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "푸드"
+     "category": "푸드",
+     "hot": 10
     },
     {
      "start": "11:00",
@@ -10184,7 +10182,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크"
+     "category": "테크",
+     "hot": 5
     },
     {
      "start": "11:00",
@@ -20592,7 +20591,7 @@ window.SCHEDULE = {
      "pgm": "프로쉬 식기세척기 액체세제",
      "title": "세제/섬유유연제/클리너 외",
      "category": "리빙",
-     "hot": 4
+     "hot": 8
     },
     {
      "start": "10:00",
@@ -22089,8 +22088,8 @@ window.SCHEDULE = {
    "2026-12-14",
    "2026-12-15"
   ],
-  "matched": 13,
-  "unmatched": 7
+  "matched": 12,
+  "unmatched": 8
  },
  "fixed": {
   "rows": [
