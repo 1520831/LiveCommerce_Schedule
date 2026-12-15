@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-16T08:20:09+09:00",
+ "generated_at": "2026-12-16T08:40:11+09:00",
  "today": "2026-12-16",
  "dates": [
   "2026-12-15",
@@ -4036,7 +4036,7 @@ window.SCHEDULE = {
      "link": "https://m.gsshop.com/prd/prd.gs?prdid=1126625006",
      "slot_id": "49535",
      "pgm": "[모르간] 시즌오프 특집! 최대 47% 할인 찬스",
-     "hot": 5
+     "hot": 10
     },
     {
      "start": "08:00",
@@ -7375,7 +7375,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 2
+     "hot": 5
     },
     {
      "start": "01:10",
@@ -7497,8 +7497,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크",
-     "hot": 9
+     "category": "테크"
     },
     {
      "start": "03:20",
@@ -7621,7 +7620,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 3
+     "hot": 9
     },
     {
      "start": "08:00",
@@ -7739,7 +7738,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크"
+     "category": "테크",
+     "hot": 8
     },
     {
      "start": "08:30",
@@ -22092,7 +22092,8 @@ window.SCHEDULE = {
      "slot_id": "62414",
      "pgm": "덴프스 BRAND DAY",
      "title": "연말맞이 카쇼라 위크",
-     "category": "식품"
+     "category": "식품",
+     "hot": 4
     },
     {
      "start": "08:30",
@@ -22116,7 +22117,8 @@ window.SCHEDULE = {
      "slot_id": "62627",
      "pgm": "부샤드 초콜릿 틴 출시",
      "title": "코피코 본마망 외 특가",
-     "category": "식품"
+     "category": "식품",
+     "hot": 2
     },
     {
      "start": "10:00",
@@ -23603,8 +23605,8 @@ window.SCHEDULE = {
    "2026-12-15",
    "2026-12-16"
   ],
-  "matched": 7,
-  "unmatched": 12
+  "matched": 9,
+  "unmatched": 10
  },
  "fixed": {
   "rows": [
