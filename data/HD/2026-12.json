@@ -2,7 +2,7 @@
  "company": "HD",
  "channel": "showra",
  "month": "2026-12",
- "updated_at": "2026-12-15T18:00:55+09:00",
+ "updated_at": "2026-12-15T23:30:34+09:00",
  "days": {
   "2026-12-01": [
    {
@@ -5385,14 +5385,14 @@
     "end": "18:59",
     "brand": "오일칠",
     "product": "데일리오일듀오 16박스(224포)+증정 국산참기름200ml+선물박스4개",
-    "price": 174400,
+    "price": 318400,
     "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2259173600",
     "slot_id": "202612156018",
     "items": [
      {
       "brand": "오일칠",
       "product": "데일리오일듀오 16박스(224포)+증정 국산참기름200ml+선물박스4개",
-      "price": 174400,
+      "price": 318400,
       "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2259173600"
      }
     ],
@@ -6759,6 +6759,25 @@
     "pgm": "[재방] 에이스침대 침대 (리빙)"
    },
    {
+    "start": "13:00",
+    "end": "13:59",
+    "brand": "자연의정",
+    "product": "시나노골드 황금사과 고당도 특품 프리미엄 로얄과 5kg 18∼22과",
+    "price": 26900,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258835287",
+    "slot_id": "202612206010",
+    "items": [
+     {
+      "brand": "자연의정",
+      "product": "시나노골드 황금사과 고당도 특품 프리미엄 로얄과 5kg 18∼22과",
+      "price": 26900,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258835287"
+     }
+    ],
+    "title": "곶감 선물세트, 레드향, 시나노골드 황금사과 쇼라 핫딜",
+    "pgm": "[집방] 자연의정 과일 (일반식품2)"
+   },
+   {
     "start": "18:00",
     "end": "18:59",
     "brand": "장폴클라리쎄",
@@ -6820,14 +6839,14 @@
     "end": "23:59",
     "brand": "코데즈컴바인",
     "product": "코듀로이 벨벳 다운 CLD-DW503WB CLDDW503WB",
-    "price": 349000,
+    "price": 199000,
     "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2259991719",
     "slot_id": "202612206006",
     "items": [
      {
       "brand": "코데즈컴바인",
       "product": "코듀로이 벨벳 다운 CLD-DW503WB CLDDW503WB",
-      "price": 349000,
+      "price": 199000,
       "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2259991719"
      }
     ],

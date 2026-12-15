@@ -2,7 +2,7 @@
  "company": "GS",
  "channel": "shoppy",
  "month": "2026-12",
- "updated_at": "2026-12-15T18:01:21+09:00",
+ "updated_at": "2026-12-15T23:30:56+09:00",
  "days": {
   "2026-12-01": [
    {
@@ -3082,7 +3082,7 @@
     "end": "08:59",
     "brand": "깨끗한나라",
     "product": "허브가든 데이지 30롤 3팩(총90롤)",
-    "price": 53900,
+    "price": 43120,
     "link": "https://m.gsshop.com/prd/prd.gs?prdid=1034479700",
     "slot_id": "49491",
     "pgm": "[깨끗한나라] 프리미엄 3겹 데이지! GS단독 최저가"
@@ -3444,7 +3444,7 @@
     "end": "17:59",
     "brand": "AT캐리어",
     "product": "아메리칸투어리스터 NEW 에어라이더 캐리어 세트 6종(특대형)",
-    "price": 349000,
+    "price": 439000,
     "link": "https://m.gsshop.com/prd/prd.gs?prdid=1033562261",
     "slot_id": "49526",
     "pgm": "[AT캐리어] 에어라이더, 방송중 가장 좋은 조건!"
@@ -3524,7 +3524,7 @@
     "end": "23:59",
     "brand": "깨끗한나라",
     "product": "허브가든 데이지 30롤 3팩(총90롤)",
-    "price": 53900,
+    "price": 43120,
     "link": "https://m.gsshop.com/prd/prd.gs?prdid=1034479700",
     "slot_id": "49534",
     "pgm": "[깨끗한나라] 프리미엄 3겹 데이지! GS단독 최저가"
