@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-16T13:40:11+09:00",
+ "generated_at": "2026-12-16T14:00:10+09:00",
  "today": "2026-12-16",
  "dates": [
   "2026-12-15",
@@ -10069,7 +10069,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "키즈",
-     "hot": 5
+     "hot": 4
     },
     {
      "start": "11:00",
@@ -10331,8 +10331,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "푸드",
-     "hot": 3
+     "category": "푸드"
     },
     {
      "start": "11:00",
@@ -11152,7 +11151,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크"
+     "category": "테크",
+     "hot": 5
     },
     {
      "start": "13:00",
@@ -24609,7 +24609,7 @@ window.SCHEDULE = {
      "pgm": "부샤드 초콜릿 틴 출시",
      "title": "코피코 본마망 외 특가",
      "category": "식품",
-     "hot": 4
+     "hot": 3
     },
     {
      "start": "10:00",
