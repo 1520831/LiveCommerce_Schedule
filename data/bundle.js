@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-16T20:00:11+09:00",
+ "generated_at": "2026-12-16T21:00:13+09:00",
  "today": "2026-12-16",
  "dates": [
   "2026-12-15",
@@ -797,7 +797,8 @@ window.SCHEDULE = {
       }
      ],
      "title": "[현명쇼] 막스마라 코트 반값이상 타임찬스★ 곧 종료",
-     "pgm": "현명쇼(노블레스)"
+     "pgm": "현명쇼(노블레스)",
+     "hot": 9
     },
     {
      "start": "20:00",
@@ -9507,8 +9508,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "키즈",
-     "hot": 10
+     "category": "키즈"
     },
     {
      "start": "11:00",
@@ -9575,8 +9575,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크",
-     "hot": 7
+     "category": "테크"
     },
     {
      "start": "11:00",
@@ -10720,7 +10719,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 3
+     "hot": 4
     },
     {
      "start": "14:00",
@@ -11629,7 +11628,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 5
+     "hot": 7
     },
     {
      "start": "18:00",
@@ -11691,8 +11690,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크",
-     "hot": 9
+     "category": "테크"
     },
     {
      "start": "18:00",
@@ -11977,7 +11975,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "뷰티",
-     "hot": 4
+     "hot": 5
     },
     {
      "start": "19:00",
@@ -12324,7 +12322,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "푸드",
-     "hot": 2
+     "hot": 1
     },
     {
      "start": "19:00",
@@ -13002,7 +13000,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "패션"
+     "category": "패션",
+     "hot": 8
     },
     {
      "start": "20:00",
@@ -13088,7 +13087,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "푸드"
+     "category": "푸드",
+     "hot": 10
     },
     {
      "start": "20:00",
@@ -25823,7 +25823,8 @@ window.SCHEDULE = {
      "price": 864000,
      "link": "https://m.gmarket.co.kr/vi/product/4639299322",
      "slot_id": "262149",
-     "pgm": "정승제&설민석과 겨울방학 공부🧡단꿈e 최대 혜택"
+     "pgm": "정승제&설민석과 겨울방학 공부🧡단꿈e 최대 혜택",
+     "hot": 3
     },
     {
      "start": "21:00",
@@ -26447,8 +26448,7 @@ window.SCHEDULE = {
      "slot_id": "62627",
      "pgm": "부샤드 초콜릿 틴 출시",
      "title": "코피코 본마망 외 특가",
-     "category": "식품",
-     "hot": 8
+     "category": "식품"
     },
     {
      "start": "10:00",
