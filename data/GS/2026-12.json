@@ -2,7 +2,7 @@
  "company": "GS",
  "channel": "shoppy",
  "month": "2026-12",
- "updated_at": "2026-12-16T12:02:35+09:00",
+ "updated_at": "2026-12-16T18:02:04+09:00",
  "days": {
   "2026-12-01": [
    {
@@ -3334,7 +3334,7 @@
     "end": "09:59",
     "brand": "락앤락",
     "product": "온더테이블 트라이탄 밀폐용기 18종 풀세트",
-    "price": 78200,
+    "price": 59000,
     "link": "https://m.gsshop.com/prd/prd.gs?prdid=1140533897",
     "slot_id": "49515",
     "pgm": "[락앤락]방송에서만 50% 반값세일 + 적립금 5천원!"
@@ -3484,7 +3484,7 @@
     "end": "20:59",
     "brand": "로보",
     "product": "26FW 리버서블 하이넥 숏 무스탕",
-    "price": 1090000,
+    "price": 1190000,
     "link": "https://m.gsshop.com/prd/prd.gs?prdid=1138635456",
     "slot_id": "49530",
     "pgm": "[입고 또 입고] 르네크루X로보, 방송중 최대 할인!"
@@ -3606,7 +3606,7 @@
     "end": "11:59",
     "brand": "로보",
     "product": "26FW 리버서블 하이넥 숏 무스탕",
-    "price": 1090000,
+    "price": 1190000,
     "link": "https://m.gsshop.com/prd/prd.gs?prdid=1138635456",
     "slot_id": "49542",
     "pgm": "[로보] 리얼가죽 인기라인 12개월 무이자+10만원할인"
@@ -3716,7 +3716,7 @@
     "end": "20:59",
     "brand": "삼성금거래소",
     "product": "말 실버바 Silver Bar 100g",
-    "price": 296400,
+    "price": 277400,
     "link": "https://m.gsshop.com/prd/prd.gs?prdid=1133812390",
     "slot_id": "49553",
     "pgm": "[삼성금거래소] 연말 최대할인! 금으로 마음을 전하세요"
@@ -3815,6 +3815,16 @@
     "pgm": "[찐친뷰티] 펠리체골드 연말대특집! 순금&모이사나이트"
    },
    {
+    "start": "10:00",
+    "end": "10:59",
+    "brand": "찐친뷰티",
+    "product": "[찐친뷰티] 어그부츠 신상입고! 찐친단독 최대 혜택",
+    "price": 0,
+    "link": "https://m.gsshop.com/shop/mobileLive/pgm?pgmId=49563",
+    "slot_id": "49563",
+    "pgm": "[찐친뷰티] 어그부츠 신상입고! 찐친단독 최대 혜택"
+   },
+   {
     "start": "11:00",
     "end": "11:59",
     "brand": "마이녹셀",
@@ -3833,6 +3843,16 @@
     "link": "https://m.gsshop.com/prd/prd.gs?prdid=1136818888",
     "slot_id": "49565",
     "pgm": "[제이슨우] 겨울 신상 SALE! 방송중에만 이가격!"
+   },
+   {
+    "start": "12:00",
+    "end": "12:59",
+    "brand": "오늘특가",
+    "product": "리얼프라이스 3겹 화장지 27m x 30롤 x 2팩",
+    "price": 22900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1134614039",
+    "slot_id": "49566",
+    "pgm": "[오늘특가]심플바이오 비타민D&리얼프라이스 화장지 특가"
    },
    {
     "start": "12:00",
@@ -3858,9 +3878,9 @@
     "start": "14:00",
     "end": "14:59",
     "brand": "에이지투웨니스",
-    "product": "[한정판홀리데이에디션]에이지투웨니스 골드볼륨샷 팩트 본품2+리필3+메이크업박스",
-    "price": 99000,
-    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1141681003",
+    "product": "[에이지투웨니스] 한정판 홀리데이 에디션 역대 최대혜택",
+    "price": 0,
+    "link": "https://m.gsshop.com/shop/mobileLive/pgm?pgmId=49569",
     "slot_id": "49569",
     "pgm": "[에이지투웨니스] 한정판 홀리데이 에디션 역대 최대혜택"
    },
@@ -3885,6 +3905,16 @@
     "pgm": "[가히 스틱 파운데이션] 첫 런칭 기념 방송중에만 할인"
    },
    {
+    "start": "16:00",
+    "end": "16:59",
+    "brand": "만석닭강정",
+    "product": "(순살)보통맛",
+    "price": 20000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1137116021",
+    "slot_id": "49572",
+    "pgm": "[속초명물 만석닭강정] 2026 마지막방송! 한정수량!"
+   },
+   {
     "start": "17:00",
     "end": "17:59",
     "brand": "조말론",
@@ -3897,6 +3927,16 @@
    {
     "start": "18:00",
     "end": "18:59",
+    "brand": "라벨르",
+    "product": "[라벨르] 연말 특집! 호주산 양모 최대 87% 할인!",
+    "price": 0,
+    "link": "https://m.gsshop.com/shop/mobileLive/pgm?pgmId=49575",
+    "slot_id": "49575",
+    "pgm": "[라벨르] 연말 특집! 호주산 양모 최대 87% 할인!"
+   },
+   {
+    "start": "18:00",
+    "end": "18:59",
     "brand": "진도엘페",
     "product": "하이넥 휘메일 밍크 재킷(EJ21)블랙",
     "price": 1990000,
@@ -3905,14 +3945,44 @@
     "pgm": "[진도엘페&끌레베] 밍크자켓&코트 올해 첫 방송!"
    },
    {
+    "start": "19:00",
+    "end": "19:59",
+    "brand": "에버콜라겐",
+    "product": "[에버콜라겐] 20%할인+행사카드7%+적립금10%",
+    "price": 0,
+    "link": "https://m.gsshop.com/shop/mobileLive/pgm?pgmId=49577",
+    "slot_id": "49577",
+    "pgm": "[에버콜라겐] 20%할인+행사카드7%+적립금10%"
+   },
+   {
+    "start": "20:00",
+    "end": "20:59",
+    "brand": "LG 노트북",
+    "product": "[LG 노트북] 리퍼제품! 방송중10만원 할인+딜데이",
+    "price": 0,
+    "link": "https://m.gsshop.com/shop/mobileLive/pgm?pgmId=49579",
+    "slot_id": "49579",
+    "pgm": "[LG 노트북] 리퍼제품! 방송중10만원 할인+딜데이"
+   },
+   {
     "start": "20:00",
     "end": "20:59",
     "brand": "모르간",
-    "product": "[모르간] 시즌오프 특집! 최대 47% 할인 찬스",
-    "price": 0,
-    "link": "https://m.gsshop.com/shop/mobileLive/pgm?pgmId=49580",
+    "product": "26FW 스탠딩 울 하프코트 [런칭 가격 119,900원]",
+    "price": 99900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1126625006",
     "slot_id": "49580",
     "pgm": "[모르간] 시즌오프 특집! 최대 47% 할인 찬스"
+   },
+   {
+    "start": "21:00",
+    "end": "21:59",
+    "brand": "일월매트",
+    "product": "10% 다운로드 쿠폰 [일월] 27년형 시그니처2 극세사 워셔블 전기 탄소 카본매트 싱글",
+    "price": 74000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1136141111",
+    "slot_id": "49581",
+    "pgm": "[일월매트] 방송중 2만5천원 할인+10%더블쿠폰"
    },
    {
     "start": "21:00",
