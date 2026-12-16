@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-16T12:20:22+09:00",
+ "generated_at": "2026-12-16T12:40:18+09:00",
  "today": "2026-12-16",
  "dates": [
   "2026-12-15",
@@ -2804,7 +2804,7 @@ window.SCHEDULE = {
      "pgm": "라이브쇼",
      "pgm_cd": "0146",
      "category": "여성패션",
-     "hot": 9
+     "hot": 10
     },
     {
      "start": "10:00",
@@ -10469,7 +10469,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "키즈",
-     "hot": 8
+     "hot": 9
     },
     {
      "start": "11:00",
@@ -24742,7 +24742,7 @@ window.SCHEDULE = {
      "pgm": "베베숲 아기물티슈 판매 1위",
      "title": "신생아부터 온가족용 물티슈",
      "category": "키즈",
-     "hot": 10
+     "hot": 8
     },
     {
      "start": "11:30",
