@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-16T18:03:22+09:00",
+ "generated_at": "2026-12-16T19:00:11+09:00",
  "today": "2026-12-16",
  "dates": [
   "2026-12-15",
@@ -2898,7 +2898,7 @@ window.SCHEDULE = {
      "title": "다시보는 겨울방학은 깨봉수학과 함께🎄CJ 단독 공구 +추가 기간권 증정",
      "pgm": "은아쌤의 맘스클래스",
      "pgm_cd": "1115",
-     "hot": 8
+     "hot": 10
     },
     {
      "start": "09:15",
@@ -9159,7 +9159,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "키즈",
-     "hot": 7
+     "hot": 9
     },
     {
      "start": "11:00",
@@ -9510,7 +9510,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "키즈",
-     "hot": 5
+     "hot": 7
     },
     {
      "start": "11:00",
@@ -9578,7 +9578,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 3
+     "hot": 4
     },
     {
      "start": "11:00",
@@ -9908,8 +9908,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "키즈",
-     "hot": 10
+     "category": "키즈"
     },
     {
      "start": "11:00",
@@ -10594,7 +10593,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 6
+     "hot": 8
     },
     {
      "start": "13:00",
@@ -11632,7 +11631,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크"
+     "category": "테크",
+     "hot": 3
     },
     {
      "start": "18:00",
@@ -11694,7 +11694,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크"
+     "category": "테크",
+     "hot": 6
     },
     {
      "start": "18:00",
@@ -26448,7 +26449,7 @@ window.SCHEDULE = {
      "pgm": "부샤드 초콜릿 틴 출시",
      "title": "코피코 본마망 외 특가",
      "category": "식품",
-     "hot": 4
+     "hot": 5
     },
     {
      "start": "10:00",
@@ -26580,8 +26581,7 @@ window.SCHEDULE = {
      "slot_id": "62697",
      "pgm": "베베숲 아기물티슈 판매 1위",
      "title": "신생아부터 온가족용 물티슈",
-     "category": "키즈",
-     "hot": 9
+     "category": "키즈"
     },
     {
      "start": "11:30",
