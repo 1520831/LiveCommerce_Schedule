@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-16T10:00:12+09:00",
+ "generated_at": "2026-12-16T10:20:11+09:00",
  "today": "2026-12-16",
  "dates": [
   "2026-12-15",
@@ -495,7 +495,7 @@ window.SCHEDULE = {
      ],
      "title": "[노블리타] 11월 골드피날레 전 상품 사상 최저가도전",
      "pgm": "[재방] 노블리타 (노블레스)",
-     "hot": 7
+     "hot": 8
     },
     {
      "start": "07:00",
@@ -571,7 +571,8 @@ window.SCHEDULE = {
       }
      ],
      "title": "[투명쇼] 인기명품 아우터 월 1만원~쇼라 특별가💘",
-     "pgm": "투명쇼 (패션잡화)"
+     "pgm": "투명쇼 (패션잡화)",
+     "hot": 10
     },
     {
      "start": "12:00",
@@ -2420,7 +2421,7 @@ window.SCHEDULE = {
      "pgm": "슈퍼히어로",
      "pgm_cd": "1147",
      "category": "식품·건강",
-     "hot": 6
+     "hot": 7
     },
     {
      "start": "09:00",
@@ -8217,7 +8218,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크"
+     "category": "테크",
+     "hot": 5
     },
     {
      "start": "10:00",
@@ -8256,7 +8258,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "푸드"
+     "category": "푸드",
+     "hot": 9
     },
     {
      "start": "10:00",
@@ -22105,7 +22108,7 @@ window.SCHEDULE = {
      "pgm": "연말선물도 스케쳐스!",
      "title": "따뜻한 부츠/워킹화 외",
      "category": "패션",
-     "hot": 5
+     "hot": 6
     },
     {
      "start": "08:30",
@@ -23605,8 +23608,8 @@ window.SCHEDULE = {
    "2026-12-15",
    "2026-12-16"
   ],
-  "matched": 9,
-  "unmatched": 10
+  "matched": 12,
+  "unmatched": 7
  },
  "fixed": {
   "rows": [
