@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-16T08:40:11+09:00",
+ "generated_at": "2026-12-16T09:00:12+09:00",
  "today": "2026-12-16",
  "dates": [
   "2026-12-15",
@@ -495,7 +495,7 @@ window.SCHEDULE = {
      ],
      "title": "[노블리타] 11월 골드피날레 전 상품 사상 최저가도전",
      "pgm": "[재방] 노블리타 (노블레스)",
-     "hot": 1
+     "hot": 2
     },
     {
      "start": "07:00",
@@ -4035,8 +4035,7 @@ window.SCHEDULE = {
      "price": 84920,
      "link": "https://m.gsshop.com/prd/prd.gs?prdid=1126625006",
      "slot_id": "49535",
-     "pgm": "[모르간] 시즌오프 특집! 최대 47% 할인 찬스",
-     "hot": 10
+     "pgm": "[모르간] 시즌오프 특집! 최대 47% 할인 찬스"
     },
     {
      "start": "08:00",
@@ -7375,7 +7374,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 5
+     "hot": 6
     },
     {
      "start": "01:10",
@@ -7619,8 +7618,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크",
-     "hot": 9
+     "category": "테크"
     },
     {
      "start": "08:00",
@@ -7699,7 +7697,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크"
+     "category": "테크",
+     "hot": 7
     },
     {
      "start": "08:00",
@@ -7738,8 +7737,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크",
-     "hot": 8
+     "category": "테크"
     },
     {
      "start": "08:30",
@@ -7790,7 +7788,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "푸드"
+     "category": "푸드",
+     "hot": 10
     },
     {
      "start": "09:40",
@@ -22093,7 +22092,7 @@ window.SCHEDULE = {
      "pgm": "덴프스 BRAND DAY",
      "title": "연말맞이 카쇼라 위크",
      "category": "식품",
-     "hot": 4
+     "hot": 3
     },
     {
      "start": "08:30",
@@ -22105,7 +22104,8 @@ window.SCHEDULE = {
      "slot_id": "62540",
      "pgm": "연말선물도 스케쳐스!",
      "title": "따뜻한 부츠/워킹화 외",
-     "category": "패션"
+     "category": "패션",
+     "hot": 4
     },
     {
      "start": "08:30",
@@ -22118,7 +22118,7 @@ window.SCHEDULE = {
      "pgm": "부샤드 초콜릿 틴 출시",
      "title": "코피코 본마망 외 특가",
      "category": "식품",
-     "hot": 2
+     "hot": 1
     },
     {
      "start": "10:00",
