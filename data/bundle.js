@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-16T09:00:12+09:00",
+ "generated_at": "2026-12-16T09:20:13+09:00",
  "today": "2026-12-16",
  "dates": [
   "2026-12-15",
@@ -495,7 +495,7 @@ window.SCHEDULE = {
      ],
      "title": "[노블리타] 11월 골드피날레 전 상품 사상 최저가도전",
      "pgm": "[재방] 노블리타 (노블레스)",
-     "hot": 2
+     "hot": 4
     },
     {
      "start": "07:00",
@@ -2419,7 +2419,8 @@ window.SCHEDULE = {
      "title": "오하루 자연가득/[슈퍼히어로] 스페셜견과 루비에디션",
      "pgm": "슈퍼히어로",
      "pgm_cd": "1147",
-     "category": "식품·건강"
+     "category": "식품·건강",
+     "hot": 8
     },
     {
      "start": "09:00",
@@ -2444,7 +2445,8 @@ window.SCHEDULE = {
      "slot_id": "32994",
      "title": "다시보는 겨울방학은 깨봉수학과 함께🎄CJ 단독 공구 +추가 기간권 증정",
      "pgm": "은아쌤의 맘스클래스",
-     "pgm_cd": "1115"
+     "pgm_cd": "1115",
+     "hot": 3
     },
     {
      "start": "09:15",
@@ -7373,8 +7375,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크",
-     "hot": 6
+     "category": "테크"
     },
     {
      "start": "01:10",
@@ -7697,8 +7698,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크",
-     "hot": 7
+     "category": "테크"
     },
     {
      "start": "08:00",
@@ -22092,7 +22092,7 @@ window.SCHEDULE = {
      "pgm": "덴프스 BRAND DAY",
      "title": "연말맞이 카쇼라 위크",
      "category": "식품",
-     "hot": 3
+     "hot": 2
     },
     {
      "start": "08:30",
@@ -22105,7 +22105,7 @@ window.SCHEDULE = {
      "pgm": "연말선물도 스케쳐스!",
      "title": "따뜻한 부츠/워킹화 외",
      "category": "패션",
-     "hot": 4
+     "hot": 5
     },
     {
      "start": "08:30",
