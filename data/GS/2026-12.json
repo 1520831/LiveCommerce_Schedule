@@ -2,7 +2,7 @@
  "company": "GS",
  "channel": "shoppy",
  "month": "2026-12",
- "updated_at": "2026-12-16T18:02:04+09:00",
+ "updated_at": "2026-12-16T23:31:23+09:00",
  "days": {
   "2026-12-01": [
    {
@@ -3756,7 +3756,7 @@
     "end": "23:59",
     "brand": "",
     "product": "독일 보이러 전기담요 HD75 노르딕 단품",
-    "price": 125100,
+    "price": 109000,
     "link": "https://m.gsshop.com/prd/prd.gs?prdid=1139135795",
     "slot_id": "49557",
     "pgm": "[다시보기 태.피.없] 보이러 방송중 3만원 할인",
@@ -3807,8 +3807,8 @@
    {
     "start": "10:00",
     "end": "10:59",
-    "brand": "펠리체골드",
-    "product": "*반지 BEST* 18K 이태리 로프 반지",
+    "brand": "찐친뷰티",
+    "product": "[샤피1번][방송_최저가+24K클로버키링증정] 펠리체골드 18K 이태리 로프 반지",
     "price": 179280,
     "link": "https://m.gsshop.com/prd/prd.gs?prdid=1137212101",
     "slot_id": "49562",
@@ -3818,8 +3818,8 @@
     "start": "10:00",
     "end": "10:59",
     "brand": "찐친뷰티",
-    "product": "[찐친뷰티] 어그부츠 신상입고! 찐친단독 최대 혜택",
-    "price": 0,
+    "product": "UGG/헌터 공식 장원영과 함께하는 새 컬렉션",
+    "price": 198000,
     "link": "https://m.gsshop.com/shop/mobileLive/pgm?pgmId=49563",
     "slot_id": "49563",
     "pgm": "[찐친뷰티] 어그부츠 신상입고! 찐친단독 최대 혜택"
@@ -3878,8 +3878,8 @@
     "start": "14:00",
     "end": "14:59",
     "brand": "에이지투웨니스",
-    "product": "[에이지투웨니스] 한정판 홀리데이 에디션 역대 최대혜택",
-    "price": 0,
+    "product": "에이지투웨니스 FW최신상 팩트&쿠션 카드7%+적립10%",
+    "price": 99000,
     "link": "https://m.gsshop.com/shop/mobileLive/pgm?pgmId=49569",
     "slot_id": "49569",
     "pgm": "[에이지투웨니스] 한정판 홀리데이 에디션 역대 최대혜택"
@@ -3948,8 +3948,8 @@
     "start": "19:00",
     "end": "19:59",
     "brand": "에버콜라겐",
-    "product": "[에버콜라겐] 20%할인+행사카드7%+적립금10%",
-    "price": 0,
+    "product": "에버콜라겐 x GS SHOP 모바일라이브",
+    "price": 272010,
     "link": "https://m.gsshop.com/shop/mobileLive/pgm?pgmId=49577",
     "slot_id": "49577",
     "pgm": "[에버콜라겐] 20%할인+행사카드7%+적립금10%"
@@ -3958,8 +3958,8 @@
     "start": "20:00",
     "end": "20:59",
     "brand": "LG 노트북",
-    "product": "[LG 노트북] 리퍼제품! 방송중10만원 할인+딜데이",
-    "price": 0,
+    "product": "LG 세탁기/냉장고/노트북/공청기 카드7%+적립10%",
+    "price": 690000,
     "link": "https://m.gsshop.com/shop/mobileLive/pgm?pgmId=49579",
     "slot_id": "49579",
     "pgm": "[LG 노트북] 리퍼제품! 방송중10만원 할인+딜데이"
