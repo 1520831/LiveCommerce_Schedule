@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-16T10:40:16+09:00",
+ "generated_at": "2026-12-16T11:00:27+09:00",
  "today": "2026-12-16",
  "dates": [
   "2026-12-15",
@@ -571,7 +571,7 @@ window.SCHEDULE = {
      ],
      "title": "[투명쇼] 인기명품 아우터 월 1만원~쇼라 특별가💘",
      "pgm": "투명쇼 (패션잡화)",
-     "hot": 6
+     "hot": 7
     },
     {
      "start": "12:00",
@@ -2419,8 +2419,7 @@ window.SCHEDULE = {
      "title": "오하루 자연가득/[슈퍼히어로] 스페셜견과 루비에디션",
      "pgm": "슈퍼히어로",
      "pgm_cd": "1147",
-     "category": "식품·건강",
-     "hot": 10
+     "category": "식품·건강"
     },
     {
      "start": "09:00",
@@ -8218,7 +8217,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 5
+     "hot": 8
     },
     {
      "start": "10:00",
@@ -8258,7 +8257,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "푸드",
-     "hot": 7
+     "hot": 6
     },
     {
      "start": "10:00",
@@ -8306,7 +8305,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "라이프"
+     "category": "라이프",
+     "hot": 4
     },
     {
      "start": "10:00",
@@ -8602,7 +8602,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "푸드"
+     "category": "푸드",
+     "hot": 10
     },
     {
      "start": "10:50",
@@ -22094,7 +22095,7 @@ window.SCHEDULE = {
      "pgm": "덴프스 BRAND DAY",
      "title": "연말맞이 카쇼라 위크",
      "category": "식품",
-     "hot": 4
+     "hot": 5
     },
     {
      "start": "08:30",
@@ -22106,8 +22107,7 @@ window.SCHEDULE = {
      "slot_id": "62540",
      "pgm": "연말선물도 스케쳐스!",
      "title": "따뜻한 부츠/워킹화 외",
-     "category": "패션",
-     "hot": 9
+     "category": "패션"
     },
     {
      "start": "08:30",
@@ -22181,7 +22181,7 @@ window.SCHEDULE = {
      "pgm": "킨도 베베가드 나이트",
      "title": "밤기저귀 첫런칭 라이브 특가",
      "category": "키즈",
-     "hot": 8
+     "hot": 9
     },
     {
      "start": "11:00",
