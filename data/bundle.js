@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-16T21:00:13+09:00",
+ "generated_at": "2026-12-16T22:00:12+09:00",
  "today": "2026-12-16",
  "dates": [
   "2026-12-15",
@@ -798,7 +798,7 @@ window.SCHEDULE = {
      ],
      "title": "[현명쇼] 막스마라 코트 반값이상 타임찬스★ 곧 종료",
      "pgm": "현명쇼(노블레스)",
-     "hot": 9
+     "hot": 7
     },
     {
      "start": "20:00",
@@ -9575,7 +9575,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크"
+     "category": "테크",
+     "hot": 8
     },
     {
      "start": "11:00",
@@ -10719,7 +10720,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 4
+     "hot": 3
     },
     {
      "start": "14:00",
@@ -11628,7 +11629,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 7
+     "hot": 5
     },
     {
      "start": "18:00",
@@ -11690,7 +11691,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크"
+     "category": "테크",
+     "hot": 10
     },
     {
      "start": "18:00",
@@ -11975,7 +11977,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "뷰티",
-     "hot": 5
+     "hot": 4
     },
     {
      "start": "19:00",
@@ -12322,7 +12324,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "푸드",
-     "hot": 1
+     "hot": 6
     },
     {
      "start": "19:00",
@@ -13000,8 +13002,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "패션",
-     "hot": 8
+     "category": "패션"
     },
     {
      "start": "20:00",
@@ -13087,8 +13088,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "푸드",
-     "hot": 10
+     "category": "푸드"
     },
     {
      "start": "20:00",
@@ -25824,7 +25824,7 @@ window.SCHEDULE = {
      "link": "https://m.gmarket.co.kr/vi/product/4639299322",
      "slot_id": "262149",
      "pgm": "정승제&설민석과 겨울방학 공부🧡단꿈e 최대 혜택",
-     "hot": 3
+     "hot": 2
     },
     {
      "start": "21:00",
@@ -26448,7 +26448,8 @@ window.SCHEDULE = {
      "slot_id": "62627",
      "pgm": "부샤드 초콜릿 틴 출시",
      "title": "코피코 본마망 외 특가",
-     "category": "식품"
+     "category": "식품",
+     "hot": 9
     },
     {
      "start": "10:00",
@@ -27997,8 +27998,8 @@ window.SCHEDULE = {
    "2026-12-15",
    "2026-12-16"
   ],
-  "matched": 10,
-  "unmatched": 9
+  "matched": 11,
+  "unmatched": 8
  },
  "fixed": {
   "rows": [
