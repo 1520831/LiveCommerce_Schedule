@@ -2,7 +2,7 @@
  "company": "HD",
  "channel": "showra",
  "month": "2026-12",
- "updated_at": "2026-12-16T23:30:53+09:00",
+ "updated_at": "2026-12-17T07:01:15+09:00",
  "days": {
   "2026-12-01": [
    {
@@ -5691,14 +5691,14 @@
     "end": "11:59",
     "brand": "바오바오",
     "product": "루센트 베이직 토트백 AG053 국내배송 (베이지/화이트/블랙/실버)",
-    "price": 479000,
+    "price": 569000,
     "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258608329",
     "slot_id": "202612166005",
     "items": [
      {
       "brand": "바오바오",
       "product": "루센트 베이직 토트백 AG053 국내배송 (베이지/화이트/블랙/실버)",
-      "price": 479000,
+      "price": 569000,
       "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258608329"
      }
     ],
@@ -5823,14 +5823,14 @@
     "end": "18:59",
     "brand": "메디비티",
     "product": "[최신] 메디비티 멜라노 하이드라 모공 앰플 3개 + 진주크림 선물",
-    "price": 75000,
+    "price": 90000,
     "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2259685904",
     "slot_id": "202612166011",
     "items": [
      {
       "brand": "메디비티",
       "product": "[최신] 메디비티 멜라노 하이드라 모공 앰플 3개 + 진주크림 선물",
-      "price": 75000,
+      "price": 90000,
       "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2259685904"
      }
     ],
@@ -6167,14 +6167,14 @@
     "end": "13:59",
     "brand": "이올레(IOLE)",
     "product": "[퀄리티 보장] 몽드포 부드러운 피치기모 여성 잠옷 세트 긴팔 긴바지 자수 파자마",
-    "price": 33000,
+    "price": 25900,
     "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2255308611",
     "slot_id": "202612176007",
     "items": [
      {
       "brand": "이올레(IOLE)",
       "product": "[퀄리티 보장] 몽드포 부드러운 피치기모 여성 잠옷 세트 긴팔 긴바지 자수 파자마",
-      "price": 33000,
+      "price": 25900,
       "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2255308611"
      }
     ],
@@ -6299,16 +6299,16 @@
     "start": "20:00",
     "end": "20:59",
     "brand": "조르지오아르마니",
-    "product": "[아르마니뷰티][LIVE단독][비밀상점] 파워 패브릭 쿠션",
-    "price": 119000,
-    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2216390738",
+    "product": "[아르마니뷰티][LIVE단독] BEST 디자이너 글로우 파운데이션",
+    "price": 99000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2259394492",
     "slot_id": "202612176013",
     "items": [
      {
       "brand": "조르지오아르마니",
-      "product": "[아르마니뷰티][LIVE단독][비밀상점] 파워 패브릭 쿠션",
-      "price": 119000,
-      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2216390738"
+      "product": "[아르마니뷰티][LIVE단독] BEST 디자이너 글로우 파운데이션",
+      "price": 99000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2259394492"
      }
     ],
     "title": "[아르마니뷰티] 겨울 촉촉 메이크업 제안",
@@ -6334,18 +6334,37 @@
     "pgm": "[넘버이즈] 애사비 (뷰티1)"
    },
    {
+    "start": "22:00",
+    "end": "22:59",
+    "brand": "스튜디오톰보이",
+    "product": "[톰보이] 후드머플러 하프코트 9106411102 9106411102",
+    "price": 268300,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2259777273",
+    "slot_id": "202612176015",
+    "items": [
+     {
+      "brand": "스튜디오톰보이",
+      "product": "[톰보이] 후드머플러 하프코트 9106411102 9106411102",
+      "price": 268300,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2259777273"
+     }
+    ],
+    "title": "✨스튜디오톰보이✨방송특별가OPEN+20%쿠폰+카드할인",
+    "pgm": "[톰보이] 의류 (멀티커머스)"
+   },
+   {
     "start": "23:00",
     "end": "23:59",
     "brand": "게스",
     "product": "[게스진] 여성 D톤 슬림 붓컷(YQ3D9132) YQ3D9132",
-    "price": 68000,
+    "price": 65000,
     "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2254610046",
     "slot_id": "202612176016",
     "items": [
      {
       "brand": "게스",
       "product": "[게스진] 여성 D톤 슬림 붓컷(YQ3D9132) YQ3D9132",
-      "price": 68000,
+      "price": 65000,
       "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2254610046"
      }
     ],
@@ -7346,6 +7365,160 @@
      }
     ],
     "title": "✨쥬크✨ 26겨울 베스트 상품❤️ UP TO 62%▼",
+    "pgm": "현대렐라쇼 (멀티커머스)"
+   }
+  ],
+  "2026-12-22": [
+   {
+    "start": "08:00",
+    "end": "08:59",
+    "brand": "제이바이라라",
+    "product": "포켓디테일 투웨이 페이크 퍼JK",
+    "price": 259000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2259860297",
+    "slot_id": "202612226003",
+    "items": [
+     {
+      "brand": "제이바이라라",
+      "product": "포켓디테일 투웨이 페이크 퍼JK",
+      "price": 259000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2259860297"
+     }
+    ],
+    "title": "[제이바이라라] 품격 있는 윈터 클래식💖",
+    "pgm": "백화점 프리오픈쇼(멀티커머스)"
+   },
+   {
+    "start": "09:00",
+    "end": "09:59",
+    "brand": "티르리르",
+    "product": "14K 핑크골드 아치플로우 라인(0.7C) 귀걸이 TEJK4P00407S-LGD TEJK4P00407S-LGD",
+    "price": 695200,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258803422",
+    "slot_id": "202612226004",
+    "items": [
+     {
+      "brand": "티르리르",
+      "product": "14K 핑크골드 아치플로우 라인(0.7C) 귀걸이 TEJK4P00407S-LGD TEJK4P00407S-LGD",
+      "price": 695200,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258803422"
+     }
+    ],
+    "title": "[티르리르] 홀리데이 컬렉션 공개! 쇼라 최대 60%▼",
+    "pgm": "백화점 프리오픈쇼(멀티커머스)"
+   },
+   {
+    "start": "11:00",
+    "end": "11:59",
+    "brand": "제로블럭",
+    "product": "프리미엄600 퍼즐매트 전문가 시공 2.0cm 20평 (60x60x2.0cm)",
+    "price": 4250000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2259852479",
+    "slot_id": "202612226006",
+    "items": [
+     {
+      "brand": "제로블럭",
+      "product": "프리미엄600 퍼즐매트 전문가 시공 2.0cm 20평 (60x60x2.0cm)",
+      "price": 4250000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2259852479"
+     }
+    ],
+    "title": "[파크론 제로블럭] 프리미엄600 전문가 시공매트✨",
+    "pgm": "육아일기"
+   },
+   {
+    "start": "12:00",
+    "end": "12:59",
+    "brand": "단군한우",
+    "product": "1++ 한우 실속구성 900g + 방송중에만 부채살 100g 추가증정",
+    "price": 119000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2260079414",
+    "slot_id": "202612226007",
+    "items": [
+     {
+      "brand": "단군한우",
+      "product": "1++ 한우 실속구성 900g + 방송중에만 부채살 100g 추가증정",
+      "price": 119000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2260079414"
+     }
+    ],
+    "title": "올해 단 1번! 단군한우로 크리스마스&연말 준비🥩",
+    "pgm": "[단군한우] 한우 (리빙)"
+   },
+   {
+    "start": "13:00",
+    "end": "13:59",
+    "brand": "노비카캐시미어",
+    "product": "[노비카] 캐시미어 양면삼각 머플러 (13colors)",
+    "price": 98000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2133288678",
+    "slot_id": "202612226008",
+    "items": [
+     {
+      "brand": "노비카캐시미어",
+      "product": "[노비카] 캐시미어 양면삼각 머플러 (13colors)",
+      "price": 98000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2133288678"
+     }
+    ],
+    "title": "[노비카캐시미어] 겨울 프리미엄 캐시미어 특별전",
+    "pgm": "[노비카 캐시미어] 의류 (패션1Lab)"
+   },
+   {
+    "start": "20:00",
+    "end": "20:59",
+    "brand": "바디프랜드",
+    "product": "[공식인증리퍼] 바디프랜드 팔콘2026(뉴팔콘) 안마의자 무상AS 1년 (뉴팔콘리퍼)",
+    "price": 3500000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2252561962",
+    "slot_id": "202612226002",
+    "items": [
+     {
+      "brand": "바디프랜드",
+      "product": "[공식인증리퍼] 바디프랜드 팔콘2026(뉴팔콘) 안마의자 무상AS 1년 (뉴팔콘리퍼)",
+      "price": 3500000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2252561962"
+     }
+    ],
+    "title": "[바디프랜드] ★뉴팔콘 연말 특별가★",
+    "pgm": "[바디프랜드] 안마의자 (렌탈)"
+   },
+   {
+    "start": "21:00",
+    "end": "21:59",
+    "brand": "로보락",
+    "product": "[스팀 Ver] 로보락 S10 MaxV Ultra Steam 로봇청소기 화이트 스팀모델",
+    "price": 1890000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2254598056",
+    "slot_id": "202612226015",
+    "items": [
+     {
+      "brand": "로보락",
+      "product": "[스팀 Ver] 로보락 S10 MaxV Ultra Steam 로봇청소기 화이트 스팀모델",
+      "price": 1890000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2254598056"
+     }
+    ],
+    "title": "[로보락] S10 MaxV Ultra 스팀 로봇청소기",
+    "pgm": "[로보락] 로봇청소기 (가전)"
+   },
+   {
+    "start": "23:00",
+    "end": "23:59",
+    "brand": "타미힐피거",
+    "product": "[타미진] 공용 릴렉스 핏 플리스/나일론 리버서블 자켓 아이보리/카키 T32H0WJC11TML1YBL T32H0WJC11TML2",
+    "price": 299000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2259748446",
+    "slot_id": "202612226017",
+    "items": [
+     {
+      "brand": "타미힐피거",
+      "product": "[타미진] 공용 릴렉스 핏 플리스/나일론 리버서블 자켓 아이보리/카키 T32H0WJC11TML1YBL T32H0WJC11TML2",
+      "price": 299000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2259748446"
+     }
+    ],
+    "title": "원영PICK! 타미진 연말맞이 최대 44%OFF",
     "pgm": "현대렐라쇼 (멀티커머스)"
    }
   ]
