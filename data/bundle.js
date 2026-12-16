@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-16T11:00:27+09:00",
+ "generated_at": "2026-12-16T11:20:15+09:00",
  "today": "2026-12-16",
  "dates": [
   "2026-12-15",
@@ -571,7 +571,7 @@ window.SCHEDULE = {
      ],
      "title": "[투명쇼] 인기명품 아우터 월 1만원~쇼라 특별가💘",
      "pgm": "투명쇼 (패션잡화)",
-     "hot": 7
+     "hot": 9
     },
     {
      "start": "12:00",
@@ -2445,7 +2445,7 @@ window.SCHEDULE = {
      "title": "다시보는 겨울방학은 깨봉수학과 함께🎄CJ 단독 공구 +추가 기간권 증정",
      "pgm": "은아쌤의 맘스클래스",
      "pgm_cd": "1115",
-     "hot": 2
+     "hot": 3
     },
     {
      "start": "09:15",
@@ -2459,7 +2459,7 @@ window.SCHEDULE = {
      "pgm": "라이브쇼",
      "pgm_cd": "0146",
      "category": "여성패션",
-     "hot": 3
+     "hot": 4
     },
     {
      "start": "10:00",
@@ -8216,8 +8216,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크",
-     "hot": 8
+     "category": "테크"
     },
     {
      "start": "10:00",
@@ -8257,7 +8256,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "푸드",
-     "hot": 6
+     "hot": 7
     },
     {
      "start": "10:00",
@@ -8306,7 +8305,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "라이프",
-     "hot": 4
+     "hot": 5
     },
     {
      "start": "10:00",
@@ -8603,7 +8602,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "푸드",
-     "hot": 10
+     "hot": 6
     },
     {
      "start": "10:50",
@@ -9197,7 +9196,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "키즈"
+     "category": "키즈",
+     "hot": 10
     },
     {
      "start": "11:00",
@@ -22095,7 +22095,7 @@ window.SCHEDULE = {
      "pgm": "덴프스 BRAND DAY",
      "title": "연말맞이 카쇼라 위크",
      "category": "식품",
-     "hot": 5
+     "hot": 8
     },
     {
      "start": "08:30",
@@ -22120,7 +22120,7 @@ window.SCHEDULE = {
      "pgm": "부샤드 초콜릿 틴 출시",
      "title": "코피코 본마망 외 특가",
      "category": "식품",
-     "hot": 1
+     "hot": 2
     },
     {
      "start": "10:00",
@@ -22180,8 +22180,7 @@ window.SCHEDULE = {
      "slot_id": "62765",
      "pgm": "킨도 베베가드 나이트",
      "title": "밤기저귀 첫런칭 라이브 특가",
-     "category": "키즈",
-     "hot": 9
+     "category": "키즈"
     },
     {
      "start": "11:00",
@@ -23608,8 +23607,8 @@ window.SCHEDULE = {
    "2026-12-15",
    "2026-12-16"
   ],
-  "matched": 12,
-  "unmatched": 7
+  "matched": 11,
+  "unmatched": 8
  },
  "fixed": {
   "rows": [
