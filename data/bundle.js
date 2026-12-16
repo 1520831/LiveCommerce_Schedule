@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-17T08:00:10+09:00",
+ "generated_at": "2026-12-17T08:20:15+09:00",
  "today": "2026-12-17",
  "dates": [
   "2026-12-16",
@@ -535,7 +535,8 @@ window.SCHEDULE = {
       }
      ],
      "title": "보니스팍스 12월 윈터 클리어런스, 1만원대부터❤️",
-     "pgm": "백화점 프리오픈쇼(멀티커머스)"
+     "pgm": "백화점 프리오픈쇼(멀티커머스)",
+     "hot": 10
     },
     {
      "start": "09:00",
@@ -2673,7 +2674,8 @@ window.SCHEDULE = {
      "pgm": "잇솔지",
      "pgm_cd": "1109",
      "category": "여성패션",
-     "cast": "influencer"
+     "cast": "influencer",
+     "hot": 8
     },
     {
      "start": "09:00",
@@ -4399,7 +4401,8 @@ window.SCHEDULE = {
      "price": 109900,
      "link": "https://m.gsshop.com/prd/prd.gs?prdid=1133585463",
      "slot_id": "49559",
-     "pgm": "[쏘울] 오늘의 브랜드 선정, 최대 41%할인!"
+     "pgm": "[쏘울] 오늘의 브랜드 선정, 최대 41%할인!",
+     "hot": 4
     },
     {
      "start": "09:00",
@@ -7620,7 +7623,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크"
+     "category": "테크",
+     "hot": 6
     },
     {
      "start": "08:00",
@@ -24047,8 +24051,8 @@ window.SCHEDULE = {
    "2026-12-16",
    "2026-12-17"
   ],
-  "matched": 6,
-  "unmatched": 14
+  "matched": 10,
+  "unmatched": 10
  },
  "fixed": {
   "rows": [
