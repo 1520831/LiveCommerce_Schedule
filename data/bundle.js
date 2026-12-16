@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-16T12:05:56+09:00",
+ "generated_at": "2026-12-16T12:20:22+09:00",
  "today": "2026-12-16",
  "dates": [
   "2026-12-15",
@@ -9472,8 +9472,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "푸드",
-     "hot": 10
+     "category": "푸드"
     },
     {
      "start": "10:50",
@@ -24742,7 +24741,8 @@ window.SCHEDULE = {
      "slot_id": "62697",
      "pgm": "베베숲 아기물티슈 판매 1위",
      "title": "신생아부터 온가족용 물티슈",
-     "category": "키즈"
+     "category": "키즈",
+     "hot": 10
     },
     {
      "start": "11:30",
