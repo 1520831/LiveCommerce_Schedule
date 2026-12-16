@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-16T09:40:15+09:00",
+ "generated_at": "2026-12-16T10:00:12+09:00",
  "today": "2026-12-16",
  "dates": [
   "2026-12-15",
@@ -495,7 +495,7 @@ window.SCHEDULE = {
      ],
      "title": "[노블리타] 11월 골드피날레 전 상품 사상 최저가도전",
      "pgm": "[재방] 노블리타 (노블레스)",
-     "hot": 6
+     "hot": 7
     },
     {
      "start": "07:00",
@@ -2420,7 +2420,7 @@ window.SCHEDULE = {
      "pgm": "슈퍼히어로",
      "pgm_cd": "1147",
      "category": "식품·건강",
-     "hot": 7
+     "hot": 6
     },
     {
      "start": "09:00",
@@ -2446,7 +2446,7 @@ window.SCHEDULE = {
      "title": "다시보는 겨울방학은 깨봉수학과 함께🎄CJ 단독 공구 +추가 기간권 증정",
      "pgm": "은아쌤의 맘스클래스",
      "pgm_cd": "1115",
-     "hot": 3
+     "hot": 2
     },
     {
      "start": "09:15",
@@ -2460,7 +2460,7 @@ window.SCHEDULE = {
      "pgm": "라이브쇼",
      "pgm_cd": "0146",
      "category": "여성패션",
-     "hot": 2
+     "hot": 3
     },
     {
      "start": "10:00",
@@ -7789,8 +7789,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "푸드",
-     "hot": 10
+     "category": "푸드"
     },
     {
      "start": "09:40",
@@ -23606,8 +23605,8 @@ window.SCHEDULE = {
    "2026-12-15",
    "2026-12-16"
   ],
-  "matched": 10,
-  "unmatched": 9
+  "matched": 9,
+  "unmatched": 10
  },
  "fixed": {
   "rows": [
