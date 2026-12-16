@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-16T10:20:11+09:00",
+ "generated_at": "2026-12-16T10:40:16+09:00",
  "today": "2026-12-16",
  "dates": [
   "2026-12-15",
@@ -494,8 +494,7 @@ window.SCHEDULE = {
       }
      ],
      "title": "[노블리타] 11월 골드피날레 전 상품 사상 최저가도전",
-     "pgm": "[재방] 노블리타 (노블레스)",
-     "hot": 8
+     "pgm": "[재방] 노블리타 (노블레스)"
     },
     {
      "start": "07:00",
@@ -572,7 +571,7 @@ window.SCHEDULE = {
      ],
      "title": "[투명쇼] 인기명품 아우터 월 1만원~쇼라 특별가💘",
      "pgm": "투명쇼 (패션잡화)",
-     "hot": 10
+     "hot": 6
     },
     {
      "start": "12:00",
@@ -2421,7 +2420,7 @@ window.SCHEDULE = {
      "pgm": "슈퍼히어로",
      "pgm_cd": "1147",
      "category": "식품·건강",
-     "hot": 7
+     "hot": 10
     },
     {
      "start": "09:00",
@@ -8259,7 +8258,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "푸드",
-     "hot": 9
+     "hot": 7
     },
     {
      "start": "10:00",
@@ -22108,7 +22107,7 @@ window.SCHEDULE = {
      "pgm": "연말선물도 스케쳐스!",
      "title": "따뜻한 부츠/워킹화 외",
      "category": "패션",
-     "hot": 6
+     "hot": 9
     },
     {
      "start": "08:30",
@@ -22181,7 +22180,8 @@ window.SCHEDULE = {
      "slot_id": "62765",
      "pgm": "킨도 베베가드 나이트",
      "title": "밤기저귀 첫런칭 라이브 특가",
-     "category": "키즈"
+     "category": "키즈",
+     "hot": 8
     },
     {
      "start": "11:00",
