@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-17T09:00:10+09:00",
+ "generated_at": "2026-12-17T09:20:13+09:00",
  "today": "2026-12-17",
  "dates": [
   "2026-12-16",
@@ -495,8 +495,7 @@ window.SCHEDULE = {
       }
      ],
      "title": "[투명쇼] 막스마라 무스너클 FW패딩 특별가",
-     "pgm": "[재방] 투명쇼 (패션잡화)",
-     "hot": 9
+     "pgm": "[재방] 투명쇼 (패션잡화)"
     },
     {
      "start": "07:00",
@@ -516,7 +515,7 @@ window.SCHEDULE = {
      ],
      "title": "[현명쇼] 버버리 캐시미어 15만▼ 곧 종료",
      "pgm": "[재방] 현명쇼 (노블레스팀)",
-     "hot": 1
+     "hot": 2
     },
     {
      "start": "08:00",
@@ -536,7 +535,7 @@ window.SCHEDULE = {
      ],
      "title": "보니스팍스 12월 윈터 클리어런스, 1만원대부터❤️",
      "pgm": "백화점 프리오픈쇼(멀티커머스)",
-     "hot": 4
+     "hot": 6
     },
     {
      "start": "09:00",
@@ -2675,7 +2674,7 @@ window.SCHEDULE = {
      "pgm_cd": "1109",
      "category": "여성패션",
      "cast": "influencer",
-     "hot": 7
+     "hot": 10
     },
     {
      "start": "09:00",
@@ -22563,7 +22562,7 @@ window.SCHEDULE = {
      "pgm": "설탕 걱정없는 마이노멀",
      "title": "저당 잼&드레싱 외 골라담기",
      "category": "식품",
-     "hot": 5
+     "hot": 4
     },
     {
      "start": "08:30",
@@ -22576,7 +22575,7 @@ window.SCHEDULE = {
      "pgm": "겨울철 집청소도 아스토니쉬",
      "title": "연말 결산 베스트 조합 추천",
      "category": "리빙",
-     "hot": 10
+     "hot": 9
     },
     {
      "start": "08:30",
@@ -22589,7 +22588,7 @@ window.SCHEDULE = {
      "pgm": "웅진식품 2026 BEST",
      "title": "올해의 신상음료 어워즈",
      "category": "식품",
-     "hot": 2
+     "hot": 1
     },
     {
      "start": "10:00",
@@ -24053,8 +24052,8 @@ window.SCHEDULE = {
    "2026-12-16",
    "2026-12-17"
   ],
-  "matched": 12,
-  "unmatched": 8
+  "matched": 11,
+  "unmatched": 9
  },
  "fixed": {
   "rows": [
