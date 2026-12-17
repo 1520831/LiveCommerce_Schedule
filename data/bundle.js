@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-18T08:23:38+09:00",
+ "generated_at": "2026-12-18T08:40:07+09:00",
  "today": "2026-12-18",
  "dates": [
   "2026-12-17",
@@ -517,7 +517,7 @@ window.SCHEDULE = {
      ],
      "title": "김포현대아울렛 베네통💙 UP TO 87%▼",
      "pgm": "백화점 프리오픈쇼(멀티커머스)",
-     "hot": 8
+     "hot": 5
     },
     {
      "start": "09:00",
@@ -4441,7 +4441,7 @@ window.SCHEDULE = {
      "link": "https://m.gsshop.com/prd/prd.gs?prdid=1138635456",
      "slot_id": "49588",
      "pgm": "[로보] 리얼가죽 인기라인 12개월 무이자+10만원할인",
-     "hot": 10
+     "hot": 6
     },
     {
      "start": "09:00",
@@ -8036,7 +8036,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 5
+     "hot": 8
     },
     {
      "start": "09:30",
@@ -25193,7 +25193,8 @@ window.SCHEDULE = {
      "slot_id": "62639",
      "pgm": "유러피안 맛 폰타나 특가",
      "title": "홀리데이 컵 스푼 공개",
-     "category": "식품"
+     "category": "식품",
+     "hot": 4
     },
     {
      "start": "08:30",
@@ -26697,8 +26698,8 @@ window.SCHEDULE = {
    "2026-12-17",
    "2026-12-18"
   ],
-  "matched": 12,
-  "unmatched": 7
+  "matched": 13,
+  "unmatched": 6
  },
  "fixed": {
   "rows": [
