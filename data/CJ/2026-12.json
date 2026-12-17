@@ -2,7 +2,7 @@
  "company": "CJ",
  "channel": "liveshow",
  "month": "2026-12",
- "updated_at": "2026-12-17T07:01:23+09:00",
+ "updated_at": "2026-12-17T12:01:06+09:00",
  "days": {
   "2026-12-01": [
    {
@@ -7876,7 +7876,7 @@
     "end": "15:59",
     "brand": "M12 언더웨어",
     "product": "[따뜻한 면모달] 포그너 피치기모 캐미솔&탱크탑 3+2종",
-    "price": 79900,
+    "price": 71910,
     "link": "https://item.cjonstyle.com/item/2098611151?channelCode=30002002",
     "slot_id": "33006",
     "title": "다시보는 🤍M12 언더웨어 최초 론칭X 밍키맘 출연🤍",
@@ -8187,7 +8187,7 @@
     "end": "22:59",
     "brand": "다우닝",
     "product": "[12/16 상품권 5만+가죽클리너] 플랫 3.5인 스윙 전체 천연가죽 소파",
-    "price": 2604000,
+    "price": 2499840,
     "link": "https://item.cjonstyle.com/item/2009402856?channelCode=30002002",
     "slot_id": "33019",
     "title": "다시보는 2026 연말결산 다우닝 최대 혜택 보장🎁",
@@ -8317,21 +8317,22 @@
    {
     "start": "10:00",
     "end": "10:59",
-    "brand": "",
-    "product": "캐치티니핑🎄크리스마스 전 마지막 찬스! 최초공개! 최대 혜택🎁",
-    "price": 0,
-    "link": "https://mlive.cjonstyle.com/m/preview/32878",
+    "brand": "캐치티니핑",
+    "product": "쥬얼스타  쥬얼스타폰+로열핑4종 세트",
+    "price": 170900,
+    "link": "https://item.cjonstyle.com/item/2098955184?channelCode=30002002",
     "slot_id": "32878",
     "title": "캐치티니핑🎄크리스마스 전 마지막 찬스! 최초공개! 최대 혜택🎁",
     "pgm": "다겨미네",
-    "pgm_cd": "1099"
+    "pgm_cd": "1099",
+    "category": "유아동"
    },
    {
     "start": "10:00",
     "end": "10:59",
     "brand": "앳센셜",
     "product": "[또니맘PICK] 티니핑 프린세스 포켓타월 키링 1P",
-    "price": 15900,
+    "price": 12000,
     "link": "https://item.cjonstyle.com/item/2091133165?channelCode=30002002",
     "slot_id": "32879",
     "title": "앳센셜 X 티니핑 포켓타월 키링👑 또니맘 PICK 크리스마스 특가!",
@@ -8370,7 +8371,7 @@
     "end": "11:59",
     "brand": "맛있는家",
     "product": "바예호 엑스트라버진 올리브오일 500ml x 4병",
-    "price": 53900,
+    "price": 52830,
     "link": "https://item.cjonstyle.com/item/2076322087?channelCode=30002002",
     "slot_id": "32881",
     "title": "[푸드온다] 연말 홈파티 준비🎄빕스 폭립/훈제연어 등&바예호 올리브오일",
@@ -8564,7 +8565,7 @@
     "end": "17:59",
     "brand": "에스까다",
     "product": "'26FW 퓨징 브라팬티 3차 4세트(런닝형)",
-    "price": 110770,
+    "price": 114950,
     "link": "https://item.cjonstyle.com/item/2098620276?channelCode=30002002",
     "slot_id": "33041",
     "title": "다시보는 에스까다 화이트라벨 언더웨어🤍브라팬티 파자마 연말세일",
@@ -8733,7 +8734,7 @@
     "end": "21:59",
     "brand": "이오에이",
     "product": "EOA 풀텐자 + 부스팅 젤 2개",
-    "price": 980000,
+    "price": 409000,
     "link": "https://item.cjonstyle.com/item/2085629337?channelCode=30002002",
     "slot_id": "32886",
     "title": "매드딜XEOA🖤모공 탄력엔 풀텐자 매드딜 최초 4만원 추가할인",
@@ -8795,7 +8796,7 @@
    },
    {
     "start": "22:00",
-    "end": "22:59",
+    "end": "23:00",
     "brand": "캐시미어랩",
     "product": "[바로도착][최초가 298,000원]폭스트리밍 집업가디건",
     "price": 143650,
@@ -9047,7 +9048,7 @@
     "end": "13:59",
     "brand": "M12 언더웨어",
     "product": "[따뜻한 면모달] 포그너 피치기모 캐미솔&탱크탑 3+2종",
-    "price": 79900,
+    "price": 71910,
     "link": "https://item.cjonstyle.com/item/2098611151?channelCode=30002002",
     "slot_id": "33063",
     "title": "다시보는 🤍M12 언더웨어 최초 론칭X 밍키맘 출연🤍",
@@ -9112,13 +9113,26 @@
     "end": "15:59",
     "brand": "앳센셜",
     "product": "[또니맘PICK] 티니핑 프린세스 포켓타월 키링 1P",
-    "price": 15900,
+    "price": 12000,
     "link": "https://item.cjonstyle.com/item/2091133165?channelCode=30002002",
     "slot_id": "33068",
     "title": "다시보는 앳센셜Ⅹ티니핑 포켓타월 키링👑또니맘 PICK 크리스마스 특가!",
     "pgm": "또니맘",
     "pgm_cd": "1144",
     "category": "가구·침구"
+   },
+   {
+    "start": "16:00",
+    "end": "16:59",
+    "brand": "메트로시티",
+    "product": "[비밀코드] 크로스 겸 숄더백 M191MF1100Z",
+    "price": 234640,
+    "link": "https://item.cjonstyle.com/item/2036912795?channelCode=30002002",
+    "slot_id": "33069",
+    "title": "다시보는 백화점 인기 BEST/연말선물 추천🎁메트로시티 머플러/스카프",
+    "pgm": "브랜디드 라이브쇼",
+    "pgm_cd": "1130",
+    "category": "잡화·슈즈"
    },
    {
     "start": "16:00",
@@ -9132,6 +9146,19 @@
     "pgm": "라이브쇼",
     "pgm_cd": "1016",
     "category": "뷰티"
+   },
+   {
+    "start": "17:00",
+    "end": "17:59",
+    "brand": "맛있는家",
+    "product": "꾸덕하게 말린 구룡포 햇 과메기 5미 10미 外 마리별 야채세트구성",
+    "price": 11900,
+    "link": "https://item.cjonstyle.com/item/2009271851?channelCode=30002002",
+    "slot_id": "33070",
+    "title": "왔다장보러🛒 제주감귤/과메기/산과들에/프로즌/오징어순대 外🧡",
+    "pgm": "왔다! 장보러",
+    "pgm_cd": "1120",
+    "category": "식품·건강"
    },
    {
     "start": "17:00",
@@ -9150,7 +9177,7 @@
     "start": "18:00",
     "end": "18:59",
     "brand": "바디프랜드",
-    "product": "[상품권10만] 카릭스로봇 헬스케어로봇 안마의자 / 새제품 무상AS 5년",
+    "product": "카릭스로봇 헬스케어로봇 안마의자 / 새제품 무상AS 5년 / 상품권 15만",
     "price": 2250000,
     "link": "https://item.cjonstyle.com/item/2058719823?channelCode=30002002",
     "slot_id": "32361",
@@ -9158,6 +9185,44 @@
     "pgm": "브랜디드 라이브쇼",
     "pgm_cd": "1130",
     "category": "주방·잡화"
+   },
+   {
+    "start": "18:00",
+    "end": "18:59",
+    "brand": "바니스뉴욕",
+    "product": "25FW 헤이즈 퀼팅 다운",
+    "price": 99000,
+    "link": "https://item.cjonstyle.com/item/2072690304?channelCode=30002002",
+    "slot_id": "32892",
+    "title": "[VIP라이브] 바니스뉴욕&다니엘크레뮤 오직 방송중에만 최저가",
+    "pgm": "VIP라이브",
+    "pgm_cd": "1031",
+    "category": "여성패션"
+   },
+   {
+    "start": "18:00",
+    "end": "18:59",
+    "brand": "",
+    "product": "다시보는 원더바스 슬라이스 세럼X매드딜🖤95% 진짜 고농축 세럼!",
+    "price": 0,
+    "link": "https://mlive.cjonstyle.com/m/preview/33072",
+    "slot_id": "33072",
+    "title": "다시보는 원더바스 슬라이스 세럼X매드딜🖤95% 진짜 고농축 세럼!",
+    "pgm": "김해나의 매드딜",
+    "pgm_cd": "1132"
+   },
+   {
+    "start": "18:00",
+    "end": "18:59",
+    "brand": "톰맥캔",
+    "product": "라나 01 여성 레이스업 플랫-블랙",
+    "price": 142400,
+    "link": "https://item.cjonstyle.com/item/2097853470?channelCode=30002002",
+    "slot_id": "33073",
+    "title": "다시보는 [은세로운발견] 톰맥캔 기은세PICK 겨울 슈즈, 론칭 혜택❤",
+    "pgm": "은세로운 발견",
+    "pgm_cd": "1075",
+    "category": "잡화·슈즈"
    },
    {
     "start": "18:25",
@@ -9186,6 +9251,32 @@
     "category": "여성패션"
    },
    {
+    "start": "19:00",
+    "end": "19:59",
+    "brand": "크리스피바바",
+    "product": "수퍼싱글_26년 FW 세인트 양털이불+양모패드 풀패키지",
+    "price": 1590000,
+    "link": "https://item.cjonstyle.com/item/2092281048?channelCode=30002002",
+    "slot_id": "33074",
+    "title": "다시보는 잘사는🎁연말결산 크리스피바바 앵콜! 최대 할인",
+    "pgm": "잘사는 언니들",
+    "pgm_cd": "1028",
+    "category": "가구·침구"
+   },
+   {
+    "start": "19:00",
+    "end": "19:59",
+    "brand": "콰니",
+    "product": "텍스쳐드 호보 백 블랙",
+    "price": 117600,
+    "link": "https://item.cjonstyle.com/item/2053448634?channelCode=30002002",
+    "slot_id": "33075",
+    "title": "다시보는 하이해나X콰니/케임어폰👜대표님 찐친분으로 만든 특가!",
+    "pgm": "하이해나",
+    "pgm_cd": "1135",
+    "category": "잡화·슈즈"
+   },
+   {
     "start": "20:00",
     "end": "20:59",
     "brand": "LG전자",
@@ -9197,6 +9288,32 @@
     "pgm": "하우스윗",
     "pgm_cd": "1048",
     "category": "가전"
+   },
+   {
+    "start": "20:00",
+    "end": "20:59",
+    "brand": "파크 하얏트 부산",
+    "product": "[최초론칭/5성급호텔] 파크하얏트부산",
+    "price": 396000,
+    "link": "https://item.cjonstyle.com/item/2101446239?channelCode=30002002",
+    "slot_id": "33076",
+    "title": "다시보는 파크 하얏트 부산 CJ 론칭 기념 특가✨조식/애프터눈/디너패키지",
+    "pgm": "럭셔리체크인",
+    "pgm_cd": "0220",
+    "category": "서비스·렌탈"
+   },
+   {
+    "start": "20:00",
+    "end": "20:59",
+    "brand": "이오에이",
+    "product": "EOA 풀텐자 + 부스팅 젤 2개",
+    "price": 409000,
+    "link": "https://item.cjonstyle.com/item/2085629337?channelCode=30002002",
+    "slot_id": "33077",
+    "title": "다시보는 매드딜XEOA🖤모공 탄력엔 풀텐자 매드딜",
+    "pgm": "김해나의 매드딜",
+    "pgm_cd": "1132",
+    "category": "뷰티"
    },
    {
     "start": "21:00",
@@ -9223,6 +9340,32 @@
     "pgm": "오늘도 카루셀리PICK",
     "pgm_cd": "1071",
     "category": "주방·잡화"
+   },
+   {
+    "start": "22:00",
+    "end": "22:59",
+    "brand": "락포트",
+    "product": "[공식정품]26FW 리얼 양모 풀스킨 무스탕 부츠",
+    "price": 239000,
+    "link": "https://item.cjonstyle.com/item/2097851451?channelCode=30002002",
+    "slot_id": "33080",
+    "title": "다시보는 락포트💗☃️ 신상 부츠부터 최초 최저가까지🫢",
+    "pgm": "겟잇스타일 프렌즈",
+    "pgm_cd": "1106",
+    "category": "잡화·슈즈"
+   },
+   {
+    "start": "22:00",
+    "end": "22:59",
+    "brand": "던스트",
+    "product": "UNISEX 2-WAY 3 BUTTON CASHMERE COAT_UDCO6D121",
+    "price": 269370,
+    "link": "https://item.cjonstyle.com/item/2095270872?channelCode=30002002",
+    "slot_id": "33081",
+    "title": "다시보는 던스트+루이까또즈 옷,가방 최대 SALE❤️",
+    "pgm": "라이브쇼",
+    "pgm_cd": "0213",
+    "category": "여성패션"
    }
   ],
   "2026-12-19": [
@@ -9251,6 +9394,19 @@
     "pgm": "라이브쇼",
     "pgm_cd": "1008",
     "category": "식품·건강"
+   },
+   {
+    "start": "11:00",
+    "end": "11:59",
+    "brand": "이오에이",
+    "product": "EOA 풀텐자 + 부스팅 젤 2개",
+    "price": 409000,
+    "link": "https://item.cjonstyle.com/item/2085629337?channelCode=30002002",
+    "slot_id": "33089",
+    "title": "다시보는 매드딜XEOA🖤모공 탄력엔 풀텐자 매드딜",
+    "pgm": "김해나의 매드딜",
+    "pgm_cd": "1132",
+    "category": "뷰티"
    },
    {
     "start": "12:00",
@@ -9294,12 +9450,12 @@
    {
     "start": "19:00",
     "end": "19:59",
-    "brand": "로보",
-    "product": "26FW 레오파드 시어링 무스탕 카라 자켓",
-    "price": 1161000,
-    "link": "https://item.cjonstyle.com/item/2098770984?channelCode=30002002",
+    "brand": "베라왕",
+    "product": "26FW FAUX밍크 후드 롱코트",
+    "price": 129000,
+    "link": "https://item.cjonstyle.com/item/2095280172?channelCode=30002002",
     "slot_id": "32896",
-    "title": "엣지쇼X베라왕",
+    "title": "MERRY IN STYLE☃️ 엣지쇼X베라왕",
     "pgm": "엣지쇼",
     "pgm_cd": "0223",
     "category": "여성패션"
@@ -9427,7 +9583,7 @@
     "end": "18:59",
     "brand": "앳센셜",
     "product": "[또니맘PICK] 티니핑 프린세스 포켓타월 키링 1P",
-    "price": 15900,
+    "price": 12000,
     "link": "https://item.cjonstyle.com/item/2091133165?channelCode=30002002",
     "slot_id": "33131",
     "title": "다시보는 앳센셜Ⅹ티니핑 포켓타월 키링👑또니맘 PICK 크리스마스 특가!",
@@ -9500,6 +9656,32 @@
     "category": "여성패션"
    },
    {
+    "start": "21:00",
+    "end": "21:59",
+    "brand": "테일러센츠",
+    "product": "[카루셀리PICK] X 오덴세 센티드 세라믹 액막이 명태 단품 옵션선택 (화이트/블랙)",
+    "price": 23000,
+    "link": "https://item.cjonstyle.com/item/2098530842?channelCode=30002002",
+    "slot_id": "33137",
+    "title": "다시보는 테일러센츠X카루셀리💫 명태/달항아리/반가사유상 외",
+    "pgm": "오늘도 카루셀리PICK",
+    "pgm_cd": "1071",
+    "category": "주방·잡화"
+   },
+   {
+    "start": "21:00",
+    "end": "21:59",
+    "brand": "이오에이",
+    "product": "EOA 풀텐자 + 부스팅 젤 2개",
+    "price": 409000,
+    "link": "https://item.cjonstyle.com/item/2085629337?channelCode=30002002",
+    "slot_id": "33138",
+    "title": "다시보는 매드딜XEOA🖤모공 탄력엔 풀텐자 매드딜",
+    "pgm": "김해나의 매드딜",
+    "pgm_cd": "1132",
+    "category": "뷰티"
+   },
+   {
     "start": "23:00",
     "end": "23:59",
     "brand": "조이그라이슨",
@@ -9564,6 +9746,32 @@
     "pgm_cd": "1018"
    },
    {
+    "start": "18:00",
+    "end": "18:59",
+    "brand": "테일러센츠",
+    "product": "[카루셀리PICK] X 오덴세 센티드 세라믹 액막이 명태 단품 옵션선택 (화이트/블랙)",
+    "price": 23000,
+    "link": "https://item.cjonstyle.com/item/2098530842?channelCode=30002002",
+    "slot_id": "33233",
+    "title": "다시보는 테일러센츠X카루셀리💫 명태/달항아리/반가사유상 외",
+    "pgm": "오늘도 카루셀리PICK",
+    "pgm_cd": "1071",
+    "category": "주방·잡화"
+   },
+   {
+    "start": "19:00",
+    "end": "19:59",
+    "brand": "더리틀스",
+    "product": "더리틀스 람노플유산균 람노서스 CFU 100억 1박스(4개월분)",
+    "price": 108000,
+    "link": "https://item.cjonstyle.com/item/2076963126?channelCode=30002002",
+    "slot_id": "32347",
+    "title": "154만 유튜버 리틀약사의 더리틀스! 영양제 연말특집 최대 할인❤️",
+    "pgm": "브랜디드 라이브쇼",
+    "pgm_cd": "1130",
+    "category": "식품·건강"
+   },
+   {
     "start": "19:00",
     "end": "19:59",
     "brand": "인스파이어 리조트",
@@ -9604,6 +9812,19 @@
   ],
   "2026-12-22": [
    {
+    "start": "09:00",
+    "end": "09:59",
+    "brand": "코모레비 뮤지엄",
+    "product": "[26FW][정상가 139,000원] 2Colors_미들 세미 바이커 부츠 I KM492M",
+    "price": 99000,
+    "link": "https://item.cjonstyle.com/item/2095347937?channelCode=30002002",
+    "slot_id": "32918",
+    "title": "코모레비 뮤지엄 겨울 부츠 특집! 전채널 최저가 보장💕",
+    "pgm": "브랜디드 라이브쇼",
+    "pgm_cd": "1136",
+    "category": "잡화·슈즈"
+   },
+   {
     "start": "10:00",
     "end": "10:59",
     "brand": "다니엘크레뮤",
@@ -9615,6 +9836,19 @@
     "pgm": "라이브쇼",
     "pgm_cd": "0146",
     "category": "여성패션"
+   },
+   {
+    "start": "10:00",
+    "end": "10:59",
+    "brand": "테일러센츠",
+    "product": "[카루셀리PICK] X 오덴세 센티드 세라믹 액막이 명태 단품 옵션선택 (화이트/블랙)",
+    "price": 23000,
+    "link": "https://item.cjonstyle.com/item/2098530842?channelCode=30002002",
+    "slot_id": "33244",
+    "title": "다시보는 테일러센츠X카루셀리💫 명태/달항아리/반가사유상 외",
+    "pgm": "오늘도 카루셀리PICK",
+    "pgm_cd": "1071",
+    "category": "주방·잡화"
    },
    {
     "start": "10:20",
@@ -9643,15 +9877,14 @@
    {
     "start": "12:00",
     "end": "12:59",
-    "brand": "엔퍼센트",
-    "product": "엔퍼센트 5초세척 스텐 가습기",
-    "price": 139000,
-    "link": "https://item.cjonstyle.com/item/2098028585?channelCode=30002002",
+    "brand": "",
+    "product": "5초 세척! 위생적인 엔퍼센트 가습기 공구 최저가 OPEN💗",
+    "price": 0,
+    "link": "https://mlive.cjonstyle.com/m/preview/33166",
     "slot_id": "33166",
     "title": "5초 세척! 위생적인 엔퍼센트 가습기 공구 최저가 OPEN💗",
     "pgm": "써니홈의 리빙 라이프",
-    "pgm_cd": "1064",
-    "category": "가전"
+    "pgm_cd": "1064"
    },
    {
     "start": "18:00",

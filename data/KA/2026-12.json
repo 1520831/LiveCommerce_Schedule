@@ -2,7 +2,7 @@
  "company": "KA",
  "channel": "shoppinglive",
  "month": "2026-12",
- "updated_at": "2026-12-17T07:01:50+09:00",
+ "updated_at": "2026-12-17T12:01:36+09:00",
  "days": {
   "2026-12-01": [
    {
@@ -3753,7 +3753,7 @@
   "2026-12-17": [
    {
     "start": "08:30",
-    "end": "11:30",
+    "end": "09:53",
     "brand": "아이소이",
     "product": "[로즈PDRN] 브라이트닝 세럼 15ml x 3개",
     "price": 84000,
@@ -3765,7 +3765,7 @@
    },
    {
     "start": "08:30",
-    "end": "11:30",
+    "end": "09:51",
     "brand": "마이노멀푸드",
     "product": "[마이노멀]땅콩버터 100%,저당잼 중 2개 골라담기(땅콩버터, 딸기, 블루베리, 초코, 애플시나몬,무화과) / 땅콩버터 스틱",
     "price": 32000,
@@ -3777,7 +3777,7 @@
    },
    {
     "start": "08:30",
-    "end": "11:30",
+    "end": "09:52",
     "brand": "아스토니쉬",
     "product": "[LIVE]아스토니쉬 만능클리너 제로+배스룸 버블 클리너+바닥 클리너 500ml(라벤더/시트러스/펫프래시) 택1",
     "price": 37400,
@@ -3789,7 +3789,7 @@
    },
    {
     "start": "08:30",
-    "end": "10:00",
+    "end": "09:51",
     "brand": "웅진식품",
     "product": "[20+20]더 빅토리아 탄산수/탄산음료 500mlx20펫/350mlx24캔 (총2박스/분리배송)",
     "price": 26900,
@@ -3801,7 +3801,7 @@
    },
    {
     "start": "10:00",
-    "end": "11:30",
+    "end": "11:00",
     "brand": "알품게 삼대인천게장",
     "product": "깐새우장 25마리내외 간편 밥도둑 1+1",
     "price": 71800,
@@ -3813,7 +3813,7 @@
    },
    {
     "start": "10:00",
-    "end": "11:30",
+    "end": "11:00",
     "brand": "피죤공식몰",
     "product": "피죤 건조기용 섬유유연제시트 시그니처 120매+120매증정p",
     "price": 24900,
@@ -3825,7 +3825,7 @@
    },
    {
     "start": "10:00",
-    "end": "13:00",
+    "end": "11:01",
     "brand": "유한킴벌리 직영 스토어",
     "product": "[신상/베베그로우] 2027년 콩양이 에디션 젖병+젖꼭지 2입/6입 세트 외",
     "price": 59000,
@@ -3837,7 +3837,7 @@
    },
    {
     "start": "10:00",
-    "end": "13:00",
+    "end": "11:00",
     "brand": "유한킴벌리 직영 스토어",
     "product": "샘걱정 ZERO! 화이트 제로필 패드 대용량 외 입오버/라이너 모음전",
     "price": 86400,
@@ -3972,7 +3972,7 @@
     "end": "20:30",
     "brand": "설로인",
     "product": "설로인 1++ 숙성한우 선물 성심 세트 800g (1++ 꽃등심+로스등심+채끝+깍둑등심)",
-    "price": 170000,
+    "price": 160000,
     "link": "https://gift.kakao.com/product/12826186?url=product&cId=12826186",
     "slot_id": "62703",
     "pgm": "설로인 12월 크리스마스",
@@ -4000,7 +4000,7 @@
     "link": "https://store.kakao.com/hanatour/products/820414439",
     "slot_id": "62543",
     "pgm": "연말 여행은 청도 vs 연태",
-    "title": "5성호텔 노쇼핑 29만~",
+    "title": "5성호텔 노쇼핑 26만~",
     "category": "여행"
    },
    {
@@ -4032,7 +4032,7 @@
     "end": "22:00",
     "brand": "비지트인뉴욕",
     "product": "1. 프론트 슬릿  카디건(VCAGDE2)",
-    "price": 28900,
+    "price": 69000,
     "link": "https://store.kakao.com/visitinnewyork/products/795146603",
     "slot_id": "62662",
     "pgm": "비지트인뉴욕 FW 특가혜택!",
@@ -4062,18 +4062,6 @@
     "pgm": "라돌프 모공크림 최대 48%",
     "title": "모공 브러쉬 단품 67%",
     "category": "뷰티"
-   },
-   {
-    "start": "22:30",
-    "end": "00:00",
-    "brand": "터치그라운드 스니커즈",
-    "product": "터치그라운드 이지롤링 슬라이드 특허받은 족저근막 아치슬리퍼 뮬 통굽 발편한 여름 여성 남성",
-    "price": 49000,
-    "link": "https://store.kakao.com/touchground/products/774098244",
-    "slot_id": "63054",
-    "pgm": "발에 입는 패딩",
-    "title": "터치그라운드 패딩슈즈",
-    "category": "패션"
    }
   ],
   "2026-12-18": [
@@ -4117,7 +4105,7 @@
     "start": "08:30",
     "end": "10:00",
     "brand": "라이온코리아",
-    "product": "[헬로키티 콜라보] 아이깨끗해x헬로키티 핸드워시 대용량 1.8Lx 3개 + 키티 490ml 공용기 x 1개",
+    "product": "아이깨끗해x헬로키티 핸드워시 대용량 1.8Lx 3개 + 키티 490ml 공용기 x 1개",
     "price": 29900,
     "link": "https://store.kakao.com/lionkorea/products/152404457",
     "slot_id": "62874",
@@ -4184,6 +4172,18 @@
     "pgm": "동국제약 브랜드데이",
     "title": "가습마스크가 ~75% 할인",
     "category": "리빙"
+   },
+   {
+    "start": "10:00",
+    "end": "11:30",
+    "brand": "터치그라운드 스니커즈",
+    "product": "터치그라운드 이지롤링 슬라이드 특허받은 족저근막 아치슬리퍼 뮬 통굽 발편한 여름 여성 남성",
+    "price": 49000,
+    "link": "https://store.kakao.com/touchground/products/774098244",
+    "slot_id": "63107",
+    "pgm": "집에서도 따뜻하게",
+    "title": "터치그라운드 따뜻한 털슬리퍼",
+    "category": "패션"
    },
    {
     "start": "11:30",
@@ -4263,13 +4263,27 @@
     "start": "19:00",
     "end": "22:00",
     "brand": "내일투어",
-    "product": "[부대비용 별도][홍콩] 자유여행 3일 (캐세이퍼시픽 왕복항공권+호텔2박+여행자보험)_기내식+넉넉한 수하물_27년3월예약까지!",
-    "price": 899000,
-    "link": "https://store.kakao.com/naeiltour/products/827613240",
+    "product": "[부대비용 별도][홍콩] 캐세이퍼시픽 왕복항공권+여행자보험+기내식+넉넉한 수하물_27년3월예약까지 *선착순70명 2인이상예약시 호텔1박 무료!",
+    "price": 699000,
+    "link": "https://store.kakao.com/naeiltour/products/827615301",
     "slot_id": "62840",
-    "pgm": "내일투어와 함께하는 홍콩",
-    "title": "항공권/에어텔 단독 특가!",
+    "pgm": "홍콩 항공권/자유여행 특가",
+    "title": "선착순 호텔 1박 무료 혜택",
     "category": "여행"
+   },
+   {
+    "start": "19:00",
+    "end": "22:00",
+    "brand": "폴로 랄프 로렌(의류)",
+    "product": "폴로 랄프 로렌 여성 케이블 니트 슬리퍼 (4color)",
+    "price": 119000,
+    "link": "https://gift.kakao.com/product/14651616?url=product&cId=14651616",
+    "slot_id": "63111",
+    "pgm": "폴로 랄프 로렌 연말선물대전",
+    "title": "겨울 의류/잡화 외",
+    "category": "패션",
+    "rerun": true,
+    "rerun_of": "62399"
    },
    {
     "start": "20:30",
@@ -4340,7 +4354,7 @@
     "link": "https://store.kakao.com/pulmuone/products/706537720",
     "slot_id": "62872",
     "pgm": "세척 가능한 풀무원 스팀쿡",
-    "title": "26년 연말 감사제~50%",
+    "title": "26년 연말 감사제~53%",
     "category": "테크"
    }
   ],
@@ -4442,8 +4456,8 @@
     "category": "식품"
    },
    {
-    "start": "17:00",
-    "end": "18:30",
+    "start": "19:00",
+    "end": "20:30",
     "brand": "여행온여수",
     "product": "[여수 라테라스] 새해 복캉스 패키지!객실 1박+인원추가 무료+온수풀 수영장+윈터빌리지+조식+꽝없는 새해 복주머니+레이트12시",
     "price": 1000000,
@@ -4574,6 +4588,20 @@
     "pgm": "[톡딜]올해 마지막 플로리아",
     "title": "층간소음매트 초특가LIVE",
     "category": "키즈"
+   },
+   {
+    "start": "10:00",
+    "end": "13:00",
+    "brand": "하나투어",
+    "product": "[홋카이도] 자유여행 4일 (인천/부산출발항공+머큐어삿포로,스스키노 위치 호텔+보험)",
+    "price": 699000,
+    "link": "https://store.kakao.com/hanatour/products/820414341",
+    "slot_id": "63106",
+    "pgm": "홋카이도/오키나와 자유여행",
+    "title": "항공+호텔+보험+단독혜택",
+    "category": "여행",
+    "rerun": true,
+    "rerun_of": "62401"
    },
    {
     "start": "11:30",
@@ -4814,7 +4842,7 @@
     "link": "https://store.kakao.com/estherbunny/products/633460286",
     "slot_id": "62715",
     "pgm": "에스더버니리틀",
-    "title": "두근두근 홀리데이룩 특가",
+    "title": "홀리데이룩 카쇼라 단독특가",
     "category": "키즈"
    },
    {
@@ -5041,7 +5069,7 @@
     "start": "08:30",
     "end": "11:30",
     "brand": "드시모네",
-    "product": "[BEST]드시모네 베이비 스텝1 6BOX(6개월분) + 프라임 10일분 + 요거트3팩&보냉백 증정",
+    "product": "[BEST]드시모네 베이비 스텝1 6BOX(6개월분) +(증정)베이비 스텝2 15일분+징크시럽",
     "price": 228000,
     "link": "https://store.kakao.com/desimone/products/162868039",
     "slot_id": "63079",
@@ -5104,7 +5132,7 @@
     "price": 9900,
     "link": "https://store.kakao.com/jelispoon/products/247071360",
     "slot_id": "62630",
-    "pgm": "메리 젤리스마스!",
+    "pgm": "젤리스푼 메리 젤리스마스!",
     "title": "카쇼라 겨울 메가 세일",
     "category": "키즈"
    },
@@ -5137,8 +5165,8 @@
     "end": "22:00",
     "brand": "뚜레쥬르",
     "product": "홀리데이 스트로베리 퀸",
-    "price": 29950,
-    "link": "https://gift.kakao.com/product/14637144?url=product&cId=14637144",
+    "price": 28500,
+    "link": "https://gift.kakao.com/product/14783712?url=product&cId=14783712",
     "slot_id": "61805",
     "pgm": "뚜레쥬르 홀리데이 시즌",
     "title": "케이크 최대 25% OFF",
@@ -5148,9 +5176,9 @@
     "start": "19:00",
     "end": "22:00",
     "brand": "웹투어(주)",
-    "product": "[더그랜드롯데 서울] 룸온리 or 조식 패키지 or 라운지 패키지_주중 레이트 체크아웃 제공 & 피트니스, 수영장 무료",
-    "price": 363000,
-    "link": "https://store.kakao.com/webtour/products/830296873",
+    "product": "[더그랜드롯데 서울] 라이브 한정패키지_룸온니 특가_주중 레이트 체크아웃 제공 & 피트니스, 수영장 무료",
+    "price": 326700,
+    "link": "https://store.kakao.com/webtour/products/830990182",
     "slot_id": "62644",
     "pgm": "더그랜드롯데 서울_단독혜택",
     "title": "소인 무료 & 주중 특전",
@@ -5239,6 +5267,18 @@
     "pgm": "볼륨탈모케어 근본!려 루트젠",
     "title": "스페셜 혜택&선물",
     "category": "뷰티"
+   },
+   {
+    "start": "20:30",
+    "end": "22:00",
+    "brand": "풀무원가전",
+    "product": "스팀쿡 마스터+ 듀얼스팀 오븐 에어프라이어 20L",
+    "price": 349000,
+    "link": "https://store.kakao.com/pulmuone/products/706537720",
+    "slot_id": "63108",
+    "pgm": "풀무원 스팀쿡 X 초톡딜",
+    "title": "카카오페이+2단 찜기 증정",
+    "category": "테크"
    }
   ]
  }
