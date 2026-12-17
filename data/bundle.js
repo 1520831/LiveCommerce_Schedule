@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-17T10:00:11+09:00",
+ "generated_at": "2026-12-17T10:20:23+09:00",
  "today": "2026-12-17",
  "dates": [
   "2026-12-16",
@@ -515,7 +515,7 @@ window.SCHEDULE = {
      ],
      "title": "[현명쇼] 버버리 캐시미어 15만▼ 곧 종료",
      "pgm": "[재방] 현명쇼 (노블레스팀)",
-     "hot": 3
+     "hot": 10
     },
     {
      "start": "08:00",
@@ -534,8 +534,7 @@ window.SCHEDULE = {
       }
      ],
      "title": "보니스팍스 12월 윈터 클리어런스, 1만원대부터❤️",
-     "pgm": "백화점 프리오픈쇼(멀티커머스)",
-     "hot": 8
+     "pgm": "백화점 프리오픈쇼(멀티커머스)"
     },
     {
      "start": "09:00",
@@ -2738,7 +2737,8 @@ window.SCHEDULE = {
      "title": "캐치티니핑🎄크리스마스 전 마지막 찬스! 최초공개! 최대 혜택🎁",
      "pgm": "다겨미네",
      "pgm_cd": "1099",
-     "cast": "influencer"
+     "cast": "influencer",
+     "hot": 2
     },
     {
      "start": "10:00",
@@ -4399,8 +4399,7 @@ window.SCHEDULE = {
      "price": 109900,
      "link": "https://m.gsshop.com/prd/prd.gs?prdid=1133585463",
      "slot_id": "49559",
-     "pgm": "[쏘울] 오늘의 브랜드 선정, 최대 41%할인!",
-     "hot": 4
+     "pgm": "[쏘울] 오늘의 브랜드 선정, 최대 41%할인!"
     },
     {
      "start": "09:00",
@@ -7659,8 +7658,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크",
-     "hot": 10
+     "category": "테크"
     },
     {
      "start": "09:30",
@@ -7909,7 +7907,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "뷰티"
+     "category": "뷰티",
+     "hot": 6
     },
     {
      "start": "10:00",
@@ -7967,7 +7966,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크"
+     "category": "테크",
+     "hot": 5
     },
     {
      "start": "10:00",
@@ -8393,7 +8393,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "키즈"
+     "category": "키즈",
+     "hot": 3
     },
     {
      "start": "10:00",
@@ -8425,7 +8426,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크"
+     "category": "테크",
+     "hot": 1
     },
     {
      "start": "10:00",
@@ -22562,7 +22564,7 @@ window.SCHEDULE = {
      "pgm": "설탕 걱정없는 마이노멀",
      "title": "저당 잼&드레싱 외 골라담기",
      "category": "식품",
-     "hot": 2
+     "hot": 9
     },
     {
      "start": "08:30",
@@ -22574,8 +22576,7 @@ window.SCHEDULE = {
      "slot_id": "62698",
      "pgm": "겨울철 집청소도 아스토니쉬",
      "title": "연말 결산 베스트 조합 추천",
-     "category": "리빙",
-     "hot": 7
+     "category": "리빙"
     },
     {
      "start": "08:30",
@@ -22588,7 +22589,7 @@ window.SCHEDULE = {
      "pgm": "웅진식품 2026 BEST",
      "title": "올해의 신상음료 어워즈",
      "category": "식품",
-     "hot": 1
+     "hot": 4
     },
     {
      "start": "10:00",
@@ -24052,8 +24053,8 @@ window.SCHEDULE = {
    "2026-12-16",
    "2026-12-17"
   ],
-  "matched": 11,
-  "unmatched": 9
+  "matched": 12,
+  "unmatched": 8
  },
  "fixed": {
   "rows": [
