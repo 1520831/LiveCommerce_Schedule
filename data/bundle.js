@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-17T08:40:12+09:00",
+ "generated_at": "2026-12-17T09:00:10+09:00",
  "today": "2026-12-17",
  "dates": [
   "2026-12-16",
@@ -496,7 +496,7 @@ window.SCHEDULE = {
      ],
      "title": "[투명쇼] 막스마라 무스너클 FW패딩 특별가",
      "pgm": "[재방] 투명쇼 (패션잡화)",
-     "hot": 5
+     "hot": 9
     },
     {
      "start": "07:00",
@@ -536,7 +536,7 @@ window.SCHEDULE = {
      ],
      "title": "보니스팍스 12월 윈터 클리어런스, 1만원대부터❤️",
      "pgm": "백화점 프리오픈쇼(멀티커머스)",
-     "hot": 6
+     "hot": 4
     },
     {
      "start": "09:00",
@@ -2675,7 +2675,7 @@ window.SCHEDULE = {
      "pgm_cd": "1109",
      "category": "여성패션",
      "cast": "influencer",
-     "hot": 9
+     "hot": 7
     },
     {
      "start": "09:00",
@@ -4402,7 +4402,7 @@ window.SCHEDULE = {
      "link": "https://m.gsshop.com/prd/prd.gs?prdid=1133585463",
      "slot_id": "49559",
      "pgm": "[쏘울] 오늘의 브랜드 선정, 최대 41%할인!",
-     "hot": 2
+     "hot": 3
     },
     {
      "start": "09:00",
@@ -7623,8 +7623,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크",
-     "hot": 7
+     "category": "테크"
     },
     {
      "start": "08:00",
@@ -22563,7 +22562,8 @@ window.SCHEDULE = {
      "slot_id": "62635",
      "pgm": "설탕 걱정없는 마이노멀",
      "title": "저당 잼&드레싱 외 골라담기",
-     "category": "식품"
+     "category": "식품",
+     "hot": 5
     },
     {
      "start": "08:30",
@@ -22575,7 +22575,8 @@ window.SCHEDULE = {
      "slot_id": "62698",
      "pgm": "겨울철 집청소도 아스토니쉬",
      "title": "연말 결산 베스트 조합 추천",
-     "category": "리빙"
+     "category": "리빙",
+     "hot": 10
     },
     {
      "start": "08:30",
@@ -22588,7 +22589,7 @@ window.SCHEDULE = {
      "pgm": "웅진식품 2026 BEST",
      "title": "올해의 신상음료 어워즈",
      "category": "식품",
-     "hot": 10
+     "hot": 2
     },
     {
      "start": "10:00",
@@ -24052,8 +24053,8 @@ window.SCHEDULE = {
    "2026-12-16",
    "2026-12-17"
   ],
-  "matched": 11,
-  "unmatched": 9
+  "matched": 12,
+  "unmatched": 8
  },
  "fixed": {
   "rows": [
