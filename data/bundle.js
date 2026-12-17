@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-17T09:20:13+09:00",
+ "generated_at": "2026-12-17T09:40:10+09:00",
  "today": "2026-12-17",
  "dates": [
   "2026-12-16",
@@ -535,7 +535,7 @@ window.SCHEDULE = {
      ],
      "title": "보니스팍스 12월 윈터 클리어런스, 1만원대부터❤️",
      "pgm": "백화점 프리오픈쇼(멀티커머스)",
-     "hot": 6
+     "hot": 7
     },
     {
      "start": "09:00",
@@ -2673,8 +2673,7 @@ window.SCHEDULE = {
      "pgm": "잇솔지",
      "pgm_cd": "1109",
      "category": "여성패션",
-     "cast": "influencer",
-     "hot": 10
+     "cast": "influencer"
     },
     {
      "start": "09:00",
@@ -4401,7 +4400,7 @@ window.SCHEDULE = {
      "link": "https://m.gsshop.com/prd/prd.gs?prdid=1133585463",
      "slot_id": "49559",
      "pgm": "[쏘울] 오늘의 브랜드 선정, 최대 41%할인!",
-     "hot": 3
+     "hot": 4
     },
     {
      "start": "09:00",
@@ -7660,7 +7659,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크"
+     "category": "테크",
+     "hot": 10
     },
     {
      "start": "09:30",
@@ -22562,7 +22562,7 @@ window.SCHEDULE = {
      "pgm": "설탕 걱정없는 마이노멀",
      "title": "저당 잼&드레싱 외 골라담기",
      "category": "식품",
-     "hot": 4
+     "hot": 3
     },
     {
      "start": "08:30",
@@ -22575,7 +22575,7 @@ window.SCHEDULE = {
      "pgm": "겨울철 집청소도 아스토니쉬",
      "title": "연말 결산 베스트 조합 추천",
      "category": "리빙",
-     "hot": 9
+     "hot": 8
     },
     {
      "start": "08:30",
