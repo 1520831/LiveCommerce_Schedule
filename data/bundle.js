@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-17T10:20:23+09:00",
+ "generated_at": "2026-12-17T10:40:12+09:00",
  "today": "2026-12-17",
  "dates": [
   "2026-12-16",
@@ -514,8 +514,7 @@ window.SCHEDULE = {
       }
      ],
      "title": "[현명쇼] 버버리 캐시미어 15만▼ 곧 종료",
-     "pgm": "[재방] 현명쇼 (노블레스팀)",
-     "hot": 10
+     "pgm": "[재방] 현명쇼 (노블레스팀)"
     },
     {
      "start": "08:00",
@@ -2777,7 +2776,8 @@ window.SCHEDULE = {
      "title": "명품 아우터 연말 SALE 20만 원대~ 막스마라&몽클레르&에르노",
      "pgm": "스타일 나래이션",
      "pgm_cd": "1116",
-     "category": "여성패션"
+     "category": "여성패션",
+     "hot": 3
     },
     {
      "start": "11:00",
@@ -7854,7 +7854,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "뷰티"
+     "category": "뷰티",
+     "hot": 10
     },
     {
      "start": "10:00",
@@ -7908,7 +7909,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "뷰티",
-     "hot": 6
+     "hot": 5
     },
     {
      "start": "10:00",
@@ -7967,7 +7968,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 5
+     "hot": 6
     },
     {
      "start": "10:00",
@@ -8191,7 +8192,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "라이프"
+     "category": "라이프",
+     "hot": 9
     },
     {
      "start": "10:00",
@@ -8394,7 +8396,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "키즈",
-     "hot": 3
+     "hot": 4
     },
     {
      "start": "10:00",
@@ -22563,8 +22565,7 @@ window.SCHEDULE = {
      "slot_id": "62635",
      "pgm": "설탕 걱정없는 마이노멀",
      "title": "저당 잼&드레싱 외 골라담기",
-     "category": "식품",
-     "hot": 9
+     "category": "식품"
     },
     {
      "start": "08:30",
@@ -22589,7 +22590,7 @@ window.SCHEDULE = {
      "pgm": "웅진식품 2026 BEST",
      "title": "올해의 신상음료 어워즈",
      "category": "식품",
-     "hot": 4
+     "hot": 7
     },
     {
      "start": "10:00",
@@ -24053,8 +24054,8 @@ window.SCHEDULE = {
    "2026-12-16",
    "2026-12-17"
   ],
-  "matched": 12,
-  "unmatched": 8
+  "matched": 13,
+  "unmatched": 7
  },
  "fixed": {
   "rows": [
