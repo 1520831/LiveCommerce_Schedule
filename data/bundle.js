@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-18T11:20:10+09:00",
+ "generated_at": "2026-12-18T11:40:19+09:00",
  "today": "2026-12-18",
  "dates": [
   "2026-12-17",
@@ -8134,7 +8134,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 3
+     "hot": 4
     },
     {
      "start": "10:00",
@@ -9052,7 +9052,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 4
+     "hot": 2
     },
     {
      "start": "11:00",
@@ -23975,7 +23975,7 @@ window.SCHEDULE = {
      "pgm": "[앵콜] 🎅삼성TV 단독 라이브🎁",
      "rerun": true,
      "category": "가전",
-     "hot": 8
+     "hot": 6
     },
     {
      "start": "11:00",
@@ -25195,7 +25195,7 @@ window.SCHEDULE = {
      "pgm": "유러피안 맛 폰타나 특가",
      "title": "홀리데이 컵 스푼 공개",
      "category": "식품",
-     "hot": 6
+     "hot": 7
     },
     {
      "start": "08:30",
@@ -25268,7 +25268,7 @@ window.SCHEDULE = {
      "pgm": "하기스 연말 결산 빅세일!",
      "title": "네이처/밤부/맥스드라이 외",
      "category": "키즈",
-     "hot": 2
+     "hot": 3
     },
     {
      "start": "10:00",
