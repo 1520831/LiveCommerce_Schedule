@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-18T10:40:08+09:00",
+ "generated_at": "2026-12-18T11:00:17+09:00",
  "today": "2026-12-18",
  "dates": [
   "2026-12-17",
@@ -555,7 +555,7 @@ window.SCHEDULE = {
      ],
      "title": "[투명쇼] 막스마라 최신상 특집전",
      "pgm": "투명쇼 (패션잡화)",
-     "hot": 9
+     "hot": 8
     },
     {
      "start": "11:00",
@@ -2745,7 +2745,8 @@ window.SCHEDULE = {
      "title": "맘만하니🌈크리스마스 선물은 창의력 쑥쑥 벨베이비🎄",
      "pgm": "맘만하니",
      "pgm_cd": "1100",
-     "category": "서비스·렌탈"
+     "category": "서비스·렌탈",
+     "hot": 9
     },
     {
      "start": "10:00",
@@ -8083,8 +8084,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크",
-     "hot": 10
+     "category": "테크"
     },
     {
      "start": "09:55",
@@ -25218,8 +25218,7 @@ window.SCHEDULE = {
      "slot_id": "62874",
      "pgm": "아이깨끗해x헬로키티 핸드워시",
      "title": "대용량 외 생필품 초특가",
-     "category": "리빙",
-     "hot": 8
+     "category": "리빙"
     },
     {
      "start": "10:00",
@@ -25231,7 +25230,8 @@ window.SCHEDULE = {
      "slot_id": "61979",
      "pgm": "농협안심한우 1++ 불고기",
      "title": "홈파티 인기 소고기 모음전",
-     "category": "식품"
+     "category": "식품",
+     "hot": 10
     },
     {
      "start": "10:00",
