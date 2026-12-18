@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-18T11:40:19+09:00",
+ "generated_at": "2026-12-18T12:00:11+09:00",
  "today": "2026-12-18",
  "dates": [
   "2026-12-17",
@@ -496,7 +496,7 @@ window.SCHEDULE = {
      ],
      "title": "[노블리타] 12월 연말 선물 사상 최저가도전 특집전",
      "pgm": "[재방] 노블리타 (노블레스)",
-     "hot": 5
+     "hot": 6
     },
     {
      "start": "08:00",
@@ -23975,7 +23975,7 @@ window.SCHEDULE = {
      "pgm": "[앵콜] 🎅삼성TV 단독 라이브🎁",
      "rerun": true,
      "category": "가전",
-     "hot": 6
+     "hot": 5
     },
     {
      "start": "11:00",
