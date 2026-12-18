@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-18T09:40:11+09:00",
+ "generated_at": "2026-12-18T10:00:08+09:00",
  "today": "2026-12-18",
  "dates": [
   "2026-12-17",
@@ -517,7 +517,7 @@ window.SCHEDULE = {
      ],
      "title": "김포현대아울렛 베네통💙 UP TO 87%▼",
      "pgm": "백화점 프리오픈쇼(멀티커머스)",
-     "hot": 8
+     "hot": 9
     },
     {
      "start": "09:00",
@@ -537,7 +537,7 @@ window.SCHEDULE = {
      ],
      "title": "아디다스공식 2026 마지막 방송🔥",
      "pgm": "백화점 프리오픈쇼(멀티커머스)",
-     "hot": 4
+     "hot": 3
     },
     {
      "start": "10:00",
@@ -2734,7 +2734,7 @@ window.SCHEDULE = {
      "pgm": "라이브쇼",
      "pgm_cd": "0146",
      "category": "잡화·슈즈",
-     "hot": 10
+     "hot": 8
     },
     {
      "start": "10:00",
@@ -8037,7 +8037,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 9
+     "hot": 10
     },
     {
      "start": "09:30",
@@ -25221,7 +25221,7 @@ window.SCHEDULE = {
      "pgm": "아이깨끗해x헬로키티 핸드워시",
      "title": "대용량 외 생필품 초특가",
      "category": "리빙",
-     "hot": 3
+     "hot": 4
     },
     {
      "start": "10:00",
