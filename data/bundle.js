@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-18T14:00:09+09:00",
+ "generated_at": "2026-12-18T14:20:08+09:00",
  "today": "2026-12-18",
  "dates": [
   "2026-12-17",
@@ -496,7 +496,7 @@ window.SCHEDULE = {
      ],
      "title": "[노블리타] 12월 연말 선물 사상 최저가도전 특집전",
      "pgm": "[재방] 노블리타 (노블레스)",
-     "hot": 6
+     "hot": 7
     },
     {
      "start": "08:00",
@@ -8584,7 +8584,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 4
+     "hot": 5
     },
     {
      "start": "10:00",
@@ -10229,8 +10229,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크",
-     "hot": 10
+     "category": "테크"
     },
     {
      "start": "12:00",
@@ -10433,7 +10432,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 8
+     "hot": 9
     },
     {
      "start": "13:00",
@@ -10667,7 +10666,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크"
+     "category": "테크",
+     "hot": 4
     },
     {
      "start": "14:20",
@@ -26154,7 +26154,7 @@ window.SCHEDULE = {
      "pgm": "[앵콜] 🎅삼성TV 단독 라이브🎁",
      "rerun": true,
      "category": "가전",
-     "hot": 5
+     "hot": 6
     },
     {
      "start": "11:00",
@@ -27374,7 +27374,7 @@ window.SCHEDULE = {
      "pgm": "유러피안 맛 폰타나 특가",
      "title": "홀리데이 컵 스푼 공개",
      "category": "식품",
-     "hot": 7
+     "hot": 8
     },
     {
      "start": "08:30",
@@ -27423,7 +27423,7 @@ window.SCHEDULE = {
      "pgm": "역대급 귀여움! 키티맥세이프",
      "title": "키티 카메라 단독에디션",
      "category": "테크",
-     "hot": 9
+     "hot": 10
     },
     {
      "start": "10:00",
