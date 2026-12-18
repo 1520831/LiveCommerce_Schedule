@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-18T08:40:07+09:00",
+ "generated_at": "2026-12-18T09:00:10+09:00",
  "today": "2026-12-18",
  "dates": [
   "2026-12-17",
@@ -477,7 +477,7 @@ window.SCHEDULE = {
      ],
      "title": "[투명쇼] 톰브라운 가디건 월 2만원대",
      "pgm": "[재방] 투명쇼 (패션잡화)",
-     "hot": 2
+     "hot": 3
     },
     {
      "start": "07:00",
@@ -2706,7 +2706,8 @@ window.SCHEDULE = {
      "title": "다시보는 인기 사이즈 극소량 확보! 피레넥스&봄부지에 역대 최저가",
      "pgm": "그루의 비밀 옷장",
      "pgm_cd": "1140",
-     "category": "스포츠·아웃도어"
+     "category": "스포츠·아웃도어",
+     "hot": 10
     },
     {
      "start": "09:00",
@@ -4420,7 +4421,7 @@ window.SCHEDULE = {
      "link": "https://m.gsshop.com/prd/prd.gs?prdid=1133585463",
      "slot_id": "49586",
      "pgm": "[쏘울] 오늘의 브랜드 선정, 최대 41%할인!",
-     "hot": 3
+     "hot": 4
     },
     {
      "start": "08:00",
@@ -4441,7 +4442,7 @@ window.SCHEDULE = {
      "link": "https://m.gsshop.com/prd/prd.gs?prdid=1138635456",
      "slot_id": "49588",
      "pgm": "[로보] 리얼가죽 인기라인 12개월 무이자+10만원할인",
-     "hot": 6
+     "hot": 9
     },
     {
      "start": "09:00",
@@ -8035,8 +8036,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크",
-     "hot": 8
+     "category": "테크"
     },
     {
      "start": "09:30",
@@ -25181,7 +25181,8 @@ window.SCHEDULE = {
      "slot_id": "62636",
      "pgm": "종근당건강 X 카쇼라위크",
      "title": "최대 7%+5%+7%추가할인",
-     "category": "식품"
+     "category": "식품",
+     "hot": 7
     },
     {
      "start": "08:30",
@@ -25194,7 +25195,7 @@ window.SCHEDULE = {
      "pgm": "유러피안 맛 폰타나 특가",
      "title": "홀리데이 컵 스푼 공개",
      "category": "식품",
-     "hot": 4
+     "hot": 2
     },
     {
      "start": "08:30",
@@ -25218,7 +25219,8 @@ window.SCHEDULE = {
      "slot_id": "62874",
      "pgm": "아이깨끗해x헬로키티 핸드워시",
      "title": "대용량 외 생필품 초특가",
-     "category": "리빙"
+     "category": "리빙",
+     "hot": 6
     },
     {
      "start": "10:00",
@@ -26698,8 +26700,8 @@ window.SCHEDULE = {
    "2026-12-17",
    "2026-12-18"
   ],
-  "matched": 13,
-  "unmatched": 6
+  "matched": 15,
+  "unmatched": 4
  },
  "fixed": {
   "rows": [
