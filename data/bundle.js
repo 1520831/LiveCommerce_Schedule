@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-18T10:00:08+09:00",
+ "generated_at": "2026-12-18T10:20:09+09:00",
  "today": "2026-12-18",
  "dates": [
   "2026-12-17",
@@ -477,7 +477,7 @@ window.SCHEDULE = {
      ],
      "title": "[투명쇼] 톰브라운 가디건 월 2만원대",
      "pgm": "[재방] 투명쇼 (패션잡화)",
-     "hot": 5
+     "hot": 10
     },
     {
      "start": "07:00",
@@ -497,7 +497,7 @@ window.SCHEDULE = {
      ],
      "title": "[노블리타] 12월 연말 선물 사상 최저가도전 특집전",
      "pgm": "[재방] 노블리타 (노블레스)",
-     "hot": 1
+     "hot": 2
     },
     {
      "start": "08:00",
@@ -516,8 +516,7 @@ window.SCHEDULE = {
       }
      ],
      "title": "김포현대아울렛 베네통💙 UP TO 87%▼",
-     "pgm": "백화점 프리오픈쇼(멀티커머스)",
-     "hot": 9
+     "pgm": "백화점 프리오픈쇼(멀티커머스)"
     },
     {
      "start": "09:00",
@@ -537,7 +536,7 @@ window.SCHEDULE = {
      ],
      "title": "아디다스공식 2026 마지막 방송🔥",
      "pgm": "백화점 프리오픈쇼(멀티커머스)",
-     "hot": 3
+     "hot": 7
     },
     {
      "start": "10:00",
@@ -2733,8 +2732,7 @@ window.SCHEDULE = {
      "title": "다시보는 프라이 신상 레이스업 워커부츠/울캐시100 머플러 가격 인하🤎",
      "pgm": "라이브쇼",
      "pgm_cd": "0146",
-     "category": "잡화·슈즈",
-     "hot": 8
+     "category": "잡화·슈즈"
     },
     {
      "start": "10:00",
@@ -4421,8 +4419,7 @@ window.SCHEDULE = {
      "price": 109900,
      "link": "https://m.gsshop.com/prd/prd.gs?prdid=1133585463",
      "slot_id": "49586",
-     "pgm": "[쏘울] 오늘의 브랜드 선정, 최대 41%할인!",
-     "hot": 7
+     "pgm": "[쏘울] 오늘의 브랜드 선정, 최대 41%할인!"
     },
     {
      "start": "08:00",
@@ -8036,8 +8033,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크",
-     "hot": 10
+     "category": "테크"
     },
     {
      "start": "09:30",
@@ -8087,7 +8083,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크"
+     "category": "테크",
+     "hot": 9
     },
     {
      "start": "09:55",
@@ -8137,7 +8134,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크"
+     "category": "테크",
+     "hot": 5
     },
     {
      "start": "10:00",
@@ -8353,7 +8351,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "푸드"
+     "category": "푸드",
+     "hot": 1
     },
     {
      "start": "10:00",
@@ -25182,8 +25181,7 @@ window.SCHEDULE = {
      "slot_id": "62636",
      "pgm": "종근당건강 X 카쇼라위크",
      "title": "최대 7%+5%+7%추가할인",
-     "category": "식품",
-     "hot": 6
+     "category": "식품"
     },
     {
      "start": "08:30",
@@ -25196,7 +25194,7 @@ window.SCHEDULE = {
      "pgm": "유러피안 맛 폰타나 특가",
      "title": "홀리데이 컵 스푼 공개",
      "category": "식품",
-     "hot": 2
+     "hot": 3
     },
     {
      "start": "08:30",
@@ -25221,7 +25219,7 @@ window.SCHEDULE = {
      "pgm": "아이깨끗해x헬로키티 핸드워시",
      "title": "대용량 외 생필품 초특가",
      "category": "리빙",
-     "hot": 4
+     "hot": 8
     },
     {
      "start": "10:00",
@@ -25269,7 +25267,8 @@ window.SCHEDULE = {
      "slot_id": "62701",
      "pgm": "하기스 연말 결산 빅세일!",
      "title": "네이처/밤부/맥스드라이 외",
-     "category": "키즈"
+     "category": "키즈",
+     "hot": 4
     },
     {
      "start": "10:00",
@@ -26701,8 +26700,8 @@ window.SCHEDULE = {
    "2026-12-17",
    "2026-12-18"
   ],
-  "matched": 16,
-  "unmatched": 3
+  "matched": 15,
+  "unmatched": 4
  },
  "fixed": {
   "rows": [
