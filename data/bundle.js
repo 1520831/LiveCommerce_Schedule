@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-18T13:20:10+09:00",
+ "generated_at": "2026-12-18T13:40:11+09:00",
  "today": "2026-12-18",
  "dates": [
   "2026-12-17",
@@ -534,8 +534,7 @@ window.SCHEDULE = {
       }
      ],
      "title": "아디다스공식 2026 마지막 방송🔥",
-     "pgm": "백화점 프리오픈쇼(멀티커머스)",
-     "hot": 10
+     "pgm": "백화점 프리오픈쇼(멀티커머스)"
     },
     {
      "start": "10:00",
@@ -10231,7 +10230,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 9
+     "hot": 10
     },
     {
      "start": "12:00",
@@ -10433,7 +10432,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크"
+     "category": "테크",
+     "hot": 8
     },
     {
      "start": "13:00",
@@ -27423,7 +27423,7 @@ window.SCHEDULE = {
      "pgm": "역대급 귀여움! 키티맥세이프",
      "title": "키티 카메라 단독에디션",
      "category": "테크",
-     "hot": 8
+     "hot": 9
     },
     {
      "start": "10:00",
