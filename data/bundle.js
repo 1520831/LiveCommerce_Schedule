@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-18T14:20:08+09:00",
+ "generated_at": "2026-12-18T14:40:20+09:00",
  "today": "2026-12-18",
  "dates": [
   "2026-12-17",
@@ -8801,7 +8801,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "푸드",
-     "hot": 1
+     "hot": 2
     },
     {
      "start": "10:00",
@@ -9529,7 +9529,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 2
+     "hot": 3
     },
     {
      "start": "11:00",
@@ -10667,7 +10667,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 4
+     "hot": 1
     },
     {
      "start": "14:20",
@@ -27448,7 +27448,7 @@ window.SCHEDULE = {
      "pgm": "하기스 연말 결산 빅세일!",
      "title": "네이처/밤부/맥스드라이 외",
      "category": "키즈",
-     "hot": 3
+     "hot": 4
     },
     {
      "start": "10:00",
