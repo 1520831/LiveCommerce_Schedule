@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-18T11:00:17+09:00",
+ "generated_at": "2026-12-18T11:20:10+09:00",
  "today": "2026-12-18",
  "dates": [
   "2026-12-17",
@@ -496,7 +496,7 @@ window.SCHEDULE = {
      ],
      "title": "[노블리타] 12월 연말 선물 사상 최저가도전 특집전",
      "pgm": "[재방] 노블리타 (노블레스)",
-     "hot": 4
+     "hot": 5
     },
     {
      "start": "08:00",
@@ -535,7 +535,7 @@ window.SCHEDULE = {
      ],
      "title": "아디다스공식 2026 마지막 방송🔥",
      "pgm": "백화점 프리오픈쇼(멀티커머스)",
-     "hot": 7
+     "hot": 9
     },
     {
      "start": "10:00",
@@ -555,7 +555,7 @@ window.SCHEDULE = {
      ],
      "title": "[투명쇼] 막스마라 최신상 특집전",
      "pgm": "투명쇼 (패션잡화)",
-     "hot": 8
+     "hot": 10
     },
     {
      "start": "11:00",
@@ -2745,8 +2745,7 @@ window.SCHEDULE = {
      "title": "맘만하니🌈크리스마스 선물은 창의력 쑥쑥 벨베이비🎄",
      "pgm": "맘만하니",
      "pgm_cd": "1100",
-     "category": "서비스·렌탈",
-     "hot": 9
+     "category": "서비스·렌탈"
     },
     {
      "start": "10:00",
@@ -9052,7 +9051,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크"
+     "category": "테크",
+     "hot": 4
     },
     {
      "start": "11:00",
@@ -23974,7 +23974,8 @@ window.SCHEDULE = {
      "slot_id": "261178",
      "pgm": "[앵콜] 🎅삼성TV 단독 라이브🎁",
      "rerun": true,
-     "category": "가전"
+     "category": "가전",
+     "hot": 8
     },
     {
      "start": "11:00",
@@ -25194,7 +25195,7 @@ window.SCHEDULE = {
      "pgm": "유러피안 맛 폰타나 특가",
      "title": "홀리데이 컵 스푼 공개",
      "category": "식품",
-     "hot": 5
+     "hot": 6
     },
     {
      "start": "08:30",
@@ -25230,8 +25231,7 @@ window.SCHEDULE = {
      "slot_id": "61979",
      "pgm": "농협안심한우 1++ 불고기",
      "title": "홈파티 인기 소고기 모음전",
-     "category": "식품",
-     "hot": 10
+     "category": "식품"
     },
     {
      "start": "10:00",
