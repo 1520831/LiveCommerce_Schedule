@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-18T09:00:10+09:00",
+ "generated_at": "2026-12-18T09:20:08+09:00",
  "today": "2026-12-18",
  "dates": [
   "2026-12-17",
@@ -517,7 +517,7 @@ window.SCHEDULE = {
      ],
      "title": "김포현대아울렛 베네통💙 UP TO 87%▼",
      "pgm": "백화점 프리오픈쇼(멀티커머스)",
-     "hot": 5
+     "hot": 6
     },
     {
      "start": "09:00",
@@ -536,7 +536,8 @@ window.SCHEDULE = {
       }
      ],
      "title": "아디다스공식 2026 마지막 방송🔥",
-     "pgm": "백화점 프리오픈쇼(멀티커머스)"
+     "pgm": "백화점 프리오픈쇼(멀티커머스)",
+     "hot": 8
     },
     {
      "start": "10:00",
@@ -2706,8 +2707,7 @@ window.SCHEDULE = {
      "title": "다시보는 인기 사이즈 극소량 확보! 피레넥스&봄부지에 역대 최저가",
      "pgm": "그루의 비밀 옷장",
      "pgm_cd": "1140",
-     "category": "스포츠·아웃도어",
-     "hot": 10
+     "category": "스포츠·아웃도어"
     },
     {
      "start": "09:00",
@@ -4421,7 +4421,7 @@ window.SCHEDULE = {
      "link": "https://m.gsshop.com/prd/prd.gs?prdid=1133585463",
      "slot_id": "49586",
      "pgm": "[쏘울] 오늘의 브랜드 선정, 최대 41%할인!",
-     "hot": 4
+     "hot": 5
     },
     {
      "start": "08:00",
@@ -4441,8 +4441,7 @@ window.SCHEDULE = {
      "price": 1090000,
      "link": "https://m.gsshop.com/prd/prd.gs?prdid=1138635456",
      "slot_id": "49588",
-     "pgm": "[로보] 리얼가죽 인기라인 12개월 무이자+10만원할인",
-     "hot": 9
+     "pgm": "[로보] 리얼가죽 인기라인 12개월 무이자+10만원할인"
     },
     {
      "start": "09:00",
@@ -8036,7 +8035,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크"
+     "category": "테크",
+     "hot": 10
     },
     {
      "start": "09:30",
@@ -25220,7 +25220,7 @@ window.SCHEDULE = {
      "pgm": "아이깨끗해x헬로키티 핸드워시",
      "title": "대용량 외 생필품 초특가",
      "category": "리빙",
-     "hot": 6
+     "hot": 4
     },
     {
      "start": "10:00",
