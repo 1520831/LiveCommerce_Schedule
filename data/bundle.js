@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-21T08:23:27+09:00",
+ "generated_at": "2026-12-21T08:40:11+09:00",
  "today": "2026-12-21",
  "dates": [
   "2026-12-20",
@@ -5960,8 +5960,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크",
-     "hot": 7
+     "category": "테크"
     },
     {
      "start": "00:00",
@@ -6393,7 +6392,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 5
+     "hot": 8
     },
     {
      "start": "08:00",
@@ -6433,7 +6432,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크"
+     "category": "테크",
+     "hot": 7
     },
     {
      "start": "09:00",
@@ -20559,7 +20559,8 @@ window.SCHEDULE = {
      "slot_id": "62378",
      "pgm": "우리가 믿는 물 제주 삼다수",
      "title": "한정판 굿즈 추첨 이벤트",
-     "category": "식품"
+     "category": "식품",
+     "hot": 5
     },
     {
      "start": "08:30",
@@ -20583,7 +20584,8 @@ window.SCHEDULE = {
      "slot_id": "62800",
      "pgm": "홍진경PICK! 곡물도감",
      "title": "신제품 첫공개 특가 라이브!",
-     "category": "식품"
+     "category": "식품",
+     "hot": 3
     },
     {
      "start": "08:30",
@@ -21682,8 +21684,8 @@ window.SCHEDULE = {
    "2026-12-20",
    "2026-12-21"
   ],
-  "matched": 11,
-  "unmatched": 9
+  "matched": 13,
+  "unmatched": 7
  },
  "fixed": {
   "rows": [
