@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-21T08:22:18+09:00",
+ "generated_at": "2026-12-21T08:23:27+09:00",
  "today": "2026-12-21",
  "dates": [
   "2026-12-20",
@@ -6393,7 +6393,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 6
+     "hot": 5
     },
     {
      "start": "08:00",
