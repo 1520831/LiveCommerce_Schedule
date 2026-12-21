@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-21T20:00:10+09:00",
+ "generated_at": "2026-12-21T21:00:09+09:00",
  "today": "2026-12-21",
  "dates": [
   "2026-12-20",
@@ -2340,7 +2340,7 @@ window.SCHEDULE = {
      "pgm_cd": "1053",
      "category": "뷰티",
      "cast": "influencer",
-     "hot": 3
+     "hot": 5
     },
     {
      "start": "11:00",
@@ -7586,7 +7586,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 6
+     "hot": 8
     },
     {
      "start": "11:00",
@@ -8992,8 +8992,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크",
-     "hot": 10
+     "category": "테크"
     },
     {
      "start": "14:00",
@@ -9399,8 +9398,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크",
-     "hot": 9
+     "category": "테크"
     },
     {
      "start": "16:00",
@@ -10792,7 +10790,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 2
+     "hot": 3
     },
     {
      "start": "19:00",
@@ -10973,7 +10971,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "라이프",
-     "hot": 8
+     "hot": 10
     },
     {
      "start": "19:00",
@@ -10994,7 +10992,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 5
+     "hot": 7
     },
     {
      "start": "19:00",
@@ -11540,7 +11538,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "뷰티"
+     "category": "뷰티",
+     "hot": 9
     },
     {
      "start": "20:00",
@@ -11902,7 +11901,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "푸드"
+     "category": "푸드",
+     "hot": 4
     },
     {
      "start": "20:00",
@@ -12237,7 +12237,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "라이프"
+     "category": "라이프",
+     "hot": 2
     },
     {
      "start": "20:00",
@@ -25175,8 +25176,8 @@ window.SCHEDULE = {
    "2026-12-20",
    "2026-12-21"
   ],
-  "matched": 15,
-  "unmatched": 5
+  "matched": 16,
+  "unmatched": 4
  },
  "fixed": {
   "rows": [
