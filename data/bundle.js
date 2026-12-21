@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-21T10:20:15+09:00",
+ "generated_at": "2026-12-21T10:40:11+09:00",
  "today": "2026-12-21",
  "dates": [
   "2026-12-20",
@@ -1906,7 +1906,7 @@ window.SCHEDULE = {
      "pgm": "맘만하니",
      "pgm_cd": "0099",
      "category": "잡화·슈즈",
-     "hot": 10
+     "hot": 6
     },
     {
      "start": "10:00",
@@ -6000,8 +6000,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크",
-     "hot": 9
+     "category": "테크"
     },
     {
      "start": "01:10",
@@ -6714,7 +6713,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "키즈",
-     "hot": 5
+     "hot": 4
     },
     {
      "start": "10:00",
@@ -6841,7 +6840,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "푸드",
-     "hot": 4
+     "hot": 3
     },
     {
      "start": "10:00",
@@ -7573,7 +7572,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "푸드"
+     "category": "푸드",
+     "hot": 8
     },
     {
      "start": "10:00",
@@ -20562,7 +20562,7 @@ window.SCHEDULE = {
      "pgm": "우리가 믿는 물 제주 삼다수",
      "title": "한정판 굿즈 추첨 이벤트",
      "category": "식품",
-     "hot": 6
+     "hot": 9
     },
     {
      "start": "08:30",
@@ -20587,7 +20587,7 @@ window.SCHEDULE = {
      "pgm": "홍진경PICK! 곡물도감",
      "title": "신제품 첫공개 특가 라이브!",
      "category": "식품",
-     "hot": 3
+     "hot": 5
     },
     {
      "start": "08:30",
