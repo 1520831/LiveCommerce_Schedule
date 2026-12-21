@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-21T22:00:11+09:00",
+ "generated_at": "2026-12-21T23:00:09+09:00",
  "today": "2026-12-21",
  "dates": [
   "2026-12-20",
@@ -705,7 +705,7 @@ window.SCHEDULE = {
      ],
      "title": "[현명쇼] 버버리 신상 패딩 50만▼ 전상품 무60",
      "pgm": "현명쇼(노블레스)",
-     "hot": 8
+     "hot": 7
     },
     {
      "start": "22:00",
@@ -2341,7 +2341,7 @@ window.SCHEDULE = {
      "pgm_cd": "1053",
      "category": "뷰티",
      "cast": "influencer",
-     "hot": 5
+     "hot": 4
     },
     {
      "start": "11:00",
@@ -7587,7 +7587,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 10
+     "hot": 9
     },
     {
      "start": "11:00",
@@ -10971,7 +10971,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "라이프"
+     "category": "라이프",
+     "hot": 10
     },
     {
      "start": "19:00",
@@ -10992,7 +10993,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 7
+     "hot": 6
     },
     {
      "start": "19:00",
@@ -11539,7 +11540,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "뷰티",
-     "hot": 9
+     "hot": 8
     },
     {
      "start": "20:00",
@@ -11901,8 +11902,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "푸드",
-     "hot": 4
+     "category": "푸드"
     },
     {
      "start": "20:00",
