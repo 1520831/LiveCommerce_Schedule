@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-21T11:00:12+09:00",
+ "generated_at": "2026-12-21T11:20:09+09:00",
  "today": "2026-12-21",
  "dates": [
   "2026-12-20",
@@ -1905,8 +1905,7 @@ window.SCHEDULE = {
      "title": "맘만하니☃️크리스마스 전 도착! 어그🧸아이와 커플템",
      "pgm": "맘만하니",
      "pgm_cd": "0099",
-     "category": "잡화·슈즈",
-     "hot": 6
+     "category": "잡화·슈즈"
     },
     {
      "start": "10:00",
@@ -1947,7 +1946,8 @@ window.SCHEDULE = {
      "pgm": "까사림의 감성하우스",
      "pgm_cd": "1068",
      "category": "가전",
-     "cast": "influencer"
+     "cast": "influencer",
+     "hot": 9
     },
     {
      "start": "11:00",
@@ -1961,7 +1961,8 @@ window.SCHEDULE = {
      "pgm": "드엘리사적인시선",
      "pgm_cd": "1053",
      "category": "뷰티",
-     "cast": "influencer"
+     "cast": "influencer",
+     "hot": 3
     },
     {
      "start": "11:00",
@@ -6481,7 +6482,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 4
+     "hot": 6
     },
     {
      "start": "09:00",
@@ -6713,7 +6714,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "키즈",
-     "hot": 3
+     "hot": 4
     },
     {
      "start": "10:00",
@@ -7572,8 +7573,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "푸드",
-     "hot": 8
+     "category": "푸드"
     },
     {
      "start": "10:00",
@@ -8537,7 +8537,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "키즈"
+     "category": "키즈",
+     "hot": 8
     },
     {
      "start": "11:00",
@@ -20586,7 +20587,7 @@ window.SCHEDULE = {
      "pgm": "홍진경PICK! 곡물도감",
      "title": "신제품 첫공개 특가 라이브!",
      "category": "식품",
-     "hot": 5
+     "hot": 7
     },
     {
      "start": "08:30",
@@ -21685,8 +21686,8 @@ window.SCHEDULE = {
    "2026-12-20",
    "2026-12-21"
   ],
-  "matched": 14,
-  "unmatched": 6
+  "matched": 15,
+  "unmatched": 5
  },
  "fixed": {
   "rows": [
