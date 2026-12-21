@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-21T11:40:10+09:00",
+ "generated_at": "2026-12-21T12:00:11+09:00",
  "today": "2026-12-21",
  "dates": [
   "2026-12-20",
@@ -1962,7 +1962,7 @@ window.SCHEDULE = {
      "pgm_cd": "1053",
      "category": "뷰티",
      "cast": "influencer",
-     "hot": 3
+     "hot": 2
     },
     {
      "start": "11:00",
@@ -6482,7 +6482,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 8
+     "hot": 10
     },
     {
      "start": "09:00",
@@ -6714,7 +6714,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "키즈",
-     "hot": 5
+     "hot": 8
     },
     {
      "start": "10:00",
@@ -6841,7 +6841,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "푸드",
-     "hot": 2
+     "hot": 3
     },
     {
      "start": "10:00",
@@ -8489,7 +8489,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "라이프",
-     "hot": 10
+     "hot": 6
     },
     {
      "start": "11:00",
@@ -8539,7 +8539,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "키즈",
-     "hot": 6
+     "hot": 5
     },
     {
      "start": "11:00",
