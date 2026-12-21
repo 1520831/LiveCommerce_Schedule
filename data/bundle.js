@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-21T09:40:12+09:00",
+ "generated_at": "2026-12-21T10:00:10+09:00",
  "today": "2026-12-21",
  "dates": [
   "2026-12-20",
@@ -382,7 +382,7 @@ window.SCHEDULE = {
      ],
      "title": "[한민금거래소] 골드바 & 24K 주얼리 혜택 폭발",
      "pgm": "[재방] [한민금거래소] 금 (패션잡화)",
-     "hot": 9
+     "hot": 10
     },
     {
      "start": "07:00",
@@ -439,7 +439,8 @@ window.SCHEDULE = {
       }
      ],
      "title": "[어드림오브시드] 오래 입을 감각적인 데일리룩✨",
-     "pgm": "백화점 프리오픈쇼(멀티커머스)"
+     "pgm": "백화점 프리오픈쇼(멀티커머스)",
+     "hot": 7
     },
     {
      "start": "10:00",
@@ -6001,7 +6002,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 5
+     "hot": 4
     },
     {
      "start": "01:10",
@@ -6432,7 +6433,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 7
+     "hot": 8
     },
     {
      "start": "09:00",
@@ -21684,8 +21685,8 @@ window.SCHEDULE = {
    "2026-12-20",
    "2026-12-21"
   ],
-  "matched": 13,
-  "unmatched": 7
+  "matched": 14,
+  "unmatched": 6
  },
  "fixed": {
   "rows": [
