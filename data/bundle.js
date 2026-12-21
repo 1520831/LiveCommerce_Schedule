@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-21T14:40:10+09:00",
+ "generated_at": "2026-12-21T15:00:09+09:00",
  "today": "2026-12-21",
  "dates": [
   "2026-12-20",
@@ -2155,7 +2155,7 @@ window.SCHEDULE = {
      "pgm_cd": "1068",
      "category": "가전",
      "cast": "influencer",
-     "hot": 6
+     "hot": 7
     },
     {
      "start": "11:00",
@@ -6918,7 +6918,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 7
+     "hot": 8
     },
     {
      "start": "09:00",
@@ -9807,7 +9807,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 5
+     "hot": 6
     },
     {
      "start": "11:00",
