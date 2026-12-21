@@ -2,7 +2,7 @@
  "company": "CJ",
  "channel": "liveshow",
  "month": "2026-12",
- "updated_at": "2026-12-21T18:00:50+09:00",
+ "updated_at": "2026-12-21T23:30:56+09:00",
  "days": {
   "2026-12-01": [
    {
@@ -10247,7 +10247,7 @@
     "end": "11:59",
     "brand": "유스트",
     "product": "[드엘리사xLIVE] 미니 버터 4종",
-    "price": 80640,
+    "price": 112000,
     "link": "https://item.cjonstyle.com/item/2101695278?channelCode=30002002",
     "slot_id": "33151",
     "title": "유스트 X 드엘리사💖 BEST 백노삼세트&신상 미니버터 특가!",
@@ -10390,7 +10390,7 @@
     "end": "16:59",
     "brand": "세인트제임스",
     "product": "(20%인하) 플로콩 다운 점퍼 4종 1택",
-    "price": 344320,
+    "price": 378760,
     "link": "https://item.cjonstyle.com/item/2095914976?channelCode=30002002",
     "slot_id": "33229",
     "title": "다시보는 세인트제임스 연말 기념 특별 SALE",
@@ -10494,7 +10494,7 @@
     "end": "19:59",
     "brand": "셀렙샵에디션",
     "product": "26FW 프리미엄 사가폭스 램스킨 구스다운",
-    "price": 399000,
+    "price": 379050,
     "link": "https://item.cjonstyle.com/item/2096788968?channelCode=30002002",
     "slot_id": "33156",
     "title": "엣지쇼💙셀렙샵 에디션 구스다운 최대 혜택가!",
@@ -10952,7 +10952,7 @@
     "price": 1150000,
     "link": "https://item.cjonstyle.com/item/2101053885?channelCode=30002002",
     "slot_id": "32647",
-    "title": "백조씽크 멀티 워크스테이션 싱크대 CJ 단독 특가",
+    "title": "🦢백조씽크 멀티 워크스테이션 싱크대 론칭기념 CJ 단독 특가 찬스👀",
     "pgm": "브랜디드 라이브쇼",
     "pgm_cd": "1136",
     "category": "가구·침구"
@@ -11166,6 +11166,58 @@
   ],
   "2026-12-23": [
    {
+    "start": "08:00",
+    "end": "08:59",
+    "brand": "셀렙샵에디션",
+    "product": "26FW 호주산 클라우드 양모 하프코트",
+    "price": 99000,
+    "link": "https://item.cjonstyle.com/item/2095445902?channelCode=30002002",
+    "slot_id": "33264",
+    "title": "다시보는 셀렙샵 에디션 겨울 아우터 단 하루 특가 SALE",
+    "pgm": "엣지쇼",
+    "pgm_cd": "0223",
+    "category": "여성패션"
+   },
+   {
+    "start": "08:00",
+    "end": "08:59",
+    "brand": "CJ이엔엠",
+    "product": "온키즈패스",
+    "price": 990,
+    "link": "https://item.cjonstyle.com/item/2094169362?channelCode=30002002",
+    "slot_id": "33440",
+    "title": "다시보는 하줌마켓 첫 방송📢 크리스마스 선물 막차 탑승🎄포니버디",
+    "pgm": "하줌마켓",
+    "pgm_cd": "1156",
+    "category": "서비스·렌탈"
+   },
+   {
+    "start": "09:00",
+    "end": "09:59",
+    "brand": "오하루 자연가득",
+    "product": "프리미엄 메이플 견과 4박스 (80봉) [소비기한 ~27.02.22]",
+    "price": 79900,
+    "link": "https://item.cjonstyle.com/item/2083351619?channelCode=30002002",
+    "slot_id": "33265",
+    "title": "다시보는 오하루 견과류 연말결산🎁 BEST 골라담기 특집전!",
+    "pgm": "라이브쇼",
+    "pgm_cd": "1008",
+    "category": "식품·건강"
+   },
+   {
+    "start": "09:00",
+    "end": "09:59",
+    "brand": "아서앤그레이스",
+    "product": "샤를린 30 플랫 오닉스 블랙",
+    "price": 1568000,
+    "link": "https://item.cjonstyle.com/item/2076519969?channelCode=30002002",
+    "slot_id": "33266",
+    "title": "다시보는 여배우 가죽 가방 아서앤그레이스 특가!",
+    "pgm": "스튜디오B",
+    "pgm_cd": "1108",
+    "category": "잡화·슈즈"
+   },
+   {
     "start": "10:00",
     "end": "10:59",
     "brand": "유한킴벌리",
@@ -11220,14 +11272,15 @@
    {
     "start": "11:00",
     "end": "11:59",
-    "brand": "",
-    "product": "써스데이아일랜드 올해 마지막 클리어런스☃️최대 87% 할인!",
-    "price": 0,
-    "link": "https://mlive.cjonstyle.com/m/preview/32648",
+    "brand": "써스데이아일랜드",
+    "product": "[Thursday Island] 자수 포인트 후드 다운 점퍼(T238MDJ232W)",
+    "price": 49300,
+    "link": "https://item.cjonstyle.com/item/2071889514?channelCode=30002002",
     "slot_id": "32648",
     "title": "써스데이아일랜드 올해 마지막 클리어런스☃️최대 87% 할인!",
     "pgm": "브랜디드 라이브쇼",
-    "pgm_cd": "1130"
+    "pgm_cd": "1130",
+    "category": "여성패션"
    },
    {
     "start": "11:00",
@@ -11244,6 +11297,19 @@
    {
     "start": "11:00",
     "end": "11:59",
+    "brand": "마녀바스켓",
+    "product": "어육 80% 부산깡통시장 꼬치어묵 40개 10개입x4봉 +소스4봉",
+    "price": 13900,
+    "link": "https://item.cjonstyle.com/item/2006385737?channelCode=30002002",
+    "slot_id": "33269",
+    "title": "왔다장보러📢붕어빵+어묵탕+오설록+경북 부사사과+무항생제 유정란 외",
+    "pgm": "왔다! 장보러",
+    "pgm_cd": "1120",
+    "category": "식품·건강"
+   },
+   {
+    "start": "11:00",
+    "end": "11:59",
     "brand": "글램팜",
     "product": "[GP201TBK] 글램뮤즈 터치 플랫 (오리지널블랙) 판고데기 미용실고데기",
     "price": 260000,
@@ -11252,6 +11318,44 @@
     "title": "다시보는 미용실 매직기 글램팜! 글램버터 컬러",
     "pgm": "세븐어택",
     "pgm_cd": "1113"
+   },
+   {
+    "start": "12:00",
+    "end": "13:00",
+    "brand": "메디힐",
+    "product": "마데카소사이드 크림+세럼 스킨케어 세트 (크림 50ml+50ml + 세럼 40ml+40ml) (+쇼핑백)",
+    "price": 58700,
+    "link": "https://item.cjonstyle.com/item/2092553197?channelCode=30002002",
+    "slot_id": "33271",
+    "title": "다시보는 [투머치쇼x메디힐] 싹-쓸딜! 최대 할인전",
+    "pgm": "김호영의 투머치쇼",
+    "pgm_cd": "1083",
+    "category": "뷰티"
+   },
+   {
+    "start": "12:00",
+    "end": "12:59",
+    "brand": "",
+    "product": "다시보는 탈모 기능성 인증! 하아르 샴푸 단독 특가",
+    "price": 0,
+    "link": "https://mlive.cjonstyle.com/m/preview/33272",
+    "slot_id": "33272",
+    "title": "다시보는 탈모 기능성 인증! 하아르 샴푸 단독 특가",
+    "pgm": "라이브쇼",
+    "pgm_cd": "1008"
+   },
+   {
+    "start": "13:00",
+    "end": "13:59",
+    "brand": "포맨트",
+    "product": "퍼퓸 차량용방향제 코튼허그(크롬블랙)",
+    "price": 48000,
+    "link": "https://item.cjonstyle.com/item/2018788077?channelCode=30002002",
+    "slot_id": "33273",
+    "title": "다시보는 포맨트 CJ 단독 세트 최저가 찬스✨",
+    "pgm": "라이브쇼",
+    "pgm_cd": "0146",
+    "category": "뷰티"
    },
    {
     "start": "14:00",
@@ -11308,14 +11412,15 @@
    {
     "start": "18:00",
     "end": "18:59",
-    "brand": "",
-    "product": "브룩스 브라더스🔥신상 클리어런스 LIVE! 신상 50% 반값세일🔥",
-    "price": 0,
-    "link": "https://mlive.cjonstyle.com/m/preview/32649",
+    "brand": "브룩스브라더스",
+    "product": "[Online Exclusive] 울 솔리드 스웨터 (BBWRMOG402) (5COLOR)",
+    "price": 203150,
+    "link": "https://item.cjonstyle.com/item/2093436648?channelCode=30002002",
     "slot_id": "32649",
     "title": "브룩스 브라더스🔥신상 클리어런스 LIVE! 신상 50% 반값세일🔥",
     "pgm": "브랜디드 라이브쇼",
-    "pgm_cd": "1130"
+    "pgm_cd": "1130",
+    "category": "여성패션"
    },
    {
     "start": "18:00",
@@ -11390,7 +11495,7 @@
     "price": 407000,
     "link": "https://item.cjonstyle.com/item/2101228531?channelCode=30002002",
     "slot_id": "33180",
-    "title": "인스파이어리조트(INSPIRE RESORT)/인스파이어",
+    "title": "연말 기념! 🎄인스파이어 리조트 F&B 패키지 특가찬스!",
     "pgm": "럭셔리체크인",
     "pgm_cd": "0220",
     "category": "서비스·렌탈"
@@ -11420,6 +11525,19 @@
     "pgm": "전자전능",
     "pgm_cd": "1020",
     "category": "가전"
+   },
+   {
+    "start": "21:00",
+    "end": "21:59",
+    "brand": "에싸",
+    "product": "바크 3인 크라비츠 패브릭 구스 소파",
+    "price": 1848000,
+    "link": "https://item.cjonstyle.com/item/2079459382?channelCode=30002002",
+    "slot_id": "33289",
+    "title": "다시보는 에싸  베스트 총출동! 바크/마제티/코르티나 통가죽 무료업글!",
+    "pgm": "라이브쇼",
+    "pgm_cd": "0107",
+    "category": "가구·침구"
    },
    {
     "start": "21:00",
