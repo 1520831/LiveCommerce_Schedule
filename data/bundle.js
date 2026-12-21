@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-21T19:00:10+09:00",
+ "generated_at": "2026-12-21T20:00:10+09:00",
  "today": "2026-12-21",
  "dates": [
   "2026-12-20",
@@ -2325,8 +2325,7 @@ window.SCHEDULE = {
      "pgm": "까사림의 감성하우스",
      "pgm_cd": "1068",
      "category": "가전",
-     "cast": "influencer",
-     "hot": 8
+     "cast": "influencer"
     },
     {
      "start": "11:00",
@@ -2341,7 +2340,7 @@ window.SCHEDULE = {
      "pgm_cd": "1053",
      "category": "뷰티",
      "cast": "influencer",
-     "hot": 1
+     "hot": 3
     },
     {
      "start": "11:00",
@@ -2580,7 +2579,8 @@ window.SCHEDULE = {
      "title": "CJ 단독⭐ 인스파이어 객실패키지 & 셰프스 키친 최대 76% OFF",
      "pgm": "트래블edit",
      "pgm_cd": "1111",
-     "category": "서비스·렌탈"
+     "category": "서비스·렌탈",
+     "hot": 1
     },
     {
      "start": "19:00",
@@ -7586,7 +7586,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 3
+     "hot": 6
     },
     {
      "start": "11:00",
@@ -7856,8 +7856,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크",
-     "hot": 7
+     "category": "테크"
     },
     {
      "start": "11:00",
@@ -8994,7 +8993,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 6
+     "hot": 10
     },
     {
      "start": "14:00",
@@ -9401,7 +9400,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 5
+     "hot": 9
     },
     {
      "start": "16:00",
@@ -10792,7 +10791,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크"
+     "category": "테크",
+     "hot": 2
     },
     {
      "start": "19:00",
@@ -10972,7 +10972,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "라이프"
+     "category": "라이프",
+     "hot": 8
     },
     {
      "start": "19:00",
@@ -10992,7 +10993,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크"
+     "category": "테크",
+     "hot": 5
     },
     {
      "start": "19:00",
@@ -25173,8 +25175,8 @@ window.SCHEDULE = {
    "2026-12-20",
    "2026-12-21"
   ],
-  "matched": 13,
-  "unmatched": 7
+  "matched": 15,
+  "unmatched": 5
  },
  "fixed": {
   "rows": [
