@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-21T10:00:10+09:00",
+ "generated_at": "2026-12-21T10:20:15+09:00",
  "today": "2026-12-21",
  "dates": [
   "2026-12-20",
@@ -381,8 +381,7 @@ window.SCHEDULE = {
       }
      ],
      "title": "[한민금거래소] 골드바 & 24K 주얼리 혜택 폭발",
-     "pgm": "[재방] [한민금거래소] 금 (패션잡화)",
-     "hot": 10
+     "pgm": "[재방] [한민금거래소] 금 (패션잡화)"
     },
     {
      "start": "07:00",
@@ -439,8 +438,7 @@ window.SCHEDULE = {
       }
      ],
      "title": "[어드림오브시드] 오래 입을 감각적인 데일리룩✨",
-     "pgm": "백화점 프리오픈쇼(멀티커머스)",
-     "hot": 7
+     "pgm": "백화점 프리오픈쇼(멀티커머스)"
     },
     {
      "start": "10:00",
@@ -1907,7 +1905,8 @@ window.SCHEDULE = {
      "title": "맘만하니☃️크리스마스 전 도착! 어그🧸아이와 커플템",
      "pgm": "맘만하니",
      "pgm_cd": "0099",
-     "category": "잡화·슈즈"
+     "category": "잡화·슈즈",
+     "hot": 10
     },
     {
      "start": "10:00",
@@ -6002,7 +6001,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 4
+     "hot": 9
     },
     {
      "start": "01:10",
@@ -6432,8 +6431,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크",
-     "hot": 8
+     "category": "테크"
     },
     {
      "start": "09:00",
@@ -6715,7 +6713,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "키즈"
+     "category": "키즈",
+     "hot": 5
     },
     {
      "start": "10:00",
@@ -6765,7 +6764,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "키즈"
+     "category": "키즈",
+     "hot": 1
     },
     {
      "start": "10:00",
@@ -6840,7 +6840,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "푸드"
+     "category": "푸드",
+     "hot": 4
     },
     {
      "start": "10:00",
@@ -20561,7 +20562,7 @@ window.SCHEDULE = {
      "pgm": "우리가 믿는 물 제주 삼다수",
      "title": "한정판 굿즈 추첨 이벤트",
      "category": "식품",
-     "hot": 3
+     "hot": 6
     },
     {
      "start": "08:30",
@@ -20586,7 +20587,7 @@ window.SCHEDULE = {
      "pgm": "홍진경PICK! 곡물도감",
      "title": "신제품 첫공개 특가 라이브!",
      "category": "식품",
-     "hot": 1
+     "hot": 3
     },
     {
      "start": "08:30",
@@ -21685,8 +21686,8 @@ window.SCHEDULE = {
    "2026-12-20",
    "2026-12-21"
   ],
-  "matched": 14,
-  "unmatched": 6
+  "matched": 15,
+  "unmatched": 5
  },
  "fixed": {
   "rows": [
