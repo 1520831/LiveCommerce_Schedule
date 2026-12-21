@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-21T09:00:08+09:00",
+ "generated_at": "2026-12-21T09:20:09+09:00",
  "today": "2026-12-21",
  "dates": [
   "2026-12-20",
@@ -382,7 +382,7 @@ window.SCHEDULE = {
      ],
      "title": "[한민금거래소] 골드바 & 24K 주얼리 혜택 폭발",
      "pgm": "[재방] [한민금거래소] 금 (패션잡화)",
-     "hot": 4
+     "hot": 5
     },
     {
      "start": "07:00",
@@ -421,7 +421,7 @@ window.SCHEDULE = {
      ],
      "title": "실용성+보온성 모두 갖춘 [비지트인뉴욕]",
      "pgm": "백화점 프리오픈쇼(멀티커머스)",
-     "hot": 5
+     "hot": 7
     },
     {
      "start": "09:00",
@@ -6002,7 +6002,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 2
+     "hot": 4
     },
     {
      "start": "01:10",
@@ -6392,8 +6392,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크",
-     "hot": 8
+     "category": "테크"
     },
     {
      "start": "08:00",
@@ -6434,7 +6433,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 10
+     "hot": 6
     },
     {
      "start": "09:00",
@@ -6484,7 +6483,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크"
+     "category": "테크",
+     "hot": 2
     },
     {
      "start": "09:00",
