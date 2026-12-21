@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-21T11:20:09+09:00",
+ "generated_at": "2026-12-21T11:40:10+09:00",
  "today": "2026-12-21",
  "dates": [
   "2026-12-20",
@@ -6482,7 +6482,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 6
+     "hot": 8
     },
     {
      "start": "09:00",
@@ -6714,7 +6714,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "키즈",
-     "hot": 4
+     "hot": 5
     },
     {
      "start": "10:00",
@@ -8488,7 +8488,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "라이프"
+     "category": "라이프",
+     "hot": 10
     },
     {
      "start": "11:00",
@@ -8538,7 +8539,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "키즈",
-     "hot": 8
+     "hot": 6
     },
     {
      "start": "11:00",
@@ -20586,8 +20587,7 @@ window.SCHEDULE = {
      "slot_id": "62800",
      "pgm": "홍진경PICK! 곡물도감",
      "title": "신제품 첫공개 특가 라이브!",
-     "category": "식품",
-     "hot": 7
+     "category": "식품"
     },
     {
      "start": "08:30",
