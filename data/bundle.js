@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-22T19:00:11+09:00",
+ "generated_at": "2026-12-22T20:00:12+09:00",
  "today": "2026-12-22",
  "dates": [
   "2026-12-21",
@@ -2623,8 +2623,7 @@ window.SCHEDULE = {
      "title": "바니스뉴욕 코트&볼캡 한정 수량 연말 SALE ~72% OFF",
      "pgm": "스타일 나래이션",
      "pgm_cd": "1116",
-     "category": "여성패션",
-     "hot": 6
+     "category": "여성패션"
     },
     {
      "start": "11:00",
@@ -8966,7 +8965,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "패션",
-     "hot": 2
+     "hot": 5
     },
     {
      "start": "11:00",
@@ -9390,7 +9389,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 1
+     "hot": 2
     },
     {
      "start": "14:00",
@@ -9988,7 +9987,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "푸드",
-     "hot": 3
+     "hot": 7
     },
     {
      "start": "18:00",
@@ -10047,8 +10046,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크",
-     "hot": 7
+     "category": "테크"
     },
     {
      "start": "18:00",
@@ -10203,7 +10201,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "푸드"
+     "category": "푸드",
+     "hot": 3
     },
     {
      "start": "19:00",
@@ -10323,7 +10322,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크"
+     "category": "테크",
+     "hot": 1
     },
     {
      "start": "19:00",
@@ -23319,7 +23319,7 @@ window.SCHEDULE = {
      "pgm": "드시모네 장면역 특허유산균",
      "title": "17%+5%+7% 추가 할인",
      "category": "식품",
-     "hot": 5
+     "hot": 10
     },
     {
      "start": "10:00",
@@ -23475,7 +23475,8 @@ window.SCHEDULE = {
      "slot_id": "62807",
      "pgm": "쿠쿠 2026 연말결산!",
      "title": "초톡딜 초특가 라이브",
-     "category": "테크"
+     "category": "테크",
+     "hot": 8
     },
     {
      "start": "19:00",
@@ -24309,7 +24310,7 @@ window.SCHEDULE = {
    "2026-12-21",
    "2026-12-22"
   ],
-  "matched": 10,
+  "matched": 11,
   "unmatched": 9
  },
  "fixed": {
