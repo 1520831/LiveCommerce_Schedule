@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-22T12:02:22+09:00",
+ "generated_at": "2026-12-22T18:00:12+09:00",
  "today": "2026-12-22",
  "dates": [
   "2026-12-21",
@@ -2472,7 +2472,7 @@ window.SCHEDULE = {
      "pgm": "스타일 나래이션",
      "pgm_cd": "1116",
      "category": "여성패션",
-     "hot": 4
+     "hot": 5
     },
     {
      "start": "11:00",
@@ -8845,8 +8845,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크",
-     "hot": 10
+     "category": "테크"
     },
     {
      "start": "10:00",
@@ -11178,8 +11177,7 @@ window.SCHEDULE = {
      "items": [
       {}
      ],
-     "category": "푸드",
-     "hot": 1
+     "category": "푸드"
     },
     {
      "start": "11:00",
@@ -11464,7 +11462,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "키즈",
-     "hot": 8
+     "hot": 9
     },
     {
      "start": "11:00",
@@ -11561,7 +11559,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "패션",
-     "hot": 5
+     "hot": 2
     },
     {
      "start": "11:00",
@@ -11981,7 +11979,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크"
+     "category": "테크",
+     "hot": 1
     },
     {
      "start": "14:00",
@@ -24022,7 +24021,7 @@ window.SCHEDULE = {
      "pgm": "비에날씬 크리스마스 이벤트",
      "title": "비에날씬 프로틴 추가증정",
      "category": "식품",
-     "hot": 9
+     "hot": 10
     },
     {
      "start": "08:30",
@@ -24071,7 +24070,7 @@ window.SCHEDULE = {
      "pgm": "드시모네 장면역 특허유산균",
      "title": "17%+5%+7% 추가 할인",
      "category": "식품",
-     "hot": 2
+     "hot": 4
     },
     {
      "start": "10:00",
@@ -25013,7 +25012,7 @@ window.SCHEDULE = {
    "2026-12-21",
    "2026-12-22"
   ],
-  "matched": 13,
+  "matched": 12,
   "unmatched": 7
  },
  "fixed": {
