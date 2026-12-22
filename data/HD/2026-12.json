@@ -2,7 +2,7 @@
  "company": "HD",
  "channel": "showra",
  "month": "2026-12",
- "updated_at": "2026-12-22T18:01:22+09:00",
+ "updated_at": "2026-12-22T23:30:48+09:00",
  "days": {
   "2026-12-01": [
    {
@@ -8114,14 +8114,14 @@
     "end": "19:59",
     "brand": "로보",
     "product": "로보 V넥 머플러 무스탕",
-    "price": 990000,
+    "price": 649000,
     "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2244062543",
     "slot_id": "202612226014",
     "items": [
      {
       "brand": "로보",
       "product": "로보 V넥 머플러 무스탕",
-      "price": 990000,
+      "price": 649000,
       "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2244062543"
      }
     ],
@@ -8247,14 +8247,14 @@
     "end": "22:59",
     "brand": "로보",
     "product": "로보 V넥 머플러 무스탕",
-    "price": 990000,
+    "price": 649000,
     "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2244062543",
     "slot_id": "202612226026",
     "items": [
      {
       "brand": "로보",
       "product": "로보 V넥 머플러 무스탕",
-      "price": 990000,
+      "price": 649000,
       "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2244062543"
      }
     ],
@@ -9355,6 +9355,25 @@
     "pgm": "[집방] 선진포크한돈 삼겹살(일반식품2)"
    },
    {
+    "start": "14:00",
+    "end": "14:59",
+    "brand": "다우닝가구",
+    "product": "[다우닝] 클로 3인 전체 천연가죽 소파",
+    "price": 1980000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2240411570",
+    "slot_id": "202612276018",
+    "items": [
+     {
+      "brand": "다우닝가구",
+      "product": "[다우닝] 클로 3인 전체 천연가죽 소파",
+      "price": 1980000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2240411570"
+     }
+    ],
+    "title": "[다우닝] 클로&플라나 특집! 22%쿠폰 OFF!",
+    "pgm": "[재방] 다우닝 소파 (리빙)"
+   },
+   {
     "start": "15:00",
     "end": "15:59",
     "brand": "마이클코어스코리아",
@@ -9410,6 +9429,25 @@
     ],
     "title": "[샬랑 드 파리] 연말특집 BEST 구성 총결",
     "pgm": "[샬랑드파리] 색조外 (뷰티1)"
+   },
+   {
+    "start": "22:00",
+    "end": "22:59",
+    "brand": "보테가베네타",
+    "product": "[보테가베네타] 스몰 카세트백 574051",
+    "price": 790000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2209120343",
+    "slot_id": "202612276005",
+    "items": [
+     {
+      "brand": "보테가베네타",
+      "product": "[보테가베네타] 스몰 카세트백 574051",
+      "price": 790000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2209120343"
+     }
+    ],
+    "title": "[보테가베네타] 카세트백 79만원대 타임찬스",
+    "pgm": "명품특별전 (패션잡화)"
    },
    {
     "start": "23:00",
