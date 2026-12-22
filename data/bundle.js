@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-23T08:20:23+09:00",
+ "generated_at": "2026-12-23T08:40:08+09:00",
  "today": "2026-12-23",
  "dates": [
   "2026-12-22",
@@ -515,7 +515,7 @@ window.SCHEDULE = {
      ],
      "title": "[투명쇼] BEST 아이템 쇼라 특별가💘",
      "pgm": "[재방] 투명쇼 (패션잡화)",
-     "hot": 4
+     "hot": 7
     },
     {
      "start": "07:00",
@@ -554,7 +554,8 @@ window.SCHEDULE = {
       }
      ],
      "title": "올해 마지막 혜택! 레노마 연말 감사 특별가전❤️",
-     "pgm": "백화점 프리오픈쇼(멀티커머스)"
+     "pgm": "백화점 프리오픈쇼(멀티커머스)",
+     "hot": 2
     },
     {
      "start": "09:00",
@@ -2293,7 +2294,7 @@ window.SCHEDULE = {
      "pgm": "엣지쇼",
      "pgm_cd": "0223",
      "category": "여성패션",
-     "hot": 7
+     "hot": 5
     },
     {
      "start": "08:00",
@@ -7410,7 +7411,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 3
+     "hot": 4
     },
     {
      "start": "00:50",
@@ -22050,7 +22051,8 @@ window.SCHEDULE = {
      "slot_id": "62856",
      "pgm": "피지모락셀라 겨울철 실내건조",
      "title": "쉰내제거 43%할인+증정",
-     "category": "리빙"
+     "category": "리빙",
+     "hot": 10
     },
     {
      "start": "10:00",
@@ -22909,8 +22911,8 @@ window.SCHEDULE = {
    "2026-12-22",
    "2026-12-23"
   ],
-  "matched": 6,
-  "unmatched": 14
+  "matched": 8,
+  "unmatched": 12
  },
  "fixed": {
   "rows": [
