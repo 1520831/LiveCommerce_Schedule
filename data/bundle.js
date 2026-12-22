@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-22T20:00:12+09:00",
+ "generated_at": "2026-12-22T21:00:14+09:00",
  "today": "2026-12-22",
  "dates": [
   "2026-12-21",
@@ -8965,7 +8965,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "패션",
-     "hot": 5
+     "hot": 8
     },
     {
      "start": "11:00",
@@ -9389,7 +9389,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 2
+     "hot": 3
     },
     {
      "start": "14:00",
@@ -9987,7 +9987,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "푸드",
-     "hot": 7
+     "hot": 9
     },
     {
      "start": "18:00",
@@ -10202,7 +10202,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "푸드",
-     "hot": 3
+     "hot": 4
     },
     {
      "start": "19:00",
@@ -10708,7 +10708,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "라이프"
+     "category": "라이프",
+     "hot": 5
     },
     {
      "start": "20:00",
@@ -23318,8 +23319,7 @@ window.SCHEDULE = {
      "slot_id": "63079",
      "pgm": "드시모네 장면역 특허유산균",
      "title": "17%+5%+7% 추가 할인",
-     "category": "식품",
-     "hot": 10
+     "category": "식품"
     },
     {
      "start": "10:00",
@@ -23476,7 +23476,7 @@ window.SCHEDULE = {
      "pgm": "쿠쿠 2026 연말결산!",
      "title": "초톡딜 초특가 라이브",
      "category": "테크",
-     "hot": 8
+     "hot": 7
     },
     {
      "start": "19:00",
