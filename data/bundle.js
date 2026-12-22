@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-23T07:02:19+09:00",
+ "generated_at": "2026-12-23T08:00:11+09:00",
  "today": "2026-12-23",
  "dates": [
   "2026-12-22",
@@ -515,7 +515,7 @@ window.SCHEDULE = {
      ],
      "title": "[투명쇼] BEST 아이템 쇼라 특별가💘",
      "pgm": "[재방] 투명쇼 (패션잡화)",
-     "hot": 2
+     "hot": 4
     },
     {
      "start": "07:00",
@@ -534,7 +534,8 @@ window.SCHEDULE = {
       }
      ],
      "title": "[노블리타] 이탈리아 18K주얼리 BIG▼중량템 대공개",
-     "pgm": "[재방] 노블리타 (노블레스)"
+     "pgm": "[재방] 노블리타 (노블레스)",
+     "hot": 1
     },
     {
      "start": "08:00",
@@ -7408,7 +7409,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 1
+     "hot": 3
     },
     {
      "start": "00:50",
@@ -7523,7 +7524,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 6
+     "hot": 9
     },
     {
      "start": "01:10",
@@ -22693,8 +22694,8 @@ window.SCHEDULE = {
    "2026-12-22",
    "2026-12-23"
   ],
-  "matched": 5,
-  "unmatched": 15
+  "matched": 6,
+  "unmatched": 14
  },
  "fixed": {
   "rows": [
