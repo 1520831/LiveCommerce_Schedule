@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-23T08:00:11+09:00",
+ "generated_at": "2026-12-23T08:20:23+09:00",
  "today": "2026-12-23",
  "dates": [
   "2026-12-22",
@@ -2292,7 +2292,8 @@ window.SCHEDULE = {
      "title": "다시보는 셀렙샵 에디션 겨울 아우터 단 하루 특가 SALE",
      "pgm": "엣지쇼",
      "pgm_cd": "0223",
-     "category": "여성패션"
+     "category": "여성패션",
+     "hot": 7
     },
     {
      "start": "08:00",
@@ -7523,8 +7524,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크",
-     "hot": 9
+     "category": "테크"
     },
     {
      "start": "01:10",
@@ -20968,9 +20968,9 @@ window.SCHEDULE = {
      "start": "10:00",
      "end": "11:00",
      "brand": "수려한",
-     "product": "수려한 보윤 탄력 2종 기획세트 (보윤수액 150ml+보윤유액 130ml)",
-     "price": 40950,
-     "link": "https://m.gmarket.co.kr/vi/product/4835716999",
+     "product": "(기초더블세트) 수려한 효비담 정율 2종+비책진생 기초 5종 세트",
+     "price": 130400,
+     "link": "https://m.gmarket.co.kr/vi/product/4946366085",
      "slot_id": "261175",
      "pgm": "뷰티 오픈런🫧수려한"
     },
@@ -21000,7 +21000,7 @@ window.SCHEDULE = {
      "start": "11:00",
      "end": "12:00",
      "brand": "LG전자",
-     "product": "LG정수기렌탈 올해 마지막 최대35만 혜택+구독료 50% 반값+무상A/S+정품필터 증정",
+     "product": "LG정수기렌탈 단 하루 최대55만 혜택+구독료 50%할인+무상A/S+정품필터 증정",
      "price": 1,
      "link": "https://m.gmarket.co.kr/vi/product/3244652505",
      "slot_id": "262126",
@@ -21025,7 +21025,7 @@ window.SCHEDULE = {
      "end": "13:00",
      "brand": "홍대쭈꾸미",
      "product": "홍대쭈꾸미 쭈꾸미볶음 300g 5팩 수제양념 5분조리 간편식",
-     "price": 27510,
+     "price": 27910,
      "link": "https://m.gmarket.co.kr/vi/product/2248529955",
      "slot_id": "261184",
      "pgm": "홍대쭈꾸미",
@@ -21048,7 +21048,7 @@ window.SCHEDULE = {
      "end": "14:00",
      "brand": "인블룸",
      "product": "인블룸 스텐 304 케틀팟 1.5L",
-     "price": 23700,
+     "price": 19900,
      "link": "https://m.gmarket.co.kr/vi/product/4603767592",
      "slot_id": "262184",
      "pgm": "때로는 주전자, 때로는 냄비로",
@@ -21058,9 +21058,9 @@ window.SCHEDULE = {
      "start": "14:00",
      "end": "15:02",
      "brand": "삼성전자",
-     "product": "혜택가163만원대) 삼성 Mini LED TV 4K 1등급 214cm(85인치) KU85MH75AFXKR",
-     "price": 2190000,
-     "link": "https://m.gmarket.co.kr/vi/product/4716836805",
+     "product": "삼성 Mini LED TV 189cm(75인치) KU75MH75AFXKR 스탠드",
+     "price": 1728000,
+     "link": "https://m.gmarket.co.kr/vi/product/4720873257",
      "slot_id": "262207",
      "pgm": "[앵콜]삼성TV BEST특가✨85형부터 무빙스타일까지",
      "rerun": true,
@@ -21116,7 +21116,7 @@ window.SCHEDULE = {
      "end": "21:00",
      "brand": "시몬스",
      "product": "(추가20%+3만원)2개묶음 D2178A. 뷰티레스트 자스민. 슈퍼싱글+슈퍼싱글 침대 (쿠폰 다운 받기)",
-     "price": 5031000,
+     "price": 5805000,
      "link": "https://m.gmarket.co.kr/vi/product/4456667263",
      "slot_id": "262186",
      "pgm": "[앵콜]시몬스 12월 연말고객감사 live",
@@ -21127,9 +21127,9 @@ window.SCHEDULE = {
      "start": "20:00",
      "end": "21:00",
      "brand": "레고",
-     "product": "레고 닌자고 71859 생명의 드래곤 레고공식 ★스타배송",
-     "price": 139900,
-     "link": "https://m.gmarket.co.kr/vi/product/4630348356",
+     "product": "레고 아이콘 11389 프로젝트 헤일메리 레고공식 온라인 단독",
+     "price": 159900,
+     "link": "https://m.gmarket.co.kr/vi/product/4684822324",
      "slot_id": "262199",
      "pgm": "[앵콜]🎄메리 레고마스! 크리스마스 선물은 레고로💝",
      "rerun": true
@@ -21138,9 +21138,9 @@ window.SCHEDULE = {
      "start": "21:00",
      "end": "22:00",
      "brand": "농심",
-     "product": "",
-     "price": 0,
-     "link": "https://player.sauceflex.com/broadcast/lkebay-20d55188280942399163cff77fa823c3",
+     "product": "농심 스머커스 딸기잼 오렌지잼 지프 땅콩버터 3종 선물세트 1474g (+ 잼나이프 포함 구성)",
+     "price": 15920,
+     "link": "https://m.gmarket.co.kr/vi/product/4938267284",
      "slot_id": "262201",
      "pgm": "🎅스머커스 과일잼&땅콩버터 잼나이프 선물세트 특집전",
      "category": "식품·건강"
@@ -21150,7 +21150,7 @@ window.SCHEDULE = {
      "end": "23:00",
      "brand": "필립스",
      "product": "필립스 에브니아 27M4N5500PT QHD 트리플 모드 540 지싱크 Ai HDR 멀티 게이밍 무결점",
-     "price": 317840,
+     "price": 314950,
      "link": "https://m.gmarket.co.kr/vi/product/4932127034",
      "slot_id": "261189",
      "pgm": "[필립스] 에브니아 신제품 출시 특가 LIVE🎄",
@@ -21163,11 +21163,22 @@ window.SCHEDULE = {
      "end": "11:02",
      "brand": "농협홍삼한삼인본사",
      "product": "농협홍삼 한삼인 홍삼진 굿데이스틱 10ml 100포+쇼핑백",
-     "price": 60000,
+     "price": 39620,
      "link": "https://m.gmarket.co.kr/vi/product/4659520834",
      "slot_id": "261192",
      "pgm": "연말 건강선물! 한삼인 굿데이스틱 100포 특가",
      "category": "식품·건강"
+    },
+    {
+     "start": "10:00",
+     "end": "11:00",
+     "brand": "센토",
+     "product": "(복수구매1천원할인) 프리미엄 고.불소 비건 치약 4개입 구취/잇몸/어린이치약 모음전",
+     "price": 12900,
+     "link": "https://m.gmarket.co.kr/vi/product/4435627453",
+     "slot_id": "261223",
+     "pgm": "🦷상쾌한 구강필수템! 센토 치약칫솔 특가전🪥",
+     "category": "주방·잡화"
     },
     {
      "start": "10:00",
@@ -21185,10 +21196,10 @@ window.SCHEDULE = {
      "end": "11:00",
      "brand": "어네이즈",
      "product": "프로 루트 앤 스칼프 샴푸 + 볼륨 액티브 트리트먼트",
-     "price": 37800,
+     "price": 21860,
      "link": "https://m.gmarket.co.kr/vi/product/4930774160",
      "slot_id": "262183",
-     "pgm": "100만 유튜버 기우쌤 출연 어네이즈 특가🫧뷰티오픈런",
+     "pgm": "160만 유튜버 기우쌤 출연 어네이즈 특가🫧뷰티오픈런",
      "category": "뷰티"
     },
     {
@@ -21208,10 +21219,10 @@ window.SCHEDULE = {
      "end": "12:00",
      "brand": "케어팟",
      "product": "세트구성)케어팟 안전한 저온가열 자동살균 저전력 대용량 스텐 큐브 가습기 X50V +전용 스탠드 증정",
-     "price": 316350,
+     "price": 267000,
      "link": "https://m.gmarket.co.kr/vi/product/4164762706",
      "slot_id": "261182",
-     "pgm": "케어팟 GLIVE🎅🏻 베스트가습기 선착순 사은품!",
+     "pgm": "케어팟 GLIVE🎅🏻 베스트가습기 선착순 커피증정!",
      "category": "가전"
     },
     {
@@ -21257,7 +21268,7 @@ window.SCHEDULE = {
      "price": 548000,
      "link": "https://m.gmarket.co.kr/vi/product/4724040580",
      "slot_id": "262189",
-     "pgm": "모바",
+     "pgm": "모바 P70PU, 완벽에 가까워지다",
      "category": "가전"
     },
     {
@@ -21287,10 +21298,10 @@ window.SCHEDULE = {
      "end": "13:00",
      "brand": "한우물",
      "product": "한우물 구운주먹밥 혼합구성 (참치마요5봉+소불고기5봉+김치치즈5봉) 총 15봉",
-     "price": 17800,
+     "price": 15490,
      "link": "https://m.gmarket.co.kr/vi/product/4864967883",
      "slot_id": "262194",
-     "pgm": "한우물 주먹밥",
+     "pgm": "간편한 한끼 한우물 구운주먹밥 초특가!",
      "category": "식품·건강"
     },
     {
@@ -21298,7 +21309,7 @@ window.SCHEDULE = {
      "end": "14:00",
      "brand": "키리아",
      "product": "크리스마스 선물세트 6장) 스코트 타탄 호텔수건 연말특가",
-     "price": 33900,
+     "price": 20320,
      "link": "https://m.gmarket.co.kr/vi/product/4921655597",
      "slot_id": "261171",
      "pgm": "스코트 타탄 호텔수건 연말특가 64%OFF",
@@ -21330,7 +21341,7 @@ window.SCHEDULE = {
      "end": "17:01",
      "brand": "피에브",
      "product": "피에브 에어워셔 고체 탈취제 냄새 세균 제거 250g 피톤치드향 1개 화장실 냉장고 하수구 옷장 실내",
-     "price": 19350,
+     "price": 17990,
      "link": "https://m.gmarket.co.kr/vi/product/4838581397",
      "slot_id": "262180",
      "pgm": "악취 끝! 피에브 에어워셔 고체탈취제 연말특가",
@@ -21374,11 +21385,13 @@ window.SCHEDULE = {
      "start": "20:00",
      "end": "21:00",
      "brand": "트래블다이어리",
-     "product": "준비중 | 놀러가g 다낭",
-     "price": 899000,
+     "product": "혜택가 64만원대 다낭/자유여행패밀리팩 미카즈키 리조트 현지 여행 전담 매니저 3박5일 워터파크/온천",
+     "price": 749000,
      "link": "https://m.gmarket.co.kr/vi/product/4940956657",
      "slot_id": "261193",
-     "pgm": "트레블다이어리-베트남"
+     "pgm": "인천/부산 | 나트랑 아미아나&다낭 미카즈키 자유여행",
+     "title": "10% 쿠폰",
+     "category": "서비스·렌탈"
     },
     {
      "start": "20:00",
@@ -21396,7 +21409,7 @@ window.SCHEDULE = {
      "end": "21:00",
      "brand": "JMW, 바이툴즈",
      "product": "JMW 바이툴즈 음식물처리기 2.7L 초소형 풀커버 히팅 고온 분쇄기 건조기",
-     "price": 379050,
+     "price": 384000,
      "link": "https://m.gmarket.co.kr/vi/product/4845611924",
      "slot_id": "262188",
      "pgm": "[앵콜] JMW G라이브! 최대63%혜택",
@@ -21407,7 +21420,7 @@ window.SCHEDULE = {
      "start": "21:00",
      "end": "22:30",
      "brand": "삼성전자",
-     "product": "(혜택가 109만원대) 삼성 Mini LED TV 4K 163cm(65인치) KU65MH75AFXKR 스탠드 (1등급)",
+     "product": "(혜택가 108만원대) 삼성 Mini LED TV 4K 163cm(65인치) KU65MH75AFXKR 스탠드 (1등급) (1등급)",
      "price": 1440000,
      "link": "https://m.gmarket.co.kr/vi/product/4720918661",
      "slot_id": "261210",
@@ -21428,14 +21441,36 @@ window.SCHEDULE = {
      "category": "뷰티"
     },
     {
+     "start": "11:00",
+     "end": "12:00",
+     "brand": "네슬레",
+     "product": "스타벅스 캡슐커피 5+4박스 담기 by 네스프레소/ 스타벅스 그린 머그+드립백 샘플 증정",
+     "price": 57150,
+     "link": "https://m.gmarket.co.kr/vi/product/3975585265",
+     "slot_id": "262218",
+     "pgm": "네슬레 홀리데이 홈카페🎄이브 특집 단 한시간 찬스🎅"
+    },
+    {
+     "start": "11:00",
+     "end": "12:00",
+     "brand": "쿠쿠",
+     "product": "정수기 렌탈 쿠쿠 본사직영 67만원 혜택+15개월 반값 렌탈 최대혜택 모음전",
+     "price": 1,
+     "link": "https://m.gmarket.co.kr/vi/product/2127079906",
+     "slot_id": "262219",
+     "pgm": "[앵콜]최대50만원증정✨쿠쿠 정수기 연말특집LIVE🎄",
+     "rerun": true,
+     "category": "서비스·렌탈"
+    },
+    {
      "start": "12:00",
      "end": "13:00",
      "brand": "오가닉디노",
-     "product": "",
-     "price": 0,
-     "link": "https://player.sauceflex.com/broadcast/lkebay-4d07d1fe4cc344c58a8168717f3930ed",
+     "product": "연말특가) 오가닉디노 나주배 무농약 도라지배즙 닥터디노(캡형) 20팩+20팩 환절기 예방 유기농 아이간식",
+     "price": 38340,
+     "link": "https://m.gmarket.co.kr/vi/product/4255238618",
      "slot_id": "262205",
-     "pgm": "도라지배즙",
+     "pgm": "오가닉디노 무농약 도라지배즙 (캡형) 20팩+20팩",
      "category": "식품·건강"
     }
    ],
@@ -21444,7 +21479,7 @@ window.SCHEDULE = {
      "start": "11:00",
      "end": "12:00",
      "brand": "LG전자",
-     "product": "LG정수기렌탈 올해 마지막 최대35만 혜택+구독료 50% 반값+무상A/S+정품필터 증정",
+     "product": "LG정수기렌탈 단 하루 최대55만 혜택+구독료 50%할인+무상A/S+정품필터 증정",
      "price": 1,
      "link": "https://m.gmarket.co.kr/vi/product/3244652505",
      "slot_id": "262208",
@@ -21508,6 +21543,17 @@ window.SCHEDULE = {
      "pgm": "🦷금성덴탈 이중미세모칫솔 20개"
     },
     {
+     "start": "19:00",
+     "end": "19:05",
+     "brand": "바디프랜드",
+     "product": "",
+     "price": 0,
+     "link": "https://player.sauceflex.com/broadcast/lkebay-5721ec5f1c6845c89c8d1b6000715fbe",
+     "slot_id": "262224",
+     "pgm": "🤖바디프랜드 카릭스로봇 안마의자 무상AS 5년",
+     "category": "가전"
+    },
+    {
      "start": "20:00",
      "end": "21:00",
      "brand": "이니스프리",
@@ -21518,6 +21564,175 @@ window.SCHEDULE = {
      "pgm": "[앵콜]성수팅글랩🫧이니스프리 최대77% 블프최대세일!",
      "rerun": true,
      "category": "뷰티"
+    },
+    {
+     "start": "20:00",
+     "end": "21:00",
+     "brand": "르무통",
+     "product": "르무통 발편한 운동화 BEST 모음(메이트/버디/업 외)",
+     "price": 116900,
+     "link": "https://m.gmarket.co.kr/vi/product/3962513019",
+     "slot_id": "262222",
+     "pgm": "~최대 28% 소중한 사람에게 르무통 선물하세요 🎁",
+     "category": "스포츠·아웃도어"
+    }
+   ],
+   "2026-12-28": [
+    {
+     "start": "10:00",
+     "end": "11:00",
+     "brand": "드시모네",
+     "product": "",
+     "price": 0,
+     "link": "https://player.sauceflex.com/broadcast/lkebay-7a203f743e164eb38938b1ee7e282842",
+     "slot_id": "261211",
+     "pgm": "2026 연말결산 드시모네 BEST 라인업 특집전🏆"
+    },
+    {
+     "start": "10:00",
+     "end": "11:10",
+     "brand": "토니모리",
+     "product": "(1+1)루미너스 여신광채 비비 2colors(+프로클린 클렌징 티슈 8매 증정)",
+     "price": 24870,
+     "link": "https://m.gmarket.co.kr/vi/product/2749443337",
+     "slot_id": "261227",
+     "pgm": "[앵콜]토니모리 홀리데이 특집 스타배송으로 빠르게🚀",
+     "rerun": true,
+     "category": "뷰티"
+    },
+    {
+     "start": "10:00",
+     "end": "11:00",
+     "brand": "엘렌실라,뱅네프생토노레",
+     "product": "뱅네프생토노레 향수비누 사봉 파퓨메 1779 8개입 1세트 + 쇼핑백 1개 증정",
+     "price": 25700,
+     "link": "https://m.gmarket.co.kr/vi/product/4837356517",
+     "slot_id": "261230",
+     "pgm": "뷰티오픈런🫧엘렌실라, 뱅네프 생토노레",
+     "category": "뷰티"
+    },
+    {
+     "start": "11:00",
+     "end": "12:00",
+     "brand": "테팔",
+     "product": "테팔 뉴 이노바시오 인덕션 팬 냄비 4종 세트 (편수18+양수20+팬24+팬28)",
+     "price": 94900,
+     "link": "https://m.gmarket.co.kr/vi/product/3053755144",
+     "slot_id": "261224",
+     "pgm": "새해 맞이 주방 새단장, 테팔 연말 특가 LIVE",
+     "category": "주방·잡화"
+    },
+    {
+     "start": "11:00",
+     "end": "12:00",
+     "brand": "경동나비엔",
+     "product": "(메가적립캐시1만) 경동나비엔 숙면 카본매트 탄소매트 EME521 싱글/퀸",
+     "price": 259000,
+     "link": "https://m.gmarket.co.kr/vi/product/4577109069",
+     "slot_id": "262223",
+     "pgm": "경동나비엔 연말특집🌠포근한 겨울을 위한 특별 라이브✨"
+    },
+    {
+     "start": "12:00",
+     "end": "13:00",
+     "brand": "브랜드 연합",
+     "product": "",
+     "price": 0,
+     "link": "https://player.sauceflex.com/broadcast/lkebay-c0884b31cf384785949d05585152dc11",
+     "slot_id": "261225",
+     "pgm": "고품질 최저가 단백질 파티 OPEN🎉"
+    },
+    {
+     "start": "19:00",
+     "end": "20:00",
+     "brand": "도루코",
+     "product": "페이스6 스타일 면도기세트 2호 /(면도기+날 총11입)/6중날",
+     "price": 28000,
+     "link": "https://m.gmarket.co.kr/vi/product/2180191116",
+     "slot_id": "261228",
+     "pgm": "[앵콜]올해도 감사해요🎁도루코 주방&면도 연말초특가!",
+     "rerun": true,
+     "category": "가전"
+    },
+    {
+     "start": "19:00",
+     "end": "20:00",
+     "brand": "에코백스",
+     "product": "NEW) 에코백스 T90 프로옴니 일반형",
+     "price": 751610,
+     "link": "https://m.gmarket.co.kr/vi/product/4679775677",
+     "slot_id": "262195",
+     "pgm": "에코백스 연말 총결산 세일 라이브"
+    },
+    {
+     "start": "19:00",
+     "end": "20:00",
+     "brand": "오르홈",
+     "product": "한일의료기 EMF 카본매트 탄소매트 전기요 전기장판 싱글 더블 보관가방 증정",
+     "price": 119000,
+     "link": "https://m.gmarket.co.kr/vi/product/4844332237",
+     "slot_id": "262197",
+     "pgm": "[앵콜]쌀쌀한가을🍂 따뜻한 한일의료기 탄소매트 어때요",
+     "rerun": true,
+     "category": "식품·건강"
+    },
+    {
+     "start": "19:00",
+     "end": "20:00",
+     "brand": "쿠쿠",
+     "product": "쿠쿠 6인용 IH 전기 압력밥솥 그레이스 화이트 CRP-DHPNL0615FGW",
+     "price": 243460,
+     "link": "https://m.gmarket.co.kr/vi/product/4662803736",
+     "slot_id": "262213",
+     "pgm": "[앵콜]✨ 2026년의 마지막 쿠쿠! 연말결산 LIVE",
+     "rerun": true,
+     "category": "가전"
+    },
+    {
+     "start": "19:00",
+     "end": "20:00",
+     "brand": "연말 파티음식 특집",
+     "product": "(100g당 796원) 고소한 일품 구이용 삼겹살 5kg (500g x 10개 소분포장) 냉동 월간쇼핑 특가",
+     "price": 43230,
+     "link": "https://m.gmarket.co.kr/vi/product/4902274464",
+     "slot_id": "262220",
+     "pgm": "오늘 밤 7시! 실패 없는 연말 홈파티 음식 특집"
+    },
+    {
+     "start": "20:00",
+     "end": "21:00",
+     "brand": "시몬스",
+     "product": "(추가20%+3만원)2개묶음 D2178A. 뷰티레스트 자스민. 슈퍼싱글+슈퍼싱글 침대 (쿠폰 다운 받기)",
+     "price": 5805000,
+     "link": "https://m.gmarket.co.kr/vi/product/4456667263",
+     "slot_id": "262198",
+     "pgm": "[앵콜]시몬스 12월 연말고객감사 live",
+     "rerun": true,
+     "category": "가구·침구"
+    },
+    {
+     "start": "20:00",
+     "end": "21:01",
+     "brand": "메르헨트",
+     "product": "2+2 메르헨트 볼륨업 리페어 컬크림 헤어에센스 150ml x 4개 미용실 컬링",
+     "price": 19900,
+     "link": "https://m.gmarket.co.kr/vi/product/4301516035",
+     "slot_id": "262216",
+     "pgm": "[앵콜]머리부터발끝까지 메르헨트🎁 최대44%특가오픈!",
+     "rerun": true,
+     "category": "뷰티"
+    },
+    {
+     "start": "21:00",
+     "end": "22:00",
+     "brand": "투어비스",
+     "product": "신규취항/37만원대~| 센다이 자유여행 3일/4일 - 컴포트 호텔 센다이 웨스트(조식포함/센다이 번화가 위치)",
+     "price": 399900,
+     "link": "https://m.gmarket.co.kr/vi/product/4936454705",
+     "slot_id": "261215",
+     "pgm": "일본 감성 소도시 센다이 자유여행 3일/4일",
+     "title": "15% 쿠폰",
+     "category": "서비스·렌탈"
     }
    ]
   },
@@ -22681,7 +22896,7 @@ window.SCHEDULE = {
   "CJ": "2026-12-23T07:00:48+09:00",
   "GS": "2026-12-23T07:01:05+09:00",
   "NV": "2026-12-23T07:02:11+09:00",
-  "GM": "2026-12-22T08:15:17+09:00",
+  "GM": "2026-12-23T08:17:41+09:00",
   "KA": "2026-12-23T07:01:14+09:00"
  },
  "cast_kinds": [
@@ -24868,8 +25083,8 @@ window.SCHEDULE = {
    },
    "GM": {
     "span": 37,
-    "from": "2026-11-16",
-    "to": "2026-12-27",
+    "from": "2026-11-17",
+    "to": "2026-12-28",
     "auto": false
    },
    "KA": {
