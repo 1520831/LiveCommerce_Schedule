@@ -2,7 +2,7 @@
  "company": "KA",
  "channel": "shoppinglive",
  "month": "2026-12",
- "updated_at": "2026-12-22T12:01:22+09:00",
+ "updated_at": "2026-12-22T18:01:53+09:00",
  "days": {
   "2026-12-01": [
    {
@@ -4730,7 +4730,7 @@
     "end": "09:51",
     "brand": "조선호텔델리",
     "product": "[조선델리] \"크리스마스의 설렘\" 조선호텔 홀리데이 가든 케이크",
-    "price": 45000,
+    "price": 43000,
     "link": "https://gift.kakao.com/product/14620601?url=product&cId=14620601",
     "slot_id": "62652",
     "pgm": "조선델리 홀리데이 케이크",
@@ -4985,7 +4985,7 @@
     "start": "08:30",
     "end": "09:51",
     "brand": "동아제약 공식몰",
-    "product": "독일 명품 비타민 오쏘몰 이뮨 30입 및 인기상품 모음전 (소비기한 27년 4월 15일~)",
+    "product": "독일 명품 비타민 오쏘몰 이뮨 30입 할인 특가 및 인기상품 모음전 (소비기한 27년 4월 15일~)",
     "price": 129000,
     "link": "https://store.kakao.com/dongapharm/products/265604437",
     "slot_id": "62672",
@@ -5079,7 +5079,7 @@
    },
    {
     "start": "11:30",
-    "end": "13:00",
+    "end": "12:31",
     "brand": "젤리스푼",
     "product": "[젤리스푼] 메리 크리스마스! 겨울 클리어런스 모음전 (스누피/기모상하복/샤원피스/팬츠/레깅스/패딩/스키복 외)",
     "price": 79900,
@@ -5091,7 +5091,7 @@
    },
    {
     "start": "11:30",
-    "end": "13:00",
+    "end": "12:30",
     "brand": "플레이조이",
     "product": "[퍼펙트 SET] 클레이 만들기 퍼펙트 SET_퍼니팩1+버라이어티팩1+클레이1",
     "price": 51900,
@@ -5102,8 +5102,20 @@
     "category": "키즈"
    },
    {
+    "start": "13:00",
+    "end": "13:59",
+    "brand": "생활양식",
+    "product": "[15온스] 그래핀 한일의료기 탄소매트 1인용 전기 장판 한일 싱글 온열매트",
+    "price": 139000,
+    "link": "https://store.kakao.com/sengsiik/products/635998245",
+    "slot_id": "63256",
+    "pgm": "한일의료기 27년형 탄소매트",
+    "title": "전자파 차단",
+    "category": "테크"
+   },
+   {
     "start": "14:30",
-    "end": "16:00",
+    "end": "15:30",
     "brand": "닥터안스에그",
     "product": "[닥터안스에그] 무항생제 인증 수의사 계란 햇달걀/대란/특란 (30구+30구)",
     "price": 27000,
@@ -5141,8 +5153,8 @@
     "start": "19:00",
     "end": "22:00",
     "brand": "웹투어(주)",
-    "product": "[더그랜드롯데 서울] 라이브 한정 패키지_룸온니 특가_주중 레이트 체크아웃 제공 & 피트니스, 수영장 무료 등",
-    "price": 326700,
+    "product": "[더그랜드롯데 서울] 라이브 한정 패키지_룸온리 특가_주중 레이트 체크아웃 제공 & 피트니스, 수영장 무료 등",
+    "price": 850000,
     "link": "https://store.kakao.com/webtour/products/830990182",
     "slot_id": "62644",
     "pgm": "[더그랜드롯데 서울]",
@@ -5226,7 +5238,7 @@
     "end": "22:00",
     "brand": "(주)하나인더스트리",
     "product": "[파리생제르맹] 남성 속옷 드로즈 10종+파우치 세트",
-    "price": 39800,
+    "price": 99000,
     "link": "https://store.kakao.com/hanaindustry/products/302306811",
     "slot_id": "62862",
     "pgm": "파리생제르맹 남성속옷 드로즈",
@@ -5708,13 +5720,25 @@
     "start": "19:00",
     "end": "22:00",
     "brand": "네슬레 공식스토어",
-    "product": "[스벅텀블러+캡슐 7+1박스] 돌체구스토 네오 카페 캡슐 커피머신+글라스머그 2개",
+    "product": "돌체구스토 네오 카페 캡슐 커피머신+글라스머그 2개+스벅텀블러",
     "price": 299000,
     "link": "https://store.kakao.com/sedam01/products/599749390",
     "slot_id": "63080",
     "pgm": "돌체구스토 네오 머신&캡슐",
     "title": "메리 크리스마스 특가 찬스!",
     "category": "테크"
+   },
+   {
+    "start": "19:00",
+    "end": "20:30",
+    "brand": "퍼센디",
+    "product": "[Percendi 공식] 퍼센디 브러시 터치 스칼프 토닉 앰플 (1개)",
+    "price": 49100,
+    "link": "https://store.kakao.com/percendi/products/807777814",
+    "slot_id": "63279",
+    "pgm": "은우야x 퍼센디 본품+리필",
+    "title": "두피 브러쉬 터치스칼프",
+    "category": "뷰티"
    },
    {
     "start": "20:30",
@@ -5837,6 +5861,18 @@
     "pgm": "누아벨 연말 스페셜 특가",
     "title": "선착순 구매자 아이패치 증정",
     "category": "뷰티"
+   },
+   {
+    "start": "20:30",
+    "end": "22:00",
+    "brand": "오브룸",
+    "product": "[7차완판] \"집들이, 음식 데워먹기\" 오브룸 테이블온 푸드워머",
+    "price": 39900,
+    "link": "https://gift.kakao.com/product/14005360?url=product&cId=14005360",
+    "slot_id": "63235",
+    "pgm": "오브룸의 특별혜택 LIVE",
+    "title": "따뜻한 연말을 위한 필수템!",
+    "category": "테크"
    }
   ],
   "2026-12-27": [
@@ -5872,9 +5908,21 @@
     "price": 23900,
     "link": "https://store.kakao.com/mirukku/products/810519530",
     "slot_id": "62839",
-    "pgm": "누적 판매 1000만 잔!",
-    "title": "미루꾸커피 첫 라이브 특가",
+    "pgm": "미루꾸커피 첫 라이브!",
+    "title": "단 60분 압도적 혜택",
     "category": "식품"
+   },
+   {
+    "start": "11:30",
+    "end": "13:00",
+    "brand": "플랜잇",
+    "product": "플랜잇 노르딕 4in1 감성 에스프레소 커피머신 화이트",
+    "price": 259000,
+    "link": "https://store.kakao.com/planitkorea/products/831282347",
+    "slot_id": "63272",
+    "pgm": "플랜잇 커피머신 연말특가",
+    "title": "최대 할인 & 다양한 이벤트",
+    "category": "테크"
    },
    {
     "start": "19:00",
@@ -5908,7 +5956,7 @@
     "price": 75000,
     "link": "https://store.kakao.com/shopneverdie/products/820065961",
     "slot_id": "63087",
-    "pgm": "제뚝딱김 매운 맛에 진심!",
+    "pgm": "JTT김 매운 맛에 진심!",
     "title": "스트레스 순삭 먹조합",
     "category": "식품"
    },
