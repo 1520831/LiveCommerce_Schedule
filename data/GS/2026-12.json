@@ -2,7 +2,7 @@
  "company": "GS",
  "channel": "shoppy",
  "month": "2026-12",
- "updated_at": "2026-12-23T07:01:05+09:00",
+ "updated_at": "2026-12-23T12:02:12+09:00",
  "days": {
   "2026-12-01": [
    {
@@ -4819,7 +4819,7 @@
     "end": "09:59",
     "brand": "아디다스",
     "product": "클라이마-웜 테크 웜웨어 남성 3세트",
-    "price": 64350,
+    "price": 39600,
     "link": "https://m.gsshop.com/prd/prd.gs?prdid=1094135226",
     "slot_id": "49796",
     "pgm": "[아디다스]최신상 웜웨어 한정수량! 앱10%할인"
@@ -4829,7 +4829,7 @@
     "end": "10:59",
     "brand": "유로모피",
     "product": "[유로모피] [택가 599,000원] 휘메일 풀스킨 사피르 밍크 베스트",
-    "price": 499000,
+    "price": 579000,
     "link": "https://m.gsshop.com/prd/prd.gs?prdid=1137727819",
     "slot_id": "49797",
     "pgm": "[유로모피] 연말 베스트 특집! 오늘 온라인 최저가!"
@@ -5081,7 +5081,7 @@
     "end": "11:59",
     "brand": "락앤락",
     "product": "퍼펙트씰 보온텀블러 4종 풀세트 (텀블러 3종+죽통 1종)",
-    "price": 59800,
+    "price": 49800,
     "link": "https://m.gsshop.com/prd/prd.gs?prdid=1140973654",
     "slot_id": "49822",
     "pgm": "[락앤락 텀블러 4종] 방송중 초특가 50% 빅세일!"
@@ -5091,7 +5091,7 @@
     "end": "11:59",
     "brand": "제이슨우",
     "product": "26FW Adeline 호주산 양모100% 컬리 무스탕 코트 (4 COLORS)",
-    "price": 179900,
+    "price": 152920,
     "link": "https://m.gsshop.com/prd/prd.gs?prdid=1136818888",
     "slot_id": "49823",
     "pgm": "[제이슨우] 겨울 신상 SALE! 방송중에만 이가격!"
@@ -5100,7 +5100,7 @@
     "start": "12:00",
     "end": "12:59",
     "brand": "포포랑",
-    "product": "18시간 지속& 최고온도 70도 대형핫팩 150g 30매 (국산 25년 9월 제조)",
+    "product": "18시간 지속& 최고온도 70도 국산대형핫팩 150g 30매 (유통기한 3년&25년 9월 제조)",
     "price": 13900,
     "link": "https://m.gsshop.com/prd/prd.gs?prdid=1142114668",
     "slot_id": "49824",
@@ -5111,7 +5111,7 @@
     "end": "12:59",
     "brand": "아디다스",
     "product": "클라이마-웜 테크 웜웨어 남성 3세트",
-    "price": 64350,
+    "price": 39600,
     "link": "https://m.gsshop.com/prd/prd.gs?prdid=1094135226",
     "slot_id": "49825",
     "pgm": "[아디다스]최신상 웜웨어 한정수량! 앱10%할인"
@@ -5170,7 +5170,7 @@
     "start": "18:00",
     "end": "18:59",
     "brand": "포포랑",
-    "product": "18시간 지속& 최고온도 70도 대형핫팩 150g 30매 (국산 25년 9월 제조)",
+    "product": "18시간 지속& 최고온도 70도 국산대형핫팩 150g 30매 (유통기한 3년&25년 9월 제조)",
     "price": 13900,
     "link": "https://m.gsshop.com/prd/prd.gs?prdid=1142114668",
     "slot_id": "49831",
@@ -5200,9 +5200,9 @@
     "start": "20:00",
     "end": "20:59",
     "brand": "베카",
-    "product": "무쇠프라이팬 24cm",
-    "price": 67600,
-    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1015758293",
+    "product": "시즈닝 30cm무쇠그리들+키친툴 2p세트",
+    "price": 95090,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1033057914",
     "slot_id": "49834",
     "pgm": "[베카] 베스트셀러 단 하루 최대 65% 할인 찬스!"
    },
@@ -5240,7 +5240,7 @@
     "start": "23:00",
     "end": "23:59",
     "brand": "포포랑",
-    "product": "18시간 지속& 최고온도 70도 대형핫팩 150g 30매 (국산 25년 9월 제조)",
+    "product": "18시간 지속& 최고온도 70도 국산대형핫팩 150g 30매 (유통기한 3년&25년 9월 제조)",
     "price": 13900,
     "link": "https://m.gsshop.com/prd/prd.gs?prdid=1142114668",
     "slot_id": "49838",
@@ -5387,12 +5387,12 @@
    {
     "start": "11:00",
     "end": "11:59",
-    "brand": "멀티A",
+    "brand": "라코스테",
     "product": "[라코스테공식] 여성 알파카 크루넥 가디건 AF409E-56N 4종 택1",
     "price": 314100,
     "link": "https://m.gsshop.com/prd/prd.gs?prdid=1136302500",
     "slot_id": "49911",
-    "pgm": "[멀티A][D]라코스테 광150"
+    "pgm": "[라코스테] 26FW 시즌오프 아울렛 특가!"
    }
   ],
   "2026-12-28": [
