@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-23T19:00:12+09:00",
+ "generated_at": "2026-12-23T20:00:20+09:00",
  "today": "2026-12-23",
  "dates": [
   "2026-12-22",
@@ -2648,7 +2648,7 @@ window.SCHEDULE = {
      "pgm": "스타일 나래이션",
      "pgm_cd": "1116",
      "category": "여성패션",
-     "hot": 9
+     "hot": 10
     },
     {
      "start": "11:00",
@@ -2675,7 +2675,7 @@ window.SCHEDULE = {
      "pgm": "인플루언서LIVE",
      "pgm_cd": "1052",
      "cast": "influencer",
-     "hot": 8
+     "hot": 9
     },
     {
      "start": "11:00",
@@ -8695,8 +8695,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "키즈",
-     "hot": 10
+     "category": "키즈"
     },
     {
      "start": "10:00",
@@ -10258,7 +10257,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 7
+     "hot": 8
     },
     {
      "start": "13:00",
@@ -24055,7 +24054,8 @@ window.SCHEDULE = {
      "link": "https://m.gmarket.co.kr/vi/product/4866793494",
      "slot_id": "261194",
      "pgm": "삼성 갤럭시탭 S12 연말 할인🎄스마일 캐시+상품권",
-     "category": "서비스·렌탈"
+     "category": "서비스·렌탈",
+     "hot": 7
     },
     {
      "start": "19:00",
