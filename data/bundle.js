@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-23T21:00:10+09:00",
+ "generated_at": "2026-12-23T22:00:09+09:00",
  "today": "2026-12-23",
  "dates": [
   "2026-12-22",
@@ -781,7 +781,7 @@ window.SCHEDULE = {
      ],
      "title": "[현명쇼] 막스마라 코트 반값찬스 전상품 무60",
      "pgm": "현명쇼(노블레스)",
-     "hot": 5
+     "hot": 6
     },
     {
      "start": "20:00",
@@ -9045,7 +9045,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "키즈",
-     "hot": 7
+     "hot": 8
     },
     {
      "start": "10:00",
@@ -9068,7 +9068,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "패션",
-     "hot": 8
+     "hot": 9
     },
     {
      "start": "10:00",
@@ -9285,7 +9285,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "키즈",
-     "hot": 9
+     "hot": 10
     },
     {
      "start": "10:30",
@@ -12384,7 +12384,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "라이프",
-     "hot": 6
+     "hot": 5
     },
     {
      "start": "20:00",
@@ -24053,8 +24053,7 @@ window.SCHEDULE = {
      "link": "https://m.gmarket.co.kr/vi/product/4866793494",
      "slot_id": "261194",
      "pgm": "삼성 갤럭시탭 S12 연말 할인🎄스마일 캐시+상품권",
-     "category": "서비스·렌탈",
-     "hot": 10
+     "category": "서비스·렌탈"
     },
     {
      "start": "19:00",
@@ -24124,7 +24123,8 @@ window.SCHEDULE = {
      "link": "https://m.gmarket.co.kr/vi/product/4720918661",
      "slot_id": "261210",
      "pgm": "🔥올해 마지막 90분🔥 삼성 가전 라이브",
-     "category": "가전"
+     "category": "가전",
+     "hot": 7
     }
    ],
    "2026-12-24": [
