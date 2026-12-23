@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-23T09:40:08+09:00",
+ "generated_at": "2026-12-23T10:00:08+09:00",
  "today": "2026-12-23",
  "dates": [
   "2026-12-22",
@@ -7995,8 +7995,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크",
-     "hot": 10
+     "category": "테크"
     },
     {
      "start": "08:30",
@@ -8022,7 +8021,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "뷰티",
-     "hot": 9
+     "hot": 10
     },
     {
      "start": "09:30",
@@ -22913,8 +22912,8 @@ window.SCHEDULE = {
    "2026-12-22",
    "2026-12-23"
   ],
-  "matched": 10,
-  "unmatched": 10
+  "matched": 9,
+  "unmatched": 11
  },
  "fixed": {
   "rows": [
