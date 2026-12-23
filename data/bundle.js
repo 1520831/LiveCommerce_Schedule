@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-23T09:20:10+09:00",
+ "generated_at": "2026-12-23T09:40:08+09:00",
  "today": "2026-12-23",
  "dates": [
   "2026-12-22",
@@ -534,7 +534,7 @@ window.SCHEDULE = {
      ],
      "title": "[노블리타] 이탈리아 18K주얼리 BIG▼중량템 대공개",
      "pgm": "[재방] 노블리타 (노블레스)",
-     "hot": 1
+     "hot": 2
     },
     {
      "start": "08:00",
@@ -554,7 +554,7 @@ window.SCHEDULE = {
      ],
      "title": "올해 마지막 혜택! 레노마 연말 감사 특별가전❤️",
      "pgm": "백화점 프리오픈쇼(멀티커머스)",
-     "hot": 4
+     "hot": 5
     },
     {
      "start": "09:00",
@@ -7409,8 +7409,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크",
-     "hot": 10
+     "category": "테크"
     },
     {
      "start": "00:50",
@@ -7996,7 +7995,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크"
+     "category": "테크",
+     "hot": 10
     },
     {
      "start": "08:30",
@@ -8021,7 +8021,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "뷰티"
+     "category": "뷰티",
+     "hot": 9
     },
     {
      "start": "09:30",
@@ -22028,7 +22029,7 @@ window.SCHEDULE = {
      "pgm": "셀리맥스 ~88%+쿠폰",
      "title": "구매금액별 추가 사은품",
      "category": "뷰티",
-     "hot": 5
+     "hot": 4
     },
     {
      "start": "08:30",
@@ -22053,7 +22054,7 @@ window.SCHEDULE = {
      "pgm": "피지모락셀라 겨울철 실내건조",
      "title": "쉰내제거 43%할인+증정",
      "category": "리빙",
-     "hot": 2
+     "hot": 1
     },
     {
      "start": "10:00",
@@ -22912,8 +22913,8 @@ window.SCHEDULE = {
    "2026-12-22",
    "2026-12-23"
   ],
-  "matched": 9,
-  "unmatched": 11
+  "matched": 10,
+  "unmatched": 10
  },
  "fixed": {
   "rows": [
