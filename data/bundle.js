@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-23T10:20:10+09:00",
+ "generated_at": "2026-12-23T10:40:09+09:00",
  "today": "2026-12-23",
  "dates": [
   "2026-12-22",
@@ -534,7 +534,7 @@ window.SCHEDULE = {
      ],
      "title": "[노블리타] 이탈리아 18K주얼리 BIG▼중량템 대공개",
      "pgm": "[재방] 노블리타 (노블레스)",
-     "hot": 4
+     "hot": 7
     },
     {
      "start": "08:00",
@@ -553,8 +553,7 @@ window.SCHEDULE = {
       }
      ],
      "title": "올해 마지막 혜택! 레노마 연말 감사 특별가전❤️",
-     "pgm": "백화점 프리오픈쇼(멀티커머스)",
-     "hot": 9
+     "pgm": "백화점 프리오픈쇼(멀티커머스)"
     },
     {
      "start": "09:00",
@@ -2383,7 +2382,8 @@ window.SCHEDULE = {
      "title": "9,900원~ 겨울 옷 클리어런스 SALE 지스튜디오, 베라왕 등",
      "pgm": "스타일 나래이션",
      "pgm_cd": "1116",
-     "category": "여성패션"
+     "category": "여성패션",
+     "hot": 5
     },
     {
      "start": "11:00",
@@ -8194,7 +8194,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "키즈",
-     "hot": 7
+     "hot": 4
     },
     {
      "start": "10:00",
@@ -8566,7 +8566,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "패션",
-     "hot": 6
+     "hot": 3
     },
     {
      "start": "10:00",
@@ -8782,7 +8782,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "키즈"
+     "category": "키즈",
+     "hot": 10
     },
     {
      "start": "10:30",
@@ -22017,7 +22018,7 @@ window.SCHEDULE = {
      "pgm": "[~56%] 생리대&청결제",
      "title": "홀리데이 LIVE",
      "category": "리빙",
-     "hot": 5
+     "hot": 8
     },
     {
      "start": "08:30",
@@ -22029,8 +22030,7 @@ window.SCHEDULE = {
      "slot_id": "62847",
      "pgm": "셀리맥스 ~88%+쿠폰",
      "title": "구매금액별 추가 사은품",
-     "category": "뷰티",
-     "hot": 8
+     "category": "뷰티"
     },
     {
      "start": "08:30",
@@ -22055,7 +22055,7 @@ window.SCHEDULE = {
      "pgm": "피지모락셀라 겨울철 실내건조",
      "title": "쉰내제거 43%할인+증정",
      "category": "리빙",
-     "hot": 3
+     "hot": 6
     },
     {
      "start": "10:00",
