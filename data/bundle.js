@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-23T10:40:09+09:00",
+ "generated_at": "2026-12-23T11:00:09+09:00",
  "today": "2026-12-23",
  "dates": [
   "2026-12-22",
@@ -534,7 +534,7 @@ window.SCHEDULE = {
      ],
      "title": "[노블리타] 이탈리아 18K주얼리 BIG▼중량템 대공개",
      "pgm": "[재방] 노블리타 (노블레스)",
-     "hot": 7
+     "hot": 8
     },
     {
      "start": "08:00",
@@ -591,7 +591,8 @@ window.SCHEDULE = {
       }
      ],
      "title": "[투명쇼]막스마라/버버리 인기 아우터 득템찬스!",
-     "pgm": "투명쇼 (패션잡화)"
+     "pgm": "투명쇼 (패션잡화)",
+     "hot": 10
     },
     {
      "start": "11:00",
@@ -2383,7 +2384,7 @@ window.SCHEDULE = {
      "pgm": "스타일 나래이션",
      "pgm_cd": "1116",
      "category": "여성패션",
-     "hot": 5
+     "hot": 6
     },
     {
      "start": "11:00",
@@ -8783,7 +8784,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "키즈",
-     "hot": 10
+     "hot": 5
     },
     {
      "start": "10:30",
@@ -22018,7 +22019,7 @@ window.SCHEDULE = {
      "pgm": "[~56%] 생리대&청결제",
      "title": "홀리데이 LIVE",
      "category": "리빙",
-     "hot": 8
+     "hot": 9
     },
     {
      "start": "08:30",
@@ -22055,7 +22056,7 @@ window.SCHEDULE = {
      "pgm": "피지모락셀라 겨울철 실내건조",
      "title": "쉰내제거 43%할인+증정",
      "category": "리빙",
-     "hot": 6
+     "hot": 7
     },
     {
      "start": "10:00",
@@ -22914,8 +22915,8 @@ window.SCHEDULE = {
    "2026-12-22",
    "2026-12-23"
   ],
-  "matched": 11,
-  "unmatched": 9
+  "matched": 12,
+  "unmatched": 8
  },
  "fixed": {
   "rows": [
