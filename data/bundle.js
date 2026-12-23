@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-24T08:20:11+09:00",
+ "generated_at": "2026-12-24T08:40:10+09:00",
  "today": "2026-12-24",
  "dates": [
   "2026-12-23",
@@ -517,7 +517,8 @@ window.SCHEDULE = {
       }
      ],
      "title": "[파슨스] 연말연시 돋보이는 출근/파티룩 최대 87%",
-     "pgm": "백화점 프리오픈쇼(멀티커머스)"
+     "pgm": "백화점 프리오픈쇼(멀티커머스)",
+     "hot": 10
     },
     {
      "start": "09:00",
@@ -7901,7 +7902,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크"
+     "category": "테크",
+     "hot": 9
     },
     {
      "start": "09:30",
@@ -22349,7 +22351,8 @@ window.SCHEDULE = {
      "slot_id": "62757",
      "pgm": "바를X플리에 겨울필수 기초템",
      "title": "전원 샤셰+추가할인&쿠폰!",
-     "category": "뷰티"
+     "category": "뷰티",
+     "hot": 6
     },
     {
      "start": "08:30",
@@ -23174,8 +23177,8 @@ window.SCHEDULE = {
    "2026-12-23",
    "2026-12-24"
   ],
-  "matched": 12,
-  "unmatched": 8
+  "matched": 15,
+  "unmatched": 5
  },
  "fixed": {
   "rows": [
