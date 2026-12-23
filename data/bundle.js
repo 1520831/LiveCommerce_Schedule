@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-23T12:40:36+09:00",
+ "generated_at": "2026-12-23T13:00:12+09:00",
  "today": "2026-12-23",
  "dates": [
   "2026-12-22",
@@ -2572,7 +2572,7 @@ window.SCHEDULE = {
      "pgm": "스타일 나래이션",
      "pgm_cd": "1116",
      "category": "여성패션",
-     "hot": 7
+     "hot": 8
     },
     {
      "start": "11:00",
@@ -2599,7 +2599,7 @@ window.SCHEDULE = {
      "pgm": "인플루언서LIVE",
      "pgm_cd": "1052",
      "cast": "influencer",
-     "hot": 6
+     "hot": 7
     },
     {
      "start": "11:00",
@@ -8914,7 +8914,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "키즈",
-     "hot": 8
+     "hot": 9
     },
     {
      "start": "10:00",
@@ -10476,7 +10476,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 9
+     "hot": 6
     },
     {
      "start": "13:00",
