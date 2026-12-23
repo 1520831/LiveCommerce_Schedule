@@ -2,7 +2,7 @@
  "company": "GS",
  "channel": "shoppy",
  "month": "2026-12",
- "updated_at": "2026-12-23T18:02:08+09:00",
+ "updated_at": "2026-12-24T07:01:45+09:00",
  "days": {
   "2026-12-01": [
    {
@@ -5161,7 +5161,7 @@
     "end": "17:59",
     "brand": "진도엘페",
     "product": "하이넥 휘메일 밍크 재킷(EJ21)블랙",
-    "price": 1791000,
+    "price": 1990000,
     "link": "https://m.gsshop.com/prd/prd.gs?prdid=1141459350",
     "slot_id": "49830",
     "pgm": "[진도엘페&끌레베] 밍크자켓&코트 최저가 도전!"
@@ -5181,7 +5181,7 @@
     "end": "19:59",
     "brand": "휴롬",
     "product": "착즙기 H420 원액기 주서기 녹즙기",
-    "price": 359000,
+    "price": 424150,
     "link": "https://m.gsshop.com/prd/prd.gs?prdid=1052720400",
     "slot_id": "49832",
     "pgm": "[휴롬착즙기] 올해 최저가자신! 이런가격 마지막 찬스"
@@ -5201,7 +5201,7 @@
     "end": "20:59",
     "brand": "베카",
     "product": "시즈닝 30cm무쇠그리들+키친툴 2p세트",
-    "price": 95090,
+    "price": 257000,
     "link": "https://m.gsshop.com/prd/prd.gs?prdid=1033057914",
     "slot_id": "49834",
     "pgm": "[베카] 베스트셀러 단 하루 최대 65% 할인 찬스!"
@@ -5272,8 +5272,8 @@
     "start": "09:00",
     "end": "09:59",
     "brand": "가시제거연구소",
-    "product": "[가시제거연구소] 오늘 최대 5천원 할인! 최대혜택!",
-    "price": 0,
+    "product": "가시제거연구소 고등어밥상/가자미밥상 외",
+    "price": 49900,
     "link": "https://m.gsshop.com/shop/mobileLive/pgm?pgmId=49841",
     "slot_id": "49841",
     "pgm": "[가시제거연구소] 오늘 최대 5천원 할인! 최대혜택!"
@@ -5283,7 +5283,7 @@
     "end": "09:59",
     "brand": "진도엘페",
     "product": "하이넥 휘메일 밍크 재킷(EJ21)블랙",
-    "price": 1791000,
+    "price": 1990000,
     "link": "https://m.gsshop.com/prd/prd.gs?prdid=1141459350",
     "slot_id": "49842",
     "pgm": "[진도엘페&끌레베] 밍크자켓&코트 올해 첫 방송!"
@@ -5292,8 +5292,8 @@
     "start": "10:00",
     "end": "10:59",
     "brand": "찐친뷰티",
-    "product": "[찐친뷰티] 화제의 뷰 리프팅앰플 방송중 최대혜택!",
-    "price": 0,
+    "product": "12월 단하루 VU DAY 최저가+카드할인+적립+사은품",
+    "price": 69000,
     "link": "https://m.gsshop.com/shop/mobileLive/pgm?pgmId=49843",
     "slot_id": "49843",
     "pgm": "[찐친뷰티] 화제의 뷰 리프팅앰플 방송중 최대혜택!"
@@ -5303,7 +5303,7 @@
     "end": "10:59",
     "brand": "베라토",
     "product": "24K 순금 천연원석 골든 테일 위시 팔찌",
-    "price": 103700,
+    "price": 119000,
     "link": "https://m.gsshop.com/prd/prd.gs?prdid=1140183459",
     "slot_id": "49844",
     "pgm": "[베라토]24K순금 연말 특별전! 방송 최대 60%할인"
@@ -5312,8 +5312,8 @@
     "start": "11:00",
     "end": "11:59",
     "brand": "어그 부츠",
-    "product": "[어그 부츠] 크리스마스 대특집! 카드7%+적립금10%",
-    "price": 0,
+    "product": "UGG/헌터 공식 장원영과 함께하는 새 컬렉션",
+    "price": 138600,
     "link": "https://m.gsshop.com/shop/mobileLive/pgm?pgmId=49845",
     "slot_id": "49845",
     "pgm": "[어그 부츠] 크리스마스 대특집! 카드7%+적립금10%"
@@ -5333,7 +5333,7 @@
     "end": "12:59",
     "brand": "뷰",
     "product": "트러플 바이탈 세럼 150ml 2개 체험특가",
-    "price": 15900,
+    "price": 14900,
     "link": "https://m.gsshop.com/prd/prd.gs?prdid=1136158132",
     "slot_id": "49847",
     "pgm": "[오늘특가] 뷰 트러플세럼 멤특 최저가!"
@@ -5372,8 +5372,8 @@
     "start": "15:00",
     "end": "15:59",
     "brand": "태.피.없",
-    "product": "[태.피.없] 신학기 맞이 고사양 노트북 방송중 최저가",
-    "price": 0,
+    "product": "베이직스 노트북 오늘 단하루 적립금 10%",
+    "price": 598000,
     "link": "https://m.gsshop.com/shop/mobileLive/pgm?pgmId=49851",
     "slot_id": "49851",
     "pgm": "[태.피.없] 신학기 맞이 고사양 노트북 방송중 최저가"
@@ -5382,8 +5382,8 @@
     "start": "16:00",
     "end": "16:59",
     "brand": "센트룸",
-    "product": "[센트룸] 멀티비타민&타마플렉스 온라인 최저가!",
-    "price": 0,
+    "product": "센트룸 Best 연말결산 라이브 특가",
+    "price": 119000,
     "link": "https://m.gsshop.com/shop/mobileLive/pgm?pgmId=49852",
     "slot_id": "49852",
     "pgm": "[센트룸] 멀티비타민&타마플렉스 온라인 최저가!"
@@ -5393,7 +5393,7 @@
     "end": "16:59",
     "brand": "뷰",
     "product": "트러플 바이탈 세럼 150ml 2개 체험특가",
-    "price": 15900,
+    "price": 14900,
     "link": "https://m.gsshop.com/prd/prd.gs?prdid=1136158132",
     "slot_id": "49853",
     "pgm": "[오늘특가] 뷰 트러플세럼 멤특 최저가!"
@@ -5403,7 +5403,7 @@
     "end": "17:59",
     "brand": "깨끗한나라",
     "product": "순수 프리미엄 30m 30롤 2팩 (총60롤)",
-    "price": 33210,
+    "price": 31370,
     "link": "https://m.gsshop.com/prd/prd.gs?prdid=1105253018",
     "slot_id": "49854",
     "pgm": "[깨끗한나라] GS1등 화장지 방송중에만 초특가 찬스!"
@@ -5413,7 +5413,7 @@
     "end": "18:59",
     "brand": "쏘내추럴",
     "product": "26FW 프리미에르 호주산 울100 홀가 니트 3종",
-    "price": 99900,
+    "price": 59940,
     "link": "https://m.gsshop.com/prd/prd.gs?prdid=1133788225",
     "slot_id": "49856",
     "pgm": "[쏘내추럴] 오직 방송중 최대 50% 할인 특집전"
@@ -5423,7 +5423,7 @@
     "end": "18:59",
     "brand": "코어 어센틱",
     "product": "26FW 샤이니 하프 다운 [런칭 가격 159,900원]",
-    "price": 89910,
+    "price": 99900,
     "link": "https://m.gsshop.com/prd/prd.gs?prdid=1132139548",
     "slot_id": "49857",
     "pgm": "[입고 또 입고] 코어 최신상! 입또입 최초! 최저가!"
@@ -5442,8 +5442,8 @@
     "start": "19:00",
     "end": "19:59",
     "brand": "다우닝",
-    "product": "[다우닝] 딜데이특집 할인+적립금 최대 10만원!",
-    "price": 0,
+    "product": "[다우닝] 앵콜 모바일라이브 상품권 5만원 100% 증정",
+    "price": 2246800,
     "link": "https://m.gsshop.com/shop/mobileLive/pgm?pgmId=49859",
     "slot_id": "49859",
     "pgm": "[다우닝] 딜데이특집 할인+적립금 최대 10만원!"
@@ -5452,8 +5452,8 @@
     "start": "20:00",
     "end": "20:59",
     "brand": "위프탈취제",
-    "product": "[위프탈취제] 모바일 런칭 기념 특집 생방송!",
-    "price": 0,
+    "product": "유재석이 선택한 위프 탈취제 역대급 혜택",
+    "price": 57900,
     "link": "https://m.gsshop.com/shop/mobileLive/pgm?pgmId=49860",
     "slot_id": "49860",
     "pgm": "[위프탈취제] 모바일 런칭 기념 특집 생방송!"
@@ -5462,8 +5462,8 @@
     "start": "20:00",
     "end": "20:59",
     "brand": "메디큐브",
-    "product": "[메디큐브] 부스터글로우&기미캡슐크림 모바일 단독!",
-    "price": 0,
+    "product": "[딜데이헤택] 메디큐브 최신상 GS단독  카드7%+적립10%",
+    "price": 215200,
     "link": "https://m.gsshop.com/shop/mobileLive/pgm?pgmId=49861",
     "slot_id": "49861",
     "pgm": "[메디큐브] 부스터글로우&기미캡슐크림 모바일 단독!"
@@ -5482,8 +5482,8 @@
     "start": "21:00",
     "end": "21:59",
     "brand": "어그 부츠",
-    "product": "[어그 부츠] 크리스마스 대특집! 카드7%+적립금10%",
-    "price": 0,
+    "product": "UGG/헌터 공식 장원영과 함께하는 새 컬렉션",
+    "price": 138600,
     "link": "https://m.gsshop.com/shop/mobileLive/pgm?pgmId=49863",
     "slot_id": "49863",
     "pgm": "[어그 부츠] 크리스마스 대특집! 카드7%+적립금10%"
@@ -5493,7 +5493,7 @@
     "end": "22:59",
     "brand": "뷰",
     "product": "트러플 바이탈 세럼 150ml 2개 체험특가",
-    "price": 15900,
+    "price": 14900,
     "link": "https://m.gsshop.com/prd/prd.gs?prdid=1136158132",
     "slot_id": "49864",
     "pgm": "[오늘특가] 뷰 트러플세럼 멤특 최저가!"
@@ -5515,7 +5515,7 @@
     "end": "09:59",
     "brand": "SJ와니",
     "product": "26FW SAGA폭스퍼 헝가리구스 사파리 다운 1종",
-    "price": 289900,
+    "price": 499900,
     "link": "https://m.gsshop.com/prd/prd.gs?prdid=1131709066",
     "slot_id": "49868",
     "pgm": "[SJ와니]크리스마스 특집! TV라이브보다 좋은 혜택!"
@@ -5559,7 +5559,7 @@
     "end": "11:59",
     "brand": "라코스테",
     "product": "[라코스테공식] 여성 알파카 크루넥 가디건 AF409E-56N 4종 택1",
-    "price": 314100,
+    "price": 219870,
     "link": "https://m.gsshop.com/prd/prd.gs?prdid=1136302500",
     "slot_id": "49911",
     "pgm": "[라코스테] 26FW 시즌오프 아울렛 특가!"
