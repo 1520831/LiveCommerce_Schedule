@@ -2,7 +2,7 @@
  "company": "KA",
  "channel": "shoppinglive",
  "month": "2026-12",
- "updated_at": "2026-12-23T12:02:34+09:00",
+ "updated_at": "2026-12-23T18:02:14+09:00",
  "days": {
   "2026-12-01": [
    {
@@ -5151,30 +5151,6 @@
    },
    {
     "start": "20:30",
-    "end": "21:32",
-    "brand": "CJ웰케어",
-    "product": "CJ웰케어 100억,500억, 피부면역 유산균/카무트효소 등 건강식품",
-    "price": 10900,
-    "link": "https://store.kakao.com/cjthehealth/products/218964893",
-    "slot_id": "62683",
-    "pgm": "CJ 유산균 효소",
-    "title": "외 건강식품 최대83% 할인",
-    "category": "식품"
-   },
-   {
-    "start": "20:30",
-    "end": "21:33",
-    "brand": "제이에스티나",
-    "product": "제이에스티나 HALO 랩그로운 다이아몬드 목걸이",
-    "price": 295200,
-    "link": "https://gift.kakao.com/product/14659756?url=product&cId=14659756",
-    "slot_id": "62808",
-    "pgm": "따뜻한 연말선물 제이에스티나",
-    "title": "머플러/장갑/주얼리 외",
-    "category": "패션"
-   },
-   {
-    "start": "20:30",
     "end": "21:31",
     "brand": "(주)하나인더스트리",
     "product": "[파리생제르맹] 남성 속옷 드로즈 10종+파우치 세트",
@@ -5274,7 +5250,7 @@
     "start": "10:00",
     "end": "11:24",
     "brand": "제이엠더블유본사",
-    "product": "[18CM 초슬림][바이툴즈] 음식물처리기 2.7L 초소형 풀커버 히팅 고온 분쇄기 건조기",
+    "product": "[바이툴즈] 음식물처리기 2.7L 초소형 풀커버 히팅 고온 분쇄기 건조기",
     "price": 699000,
     "link": "https://store.kakao.com/jmwkorea/products/784384213",
     "slot_id": "62364",
@@ -5332,7 +5308,7 @@
    },
    {
     "start": "11:00",
-    "end": "12:30",
+    "end": "12:01",
     "brand": "파파야나인",
     "product": "봄봄 출수형 분유포트 자동출수+주전자형 스테인레스 출수관 잔여수 자동배출 저소음쿨링",
     "price": 138000,
@@ -5344,7 +5320,7 @@
    },
    {
     "start": "11:00",
-    "end": "12:30",
+    "end": "12:15",
     "brand": "보고몰",
     "product": "영진약품 황금 쌍화골드 10병+프로폴리스 생강쌍화골드 10병",
     "price": 30000,
@@ -5356,7 +5332,7 @@
    },
    {
     "start": "11:30",
-    "end": "13:00",
+    "end": "12:30",
     "brand": "슈퍼대디",
     "product": "미스터펭 그린 70매 20팩 고평량 물티슈 외 아기상어, 매직드라이, 기저귀 BEST 모음전",
     "price": 42600,
@@ -5368,7 +5344,7 @@
    },
    {
     "start": "11:30",
-    "end": "13:00",
+    "end": "12:32",
     "brand": "얼라인랩",
     "product": "하루 15분 얼굴라인 집중케어ㅣ경락 붓기 관리기 EMS 저주파 온열 얼굴 마사지기 리프핏브이ㅣ뷰티 피부 연말 선물",
     "price": 39800,
@@ -5379,11 +5355,23 @@
     "category": "테크"
    },
    {
+    "start": "13:00",
+    "end": "14:02",
+    "brand": "생활양식",
+    "product": "[15온스] 그래핀 한일의료기 탄소매트 1인용 전기 장판 한일 싱글 온열매트",
+    "price": 139000,
+    "link": "https://store.kakao.com/sengsiik/products/635998245",
+    "slot_id": "63296",
+    "pgm": "한일의료기 27년형 탄소매트",
+    "title": "전자파 차단",
+    "category": "테크"
+   },
+   {
     "start": "17:00",
     "end": "18:30",
     "brand": "홍천한우마을",
     "product": "[HC한우마을] 1++등급한우암소 꽃등심300g  특별세일 외 선택1",
-    "price": 38900,
+    "price": 59900,
     "link": "https://store.kakao.com/hanukorea01/products/150941350",
     "slot_id": "62980",
     "pgm": "HC한우마을 1++등급",
@@ -5407,7 +5395,7 @@
     "end": "20:30",
     "brand": "팜밀리1987",
     "product": "팜밀리 올레정/올토정/올샐정 30회분",
-    "price": 39800,
+    "price": 324000,
     "link": "https://store.kakao.com/farmily1987/products/708454882",
     "slot_id": "62649",
     "pgm": "팜밀리 올레정/올토정/올샐정",
@@ -5419,7 +5407,7 @@
     "end": "22:00",
     "brand": "웹투어(주)",
     "product": "[세인트 더 스위트 양양] 수영장&사우나 패키지 or 올인클루시브 패키지 (조식+수영장+사우나)_주중 레이트 체크아웃 등",
-    "price": 119000,
+    "price": 610000,
     "link": "https://store.kakao.com/webtour/products/826799045",
     "slot_id": "62811",
     "pgm": "[세인트 더 스위트 양양]",
@@ -5487,6 +5475,20 @@
     "category": "뷰티"
    },
    {
+    "start": "20:30",
+    "end": "23:30",
+    "brand": "제이에스티나",
+    "product": "제이에스티나 HALO 랩그로운 다이아몬드 목걸이",
+    "price": 295200,
+    "link": "https://gift.kakao.com/product/14659756?url=product&cId=14659756",
+    "slot_id": "63309",
+    "pgm": "따뜻한 연말선물 제이에스티나",
+    "title": "머플러/장갑/주얼리 외",
+    "category": "패션",
+    "rerun": true,
+    "rerun_of": "62808"
+   },
+   {
     "start": "22:00",
     "end": "01:00",
     "brand": "유한킴벌리 직영 스토어",
@@ -5540,7 +5542,7 @@
     "start": "08:30",
     "end": "11:30",
     "brand": "옵티젠",
-    "product": "\"멀티비타민 이뮨 명작\" 옵티젠 마스터 컬렉션 종합비타민 멀티팩 30포 / 1박스 (+GIFT키링)_",
+    "product": "\"멀티비타민 이뮨 명작\" 옵티젠 마스터 컬렉션 종합비타민 멀티팩 30포 / 1박스 (+증정)_",
     "price": 30000,
     "link": "https://gift.kakao.com/product/14769345?url=product&cId=14769345",
     "slot_id": "62873",
@@ -5577,7 +5579,7 @@
     "end": "11:30",
     "brand": "브랜드 널 담",
     "product": "널담 고단백 저당 베이글/바게트 12종 12+12, 총 24개 골라담기",
-    "price": 30900,
+    "price": 78900,
     "link": "https://store.kakao.com/nuldam/products/49856632",
     "slot_id": "62713",
     "pgm": "MERRY 널담 크리스마스",
@@ -5600,7 +5602,7 @@
     "start": "10:00",
     "end": "11:30",
     "brand": "느솜",
-    "product": "[당 3.8g] 느솜 티니핑 저당 꿀떡 외 저당 설기 7종 골라담기(피자/롤치즈/다크초코/단호박/흑임자/흑당꿀/제주쑥팥)",
+    "product": "[당 3.8g] 느솜 티니핑 저당 꿀떡 300g x 3팩 외 저당설기7종 골라담기(피자/치즈/초코/단호박/흑임자/흑당꿀/쑥팥)",
     "price": 29900,
     "link": "https://store.kakao.com/nusom/products/830422345",
     "slot_id": "62860",
@@ -6020,18 +6022,6 @@
     "slot_id": "63275",
     "pgm": "HC한우마을 1++등급 육회",
     "title": "150g2팩외 로스모음",
-    "category": "식품"
-   },
-   {
-    "start": "17:15",
-    "end": "18:45",
-    "brand": "신선하랑",
-    "product": "자연방사 난각번호 1번 무항생제 유정란 20구 에어캡 안전포장",
-    "price": 10900,
-    "link": "https://store.kakao.com/ssharang/products/712533935",
-    "slot_id": "63215",
-    "pgm": "난각번호 1번 유정란 20구",
-    "title": "역대급 특가!!",
     "category": "식품"
    },
    {
