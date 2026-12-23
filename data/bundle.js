@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-23T09:00:08+09:00",
+ "generated_at": "2026-12-23T09:20:10+09:00",
  "today": "2026-12-23",
  "dates": [
   "2026-12-22",
@@ -2293,7 +2293,7 @@ window.SCHEDULE = {
      "pgm": "엣지쇼",
      "pgm_cd": "0223",
      "category": "여성패션",
-     "hot": 5
+     "hot": 6
     },
     {
      "start": "08:00",
@@ -7410,7 +7410,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 9
+     "hot": 10
     },
     {
      "start": "00:50",
@@ -22028,7 +22028,7 @@ window.SCHEDULE = {
      "pgm": "셀리맥스 ~88%+쿠폰",
      "title": "구매금액별 추가 사은품",
      "category": "뷰티",
-     "hot": 6
+     "hot": 5
     },
     {
      "start": "08:30",
