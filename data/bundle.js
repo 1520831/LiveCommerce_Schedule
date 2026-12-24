@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-24T09:40:13+09:00",
+ "generated_at": "2026-12-24T10:00:18+09:00",
  "today": "2026-12-24",
  "dates": [
   "2026-12-23",
@@ -2357,7 +2357,7 @@ window.SCHEDULE = {
      "pgm": "맘만하니",
      "pgm_cd": "0099",
      "category": "잡화·슈즈",
-     "hot": 9
+     "hot": 7
     },
     {
      "start": "10:00",
@@ -22365,7 +22365,7 @@ window.SCHEDULE = {
      "pgm": "르무통과 발끝부터 따뜻하게",
      "title": "크리스마스/연말 선물추천!",
      "category": "패션",
-     "hot": 10
+     "hot": 9
     },
     {
      "start": "08:30",
