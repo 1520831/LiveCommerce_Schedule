@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-24T11:00:15+09:00",
+ "generated_at": "2026-12-24T11:20:23+09:00",
  "today": "2026-12-24",
  "dates": [
   "2026-12-23",
@@ -7900,7 +7900,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 6
+     "hot": 9
     },
     {
      "start": "09:30",
@@ -8199,8 +8199,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "푸드",
-     "hot": 8
+     "category": "푸드"
     },
     {
      "start": "10:00",
@@ -8605,7 +8604,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "푸드",
-     "hot": 7
+     "hot": 6
     },
     {
      "start": "10:30",
@@ -8625,7 +8624,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 10
+     "hot": 8
     },
     {
      "start": "10:50",
@@ -9014,7 +9013,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크"
+     "category": "테크",
+     "hot": 5
     },
     {
      "start": "11:00",
@@ -22425,7 +22425,7 @@ window.SCHEDULE = {
      "pgm": "MERRY 널담 크리스마스",
      "title": "올해의 인기 베이커리 특가!",
      "category": "식품",
-     "hot": 9
+     "hot": 10
     },
     {
      "start": "10:00",
