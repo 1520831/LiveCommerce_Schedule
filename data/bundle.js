@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-24T08:40:10+09:00",
+ "generated_at": "2026-12-24T09:00:10+09:00",
  "today": "2026-12-24",
  "dates": [
   "2026-12-23",
@@ -498,7 +498,7 @@ window.SCHEDULE = {
      ],
      "title": "[현명쇼] 막스마라 울 캐시 월 1만원대▶22점 선착순",
      "pgm": "[재방] 현명쇼 (노블레스팀)",
-     "hot": 2
+     "hot": 3
     },
     {
      "start": "08:00",
@@ -518,7 +518,7 @@ window.SCHEDULE = {
      ],
      "title": "[파슨스] 연말연시 돋보이는 출근/파티룩 최대 87%",
      "pgm": "백화점 프리오픈쇼(멀티커머스)",
-     "hot": 10
+     "hot": 8
     },
     {
      "start": "09:00",
@@ -7275,7 +7275,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 4
+     "hot": 6
     },
     {
      "start": "00:50",
@@ -7823,7 +7823,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 5
+     "hot": 7
     },
     {
      "start": "08:00",
@@ -7903,7 +7903,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 9
+     "hot": 2
     },
     {
      "start": "09:30",
@@ -22352,7 +22352,7 @@ window.SCHEDULE = {
      "pgm": "바를X플리에 겨울필수 기초템",
      "title": "전원 샤셰+추가할인&쿠폰!",
      "category": "뷰티",
-     "hot": 6
+     "hot": 4
     },
     {
      "start": "08:30",
