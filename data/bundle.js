@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-24T11:20:23+09:00",
+ "generated_at": "2026-12-24T11:40:12+09:00",
  "today": "2026-12-24",
  "dates": [
   "2026-12-23",
@@ -478,7 +478,7 @@ window.SCHEDULE = {
      ],
      "title": "[노블리타] 12월 연말 선물 사상 최저가도전 특집전",
      "pgm": "[재방] 노블리타 (노블레스)",
-     "hot": 2
+     "hot": 4
     },
     {
      "start": "07:00",
@@ -555,7 +555,7 @@ window.SCHEDULE = {
      ],
      "title": "[투명쇼] 르메르 크루아상백/셀린느 한정수량",
      "pgm": "투명쇼 (패션잡화)",
-     "hot": 4
+     "hot": 6
     },
     {
      "start": "11:00",
@@ -7900,7 +7900,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 9
+     "hot": 10
     },
     {
      "start": "09:30",
@@ -8047,7 +8047,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 1
+     "hot": 2
     },
     {
      "start": "10:00",
@@ -8604,7 +8604,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "푸드",
-     "hot": 6
+     "hot": 7
     },
     {
      "start": "10:30",
@@ -9014,7 +9014,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 5
+     "hot": 1
     },
     {
      "start": "11:00",
@@ -22424,8 +22424,7 @@ window.SCHEDULE = {
      "slot_id": "62713",
      "pgm": "MERRY 널담 크리스마스",
      "title": "올해의 인기 베이커리 특가!",
-     "category": "식품",
-     "hot": 10
+     "category": "식품"
     },
     {
      "start": "10:00",
@@ -23178,7 +23177,7 @@ window.SCHEDULE = {
    "2026-12-23",
    "2026-12-24"
   ],
-  "matched": 16,
+  "matched": 15,
   "unmatched": 4
  },
  "fixed": {
