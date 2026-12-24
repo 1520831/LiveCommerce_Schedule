@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-24T10:40:10+09:00",
+ "generated_at": "2026-12-24T11:00:15+09:00",
  "today": "2026-12-24",
  "dates": [
   "2026-12-23",
@@ -497,8 +497,7 @@ window.SCHEDULE = {
       }
      ],
      "title": "[현명쇼] 막스마라 울 캐시 월 1만원대▶22점 선착순",
-     "pgm": "[재방] 현명쇼 (노블레스팀)",
-     "hot": 10
+     "pgm": "[재방] 현명쇼 (노블레스팀)"
     },
     {
      "start": "08:00",
@@ -556,7 +555,7 @@ window.SCHEDULE = {
      ],
      "title": "[투명쇼] 르메르 크루아상백/셀린느 한정수량",
      "pgm": "투명쇼 (패션잡화)",
-     "hot": 3
+     "hot": 4
     },
     {
      "start": "11:00",
@@ -7901,7 +7900,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 4
+     "hot": 6
     },
     {
      "start": "09:30",
@@ -8606,7 +8605,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "푸드",
-     "hot": 5
+     "hot": 7
     },
     {
      "start": "10:30",
@@ -8625,7 +8624,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크"
+     "category": "테크",
+     "hot": 10
     },
     {
      "start": "10:50",
@@ -22352,8 +22352,7 @@ window.SCHEDULE = {
      "slot_id": "62757",
      "pgm": "바를X플리에 겨울필수 기초템",
      "title": "전원 샤셰+추가할인&쿠폰!",
-     "category": "뷰티",
-     "hot": 6
+     "category": "뷰티"
     },
     {
      "start": "08:30",
@@ -22426,7 +22425,7 @@ window.SCHEDULE = {
      "pgm": "MERRY 널담 크리스마스",
      "title": "올해의 인기 베이커리 특가!",
      "category": "식품",
-     "hot": 7
+     "hot": 9
     },
     {
      "start": "10:00",
@@ -23179,8 +23178,8 @@ window.SCHEDULE = {
    "2026-12-23",
    "2026-12-24"
   ],
-  "matched": 17,
-  "unmatched": 3
+  "matched": 16,
+  "unmatched": 4
  },
  "fixed": {
   "rows": [
