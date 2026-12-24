@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-24T10:20:12+09:00",
+ "generated_at": "2026-12-24T10:40:10+09:00",
  "today": "2026-12-24",
  "dates": [
   "2026-12-23",
@@ -478,7 +478,7 @@ window.SCHEDULE = {
      ],
      "title": "[노블리타] 12월 연말 선물 사상 최저가도전 특집전",
      "pgm": "[재방] 노블리타 (노블레스)",
-     "hot": 1
+     "hot": 2
     },
     {
      "start": "07:00",
@@ -498,7 +498,7 @@ window.SCHEDULE = {
      ],
      "title": "[현명쇼] 막스마라 울 캐시 월 1만원대▶22점 선착순",
      "pgm": "[재방] 현명쇼 (노블레스팀)",
-     "hot": 7
+     "hot": 10
     },
     {
      "start": "08:00",
@@ -556,7 +556,7 @@ window.SCHEDULE = {
      ],
      "title": "[투명쇼] 르메르 크루아상백/셀린느 한정수량",
      "pgm": "투명쇼 (패션잡화)",
-     "hot": 4
+     "hot": 3
     },
     {
      "start": "11:00",
@@ -2343,8 +2343,7 @@ window.SCHEDULE = {
      "title": "다시보는🤍벨마르슈 코펜하겐 밍크🤍역대급 홀리데이 세일!",
      "pgm": "브랜디드 라이브쇼",
      "pgm_cd": "1130",
-     "category": "여성패션",
-     "hot": 8
+     "category": "여성패션"
     },
     {
      "start": "09:00",
@@ -7902,7 +7901,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 3
+     "hot": 4
     },
     {
      "start": "09:30",
@@ -8049,7 +8048,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 2
+     "hot": 1
     },
     {
      "start": "10:00",
@@ -8202,7 +8201,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "푸드",
-     "hot": 9
+     "hot": 8
     },
     {
      "start": "10:00",
@@ -8606,7 +8605,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "푸드"
+     "category": "푸드",
+     "hot": 5
     },
     {
      "start": "10:30",
@@ -22353,7 +22353,7 @@ window.SCHEDULE = {
      "pgm": "바를X플리에 겨울필수 기초템",
      "title": "전원 샤셰+추가할인&쿠폰!",
      "category": "뷰티",
-     "hot": 5
+     "hot": 6
     },
     {
      "start": "08:30",
@@ -22426,7 +22426,7 @@ window.SCHEDULE = {
      "pgm": "MERRY 널담 크리스마스",
      "title": "올해의 인기 베이커리 특가!",
      "category": "식품",
-     "hot": 10
+     "hot": 7
     },
     {
      "start": "10:00",
