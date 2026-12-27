@@ -1,0 +1,20 @@
+{
+ "company": "GM",
+ "channel": "glive",
+ "month": "2027-01",
+ "updated_at": "2026-12-28T08:20:07+09:00",
+ "days": {
+  "2027-01-01": [
+   {
+    "start": "15:00",
+    "end": "15:05",
+    "brand": "신성베이커리",
+    "product": "",
+    "price": 0,
+    "link": "https://player.sauceflex.com/broadcast/lkebay-70821deb095240d0ad55f374745284d7",
+    "slot_id": "262232",
+    "pgm": "🥜씹을수록 고소함이 진하게! 신성베이커리 호두파이"
+   }
+  ]
+ }
+}

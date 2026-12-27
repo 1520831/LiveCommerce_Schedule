@@ -1,0 +1,88 @@
+{
+ "company": "HD",
+ "channel": "showra",
+ "month": "2027-01",
+ "updated_at": "2026-12-28T08:20:14+09:00",
+ "days": {
+  "2027-01-01": [
+   {
+    "start": "11:00",
+    "end": "11:59",
+    "brand": "한민금거래소",
+    "product": "[LIVE.한민금거래소] 골드바 24K 순금 1g",
+    "price": 238200,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2251967581",
+    "slot_id": "202701016002",
+    "items": [
+     {
+      "brand": "한민금거래소",
+      "product": "[LIVE.한민금거래소] 골드바 24K 순금 1g",
+      "price": 238200,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2251967581"
+     }
+    ],
+    "title": "[한민금거래소] 새해 맞이 골드바 & 18K 특집!",
+    "pgm": "[한민금거래소] 금 (패션잡화)"
+   },
+   {
+    "start": "18:00",
+    "end": "18:59",
+    "brand": "한민금거래소",
+    "product": "[LIVE.한민금거래소] 골드바 24K 순금 1g",
+    "price": 238200,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2251967581",
+    "slot_id": "202701016004",
+    "items": [
+     {
+      "brand": "한민금거래소",
+      "product": "[LIVE.한민금거래소] 골드바 24K 순금 1g",
+      "price": 238200,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2251967581"
+     }
+    ],
+    "title": "[한민금거래소] 새해 맞이 24K 순금 특집!",
+    "pgm": "[한민금거래소] 금 (패션잡화)"
+   },
+   {
+    "start": "20:00",
+    "end": "20:59",
+    "brand": "히말라야",
+    "product": "[방송에서만 이가격] 히말라야 온가족 너리싱 크림 패키지",
+    "price": 45900,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2260550112",
+    "slot_id": "202701016006",
+    "items": [
+     {
+      "brand": "히말라야",
+      "product": "[방송에서만 이가격] 히말라야 온가족 너리싱 크림 패키지",
+      "price": 45900,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2260550112"
+     }
+    ],
+    "title": "[방송에서만 이가격] 97년 글로벌 역사 히말라야 크림",
+    "pgm": "[히말라야] 수분크림 (뷰티1)"
+   }
+  ],
+  "2027-01-02": [
+   {
+    "start": "09:00",
+    "end": "10:59",
+    "brand": "막스마라",
+    "product": "코르테 하이넥 패딩 재킷",
+    "price": 899000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2252699531",
+    "slot_id": "202701026001",
+    "items": [
+     {
+      "brand": "막스마라",
+      "product": "코르테 하이넥 패딩 재킷",
+      "price": 899000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2252699531"
+     }
+    ],
+    "title": "[현명쇼 S]막스마라 패딩 월 9천원대 ▶전상품 무60",
+    "pgm": "현명쇼(노블레스)"
+   }
+  ]
+ }
+}

@@ -1,0 +1,232 @@
+{
+ "company": "KA",
+ "channel": "shoppinglive",
+ "month": "2027-01",
+ "updated_at": "2026-12-28T08:22:24+09:00",
+ "days": {
+  "2027-01-01": [
+   {
+    "start": "10:00",
+    "end": "11:30",
+    "brand": "슬룸",
+    "product": "[무선] 온열 종아리 다리 발 롤러 지압볼 마사지기ㅣ리모컨 포함ㅣ손목 전신 안마기ㅣ크리스마스 부모님 직장인ㅣ슬룸 종아리 마사지",
+    "price": 38900,
+    "link": "https://gift.kakao.com/product/13722550?url=product&cId=13722550",
+    "slot_id": "63073",
+    "pgm": "슬룸 마사지기 신년 혜택",
+    "title": "27년 기념 최대 40%",
+    "category": "리빙"
+   },
+   {
+    "start": "10:00",
+    "end": "13:00",
+    "brand": "미닉스",
+    "product": "미닉스 더 플렌더 MAX 음식물처리기 가정용 분쇄기 건조기",
+    "price": 459000,
+    "link": "https://store.kakao.com/minix/products/647718644",
+    "slot_id": "63141",
+    "pgm": "미닉스 김냉&음처기",
+    "title": "새해맞이 라이브 단독 특가!",
+    "category": "테크"
+   },
+   {
+    "start": "10:00",
+    "end": "13:00",
+    "brand": "오설록",
+    "product": "10가지맛 베스트 TEA, 오설록 프리미엄 티 컬렉션",
+    "price": 32000,
+    "link": "https://gift.kakao.com/product/885038?url=product&cId=885038",
+    "slot_id": "63273",
+    "pgm": "해리포터 X 오설록",
+    "title": "새해를 여는 1일 특가",
+    "category": "식품"
+   },
+   {
+    "start": "11:30",
+    "end": "13:00",
+    "brand": "바디프로젝트",
+    "product": "바디프로젝트 밸런스업 시크릿케어 질 유래 유산균 3개월분. 특허받은 이탈리아산 질 유래 유산균 함유",
+    "price": 180000,
+    "link": "https://store.kakao.com/bodyproject/products/430846020",
+    "slot_id": "63382",
+    "pgm": "바디프로젝트 질 유래 유산균",
+    "title": "/혈당유산균 특가",
+    "category": "식품"
+   },
+   {
+    "start": "16:00",
+    "end": "19:00",
+    "brand": "리베르",
+    "product": "[힐링 선물] 에센셜 아로마 오일 롤온 & 괄사 세트 (3종 택1) 스트레스케어",
+    "price": 34000,
+    "link": "https://gift.kakao.com/product/5391162?url=product&cId=5391162",
+    "slot_id": "63317",
+    "pgm": "리베르 향기 베스트 ~42%",
+    "title": "구매금액별 사은품 증정",
+    "category": "뷰티",
+    "rerun": true,
+    "rerun_of": "59174"
+   },
+   {
+    "start": "19:00",
+    "end": "20:30",
+    "brand": "얼라인랩",
+    "product": "물리치료사도 매일 사용하는 손목힐링템ㅣTENS+EMS 마사지 저주파 무선 얼라인랩 릴렉스 손목 마사지기 육아 직장인 출산 선물",
+    "price": 34900,
+    "link": "https://gift.kakao.com/product/10517438?url=product&cId=10517438",
+    "slot_id": "63117",
+    "pgm": "얼라인랩X카쇼라 마사지기",
+    "title": "최대 53%할인+사은품 증정",
+    "category": "테크"
+   },
+   {
+    "start": "19:00",
+    "end": "20:30",
+    "brand": "농협안심한우",
+    "product": "농협안심한우 1등급 '구이의 정석' 세트 600g (등심300g+갈비살150g+채끝150g).",
+    "price": 69800,
+    "link": "https://gift.kakao.com/product/7609867?url=product&cId=7609867",
+    "slot_id": "63120",
+    "pgm": "농협안심한우 신년특가",
+    "title": "인기구이 3종세트 600g",
+    "category": "식품"
+   },
+   {
+    "start": "19:00",
+    "end": "22:00",
+    "brand": "마미케어(디바이스)",
+    "product": "리락쿠마 진동클렌저 '콧볼/티존 듀얼모드 초미세 딥클렌징' + 약산성 클렌징폼 증정 / 직장인 학생 수능 응원 연말 선물",
+    "price": 38500,
+    "link": "https://gift.kakao.com/product/14716610?url=product&cId=14716610",
+    "slot_id": "63147",
+    "pgm": "마미케어 리락쿠마 홈케어기기",
+    "title": "카카오 선물하기 단독 공개",
+    "category": "뷰티"
+   },
+   {
+    "start": "19:00",
+    "end": "20:30",
+    "brand": "득근파티",
+    "product": "[득근파티] 촉촉 부드러운 통살 스팀닭가슴살 18팩 6가지맛",
+    "price": 33900,
+    "link": "https://store.kakao.com/dgparty/products/346289090",
+    "slot_id": "63311",
+    "pgm": "새해엔 역시 득근파티",
+    "title": "닭가슴살 LIVE 파티",
+    "category": "식품"
+   },
+   {
+    "start": "20:30",
+    "end": "22:00",
+    "brand": "이너시아",
+    "product": "[여성탈모기능성/특허*거미실크단백질] 이너시아 더 포르테 탈모 샴푸&트리트먼트&앰플 모음전",
+    "price": 40000,
+    "link": "https://store.kakao.com/inertia/products/812846844",
+    "slot_id": "63375",
+    "pgm": "이너시아 여성탈모 앰플&샴푸",
+    "title": "새해맞이 초특가 라이브",
+    "category": "뷰티"
+   }
+  ],
+  "2027-01-02": [
+   {
+    "start": "10:00",
+    "end": "13:00",
+    "brand": "성분에디터 공식 스토어",
+    "product": "",
+    "price": 0,
+    "link": "https://shoppinglive.kakao.com/live/63139",
+    "slot_id": "63139",
+    "pgm": "성분에디터 실크헤어 라이브!",
+    "title": "전 구매 앰플 5회분 증정",
+    "category": "뷰티"
+   },
+   {
+    "start": "10:00",
+    "end": "11:30",
+    "brand": "창억떡",
+    "product": "[창억] 선물 베스트 프리미엄 선물세트 1호",
+    "price": 34900,
+    "link": "https://gift.kakao.com/product/6904250?url=product&cId=6904250",
+    "slot_id": "63177",
+    "pgm": "창억 프리미엄 선물세트",
+    "title": "라이브 중 최대 혜택",
+    "category": "식품"
+   },
+   {
+    "start": "10:00",
+    "end": "13:00",
+    "brand": "오드:뮤",
+    "product": "커플/신혼부부 선물추천 집에서 입기 좋은 사계절 긴팔/반팔 파자마 58종 택1",
+    "price": 45900,
+    "link": "https://gift.kakao.com/product/13015268?url=product&cId=13015268",
+    "slot_id": "63210",
+    "pgm": "포근한 꿀잠템 오드뮤!",
+    "title": "시즌/단독/베스트 상품까지",
+    "category": "패션"
+   },
+   {
+    "start": "11:30",
+    "end": "13:00",
+    "brand": "모닝코리아",
+    "product": "모닝 미니 캡슐 커피머신 (네스프레소 오리지널 캡슐 호환)",
+    "price": 495000,
+    "link": "https://store.kakao.com/mcpcorp/products/520381984",
+    "slot_id": "63180",
+    "pgm": "[모닝] 캡슐 커피 머신",
+    "title": "카쇼라 첫 라이브 특가",
+    "category": "테크"
+   },
+   {
+    "start": "17:00",
+    "end": "20:00",
+    "brand": "조선호텔델리",
+    "product": "[조선델리] \"크리스마스의 설렘\" 조선호텔 홀리데이 가든 케이크",
+    "price": 45000,
+    "link": "https://gift.kakao.com/product/14620601?url=product&cId=14620601",
+    "slot_id": "63231",
+    "pgm": "조선델리 홀리데이 케이크",
+    "title": "조선호텔의 특별한 디저트",
+    "category": "식품",
+    "rerun": true,
+    "rerun_of": "62652"
+   },
+   {
+    "start": "19:00",
+    "end": "22:00",
+    "brand": "코코도르",
+    "product": "고체탈취제 190g X 4개 | 실내탈취제 초강력 실내 냄새 제거 집들이선물템",
+    "price": 18900,
+    "link": "https://gift.kakao.com/product/14252208?url=product&cId=14252208",
+    "slot_id": "63160",
+    "pgm": "2027 코코도르 첫 라이브",
+    "title": "선물하기 인기템 고체탈취제",
+    "category": "리빙"
+   },
+   {
+    "start": "20:30",
+    "end": "22:00",
+    "brand": "마들푸드 춘천닭갈비",
+    "product": "국내산 닭다리살로 만든 단짠 간장닭갈비 500g 1+1",
+    "price": 24900,
+    "link": "https://store.kakao.com/madlefood/products/569162382",
+    "slot_id": "63161",
+    "pgm": "[단짠 간장닭갈비]",
+    "title": "우리 가족 최애 밥반찬",
+    "category": "식품"
+   },
+   {
+    "start": "20:30",
+    "end": "22:00",
+    "brand": "(주)플라이밀",
+    "product": "플라이밀 단백질 쉐이크 파우치 (7포입) 4세트 골라담기",
+    "price": 18380,
+    "link": "https://store.kakao.com/fullandlight/products/833237703",
+    "slot_id": "63308",
+    "pgm": "플라이밀 단백질 쉐이크",
+    "title": "새해 첫 단백질 특가!",
+    "category": "식품"
+   }
+  ]
+ }
+}

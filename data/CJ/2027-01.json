@@ -1,0 +1,77 @@
+{
+ "company": "CJ",
+ "channel": "liveshow",
+ "month": "2027-01",
+ "updated_at": "2026-12-28T08:20:22+09:00",
+ "days": {
+  "2027-01-01": [
+   {
+    "start": "10:00",
+    "end": "10:59",
+    "brand": "마녀바스켓",
+    "product": "어육 80% 부산깡통시장 꼬치어묵 40개 10개입x4봉 +소스4봉",
+    "price": 13900,
+    "link": "https://item.cjonstyle.com/item/2006385737?channelCode=30002002",
+    "slot_id": "33589",
+    "title": "왔다장보러📢붕어빵+어묵탕+오설록+경북 부사사과+무항생제 유정란 외",
+    "pgm": "왔다! 장보러",
+    "pgm_cd": "1120",
+    "category": "식품·건강"
+   },
+   {
+    "start": "10:00",
+    "end": "10:59",
+    "brand": "한일의료기",
+    "product": "[E][내일도착]전기요/국내생산100%/탄소열선/블루포레스트 사이즈 대/중/소",
+    "price": 28900,
+    "link": "https://item.cjonstyle.com/item/2092738172?channelCode=30002002",
+    "slot_id": "33590",
+    "title": "🔥난방가전 맛집 OPEN! 겨울 필수템 BEST를 한자리에!",
+    "pgm": "라이브쇼",
+    "pgm_cd": "1016",
+    "category": "가전"
+   },
+   {
+    "start": "22:00",
+    "end": "22:59",
+    "brand": "LG전자",
+    "product": "LG 디오스 AI 오브제 글라스 6도어 더블매직 냉장고_ M876GBB232",
+    "price": 3471900,
+    "link": "https://item.cjonstyle.com/item/2103076696?channelCode=30002002",
+    "slot_id": "33599",
+    "title": "다시보는 LG전자💟냉장고/김치냉장고 쿠폰 특가",
+    "pgm": "전자전능",
+    "pgm_cd": "1020",
+    "category": "가전"
+   }
+  ],
+  "2027-01-02": [
+   {
+    "start": "10:00",
+    "end": "10:59",
+    "brand": "한일의료기",
+    "product": "[E][내일도착]전기요/국내생산100%/탄소열선/블루포레스트 사이즈 대/중/소",
+    "price": 28900,
+    "link": "https://item.cjonstyle.com/item/2092738172?channelCode=30002002",
+    "slot_id": "33602",
+    "title": "🔥난방가전 맛집 OPEN! 겨울 필수템 BEST를 한자리에!",
+    "pgm": "라이브쇼",
+    "pgm_cd": "1016",
+    "category": "가전"
+   },
+   {
+    "start": "11:00",
+    "end": "11:59",
+    "brand": "맛있는家",
+    "product": "꾸덕하게 말린 구룡포 햇 과메기 5미 10미 外 마리별 야채세트구성",
+    "price": 11900,
+    "link": "https://item.cjonstyle.com/item/2009271851?channelCode=30002002",
+    "slot_id": "33603",
+    "title": "왔다장보러🛒 제주감귤/과메기/산과들에/프로즌/오징어순대 外🧡",
+    "pgm": "왔다! 장보러",
+    "pgm_cd": "1120",
+    "category": "식품·건강"
+   }
+  ]
+ }
+}
