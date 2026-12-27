@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-28T08:26:02+09:00",
+ "generated_at": "2026-12-28T08:40:09+09:00",
  "today": "2026-12-28",
  "dates": [
   "2026-12-27",
@@ -398,8 +398,7 @@ window.SCHEDULE = {
        "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258046627"
       }
      ],
-     "title": "[루블리주얼리] 이태리주얼리 쇼라 최저가 도전!",
-     "hot": 9
+     "title": "[루블리주얼리] 이태리주얼리 쇼라 최저가 도전!"
     },
     {
      "start": "07:00",
@@ -438,7 +437,7 @@ window.SCHEDULE = {
      ],
      "title": "[마쟈] 시선을 사로잡는 데일리룩! 최대 76%▼",
      "pgm": "백화점 프리오픈쇼(멀티커머스)",
-     "hot": 7
+     "hot": 8
     },
     {
      "start": "09:00",
@@ -2858,7 +2857,7 @@ window.SCHEDULE = {
      "link": "https://m.gsshop.com/prd/prd.gs?prdid=1104577423",
      "slot_id": "50010",
      "pgm": "[카무트효소] 방송중 50% 할인+파로5봉까지!",
-     "hot": 6
+     "hot": 9
     },
     {
      "start": "08:00",
@@ -6068,7 +6067,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 5
+     "hot": 7
     },
     {
      "start": "09:00",
@@ -16377,7 +16376,8 @@ window.SCHEDULE = {
      "slot_id": "63083",
      "pgm": "정관장 한국인삼공사 초톡딜",
      "title": "최대 5%+7% 추가할인",
-     "category": "식품"
+     "category": "식품",
+     "hot": 3
     },
     {
      "start": "10:00",
