@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-28T09:40:06+09:00",
+ "generated_at": "2026-12-28T10:00:09+09:00",
  "today": "2026-12-28",
  "dates": [
   "2026-12-27",
@@ -456,7 +456,7 @@ window.SCHEDULE = {
      ],
      "title": "라코스테남성 시즌오프 첫방송! 44% OFF+카드할인❤",
      "pgm": "백화점 프리오픈쇼(멀티커머스)",
-     "hot": 3
+     "hot": 2
     },
     {
      "start": "10:00",
@@ -1812,7 +1812,8 @@ window.SCHEDULE = {
      "title": "다이나믹딜💥[바오먼트] 주물세트&도마단품 균일가 ~86%",
      "pgm": "다이나믹 라이브",
      "pgm_cd": "1058",
-     "category": "주방·잡화"
+     "category": "주방·잡화",
+     "hot": 5
     },
     {
      "start": "09:00",
@@ -1826,7 +1827,7 @@ window.SCHEDULE = {
      "pgm": "라이브쇼",
      "pgm_cd": "0146",
      "category": "여성패션",
-     "hot": 2
+     "hot": 3
     },
     {
      "start": "09:00",
@@ -6067,7 +6068,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 6
+     "hot": 8
     },
     {
      "start": "09:00",
@@ -17319,8 +17320,8 @@ window.SCHEDULE = {
    "2026-12-27",
    "2026-12-28"
   ],
-  "matched": 11,
-  "unmatched": 8
+  "matched": 12,
+  "unmatched": 7
  },
  "fixed": {
   "rows": [
