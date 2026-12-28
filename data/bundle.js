@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-28T10:00:09+09:00",
+ "generated_at": "2026-12-28T10:20:08+09:00",
  "today": "2026-12-28",
  "dates": [
   "2026-12-27",
@@ -456,7 +456,7 @@ window.SCHEDULE = {
      ],
      "title": "라코스테남성 시즌오프 첫방송! 44% OFF+카드할인❤",
      "pgm": "백화점 프리오픈쇼(멀티커머스)",
-     "hot": 2
+     "hot": 4
     },
     {
      "start": "10:00",
@@ -475,7 +475,8 @@ window.SCHEDULE = {
       }
      ],
      "title": "[투명쇼] 막스마라 패딩 월 1만원대 특별가",
-     "pgm": "투명쇼 (패션잡화)"
+     "pgm": "투명쇼 (패션잡화)",
+     "hot": 2
     },
     {
      "start": "11:00",
@@ -1812,8 +1813,7 @@ window.SCHEDULE = {
      "title": "다이나믹딜💥[바오먼트] 주물세트&도마단품 균일가 ~86%",
      "pgm": "다이나믹 라이브",
      "pgm_cd": "1058",
-     "category": "주방·잡화",
-     "hot": 5
+     "category": "주방·잡화"
     },
     {
      "start": "09:00",
@@ -1827,7 +1827,7 @@ window.SCHEDULE = {
      "pgm": "라이브쇼",
      "pgm_cd": "0146",
      "category": "여성패션",
-     "hot": 3
+     "hot": 6
     },
     {
      "start": "09:00",
@@ -1867,7 +1867,8 @@ window.SCHEDULE = {
      "pgm": "인플루언서LIVE",
      "pgm_cd": "1052",
      "category": "유아동",
-     "cast": "influencer"
+     "cast": "influencer",
+     "hot": 9
     },
     {
      "start": "10:00",
@@ -6067,8 +6068,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크",
-     "hot": 8
+     "category": "테크"
     },
     {
      "start": "09:00",
@@ -6469,7 +6469,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "푸드"
+     "category": "푸드",
+     "hot": 5
     },
     {
      "start": "10:00",
@@ -6650,7 +6651,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "푸드"
+     "category": "푸드",
+     "hot": 7
     },
     {
      "start": "10:00",
@@ -16365,8 +16367,7 @@ window.SCHEDULE = {
      "slot_id": "62897",
      "pgm": "네이밍 레이어드핏 쿠션 론칭",
      "title": "전구매 립글레이즈 증정!",
-     "category": "뷰티",
-     "hot": 7
+     "category": "뷰티"
     },
     {
      "start": "08:30",
@@ -17320,8 +17321,8 @@ window.SCHEDULE = {
    "2026-12-27",
    "2026-12-28"
   ],
-  "matched": 12,
-  "unmatched": 7
+  "matched": 13,
+  "unmatched": 6
  },
  "fixed": {
   "rows": [
