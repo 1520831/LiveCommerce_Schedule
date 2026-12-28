@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-28T13:40:10+09:00",
+ "generated_at": "2026-12-28T14:00:15+09:00",
  "today": "2026-12-28",
  "dates": [
   "2026-12-27",
@@ -7161,7 +7161,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "푸드",
-     "hot": 4
+     "hot": 3
     },
     {
      "start": "10:00",
@@ -7686,7 +7686,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "뷰티",
-     "hot": 1
+     "hot": 4
     },
     {
      "start": "11:00",
@@ -7807,7 +7807,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 3
+     "hot": 2
     },
     {
      "start": "11:00",
