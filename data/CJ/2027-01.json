@@ -2,7 +2,7 @@
  "company": "CJ",
  "channel": "liveshow",
  "month": "2027-01",
- "updated_at": "2026-12-28T18:00:48+09:00",
+ "updated_at": "2026-12-28T23:30:47+09:00",
  "days": {
   "2027-01-01": [
    {
@@ -34,14 +34,15 @@
    {
     "start": "19:00",
     "end": "19:59",
-    "brand": "",
-    "product": "엣지쇼X해피뉴이어🔥겨울 아우터 초특가보장 최대 43%할인",
-    "price": 0,
-    "link": "https://mlive.cjonstyle.com/m/preview/33410",
+    "brand": "캘빈클라인 스포츠",
+    "product": "[최신상] 26FW SOMA 벨티드 롱패딩 자켓 여성",
+    "price": 99500,
+    "link": "https://item.cjonstyle.com/item/2095752846?channelCode=30002002",
     "slot_id": "33410",
     "title": "엣지쇼X해피뉴이어🔥겨울 아우터 초특가보장 최대 43%할인",
     "pgm": "엣지쇼",
-    "pgm_cd": "0223"
+    "pgm_cd": "0223",
+    "category": "스포츠·아웃도어"
    },
    {
     "start": "19:00",

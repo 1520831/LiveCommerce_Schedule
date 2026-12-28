@@ -2,7 +2,7 @@
  "company": "HD",
  "channel": "showra",
  "month": "2026-12",
- "updated_at": "2026-12-28T18:00:40+09:00",
+ "updated_at": "2026-12-28T23:30:40+09:00",
  "days": {
   "2026-12-01": [
    {
@@ -9756,14 +9756,14 @@
     "end": "18:59",
     "brand": "JJ퀸",
     "product": "[JJQUEEN] 루시아 벨벳 곱창슈슈 HR1234",
-    "price": 35400,
+    "price": 59000,
     "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2221049529",
     "slot_id": "202612276002",
     "items": [
      {
       "brand": "JJ퀸",
       "product": "[JJQUEEN] 루시아 벨벳 곱창슈슈 HR1234",
-      "price": 35400,
+      "price": 59000,
       "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2221049529"
      }
     ],
@@ -10155,16 +10155,16 @@
     "start": "22:00",
     "end": "22:59",
     "brand": "슈콤마보니",
-    "product": "슈콤마보니 버터 러너 스니커즈 (블랙) DA4DA26502BLK DA4DA26502BLK",
-    "price": 358000,
-    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2256997832",
+    "product": "슈콤마보니 뉴 딜라이트 스니커즈 (블랙) DA4DA26503BLK DA4DA26503BLK",
+    "price": 378000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2260218680",
     "slot_id": "202612286014",
     "items": [
      {
       "brand": "슈콤마보니",
-      "product": "슈콤마보니 버터 러너 스니커즈 (블랙) DA4DA26502BLK DA4DA26502BLK",
-      "price": 358000,
-      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2256997832"
+      "product": "슈콤마보니 뉴 딜라이트 스니커즈 (블랙) DA4DA26503BLK DA4DA26503BLK",
+      "price": 378000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2260218680"
      }
     ],
     "title": "[슈콤마보니] 올해 마지막 방송! 쇼라 최대 혜택",
@@ -10650,6 +10650,25 @@
     "pgm": "[잭슨코리아] 유정란"
    },
    {
+    "start": "14:00",
+    "end": "14:59",
+    "brand": "페트레이",
+    "product": "페트레이 26FW 여성 쿤토숏[KUNTO MQN SHORT] 다운 블랙 PRWMD001H0FBK",
+    "price": 2184000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2252906306",
+    "slot_id": "202612306007",
+    "items": [
+     {
+      "brand": "페트레이",
+      "product": "페트레이 26FW 여성 쿤토숏[KUNTO MQN SHORT] 다운 블랙 PRWMD001H0FBK",
+      "price": 2184000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2252906306"
+     }
+    ],
+    "title": "[페트레이] 쇼라 핫딜 찬스⭐",
+    "pgm": "[페트레이] 의류 (패션잡화)"
+   },
+   {
     "start": "15:00",
     "end": "15:59",
     "brand": "밋앤밀",
@@ -10728,17 +10747,17 @@
    {
     "start": "20:00",
     "end": "20:59",
-    "brand": "버버리",
-    "product": "벨티드 구스 롱 패딩코트(8110313)",
-    "price": 2499000,
-    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2242208571",
+    "brand": "막스마라",
+    "product": "오페로소 벨티드 울 코트(OPEROSO)",
+    "price": 1499000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2252581173",
     "slot_id": "202612306013",
     "items": [
      {
-      "brand": "버버리",
-      "product": "벨티드 구스 롱 패딩코트(8110313)",
-      "price": 2499000,
-      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2242208571"
+      "brand": "막스마라",
+      "product": "오페로소 벨티드 울 코트(OPEROSO)",
+      "price": 1499000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2252581173"
      }
     ],
     "title": "[현명쇼] 에르노 구스패딩 월 1만원대▶전상품 무 60",
