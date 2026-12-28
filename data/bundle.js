@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-28T12:40:10+09:00",
+ "generated_at": "2026-12-28T13:00:10+09:00",
  "today": "2026-12-28",
  "dates": [
   "2026-12-27",
@@ -474,7 +474,7 @@ window.SCHEDULE = {
      ],
      "title": "[투명쇼] 막스마라 패딩 월 1만원대 특별가",
      "pgm": "투명쇼 (패션잡화)",
-     "hot": 8
+     "hot": 9
     },
     {
      "start": "11:00",
@@ -494,7 +494,7 @@ window.SCHEDULE = {
      ],
      "title": "[노블리타] 2026 마지막 방송! 연말결산 핫딜가",
      "pgm": "노블리타 (노블레스)",
-     "hot": 9
+     "hot": 10
     },
     {
      "start": "12:00",
@@ -7942,8 +7942,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "뷰티",
-     "hot": 10
+     "category": "뷰티"
     },
     {
      "start": "11:00",
@@ -8482,7 +8481,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "푸드"
+     "category": "푸드",
+     "hot": 8
     },
     {
      "start": "12:00",
