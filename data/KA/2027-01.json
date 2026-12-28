@@ -2,14 +2,14 @@
  "company": "KA",
  "channel": "shoppinglive",
  "month": "2027-01",
- "updated_at": "2026-12-28T12:03:10+09:00",
+ "updated_at": "2026-12-28T18:01:09+09:00",
  "days": {
   "2027-01-01": [
    {
     "start": "10:00",
     "end": "11:30",
     "brand": "슬룸",
-    "product": "[무선] 온열 종아리 다리 발 롤러 지압볼 마사지기ㅣ리모컨 포함ㅣ손목 전신 안마기ㅣ크리스마스 부모님 직장인ㅣ슬룸 종아리 마사지",
+    "product": "[무선] 온열 종아리 다리 발 롤러 지압볼 마사지기ㅣ리모컨 포함ㅣ손목 전신 안마기ㅣ새해 부모님 직장인ㅣ슬룸 종아리 마사지",
     "price": 38900,
     "link": "https://gift.kakao.com/product/13722550?url=product&cId=13722550",
     "slot_id": "63073",
@@ -22,7 +22,7 @@
     "end": "13:00",
     "brand": "미닉스",
     "product": "미닉스 더 플렌더 MAX 음식물처리기 가정용 분쇄기 건조기",
-    "price": 459000,
+    "price": 759000,
     "link": "https://store.kakao.com/minix/products/647718644",
     "slot_id": "63141",
     "pgm": "미닉스 김냉&음처기",
@@ -238,6 +238,18 @@
     "pgm": "플라이밀 단백질 쉐이크",
     "title": "새해 첫 단백질 특가!",
     "category": "식품"
+   },
+   {
+    "start": "20:30",
+    "end": "22:00",
+    "brand": "딥스코그 dypskog",
+    "product": "탈취 전문 딥스코그 비건 무향 고체 세탁 세제 3개 세트",
+    "price": 60000,
+    "link": "https://store.kakao.com/dypskog/products/662717259",
+    "slot_id": "63414",
+    "pgm": "탈취 전문 세탁 세제 반값!",
+    "title": "정품 리유저블백 증정",
+    "category": "리빙"
    }
   ]
  }

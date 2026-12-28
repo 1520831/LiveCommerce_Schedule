@@ -2,7 +2,7 @@
  "company": "CJ",
  "channel": "liveshow",
  "month": "2027-01",
- "updated_at": "2026-12-28T12:02:32+09:00",
+ "updated_at": "2026-12-28T18:00:48+09:00",
  "days": {
   "2027-01-01": [
    {
@@ -34,6 +34,18 @@
    {
     "start": "19:00",
     "end": "19:59",
+    "brand": "",
+    "product": "엣지쇼X해피뉴이어🔥겨울 아우터 초특가보장 최대 43%할인",
+    "price": 0,
+    "link": "https://mlive.cjonstyle.com/m/preview/33410",
+    "slot_id": "33410",
+    "title": "엣지쇼X해피뉴이어🔥겨울 아우터 초특가보장 최대 43%할인",
+    "pgm": "엣지쇼",
+    "pgm_cd": "0223"
+   },
+   {
+    "start": "19:00",
+    "end": "19:59",
     "brand": "데스커",
     "product": "모션 멀티책상세트(조명+도어형) 학생방 패키지 A (매트리스 미포함)",
     "price": 1529100,
@@ -43,6 +55,18 @@
     "pgm": "하우스윗",
     "pgm_cd": "1048",
     "category": "가구·침구"
+   },
+   {
+    "start": "20:00",
+    "end": "20:59",
+    "brand": "",
+    "product": "크리스피바바 DAY📢 양의 해 특집 단 하루만 전품목 초특가!",
+    "price": 0,
+    "link": "https://mlive.cjonstyle.com/m/preview/33411",
+    "slot_id": "33411",
+    "title": "크리스피바바 DAY📢 양의 해 특집 단 하루만 전품목 초특가!",
+    "pgm": "라이브쇼",
+    "pgm_cd": "1006"
    },
    {
     "start": "22:00",
@@ -84,6 +108,19 @@
     "pgm": "왔다! 장보러",
     "pgm_cd": "1120",
     "category": "식품·건강"
+   },
+   {
+    "start": "19:00",
+    "end": "19:59",
+    "brand": "더엣지",
+    "product": "26FW 울실크블렌드 터틀넥 니트 3종",
+    "price": 53910,
+    "link": "https://item.cjonstyle.com/item/2089149934?channelCode=30002002",
+    "slot_id": "33412",
+    "title": "엣지쇼 신년방송💙 더엣지 방송 중 이 가격!",
+    "pgm": "엣지쇼",
+    "pgm_cd": "0223",
+    "category": "여성패션"
    },
    {
     "start": "22:00",
