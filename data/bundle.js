@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-28T10:20:08+09:00",
+ "generated_at": "2026-12-28T10:40:08+09:00",
  "today": "2026-12-28",
  "dates": [
   "2026-12-27",
@@ -456,7 +456,7 @@ window.SCHEDULE = {
      ],
      "title": "라코스테남성 시즌오프 첫방송! 44% OFF+카드할인❤",
      "pgm": "백화점 프리오픈쇼(멀티커머스)",
-     "hot": 4
+     "hot": 7
     },
     {
      "start": "10:00",
@@ -476,7 +476,7 @@ window.SCHEDULE = {
      ],
      "title": "[투명쇼] 막스마라 패딩 월 1만원대 특별가",
      "pgm": "투명쇼 (패션잡화)",
-     "hot": 2
+     "hot": 3
     },
     {
      "start": "11:00",
@@ -1827,7 +1827,7 @@ window.SCHEDULE = {
      "pgm": "라이브쇼",
      "pgm_cd": "0146",
      "category": "여성패션",
-     "hot": 6
+     "hot": 8
     },
     {
      "start": "09:00",
@@ -6470,7 +6470,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "푸드",
-     "hot": 5
+     "hot": 2
     },
     {
      "start": "10:00",
@@ -6652,7 +6652,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "푸드",
-     "hot": 7
+     "hot": 6
     },
     {
      "start": "10:00",
@@ -15719,7 +15719,8 @@ window.SCHEDULE = {
      "link": "https://m.gmarket.co.kr/vi/product/4868325401",
      "slot_id": "261211",
      "pgm": "2026 연말결산 드시모네 BEST 라인업 특집전🏆",
-     "category": "유아동"
+     "category": "유아동",
+     "hot": 10
     },
     {
      "start": "10:00",
@@ -16380,7 +16381,7 @@ window.SCHEDULE = {
      "pgm": "정관장 한국인삼공사 초톡딜",
      "title": "최대 5%+7% 추가할인",
      "category": "식품",
-     "hot": 1
+     "hot": 5
     },
     {
      "start": "10:00",
@@ -17321,8 +17322,8 @@ window.SCHEDULE = {
    "2026-12-27",
    "2026-12-28"
   ],
-  "matched": 13,
-  "unmatched": 6
+  "matched": 14,
+  "unmatched": 5
  },
  "fixed": {
   "rows": [
