@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-28T20:00:13+09:00",
+ "generated_at": "2026-12-28T21:00:12+09:00",
  "today": "2026-12-28",
  "dates": [
   "2026-12-27",
@@ -644,7 +644,8 @@ window.SCHEDULE = {
       }
      ],
      "title": "[현명쇼] 버버리 구스패딩 월 3만원대▶전고객 커피쿠폰",
-     "pgm": "현명쇼(노블레스)"
+     "pgm": "현명쇼(노블레스)",
+     "hot": 2
     },
     {
      "start": "22:00",
@@ -7644,7 +7645,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "푸드",
-     "hot": 3
+     "hot": 4
     },
     {
      "start": "10:00",
@@ -8169,7 +8170,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "뷰티",
-     "hot": 4
+     "hot": 5
     },
     {
      "start": "11:00",
@@ -8220,7 +8221,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "라이프",
-     "hot": 7
+     "hot": 8
     },
     {
      "start": "11:00",
@@ -8290,7 +8291,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 2
+     "hot": 3
     },
     {
      "start": "11:00",
@@ -8964,8 +8965,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "푸드",
-     "hot": 10
+     "category": "푸드"
     },
     {
      "start": "12:00",
@@ -10102,7 +10102,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "뷰티"
+     "category": "뷰티",
+     "hot": 10
     },
     {
      "start": "19:00",
@@ -21457,8 +21458,8 @@ window.SCHEDULE = {
    "2026-12-27",
    "2026-12-28"
   ],
-  "matched": 11,
-  "unmatched": 7
+  "matched": 12,
+  "unmatched": 6
  },
  "fixed": {
   "rows": [
