@@ -2,7 +2,7 @@
  "company": "HD",
  "channel": "showra",
  "month": "2027-01",
- "updated_at": "2026-12-28T23:30:40+09:00",
+ "updated_at": "2026-12-29T08:17:39+09:00",
  "days": {
   "2027-01-01": [
    {
@@ -120,6 +120,103 @@
     ],
     "title": "[현명쇼 S]막스마라 패딩 월 9천원대 ▶전상품 무60",
     "pgm": "현명쇼(노블레스)"
+   }
+  ],
+  "2027-01-03": [
+   {
+    "start": "14:00",
+    "end": "14:59",
+    "brand": "다우닝가구",
+    "product": "[다우닝] 클로 3인 전체 천연가죽 소파",
+    "price": 1980000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2240411570",
+    "slot_id": "202701036017",
+    "items": [
+     {
+      "brand": "다우닝가구",
+      "product": "[다우닝] 클로 3인 전체 천연가죽 소파",
+      "price": 1980000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2240411570"
+     }
+    ],
+    "title": "[다우닝] 클로&플라나 특집! 22%쿠폰 OFF!",
+    "pgm": "[재방] 다우닝 소파 (리빙)"
+   },
+   {
+    "start": "15:00",
+    "end": "15:59",
+    "brand": "마이클코어스코리아",
+    "product": "미나 스몰 벨트 체인 크로스바디 35F5S4MC1V1",
+    "price": 134000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258473283",
+    "slot_id": "202701036013",
+    "items": [
+     {
+      "brand": "마이클코어스코리아",
+      "product": "미나 스몰 벨트 체인 크로스바디 35F5S4MC1V1",
+      "price": 134000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258473283"
+     }
+    ],
+    "title": "[마이클코어스] 신년 선물 특집전 🎄",
+    "pgm": "[재방] 마이클코어스 잡화 (패션잡화)"
+   },
+   {
+    "start": "16:00",
+    "end": "16:59",
+    "brand": "휴롬",
+    "product": "[최신상] 휴롬 원액기 H420",
+    "price": 499000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2208410165",
+    "slot_id": "202701036014",
+    "items": [
+     {
+      "brand": "휴롬",
+      "product": "[최신상] 휴롬 원액기 H420",
+      "price": 499000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2208410165"
+     }
+    ],
+    "title": "[휴롬] 착즙기 오늘만 몰래 준비한 역대급 특별가!🤫",
+    "pgm": "[재방] 휴롬 착즙기 (가전)"
+   },
+   {
+    "start": "21:00",
+    "end": "21:59",
+    "brand": "아서앤그레이스",
+    "product": "샤를린 30 플랫 오닉스 블랙",
+    "price": 1960000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2203606184",
+    "slot_id": "202701036006",
+    "items": [
+     {
+      "brand": "아서앤그레이스",
+      "product": "샤를린 30 플랫 오닉스 블랙",
+      "price": 1960000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2203606184"
+     }
+    ],
+    "title": "[아서앤그레이스] 최고급 가죽으로 만드는 명품 가방",
+    "pgm": "[아서앤그레이스] 가방/지갑 (패션잡화)"
+   },
+   {
+    "start": "22:00",
+    "end": "22:59",
+    "brand": "웰리힐리파크",
+    "product": "[스키 4인] 웰리힐리파크 겨울왕국 풀 패키지",
+    "price": 279000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2260278234",
+    "slot_id": "202701036007",
+    "items": [
+     {
+      "brand": "웰리힐리파크",
+      "product": "[스키 4인] 웰리힐리파크 겨울왕국 풀 패키지",
+      "price": 279000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2260278234"
+     }
+    ],
+    "title": "💛웰리힐리 앵콜 LIVE💛새해복 많이 받으세요~!",
+    "pgm": "[웰리힐리] 리조트 (여행)"
    }
   ]
  }

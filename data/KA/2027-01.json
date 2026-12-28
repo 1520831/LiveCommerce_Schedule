@@ -2,7 +2,7 @@
  "company": "KA",
  "channel": "shoppinglive",
  "month": "2027-01",
- "updated_at": "2026-12-28T23:31:09+09:00",
+ "updated_at": "2026-12-29T08:18:19+09:00",
  "days": {
   "2027-01-01": [
    {
@@ -250,6 +250,142 @@
     "pgm": "탈취 전문 세탁 세제 반값!",
     "title": "정품 리유저블백 증정",
     "category": "리빙"
+   }
+  ],
+  "2027-01-03": [
+   {
+    "start": "10:00",
+    "end": "13:00",
+    "brand": "헉슬리",
+    "product": "헤어 샴푸 750mL 1+1 패키지",
+    "price": 48000,
+    "link": "https://gift.kakao.com/product/11793013?url=product&cId=11793013",
+    "slot_id": "62903",
+    "pgm": "새해기념 헉슬리 헤어&바디",
+    "title": "7만원 이상 헤어 퍼퓸 증정",
+    "category": "뷰티"
+   },
+   {
+    "start": "10:00",
+    "end": "13:00",
+    "brand": "성분에디터 공식 스토어",
+    "product": "모공탄력/기미토닝/광채수딩/트러블케어 마스크팩 쟁임데이! 장당 600원대로 1일 1팩",
+    "price": 160000,
+    "link": "https://store.kakao.com/sungboon/products/195897458",
+    "slot_id": "63140",
+    "pgm": "성분에디터 마스크팩 ~81%",
+    "title": "마스크팩 쟁이기 라이브",
+    "category": "뷰티"
+   },
+   {
+    "start": "10:00",
+    "end": "11:30",
+    "brand": "오다다",
+    "product": "[누누씨 에디션] 오다다 올마이너스티 & 문프리티 울트라 60개입 대용량 이너뷰티 티 (2세트 구매시 달력 증정)",
+    "price": 315600,
+    "link": "https://store.kakao.com/odada/products/824755591",
+    "slot_id": "63373",
+    "pgm": "새해 자기관리 시작! 오다다",
+    "title": "웰니스 티&스프 ~77%",
+    "category": "식품"
+   },
+   {
+    "start": "11:30",
+    "end": "13:00",
+    "brand": "바이피토",
+    "product": "코코넛 콜라겐 손발팩 4박스 (손팩2+발팩2)",
+    "price": 96000,
+    "link": "https://gift.kakao.com/product/14834136?url=product&cId=14834136",
+    "slot_id": "63391",
+    "pgm": "바이피토 손팩/발팩",
+    "title": "신년 라이브",
+    "category": "뷰티"
+   },
+   {
+    "start": "17:00",
+    "end": "18:30",
+    "brand": "꽃님이",
+    "product": "(예약) 졸업 꽃다발 & 제철 생화믹스",
+    "price": 14900,
+    "link": "https://store.kakao.com/cotenim/products/457773167",
+    "slot_id": "63247",
+    "pgm": "(예약) 졸업 꽃다발 만원대",
+    "title": "1월 말까지 예약 오픈!",
+    "category": "리빙"
+   },
+   {
+    "start": "17:00",
+    "end": "18:30",
+    "brand": "파스키에",
+    "product": "\"홈카페 디저트 추천\" 프렌치 클래식 마카롱 24구 세트",
+    "price": 20900,
+    "link": "https://gift.kakao.com/product/14167216?url=product&cId=14167216",
+    "slot_id": "63303",
+    "pgm": "[브리오쉬 파스키에]",
+    "title": "holiday 홈파티 디저트",
+    "category": "식품",
+    "rerun": true,
+    "rerun_of": "62708"
+   },
+   {
+    "start": "19:00",
+    "end": "20:30",
+    "brand": "널담",
+    "product": "[대용량팩] 널담 고단백 저당 베이글&바게트 13+13, 총 26개 골라담기",
+    "price": 28900,
+    "link": "https://gift.kakao.com/product/14076021?url=product&cId=14076021",
+    "slot_id": "63148",
+    "pgm": "신년맞이 널담 특가!",
+    "title": "고단백 저당으로 식단관리",
+    "category": "식품"
+   },
+   {
+    "start": "19:00",
+    "end": "20:30",
+    "brand": "밤비코",
+    "product": "1+1 부드러운 양기모 폴라 데일리템 울100% 홀가먼트 니트 가디건 팬츠 스커트",
+    "price": 29800,
+    "link": "https://store.kakao.com/bambiko/products/629310488",
+    "slot_id": "63295",
+    "pgm": "밤비코 1+1양기모폴라",
+    "title": "홀가먼트 베이직 니트 모음",
+    "category": "패션"
+   },
+   {
+    "start": "20:30",
+    "end": "22:00",
+    "brand": "루나",
+    "product": "[No.1컨실러] 루나 NEW 롱래스팅 팁 컨실러 EX (핑거퍼프 + 쇼핑백 증정)",
+    "price": 13900,
+    "link": "https://gift.kakao.com/product/13634732?url=product&cId=13634732",
+    "slot_id": "63066",
+    "pgm": "루나 No1 컨실러 외",
+    "title": "1+1 한정특가",
+    "category": "뷰티"
+   },
+   {
+    "start": "20:30",
+    "end": "22:00",
+    "brand": "화이니카",
+    "product": "[품절대란템] 화이니카 치탄플러스 분말치약 구강관리 구취케어",
+    "price": 39900,
+    "link": "https://store.kakao.com/whinica/products/494957619",
+    "slot_id": "63078",
+    "pgm": "화이니카 2027 첫 라이브",
+    "title": "새해맞이 쿠폰+사은품 혜택",
+    "category": "리빙"
+   },
+   {
+    "start": "20:30",
+    "end": "22:00",
+    "brand": "에코따숨",
+    "product": "에코따숨 BEST 파라핀베스 병원용왁스 증정",
+    "price": 210000,
+    "link": "https://store.kakao.com/ecotasum/products/136505849",
+    "slot_id": "63150",
+    "pgm": "손발 차가울때 에코따숨!",
+    "title": "파라핀 베스&왁스 선물증정",
+    "category": "테크"
    }
   ]
  }

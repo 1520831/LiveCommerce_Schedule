@@ -2,7 +2,7 @@
  "company": "GM",
  "channel": "glive",
  "month": "2027-01",
- "updated_at": "2026-12-28T08:20:07+09:00",
+ "updated_at": "2026-12-29T08:18:03+09:00",
  "days": {
   "2027-01-01": [
    {
@@ -13,7 +13,84 @@
     "price": 0,
     "link": "https://player.sauceflex.com/broadcast/lkebay-70821deb095240d0ad55f374745284d7",
     "slot_id": "262232",
-    "pgm": "🥜씹을수록 고소함이 진하게! 신성베이커리 호두파이"
+    "pgm": "새해엔 가족과 함께 달콤한 간식 타임!"
+   },
+   {
+    "start": "20:00",
+    "end": "20:05",
+    "brand": "하이베러",
+    "product": "",
+    "price": 0,
+    "link": "https://player.sauceflex.com/broadcast/lkebay-b43f17ea615041ebb6714c9295ac0b47",
+    "slot_id": "263006",
+    "pgm": "입는오버나이트 NO.1 시크릿데이 에디션 9+1팩 더!"
+   }
+  ],
+  "2027-01-02": [
+   {
+    "start": "15:00",
+    "end": "15:05",
+    "brand": "코지마",
+    "product": "",
+    "price": 0,
+    "link": "https://player.sauceflex.com/broadcast/lkebay-46fc5d9c8233474fa4e89bea64cf49d6",
+    "slot_id": "263005",
+    "pgm": "💺편한 각도조절로 온몸 풀리는 코지마 안마의자",
+    "category": "가전"
+   }
+  ],
+  "2027-01-03": [
+   {
+    "start": "10:00",
+    "end": "11:00",
+    "brand": "종근당건강",
+    "product": "",
+    "price": 0,
+    "link": "https://player.sauceflex.com/broadcast/lkebay-35cbda7c78ae4910bb5e9d7431991fe8",
+    "slot_id": "262251",
+    "pgm": "종근당건강",
+    "category": "식품·건강"
+   },
+   {
+    "start": "15:00",
+    "end": "15:05",
+    "brand": "정직한밥상",
+    "product": "",
+    "price": 0,
+    "link": "https://player.sauceflex.com/broadcast/lkebay-448e664924b84c5f893c53a6065dbf24",
+    "slot_id": "263007",
+    "pgm": "🍖뼈 없이 쫀득촉촉! 정직한밥상 순살족발"
+   },
+   {
+    "start": "16:00",
+    "end": "16:05",
+    "brand": "파크론",
+    "product": "",
+    "price": 0,
+    "link": "https://player.sauceflex.com/broadcast/lkebay-ada84e23c4c74056adbb85b619c1dca6",
+    "slot_id": "264005",
+    "pgm": "🛁파크론 발매트 1+1, 보들보들 소프트터치"
+   },
+   {
+    "start": "19:00",
+    "end": "20:00",
+    "brand": "애경",
+    "product": "",
+    "price": 0,
+    "link": "https://player.sauceflex.com/broadcast/lkebay-6f8110d055d44389af550938c978b4aa",
+    "slot_id": "263011",
+    "pgm": "애경"
+   },
+   {
+    "start": "21:00",
+    "end": "22:00",
+    "brand": "김정문알로에",
+    "product": "",
+    "price": 0,
+    "link": "https://player.sauceflex.com/broadcast/lkebay-b90e665d25c84770a7b3a80411cac312",
+    "slot_id": "264007",
+    "pgm": "겨울보습도 김정문알로에! 신년맞이 ~83% 할인",
+    "category": "뷰티"
    }
   ]
  }
