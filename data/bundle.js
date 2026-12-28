@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-28T09:00:08+09:00",
+ "generated_at": "2026-12-28T09:20:38+09:00",
  "today": "2026-12-28",
  "dates": [
   "2026-12-27",
@@ -437,7 +437,7 @@ window.SCHEDULE = {
      ],
      "title": "[마쟈] 시선을 사로잡는 데일리룩! 최대 76%▼",
      "pgm": "백화점 프리오픈쇼(멀티커머스)",
-     "hot": 5
+     "hot": 9
     },
     {
      "start": "09:00",
@@ -1825,7 +1825,8 @@ window.SCHEDULE = {
      "title": "셀렙샵 에디션 특집! 연말 아우터 미친 할인찬스 ~53% 할인🎉",
      "pgm": "라이브쇼",
      "pgm_cd": "0146",
-     "category": "여성패션"
+     "category": "여성패션",
+     "hot": 3
     },
     {
      "start": "09:00",
@@ -6066,7 +6067,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 9
+     "hot": 6
     },
     {
      "start": "09:00",
@@ -16364,7 +16365,7 @@ window.SCHEDULE = {
      "pgm": "네이밍 레이어드핏 쿠션 론칭",
      "title": "전구매 립글레이즈 증정!",
      "category": "뷰티",
-     "hot": 8
+     "hot": 7
     },
     {
      "start": "08:30",
@@ -17318,8 +17319,8 @@ window.SCHEDULE = {
    "2026-12-27",
    "2026-12-28"
   ],
-  "matched": 10,
-  "unmatched": 9
+  "matched": 11,
+  "unmatched": 8
  },
  "fixed": {
   "rows": [
