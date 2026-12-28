@@ -2,7 +2,7 @@
  "company": "HD",
  "channel": "showra",
  "month": "2027-01",
- "updated_at": "2026-12-28T08:20:14+09:00",
+ "updated_at": "2026-12-28T12:02:23+09:00",
  "days": {
   "2027-01-01": [
    {
@@ -10,14 +10,14 @@
     "end": "11:59",
     "brand": "한민금거래소",
     "product": "[LIVE.한민금거래소] 골드바 24K 순금 1g",
-    "price": 238200,
+    "price": 239600,
     "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2251967581",
     "slot_id": "202701016002",
     "items": [
      {
       "brand": "한민금거래소",
       "product": "[LIVE.한민금거래소] 골드바 24K 순금 1g",
-      "price": 238200,
+      "price": 239600,
       "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2251967581"
      }
     ],
@@ -29,14 +29,14 @@
     "end": "18:59",
     "brand": "한민금거래소",
     "product": "[LIVE.한민금거래소] 골드바 24K 순금 1g",
-    "price": 238200,
+    "price": 239600,
     "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2251967581",
     "slot_id": "202701016004",
     "items": [
      {
       "brand": "한민금거래소",
       "product": "[LIVE.한민금거래소] 골드바 24K 순금 1g",
-      "price": 238200,
+      "price": 239600,
       "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2251967581"
      }
     ],

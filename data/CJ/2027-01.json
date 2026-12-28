@@ -2,7 +2,7 @@
  "company": "CJ",
  "channel": "liveshow",
  "month": "2027-01",
- "updated_at": "2026-12-28T08:20:22+09:00",
+ "updated_at": "2026-12-28T12:02:32+09:00",
  "days": {
   "2027-01-01": [
    {
@@ -30,6 +30,19 @@
     "pgm": "라이브쇼",
     "pgm_cd": "1016",
     "category": "가전"
+   },
+   {
+    "start": "19:00",
+    "end": "19:59",
+    "brand": "데스커",
+    "product": "모션 멀티책상세트(조명+도어형) 학생방 패키지 A (매트리스 미포함)",
+    "price": 1529100,
+    "link": "https://item.cjonstyle.com/item/2101208193?channelCode=30002002",
+    "slot_id": "33596",
+    "title": "다시보는 2026 데스커 마지막 할인❤️얼리버드 신학기 최대특가",
+    "pgm": "하우스윗",
+    "pgm_cd": "1048",
+    "category": "가구·침구"
    },
    {
     "start": "22:00",
@@ -71,6 +84,19 @@
     "pgm": "왔다! 장보러",
     "pgm_cd": "1120",
     "category": "식품·건강"
+   },
+   {
+    "start": "22:00",
+    "end": "22:59",
+    "brand": "데스커",
+    "product": "모션 멀티책상세트(조명+도어형) 학생방 패키지 A (매트리스 미포함)",
+    "price": 1529100,
+    "link": "https://item.cjonstyle.com/item/2101208193?channelCode=30002002",
+    "slot_id": "33608",
+    "title": "다시보는 2026 데스커 마지막 할인❤️얼리버드 신학기 최대특가",
+    "pgm": "하우스윗",
+    "pgm_cd": "1048",
+    "category": "가구·침구"
    }
   ]
  }

@@ -2,7 +2,7 @@
  "company": "KA",
  "channel": "shoppinglive",
  "month": "2027-01",
- "updated_at": "2026-12-28T08:22:24+09:00",
+ "updated_at": "2026-12-28T12:03:10+09:00",
  "days": {
   "2027-01-01": [
    {
@@ -34,7 +34,7 @@
     "end": "13:00",
     "brand": "오설록",
     "product": "10가지맛 베스트 TEA, 오설록 프리미엄 티 컬렉션",
-    "price": 32000,
+    "price": 25600,
     "link": "https://gift.kakao.com/product/885038?url=product&cId=885038",
     "slot_id": "63273",
     "pgm": "해리포터 X 오설록",
@@ -50,7 +50,7 @@
     "link": "https://store.kakao.com/bodyproject/products/430846020",
     "slot_id": "63382",
     "pgm": "바디프로젝트 질 유래 유산균",
-    "title": "/혈당유산균 특가",
+    "title": "/ 혈당유산균 특가",
     "category": "식품"
    },
    {
@@ -126,6 +126,18 @@
     "pgm": "이너시아 여성탈모 앰플&샴푸",
     "title": "새해맞이 초특가 라이브",
     "category": "뷰티"
+   },
+   {
+    "start": "20:30",
+    "end": "22:00",
+    "brand": "폴인푸드",
+    "product": "[6개월분] 캐나다 인테로 칼슘 마그네슘 아연 비타민D 1305mg 90정 2개",
+    "price": 25600,
+    "link": "https://store.kakao.com/fallinfood/products/346269540",
+    "slot_id": "63400",
+    "pgm": "캐나다 인테로 칼마디",
+    "title": "카쇼라특가6개월 16900원",
+    "category": "식품"
    }
   ],
   "2027-01-02": [
