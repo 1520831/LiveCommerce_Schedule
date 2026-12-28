@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-28T08:40:09+09:00",
+ "generated_at": "2026-12-28T09:00:08+09:00",
  "today": "2026-12-28",
  "dates": [
   "2026-12-27",
@@ -437,7 +437,7 @@ window.SCHEDULE = {
      ],
      "title": "[마쟈] 시선을 사로잡는 데일리룩! 최대 76%▼",
      "pgm": "백화점 프리오픈쇼(멀티커머스)",
-     "hot": 8
+     "hot": 5
     },
     {
      "start": "09:00",
@@ -2856,8 +2856,7 @@ window.SCHEDULE = {
      "price": 163800,
      "link": "https://m.gsshop.com/prd/prd.gs?prdid=1104577423",
      "slot_id": "50010",
-     "pgm": "[카무트효소] 방송중 50% 할인+파로5봉까지!",
-     "hot": 9
+     "pgm": "[카무트효소] 방송중 50% 할인+파로5봉까지!"
     },
     {
      "start": "08:00",
@@ -6067,7 +6066,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 7
+     "hot": 9
     },
     {
      "start": "09:00",
@@ -16364,7 +16363,8 @@ window.SCHEDULE = {
      "slot_id": "62897",
      "pgm": "네이밍 레이어드핏 쿠션 론칭",
      "title": "전구매 립글레이즈 증정!",
-     "category": "뷰티"
+     "category": "뷰티",
+     "hot": 8
     },
     {
      "start": "08:30",
@@ -16377,7 +16377,7 @@ window.SCHEDULE = {
      "pgm": "정관장 한국인삼공사 초톡딜",
      "title": "최대 5%+7% 추가할인",
      "category": "식품",
-     "hot": 3
+     "hot": 1
     },
     {
      "start": "10:00",
