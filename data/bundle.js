@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-28T11:20:11+09:00",
+ "generated_at": "2026-12-28T11:40:13+09:00",
  "today": "2026-12-28",
  "dates": [
   "2026-12-27",
@@ -475,7 +475,7 @@ window.SCHEDULE = {
      ],
      "title": "[투명쇼] 막스마라 패딩 월 1만원대 특별가",
      "pgm": "투명쇼 (패션잡화)",
-     "hot": 7
+     "hot": 9
     },
     {
      "start": "11:00",
@@ -6649,7 +6649,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "푸드",
-     "hot": 9
+     "hot": 10
     },
     {
      "start": "10:00",
@@ -6991,7 +6991,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "뷰티",
-     "hot": 4
+     "hot": 2
     },
     {
      "start": "11:00",
@@ -7042,7 +7042,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "라이프",
-     "hot": 10
+     "hot": 8
     },
     {
      "start": "11:00",
