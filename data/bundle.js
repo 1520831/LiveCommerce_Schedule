@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-30T07:01:55+09:00",
+ "generated_at": "2026-12-30T08:00:07+09:00",
  "today": "2026-12-30",
  "dates": [
   "2026-12-29",
@@ -419,7 +419,7 @@ window.SCHEDULE = {
      ],
      "title": "[쿠론] 신상 핸드백 쇼라 단독 혜택🩷",
      "pgm": "[재방] 쿠론 가방 (멀티커머스)",
-     "hot": 6
+     "hot": 9
     },
     {
      "start": "07:00",
@@ -6671,7 +6671,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 5
+     "hot": 8
     },
     {
      "start": "00:50",
@@ -6786,7 +6786,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 2
+     "hot": 4
     },
     {
      "start": "03:00",
@@ -6901,7 +6901,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 1
+     "hot": 3
     },
     {
      "start": "08:00",
