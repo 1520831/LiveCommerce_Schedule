@@ -2,7 +2,7 @@
  "company": "CJ",
  "channel": "liveshow",
  "month": "2026-12",
- "updated_at": "2026-12-29T08:17:48+09:00",
+ "updated_at": "2026-12-29T12:00:44+09:00",
  "days": {
   "2026-12-01": [
    {
@@ -13296,7 +13296,7 @@
     "end": "10:59",
     "brand": "브이아이피키드",
     "product": "VIPKid 어린이 화상영어 6개월 패키지(48회권) + 사용기간 2개월 연장",
-    "price": 1200000,
+    "price": 1680000,
     "link": "https://item.cjonstyle.com/item/2096009157?channelCode=30002002",
     "slot_id": "33510",
     "title": "다시보는 화상영어는 역시🧡VIPKID, 가격 인상 전 마지막 공구!",
@@ -13307,7 +13307,7 @@
     "start": "11:00",
     "end": "11:59",
     "brand": "센소다인",
-    "product": "오리지날 플러스 민감성 치약 100g x6개 (+미니치약, 칫솔, 쇼핑백)",
+    "product": "오리지날 플러스 민감성 치약 100g x6개",
     "price": 25690,
     "link": "https://item.cjonstyle.com/item/2052514547?channelCode=30002002",
     "slot_id": "32920",
@@ -13646,21 +13646,22 @@
    {
     "start": "10:00",
     "end": "10:59",
-    "brand": "",
-    "product": "세이펜 CJ 연말 감사제☃️5세대 세이톡+38만원 상당 사은품 43종✨",
-    "price": 0,
-    "link": "https://mlive.cjonstyle.com/m/preview/33382",
+    "brand": "세이펜",
+    "product": "5세대 세이톡 세트(8Colors)+추가구성품 43종",
+    "price": 198000,
+    "link": "https://item.cjonstyle.com/item/2028128110?channelCode=30002002",
     "slot_id": "33382",
     "title": "세이펜 CJ 연말 감사제☃️5세대 세이톡+38만원 상당 사은품 43종✨",
     "pgm": "또니맘",
-    "pgm_cd": "1144"
+    "pgm_cd": "1144",
+    "category": "유아동"
    },
    {
     "start": "10:00",
     "end": "11:29",
     "brand": "타티네쇼콜라",
     "product": "[희아PICK]에디내의 [정상가 63,000 / 27년 양띠 추천]",
-    "price": 63000,
+    "price": 34110,
     "link": "https://item.cjonstyle.com/item/2090666113?channelCode=30002002",
     "slot_id": "33391",
     "title": "맘만하니🐑타티네쇼콜라 출산&선물 모음🎀2026 내맘 어워즈🎀",
@@ -14214,7 +14215,7 @@
     "end": "14:59",
     "brand": "타티네쇼콜라",
     "product": "[희아PICK]에디내의 [정상가 63,000 / 27년 양띠 추천]",
-    "price": 63000,
+    "price": 34110,
     "link": "https://item.cjonstyle.com/item/2090666113?channelCode=30002002",
     "slot_id": "33555",
     "title": "다시보는 맘만하니🐑타티네쇼콜라 출산&선물 모음🎀",
@@ -14380,7 +14381,7 @@
    },
    {
     "start": "19:00",
-    "end": "19:59",
+    "end": "20:01",
     "brand": "커브드",
     "product": "하이브리드 펩타이드 콜라겐 글래스 미스트 5 +  크림 1 + 세럼 1",
     "price": 149000,
@@ -14511,7 +14512,7 @@
     "start": "23:00",
     "end": "23:59",
     "brand": "다우닝",
-    "product": "플랫 3.5인 스윙 전체 천연가죽 소파",
+    "product": "[12/30 상품권 5만+가죽클리너] 플랫 3.5인 스윙 전체 천연가죽 소파",
     "price": 2447760,
     "link": "https://item.cjonstyle.com/item/2009402856?channelCode=30002002",
     "slot_id": "33568",
@@ -14604,7 +14605,7 @@
     "end": "11:59",
     "brand": "타티네쇼콜라",
     "product": "[희아PICK]에디내의 [정상가 63,000 / 27년 양띠 추천]",
-    "price": 63000,
+    "price": 34110,
     "link": "https://item.cjonstyle.com/item/2090666113?channelCode=30002002",
     "slot_id": "33575",
     "title": "다시보는 맘만하니🐑타티네쇼콜라 출산&선물 모음🎀",
@@ -14637,6 +14638,58 @@
     "pgm": "인플루언서LIVE",
     "pgm_cd": "1052",
     "category": "유아동"
+   },
+   {
+    "start": "13:00",
+    "end": "13:59",
+    "brand": "씨(Si)",
+    "product": "~77가능[정가999,000원][신상] 퍼 후드 덕다운 셔링 패딩 (SPDJZ0168)",
+    "price": 179910,
+    "link": "https://item.cjonstyle.com/item/2096778610?channelCode=30002002",
+    "slot_id": "33645",
+    "title": "다시보는☃️비키 외 윈터 클리어런스",
+    "pgm": "브랜디드 라이브쇼",
+    "pgm_cd": "1130",
+    "category": "여성패션"
+   },
+   {
+    "start": "14:00",
+    "end": "14:59",
+    "brand": "옥스포드리딩트리",
+    "product": "NEW ORT 사운드북 1+~12단계 풀세트 (키퍼펜/그린스파크 포함)",
+    "price": 2029000,
+    "link": "https://item.cjonstyle.com/item/2054077663?channelCode=30002002",
+    "slot_id": "33632",
+    "title": "다시보는 ORT 올해 마지막 공구🧡연말맞이 최대 할인",
+    "pgm": "우니동동PICK",
+    "pgm_cd": "1126",
+    "category": "유아동"
+   },
+   {
+    "start": "15:00",
+    "end": "15:59",
+    "brand": "던스트",
+    "product": "UNISEX 2-WAY 3 BUTTON CASHMERE COAT_UDCO6D121",
+    "price": 265680,
+    "link": "https://item.cjonstyle.com/item/2095270872?channelCode=30002002",
+    "slot_id": "33532",
+    "title": "다시보는 옷,가방,신발 최대 SALE❤️던스트+오소이+핏플랍+루이까또즈",
+    "pgm": "라이브쇼",
+    "pgm_cd": "1016",
+    "category": "여성패션"
+   },
+   {
+    "start": "15:00",
+    "end": "15:59",
+    "brand": "코모레비 뮤지엄",
+    "product": "[인플루언서PICK][바로배송][단독기획][26FW][정상가 139,000원] 2Colors_미들 세미 바이커 부츠 I KM492M",
+    "price": 99000,
+    "link": "https://item.cjonstyle.com/item/2095347937?channelCode=30002002",
+    "slot_id": "33572",
+    "title": "다시보는 코모레비 뮤지엄 겨울 부츠 특집!",
+    "pgm": "브랜디드 라이브쇼",
+    "pgm_cd": "1130",
+    "category": "잡화·슈즈"
    },
    {
     "start": "16:00",
@@ -14678,8 +14731,21 @@
     "category": "스포츠·아웃도어"
    },
    {
+    "start": "17:00",
+    "end": "17:59",
+    "brand": "닥스",
+    "product": "[정상가 90,000]  캐시미어100% 머플러 FKS300",
+    "price": 49680,
+    "link": "https://item.cjonstyle.com/item/2091962978?channelCode=30002002",
+    "slot_id": "33578",
+    "title": "다시보는 닥스 홀리데이 특집❤️ 윈터시즌 베스트 잡화 최대 할인",
+    "pgm": "브랜디드 라이브쇼",
+    "pgm_cd": "1130",
+    "category": "잡화·슈즈"
+   },
+   {
     "start": "18:00",
-    "end": "18:59",
+    "end": "19:01",
     "brand": "커브드",
     "product": "하이브리드 펩타이드 콜라겐 글래스 미스트 5 +  크림 1 + 세럼 1",
     "price": 149000,
@@ -14689,6 +14755,19 @@
     "pgm": "겟잇뷰티",
     "pgm_cd": "1012",
     "category": "뷰티"
+   },
+   {
+    "start": "18:00",
+    "end": "18:59",
+    "brand": "신한라이프",
+    "product": "모바일라이브 특집 신한 케어받는암보험",
+    "price": 0,
+    "link": "https://item.cjonstyle.com/item/2081037541?channelCode=30002002",
+    "slot_id": "33637",
+    "title": "다시보는 일타강사가 소개하는 신한라이프 암보험 ✨",
+    "pgm": "일타보험",
+    "pgm_cd": "1112",
+    "category": "서비스·렌탈"
    },
    {
     "start": "19:00",
@@ -14717,6 +14796,19 @@
    },
    {
     "start": "20:00",
+    "end": "20:59",
+    "brand": "아로셀",
+    "product": "[마스크 4종 SET] 슈퍼 콜라겐 24매+멜라 TXA 12매 + 보툴케어 프라임톡스 12매 + 보툴케어 PDRN 12매",
+    "price": 189000,
+    "link": "https://item.cjonstyle.com/item/2091342042?channelCode=30002002",
+    "slot_id": "33581",
+    "title": "다시보는 올해 마지막 아로셀 연말 결산 방송✨🎄대표님 출연!",
+    "pgm": "싸모님",
+    "pgm_cd": "1142",
+    "category": "뷰티"
+   },
+   {
+    "start": "20:00",
     "end": "21:00",
     "brand": "라이나생명",
     "product": "새로담는 간편건강보험_스마트플랜 론칭",
@@ -14727,6 +14819,18 @@
     "pgm": "일타보험",
     "pgm_cd": "1112",
     "category": "서비스·렌탈"
+   },
+   {
+    "start": "21:00",
+    "end": "21:59",
+    "brand": "",
+    "product": "다시보는 🤍M12 언더웨어 최초 론칭X밍키맘 출연🤍",
+    "price": 0,
+    "link": "https://mlive.cjonstyle.com/m/preview/33582",
+    "slot_id": "33582",
+    "title": "다시보는 🤍M12 언더웨어 최초 론칭X밍키맘 출연🤍",
+    "pgm": "라이브쇼",
+    "pgm_cd": "1008"
    },
    {
     "start": "21:00",
@@ -14755,6 +14859,19 @@
     "category": "여성패션"
    },
    {
+    "start": "22:00",
+    "end": "22:59",
+    "brand": "톰맥캔",
+    "product": "라나 01 여성 레이스업 플랫-블랙",
+    "price": 142400,
+    "link": "https://item.cjonstyle.com/item/2097853470?channelCode=30002002",
+    "slot_id": "33585",
+    "title": "다시보는 [은세로운발견] 톰맥캔 기은세PICK 겨울 슈즈, 론칭 혜택❤",
+    "pgm": "은세로운 발견",
+    "pgm_cd": "1075",
+    "category": "잡화·슈즈"
+   },
+   {
     "start": "23:00",
     "end": "23:59",
     "brand": "바잇미",
@@ -14765,6 +14882,19 @@
     "title": "다시보는 바잇미🐶앵콜 산리오 더블히트 패딩+베베 티셔츠+노즈워크 놀이",
     "pgm": "브랜디드 라이브쇼",
     "pgm_cd": "1130"
+   },
+   {
+    "start": "23:00",
+    "end": "23:59",
+    "brand": "비아신세계",
+    "product": "스위스 알프스 9일 #비즈니스클래스",
+    "price": 0,
+    "link": "https://item.cjonstyle.com/item/2102474960?channelCode=30002002",
+    "slot_id": "33587",
+    "title": "다시보는 비아신세계 스위스 알프스 그랜드투어 9일",
+    "pgm": "라이브쇼",
+    "pgm_cd": "1016",
+    "category": "서비스·렌탈"
    }
   ]
  }

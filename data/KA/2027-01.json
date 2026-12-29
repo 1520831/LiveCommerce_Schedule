@@ -2,7 +2,7 @@
  "company": "KA",
  "channel": "shoppinglive",
  "month": "2027-01",
- "updated_at": "2026-12-29T08:18:19+09:00",
+ "updated_at": "2026-12-29T12:01:05+09:00",
  "days": {
   "2027-01-01": [
    {
@@ -190,6 +190,20 @@
     "category": "테크"
    },
    {
+    "start": "15:00",
+    "end": "18:00",
+    "brand": "디마프",
+    "product": "[1등 속건조 치트키] 디마프 만능기초 155ml 3EA ( +기프트: 판테놀 30% 미니)",
+    "price": 102000,
+    "link": "https://gift.kakao.com/product/12155367?url=product&cId=12155367",
+    "slot_id": "63446",
+    "pgm": "디마프 기초 쟁이기 ~50%",
+    "title": "전 구매 밀클 미니 증정",
+    "category": "뷰티",
+    "rerun": true,
+    "rerun_of": "62300"
+   },
+   {
     "start": "17:00",
     "end": "20:00",
     "brand": "조선호텔델리",
@@ -297,8 +311,8 @@
     "price": 96000,
     "link": "https://gift.kakao.com/product/14834136?url=product&cId=14834136",
     "slot_id": "63391",
-    "pgm": "바이피토 손팩/발팩",
-    "title": "신년 라이브",
+    "pgm": "새해 첫 관리는 손발부터!",
+    "title": "바이피토 손발팩 신년특가",
     "category": "뷰티"
    },
    {

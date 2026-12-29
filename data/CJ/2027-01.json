@@ -2,9 +2,21 @@
  "company": "CJ",
  "channel": "liveshow",
  "month": "2027-01",
- "updated_at": "2026-12-29T08:17:48+09:00",
+ "updated_at": "2026-12-29T12:00:45+09:00",
  "days": {
   "2027-01-01": [
+   {
+    "start": "09:00",
+    "end": "09:59",
+    "brand": "",
+    "product": "다시보는 르포엠 9900원~ 전상품 최저가! CJ단독 신상 공개",
+    "price": 0,
+    "link": "https://mlive.cjonstyle.com/m/preview/33588",
+    "slot_id": "33588",
+    "title": "다시보는 르포엠 9900원~ 전상품 최저가! CJ단독 신상 공개",
+    "pgm": "브랜디드 라이브쇼",
+    "pgm_cd": "1130"
+   },
    {
     "start": "10:00",
     "end": "10:59",
@@ -30,6 +42,32 @@
     "pgm": "라이브쇼",
     "pgm_cd": "1016",
     "category": "가전"
+   },
+   {
+    "start": "11:00",
+    "end": "12:01",
+    "brand": "커브드",
+    "product": "하이브리드 펩타이드 콜라겐 글래스 미스트 5 +  크림 1 + 세럼 1",
+    "price": 149000,
+    "link": "https://item.cjonstyle.com/item/2094660941?channelCode=30002002",
+    "slot_id": "33591",
+    "title": "다시보는 겟잇뷰티💖GLOW UP with 커브드 품절대란 펩타이드 라인",
+    "pgm": "겟잇뷰티",
+    "pgm_cd": "1012",
+    "category": "뷰티"
+   },
+   {
+    "start": "12:00",
+    "end": "12:59",
+    "brand": "옥스포드리딩트리",
+    "product": "NEW ORT 사운드북 1+~12단계 풀세트 (키퍼펜/그린스파크 포함)",
+    "price": 2029000,
+    "link": "https://item.cjonstyle.com/item/2054077663?channelCode=30002002",
+    "slot_id": "33633",
+    "title": "다시보는 ORT 올해 마지막 공구🧡연말맞이 최대 할인",
+    "pgm": "우니동동PICK",
+    "pgm_cd": "1126",
+    "category": "유아동"
    },
    {
     "start": "19:00",
@@ -87,6 +125,19 @@
    {
     "start": "10:00",
     "end": "10:59",
+    "brand": "아로셀",
+    "product": "[마스크 4종 SET] 슈퍼 콜라겐 24매+멜라 TXA 12매 + 보툴케어 프라임톡스 12매 + 보툴케어 PDRN 12매",
+    "price": 189000,
+    "link": "https://item.cjonstyle.com/item/2091342042?channelCode=30002002",
+    "slot_id": "33601",
+    "title": "다시보는 김미려&아로셀 대표님과 함께하는 결산 방송✨",
+    "pgm": "싸모님",
+    "pgm_cd": "1142",
+    "category": "뷰티"
+   },
+   {
+    "start": "10:00",
+    "end": "10:59",
     "brand": "한일의료기",
     "product": "[E][내일도착]전기요/국내생산100%/탄소열선/블루포레스트 사이즈 대/중/소",
     "price": 28900,
@@ -109,6 +160,32 @@
     "pgm": "왔다! 장보러",
     "pgm_cd": "1120",
     "category": "식품·건강"
+   },
+   {
+    "start": "16:00",
+    "end": "16:59",
+    "brand": "옥스포드리딩트리",
+    "product": "NEW ORT 사운드북 1+~12단계 풀세트 (키퍼펜/그린스파크 포함)",
+    "price": 2029000,
+    "link": "https://item.cjonstyle.com/item/2054077663?channelCode=30002002",
+    "slot_id": "33634",
+    "title": "다시보는 ORT 올해 마지막 공구🧡연말맞이 최대 할인",
+    "pgm": "우니동동PICK",
+    "pgm_cd": "1126",
+    "category": "유아동"
+   },
+   {
+    "start": "18:00",
+    "end": "19:01",
+    "brand": "커브드",
+    "product": "하이브리드 펩타이드 콜라겐 글래스 미스트 5 +  크림 1 + 세럼 1",
+    "price": 149000,
+    "link": "https://item.cjonstyle.com/item/2094660941?channelCode=30002002",
+    "slot_id": "33605",
+    "title": "다시보는 겟잇뷰티💖GLOW UP with 커브드 품절대란 펩타이드 라인",
+    "pgm": "겟잇뷰티",
+    "pgm_cd": "1012",
+    "category": "뷰티"
    },
    {
     "start": "19:00",
@@ -139,6 +216,18 @@
   ],
   "2027-01-03": [
    {
+    "start": "10:00",
+    "end": "10:59",
+    "brand": "",
+    "product": "다시보는 르포엠 9900원~ 전상품 최저가! CJ단독 신상 공개",
+    "price": 0,
+    "link": "https://mlive.cjonstyle.com/m/preview/33610",
+    "slot_id": "33610",
+    "title": "다시보는 르포엠 9900원~ 전상품 최저가! CJ단독 신상 공개",
+    "pgm": "브랜디드 라이브쇼",
+    "pgm_cd": "1130"
+   },
+   {
     "start": "11:00",
     "end": "11:59",
     "brand": "한일의료기",
@@ -163,6 +252,32 @@
     "pgm": "집가구싶다",
     "pgm_cd": "1102",
     "category": "가구·침구"
+   },
+   {
+    "start": "14:00",
+    "end": "14:59",
+    "brand": "던스트",
+    "product": "UNISEX 2-WAY 3 BUTTON CASHMERE COAT_UDCO6D121",
+    "price": 265680,
+    "link": "https://item.cjonstyle.com/item/2095270872?channelCode=30002002",
+    "slot_id": "33614",
+    "title": "다시보는 옷,가방,신발 최대 SALE❤️던스트+오소이+핏플랍+루이까또즈",
+    "pgm": "라이브쇼",
+    "pgm_cd": "1016",
+    "category": "여성패션"
+   },
+   {
+    "start": "18:00",
+    "end": "18:59",
+    "brand": "아로셀",
+    "product": "[마스크 4종 SET] 슈퍼 콜라겐 24매+멜라 TXA 12매 + 보툴케어 프라임톡스 12매 + 보툴케어 PDRN 12매",
+    "price": 189000,
+    "link": "https://item.cjonstyle.com/item/2091342042?channelCode=30002002",
+    "slot_id": "33616",
+    "title": "다시보는 김미려&아로셀 대표님과 함께하는 결산 방송✨",
+    "pgm": "싸모님",
+    "pgm_cd": "1142",
+    "category": "뷰티"
    },
    {
     "start": "19:00",
@@ -201,6 +316,19 @@
     "pgm": "하우스윗",
     "pgm_cd": "1048",
     "category": "가구·침구"
+   },
+   {
+    "start": "22:00",
+    "end": "22:59",
+    "brand": "옥스포드리딩트리",
+    "product": "NEW ORT 사운드북 1+~12단계 풀세트 (키퍼펜/그린스파크 포함)",
+    "price": 2029000,
+    "link": "https://item.cjonstyle.com/item/2054077663?channelCode=30002002",
+    "slot_id": "33635",
+    "title": "다시보는 ORT 올해 마지막 공구🧡연말맞이 최대 할인",
+    "pgm": "우니동동PICK",
+    "pgm_cd": "1126",
+    "category": "유아동"
    }
   ]
  }

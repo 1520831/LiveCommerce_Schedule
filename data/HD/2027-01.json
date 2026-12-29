@@ -2,7 +2,7 @@
  "company": "HD",
  "channel": "showra",
  "month": "2027-01",
- "updated_at": "2026-12-29T08:17:39+09:00",
+ "updated_at": "2026-12-29T12:00:38+09:00",
  "days": {
   "2027-01-01": [
    {
@@ -25,18 +25,37 @@
     "pgm": "[재방] 노블리타 (노블레스)"
    },
    {
+    "start": "09:00",
+    "end": "09:59",
+    "brand": "플라스틱아일랜드",
+    "product": "슬림핏 벨티드 하프 구스 다운점퍼 PS4NZ082 PS4NZ082 PS4NZ082",
+    "price": 341400,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2259860756",
+    "slot_id": "202701016012",
+    "items": [
+     {
+      "brand": "플라스틱아일랜드",
+      "product": "슬림핏 벨티드 하프 구스 다운점퍼 PS4NZ082 PS4NZ082 PS4NZ082",
+      "price": 341400,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2259860756"
+     }
+    ],
+    "title": "✨플라스틱아일랜드✨기다려온 브랜드! UP TO 62%▼",
+    "pgm": "[재방] 플라스틱아일랜드 (멀티커머스)"
+   },
+   {
     "start": "11:00",
     "end": "11:59",
     "brand": "한민금거래소",
     "product": "[LIVE.한민금거래소] 골드바 24K 순금 1g",
-    "price": 237800,
+    "price": 238100,
     "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2251967581",
     "slot_id": "202701016002",
     "items": [
      {
       "brand": "한민금거래소",
       "product": "[LIVE.한민금거래소] 골드바 24K 순금 1g",
-      "price": 237800,
+      "price": 238100,
       "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2251967581"
      }
     ],
@@ -67,14 +86,14 @@
     "end": "18:59",
     "brand": "한민금거래소",
     "product": "[LIVE.한민금거래소] 골드바 24K 순금 1g",
-    "price": 237800,
+    "price": 238100,
     "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2251967581",
     "slot_id": "202701016004",
     "items": [
      {
       "brand": "한민금거래소",
       "product": "[LIVE.한민금거래소] 골드바 24K 순금 1g",
-      "price": 237800,
+      "price": 238100,
       "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2251967581"
      }
     ],
@@ -99,9 +118,47 @@
     ],
     "title": "[방송에서만 이가격] 97년 글로벌 역사 히말라야 크림",
     "pgm": "[히말라야] 수분크림 (뷰티1)"
+   },
+   {
+    "start": "22:00",
+    "end": "22:59",
+    "brand": "테팔",
+    "product": "매직핸즈 IH 세리니티 유칼립투스 6p",
+    "price": 299000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249927561",
+    "slot_id": "202701016011",
+    "items": [
+     {
+      "brand": "테팔",
+      "product": "매직핸즈 IH 세리니티 유칼립투스 6p",
+      "price": 299000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2249927561"
+     }
+    ],
+    "title": "테팔 주방템부터 청소기까지 총출동!",
+    "pgm": "[앤드윈] 테팔 주방용품 (편성)"
    }
   ],
   "2027-01-02": [
+   {
+    "start": "00:00",
+    "end": "00:59",
+    "brand": "스노야",
+    "product": "[SNOYA]스노야 울캐시 컬러 집업니트",
+    "price": 189000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2243276524",
+    "slot_id": "202701026008",
+    "items": [
+     {
+      "brand": "스노야",
+      "product": "[SNOYA]스노야 울캐시 컬러 집업니트",
+      "price": 189000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2243276524"
+     }
+    ],
+    "title": "[스노야] 컬러테라피 브랜드 스노야! 최대 56%▼",
+    "pgm": "[재방] 스노야 (패션3Lab)"
+   },
    {
     "start": "09:00",
     "end": "10:59",
@@ -123,6 +180,25 @@
    }
   ],
   "2027-01-03": [
+   {
+    "start": "13:00",
+    "end": "13:59",
+    "brand": "스타우브",
+    "product": "[휙배송]스타우브 시스테라 전골냄비 24cm 바질그린",
+    "price": 309000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2237825306",
+    "slot_id": "202701036010",
+    "items": [
+     {
+      "brand": "스타우브",
+      "product": "[휙배송]스타우브 시스테라 전골냄비 24cm 바질그린",
+      "price": 309000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2237825306"
+     }
+    ],
+    "title": "[스타우브] 방송 1시간만 이 가격+꼬깔 손잡이 증정",
+    "pgm": "[집방] 스타우브 냄비 (주방)"
+   },
    {
     "start": "14:00",
     "end": "14:59",
@@ -217,6 +293,25 @@
     ],
     "title": "💛웰리힐리 앵콜 LIVE💛새해복 많이 받으세요~!",
     "pgm": "[웰리힐리] 리조트 (여행)"
+   },
+   {
+    "start": "23:00",
+    "end": "23:59",
+    "brand": "라코스테",
+    "product": "[라코스테 우먼] (1) 26FW 우먼 케이블 크루넥 가디건  AF093E-56N   AF093E56NL",
+    "price": 230300,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2260548916",
+    "slot_id": "202701036008",
+    "items": [
+     {
+      "brand": "라코스테",
+      "product": "[라코스테 우먼] (1) 26FW 우먼 케이블 크루넥 가디건  AF093E-56N   AF093E56NL",
+      "price": 230300,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2260548916"
+     }
+    ],
+    "title": "[라코스테우먼] SEASON OFF 최대 44%▼",
+    "pgm": "현대렐라쇼 (멀티커머스)"
    }
   ]
  }
