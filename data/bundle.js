@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-29T19:00:08+09:00",
+ "generated_at": "2026-12-29T20:00:09+09:00",
  "today": "2026-12-29",
  "dates": [
   "2026-12-28",
@@ -2286,8 +2286,7 @@ window.SCHEDULE = {
      "title": "2026 서울콘🧡ORT 올해 마지막 공구, 연말맞이 최대 51% 할인!",
      "pgm": "우니동동PICK",
      "pgm_cd": "1126",
-     "category": "유아동",
-     "hot": 10
+     "category": "유아동"
     },
     {
      "start": "12:00",
@@ -8173,7 +8172,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "푸드",
-     "hot": 5
+     "hot": 7
     },
     {
      "start": "10:00",
@@ -8420,7 +8419,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 3
+     "hot": 5
     },
     {
      "start": "10:00",
@@ -8774,8 +8773,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "키즈",
-     "hot": 9
+     "category": "키즈"
     },
     {
      "start": "10:30",
@@ -8986,7 +8984,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 4
+     "hot": 6
     },
     {
      "start": "11:00",
@@ -9257,7 +9255,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "라이프",
-     "hot": 6
+     "hot": 8
     },
     {
      "start": "11:00",
@@ -9334,7 +9332,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 7
+     "hot": 9
     },
     {
      "start": "11:00",
@@ -10489,7 +10487,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크"
+     "category": "테크",
+     "hot": 2
     },
     {
      "start": "19:00",
@@ -20554,7 +20553,7 @@ window.SCHEDULE = {
    "2026-12-28",
    "2026-12-29"
   ],
-  "matched": 12,
+  "matched": 11,
   "unmatched": 6
  },
  "fixed": {
