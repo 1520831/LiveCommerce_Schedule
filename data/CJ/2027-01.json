@@ -2,7 +2,7 @@
  "company": "CJ",
  "channel": "liveshow",
  "month": "2027-01",
- "updated_at": "2026-12-29T18:00:44+09:00",
+ "updated_at": "2026-12-29T23:30:50+09:00",
  "days": {
   "2027-01-01": [
    {
@@ -21,14 +21,15 @@
    {
     "start": "09:15",
     "end": "10:19",
-    "brand": "",
-    "product": "🌅신년 첫 방송 지스튜디오 나래랑 쇼핑타임~🎶",
-    "price": 0,
-    "link": "https://mlive.cjonstyle.com/m/preview/33408",
+    "brand": "지스튜디오",
+    "product": "26FW 웜 기모 하이넥 브라티 3종",
+    "price": 99000,
+    "link": "https://item.cjonstyle.com/item/2093668199?channelCode=30002002",
     "slot_id": "33408",
     "title": "🌅신년 첫 방송 지스튜디오 나래랑 쇼핑타임~🎶",
     "pgm": "스타일 나래이션",
-    "pgm_cd": "1116"
+    "pgm_cd": "1116",
+    "category": "여성패션"
    },
    {
     "start": "10:00",
@@ -85,14 +86,15 @@
    {
     "start": "13:00",
     "end": "13:59",
-    "brand": "",
-    "product": "다시보는 플루크 FW 신상 할인 💗트레이닝 상하의 세트 4만원대",
-    "price": 0,
-    "link": "https://mlive.cjonstyle.com/m/preview/33592",
+    "brand": "플루크",
+    "product": "[정상가 119,600] [1+1]라이트 데이오프 오버핏 맨투맨 티셔츠 + 슬램로고 스트링 트레이닝 팬츠  FMT901/FTP205",
+    "price": 53820,
+    "link": "https://item.cjonstyle.com/item/2098625672?channelCode=30002002",
     "slot_id": "33592",
     "title": "다시보는 플루크 FW 신상 할인 💗트레이닝 상하의 세트 4만원대",
     "pgm": "브랜디드 라이브쇼",
-    "pgm_cd": "1130"
+    "pgm_cd": "1130",
+    "category": "여성패션"
    },
    {
     "start": "19:00",
@@ -123,14 +125,15 @@
    {
     "start": "20:00",
     "end": "20:59",
-    "brand": "",
-    "product": "크리스피바바 DAY📢 양의 해 특집 단 하루만 전품목 초특가!",
-    "price": 0,
-    "link": "https://mlive.cjonstyle.com/m/preview/33411",
+    "brand": "크리스피바바",
+    "product": "SS 양모 차렵이불_리틀플라워",
+    "price": 399000,
+    "link": "https://item.cjonstyle.com/item/2102755949?channelCode=30002002",
     "slot_id": "33411",
     "title": "크리스피바바 DAY📢 양의 해 특집 단 하루만 전품목 초특가!",
     "pgm": "라이브쇼",
-    "pgm_cd": "1006"
+    "pgm_cd": "1006",
+    "category": "가구·침구"
    },
    {
     "start": "22:00",

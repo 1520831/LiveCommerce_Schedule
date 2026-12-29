@@ -2,7 +2,7 @@
  "company": "KA",
  "channel": "shoppinglive",
  "month": "2027-01",
- "updated_at": "2026-12-29T18:01:06+09:00",
+ "updated_at": "2026-12-29T23:31:11+09:00",
  "days": {
   "2027-01-01": [
    {
@@ -211,8 +211,8 @@
     "price": 39900,
     "link": "https://gift.kakao.com/product/14212144?url=product&cId=14212144",
     "slot_id": "63477",
-    "pgm": "노엘로힐스 임산부 헤어&바디",
-    "title": "방송중~50%할인 본품증정",
+    "pgm": "노엘로힐스 리라이브 ~50%",
+    "title": "임산부 헤어&바디케어",
     "category": "뷰티",
     "rerun": true,
     "rerun_of": "61946"
@@ -225,8 +225,8 @@
     "price": 102000,
     "link": "https://gift.kakao.com/product/12155367?url=product&cId=12155367",
     "slot_id": "63446",
-    "pgm": "디마프 기초 쟁이기 ~50%",
-    "title": "전 구매 밀클 미니 증정",
+    "pgm": "디마프 1등 속건조 치트키",
+    "title": "만능기초 리라이브 ~50%",
     "category": "뷰티",
     "rerun": true,
     "rerun_of": "62300"
