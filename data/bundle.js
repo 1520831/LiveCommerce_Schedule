@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-30T08:00:07+09:00",
+ "generated_at": "2026-12-30T08:20:09+09:00",
  "today": "2026-12-30",
  "dates": [
   "2026-12-29",
@@ -418,8 +418,7 @@ window.SCHEDULE = {
       }
      ],
      "title": "[쿠론] 신상 핸드백 쇼라 단독 혜택🩷",
-     "pgm": "[재방] 쿠론 가방 (멀티커머스)",
-     "hot": 9
+     "pgm": "[재방] 쿠론 가방 (멀티커머스)"
     },
     {
      "start": "07:00",
@@ -457,7 +456,8 @@ window.SCHEDULE = {
       }
      ],
      "title": "[라코스테우먼] 겨울 컬렉션 시즌오프 최대 44%▼",
-     "pgm": "백화점 프리오픈쇼(멀티커머스)"
+     "pgm": "백화점 프리오픈쇼(멀티커머스)",
+     "hot": 2
     },
     {
      "start": "09:00",
@@ -1960,7 +1960,8 @@ window.SCHEDULE = {
      "title": "다시보는 셀렙샵에디션 윈터 베스트템💫 방송에서만 추가 할인!",
      "pgm": "라이브쇼",
      "pgm_cd": "0216",
-     "category": "여성패션"
+     "category": "여성패션",
+     "hot": 5
     },
     {
      "start": "08:00",
@@ -3686,7 +3687,8 @@ window.SCHEDULE = {
      "price": 119000,
      "link": "https://m.gsshop.com/prd/prd.gs?prdid=1116797759",
      "slot_id": "50058",
-     "pgm": "[스케쳐스] 연말결산 특집! 방송 최저가 찬스!"
+     "pgm": "[스케쳐스] 연말결산 특집! 방송 최저가 찬스!",
+     "hot": 1
     },
     {
      "start": "09:00",
@@ -6670,8 +6672,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크",
-     "hot": 8
+     "category": "테크"
     },
     {
      "start": "00:50",
@@ -6786,7 +6787,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 4
+     "hot": 7
     },
     {
      "start": "03:00",
@@ -6901,7 +6902,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 3
+     "hot": 6
     },
     {
      "start": "08:00",
@@ -18238,8 +18239,8 @@ window.SCHEDULE = {
    "2026-12-29",
    "2026-12-30"
   ],
-  "matched": 9,
-  "unmatched": 9
+  "matched": 10,
+  "unmatched": 8
  },
  "fixed": {
   "rows": [
