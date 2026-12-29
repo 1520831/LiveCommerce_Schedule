@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-30T08:20:09+09:00",
+ "generated_at": "2026-12-30T08:40:12+09:00",
  "today": "2026-12-30",
  "dates": [
   "2026-12-29",
@@ -1961,7 +1961,7 @@ window.SCHEDULE = {
      "pgm": "라이브쇼",
      "pgm_cd": "0216",
      "category": "여성패션",
-     "hot": 5
+     "hot": 4
     },
     {
      "start": "08:00",
@@ -6787,7 +6787,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 7
+     "hot": 8
     },
     {
      "start": "03:00",
