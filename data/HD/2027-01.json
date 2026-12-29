@@ -2,7 +2,7 @@
  "company": "HD",
  "channel": "showra",
  "month": "2027-01",
- "updated_at": "2026-12-29T23:30:42+09:00",
+ "updated_at": "2026-12-30T07:00:39+09:00",
  "days": {
   "2027-01-01": [
    {
@@ -464,6 +464,103 @@
     ],
     "title": "[라코스테우먼] SEASON OFF 최대 44%▼",
     "pgm": "현대렐라쇼 (멀티커머스)"
+   }
+  ],
+  "2027-01-04": [
+   {
+    "start": "08:00",
+    "end": "08:59",
+    "brand": "헤지스",
+    "product": "[헤지스 레이디스] [NOVA-AERO] 컴포트다운 경량구스다운 후드점퍼  HSJU6D005 HSJU6D005",
+    "price": 349300,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2253697164",
+    "slot_id": "202701046002",
+    "items": [
+     {
+      "brand": "헤지스",
+      "product": "[헤지스 레이디스] [NOVA-AERO] 컴포트다운 경량구스다운 후드점퍼  HSJU6D005 HSJU6D005",
+      "price": 349300,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2253697164"
+     }
+    ],
+    "title": "[헤지스 레이디스] 첫 라이브 방송! 최대 45%▼",
+    "pgm": "백화점 프리오픈쇼(멀티커머스)"
+   },
+   {
+    "start": "09:00",
+    "end": "09:59",
+    "brand": "비너스",
+    "product": "벨로아 가디건 홈웨어 세트 (VEVW104W) (VEPW104W) W104",
+    "price": 140000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258118475",
+    "slot_id": "202701046003",
+    "items": [
+     {
+      "brand": "비너스",
+      "product": "벨로아 가디건 홈웨어 세트 (VEVW104W) (VEPW104W) W104",
+      "price": 140000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258118475"
+     }
+    ],
+    "title": "새해엔 새 속옷! 비너스 2027 첫 쇼라 특별가❤️",
+    "pgm": "백화점 프리오픈쇼(멀티커머스)"
+   },
+   {
+    "start": "11:00",
+    "end": "11:59",
+    "brand": "스텔라밀라노",
+    "product": "18K 파베 론델 스트레치 브레이슬릿",
+    "price": 2599000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2259753565",
+    "slot_id": "202701046005",
+    "items": [
+     {
+      "brand": "스텔라밀라노",
+      "product": "18K 파베 론델 스트레치 브레이슬릿",
+      "price": 2599000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2259753565"
+     }
+    ],
+    "title": "[노블리타] 1주년 감사제 Hpoint 5만원 기회까지",
+    "pgm": "노블리타 (노블레스)"
+   },
+   {
+    "start": "13:00",
+    "end": "13:59",
+    "brand": "메트로시티",
+    "product": "백팩 스몰 M253MT4901Z",
+    "price": 186400,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2239046985",
+    "slot_id": "202701046007",
+    "items": [
+     {
+      "brand": "메트로시티",
+      "product": "백팩 스몰 M253MT4901Z",
+      "price": 186400,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2239046985"
+     }
+    ],
+    "title": "[메트로시티] 신년 첫 특별가! 최대 64% OFF",
+    "pgm": "[메트로시티] 잡화 (멀티커머스)"
+   },
+   {
+    "start": "14:00",
+    "end": "14:59",
+    "brand": "골드앤",
+    "product": "24K 순금 심플 플라워 귀걸이_0.26g",
+    "price": 84400,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2204378177",
+    "slot_id": "202701046008",
+    "items": [
+     {
+      "brand": "골드앤",
+      "product": "24K 순금 심플 플라워 귀걸이_0.26g",
+      "price": 84400,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2204378177"
+     }
+    ],
+    "title": "[골드앤] 2027 새해 첫 금빛 선물",
+    "pgm": "[골드앤] 주얼리 (패션잡화)"
    }
   ]
  }

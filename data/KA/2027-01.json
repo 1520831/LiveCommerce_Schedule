@@ -2,7 +2,7 @@
  "company": "KA",
  "channel": "shoppinglive",
  "month": "2027-01",
- "updated_at": "2026-12-29T23:31:11+09:00",
+ "updated_at": "2026-12-30T07:01:08+09:00",
  "days": {
   "2027-01-01": [
    {
@@ -34,7 +34,7 @@
     "end": "13:00",
     "brand": "오설록",
     "product": "10가지맛 베스트 TEA, 오설록 프리미엄 티 컬렉션",
-    "price": 32000,
+    "price": 22400,
     "link": "https://gift.kakao.com/product/885038?url=product&cId=885038",
     "slot_id": "63273",
     "pgm": "해리포터 X 오설록",
@@ -394,6 +394,20 @@
     "category": "패션"
    },
    {
+    "start": "19:00",
+    "end": "22:00",
+    "brand": "smartinfini",
+    "product": "[LIVE] 비발디파크_윈터 초이스 패키지 (스노위랜드or리프트or오션월드 택1+액티비티+객실 인원추가비 무료+할인권 외)",
+    "price": 725000,
+    "link": "https://store.kakao.com/smartinfini01/products/832188579",
+    "slot_id": "63438",
+    "pgm": "오늘마감!! 비발디파크",
+    "title": "단독패키지 혜택가 16만~",
+    "category": "여행",
+    "rerun": true,
+    "rerun_of": "63136"
+   },
+   {
     "start": "20:30",
     "end": "22:00",
     "brand": "루나",
@@ -428,6 +442,214 @@
     "pgm": "손발 차가울때 에코따숨!",
     "title": "파라핀 베스&왁스 선물증정",
     "category": "테크"
+   }
+  ],
+  "2027-01-04": [
+   {
+    "start": "08:30",
+    "end": "11:30",
+    "brand": "마스마룰즈",
+    "product": "마스마룰즈 보글백_부클 스트라이프_5컬러",
+    "price": 41000,
+    "link": "https://gift.kakao.com/product/14675912?url=product&cId=14675912",
+    "slot_id": "63260",
+    "pgm": "마스마룰즈 단독/신상특가!",
+    "title": "신학기백팩부터 토트백까지",
+    "category": "패션"
+   },
+   {
+    "start": "10:00",
+    "end": "11:30",
+    "brand": "라포즈",
+    "product": "라포즈 아워글래스 디퓨저 II 방향제 선물세트 숲향 우디 자몽&무화과 물/나무/바다",
+    "price": 59900,
+    "link": "https://gift.kakao.com/product/11428259?url=product&cId=11428259",
+    "slot_id": "63460",
+    "pgm": "새해를 여는 향기 선물",
+    "title": "신년 특별할인 ~67%",
+    "category": "리빙"
+   },
+   {
+    "start": "10:00",
+    "end": "11:30",
+    "brand": "GYEONGJANE",
+    "product": "[경자국밥] 돼지국밥/순대국밥/살고기국밥 특가 모음전",
+    "price": 43000,
+    "link": "https://store.kakao.com/gyeongjane/products/506480571",
+    "slot_id": "63474",
+    "pgm": "[경자국밥] 국밥의 자부심!",
+    "title": "용인맛집 경자국밥 라이브!",
+    "category": "식품"
+   },
+   {
+    "start": "11:30",
+    "end": "13:00",
+    "brand": "골드앤디어",
+    "product": "[골드앤디어] 모이사나이트 스톤 파베큐빅 귀걸이 목걸이 반지 최대할인 84%, 뉴이어 특집",
+    "price": 120900,
+    "link": "https://store.kakao.com/goldndear/products/243950442",
+    "slot_id": "63298",
+    "pgm": "골드앤디어 뉴이어 주얼리",
+    "title": "라이브 최대84% 특가혜택",
+    "category": "패션"
+   },
+   {
+    "start": "17:00",
+    "end": "18:30",
+    "brand": "대상 공식스토어",
+    "product": "[대한민국 No.1 종가] 행복이온 포기김치 10kg+총각 850g 외 골라담기",
+    "price": 69800,
+    "link": "https://store.kakao.com/daesang/products/48195464",
+    "slot_id": "63129",
+    "pgm": "청정원&종가",
+    "title": "톡딜위크 특집 LIVE",
+    "category": "식품"
+   },
+   {
+    "start": "17:00",
+    "end": "18:30",
+    "brand": "베지밀",
+    "product": "[베지밀] 고단백 맛보기 190mlx16팩x3종(총 48팩) 외 모음전",
+    "price": 48000,
+    "link": "https://store.kakao.com/edaymall/products/42836082",
+    "slot_id": "63201",
+    "pgm": "베지밀&그린비아 주문 시",
+    "title": "다이소 5000원 100명",
+    "category": "식품"
+   },
+   {
+    "start": "17:00",
+    "end": "20:00",
+    "brand": "에스트라",
+    "product": "[대용량크림쟁이기] 홀리데이 아토베리어365 크림 150ml 3개",
+    "price": 165000,
+    "link": "https://store.kakao.com/aestura1/products/292820470",
+    "slot_id": "63496",
+    "pgm": "에스트라 홀리데이 특집",
+    "title": "선착순 클렌징폼 30g 증정",
+    "category": "뷰티",
+    "rerun": true,
+    "rerun_of": "62299"
+   },
+   {
+    "start": "18:00",
+    "end": "19:30",
+    "brand": "가시제거연구소",
+    "product": "가시제거연구소 고등어밥상 오렌지라벨 550g 2개 노르웨이 순살 고등어",
+    "price": 43800,
+    "link": "https://store.kakao.com/koreapelagic/products/769478284",
+    "slot_id": "63077",
+    "pgm": "믿고 먹는 가시제거연구소",
+    "title": "노르웨이 순살고등어 톡딜",
+    "category": "식품"
+   },
+   {
+    "start": "18:00",
+    "end": "19:30",
+    "brand": "아이닉",
+    "product": "아이닉 AI습도조절 대용량 UV살균 복합식 가습기 iH12 Pro",
+    "price": 169000,
+    "link": "https://store.kakao.com/inic/products/447171256",
+    "slot_id": "63315",
+    "pgm": "선착순 이동받침대 증정!",
+    "title": "카쇼라 기념 역대급 혜택!",
+    "category": "테크"
+   },
+   {
+    "start": "19:00",
+    "end": "20:30",
+    "brand": "코스알엑스",
+    "product": "[베이비 가나디] 원스텝 오리지널 블레미쉬 모공패드 100매+100매 (총 200매, 베이비 가나디 헤어밴드+키링 증정)",
+    "price": 48000,
+    "link": "https://gift.kakao.com/product/14762071?url=product&cId=14762071",
+    "slot_id": "63070",
+    "pgm": "코스알엑스X베이비 가나디",
+    "title": "새해맞이 피부를 위한 선물",
+    "category": "뷰티"
+   },
+   {
+    "start": "19:00",
+    "end": "20:30",
+    "brand": "할리스 공식 스토어",
+    "product": "[할리스] 캡슐커피 5종, 드립백 3종 모음전 / 캡슐 5종 3+2BOX(50개) / 드립백 3종 3+3BOX(30개)",
+    "price": 42500,
+    "link": "https://store.kakao.com/hollys/products/118217337",
+    "slot_id": "63293",
+    "pgm": "할리스 27년 첫 라이브",
+    "title": "리센느 굿즈 증정까지!",
+    "category": "식품"
+   },
+   {
+    "start": "19:00",
+    "end": "20:30",
+    "brand": "헬스헬퍼",
+    "product": "[공식] 맥스컷 마그네틱 글리터 필케이스(6캡슐 내장가능) 알약케이스",
+    "price": 9500,
+    "link": "https://store.kakao.com/healthhelper/products/831520850",
+    "slot_id": "63323",
+    "pgm": "맥스컷 크롬 1만원대 찬스!",
+    "title": "더블할인+사은품 증정",
+    "category": "식품"
+   },
+   {
+    "start": "19:00",
+    "end": "22:00",
+    "brand": "동원공식샵",
+    "product": "딤섬/개성만두 4봉+2봉 골라담기 (새우하가우,부추창펀,샤오롱바오,부채교,완탕,왕교자,고기/김치만두 등)",
+    "price": 43900,
+    "link": "https://store.kakao.com/dongwonfnb/products/211056872",
+    "slot_id": "63342",
+    "pgm": "동원 참치액 개성만두 특가",
+    "title": "라이브 선착순 구매 경품",
+    "category": "식품"
+   },
+   {
+    "start": "20:30",
+    "end": "22:00",
+    "brand": "킨도",
+    "product": "킨도 낮밤 기저귀 세트 신년맞이 BIG SALE (2박스 이상 구매시 카카오페이 5천원권+키링&에티켓 봉투 증정)",
+    "price": 192000,
+    "link": "https://store.kakao.com/kindoh/products/199844314",
+    "slot_id": "63035",
+    "pgm": "킨도 베베가드/이브네",
+    "title": "새해 첫 카쇼라 특가",
+    "category": "키즈"
+   },
+   {
+    "start": "20:30",
+    "end": "22:00",
+    "brand": "락토필듀오",
+    "product": "락토필듀오 UREX 국내최초 여성 질 건강 유산균 2개월분 (60캡슐) 외 영양제 모음전",
+    "price": 53000,
+    "link": "https://store.kakao.com/lactophilduo/products/404419054",
+    "slot_id": "63225",
+    "pgm": "락토필듀오 27년 첫 라이브",
+    "title": "구매인증 비움 2구 증정!",
+    "category": "식품"
+   },
+   {
+    "start": "20:30",
+    "end": "22:00",
+    "brand": "동국제약",
+    "product": "[동국제약] 더 마데카크림 50ml*4개+콜라겐 2종 세트(토너+에멀젼) 외. 극강보습. 콜라겐탄력케어. 탄력부스팅",
+    "price": 182000,
+    "link": "https://store.kakao.com/dkpharm/products/155556164",
+    "slot_id": "63226",
+    "pgm": "동국제약 톡딜위크 특가",
+    "title": "더마데카크림 외 74%할인",
+    "category": "뷰티"
+   },
+   {
+    "start": "20:30",
+    "end": "22:00",
+    "brand": "배곱플땐구이요",
+    "product": "구이요 소곱창/대창/막창/특양/곱창전골/특수부위 4종+다양한 사은품!",
+    "price": 9900,
+    "link": "https://store.kakao.com/92yo/products/75375550",
+    "slot_id": "63274",
+    "pgm": "새해맞이 곱창 특가!",
+    "title": "간단히 집에서먹는 맛집퀄리티",
+    "category": "식품"
    }
   ]
  }

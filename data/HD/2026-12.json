@@ -2,7 +2,7 @@
  "company": "HD",
  "channel": "showra",
  "month": "2026-12",
- "updated_at": "2026-12-29T23:30:42+09:00",
+ "updated_at": "2026-12-30T07:00:39+09:00",
  "days": {
   "2026-12-01": [
    {
@@ -10310,14 +10310,14 @@
     "end": "12:59",
     "brand": "두클라세",
     "product": "에어 다운 패딩 32180 국내배송",
-    "price": 229000,
+    "price": 176000,
     "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2260345944",
     "slot_id": "202612296007",
     "items": [
      {
       "brand": "두클라세",
       "product": "에어 다운 패딩 32180 국내배송",
-      "price": 229000,
+      "price": 176000,
       "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2260345944"
      }
     ],
@@ -10347,14 +10347,14 @@
     "end": "14:59",
     "brand": "비비안웨스트우드",
     "product": "울 베이직 라운드넥 가디건 국내배송",
-    "price": 399000,
+    "price": 699000,
     "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2259263781",
     "slot_id": "202612296009",
     "items": [
      {
       "brand": "비비안웨스트우드",
       "product": "울 베이직 라운드넥 가디건 국내배송",
-      "price": 399000,
+      "price": 699000,
       "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2259263781"
      }
     ],
@@ -10423,14 +10423,14 @@
     "end": "18:59",
     "brand": "세인트제임스",
     "product": "레브 다운 패딩 (CRM) ASJF253KR28-CRM",
-    "price": 229000,
+    "price": 320600,
     "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2259401101",
     "slot_id": "202612296012",
     "items": [
      {
       "brand": "세인트제임스",
       "product": "레브 다운 패딩 (CRM) ASJF253KR28-CRM",
-      "price": 229000,
+      "price": 320600,
       "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2259401101"
      }
     ],
@@ -10537,14 +10537,14 @@
     "end": "23:59",
     "brand": "후아유",
     "product": "시그니처 프론트턱 팬츠 (WHTMH1222U) WHTMH1222U",
-    "price": 42400,
+    "price": 49900,
     "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258402178",
     "slot_id": "202612296017",
     "items": [
      {
       "brand": "후아유",
       "product": "시그니처 프론트턱 팬츠 (WHTMH1222U) WHTMH1222U",
-      "price": 42400,
+      "price": 49900,
       "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258402178"
      }
     ],
@@ -10782,6 +10782,25 @@
     "pgm": "[CK] 언더웨어 (패션4)"
    },
    {
+    "start": "18:00",
+    "end": "18:59",
+    "brand": "코아시스",
+    "product": "[클랍] 래디언스 마스크 50ml 3개+래디언스 마스크 브러쉬+앰플 토닉 250ml",
+    "price": 178000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2260424658",
+    "slot_id": "202612306011",
+    "items": [
+     {
+      "brand": "코아시스",
+      "product": "[클랍] 래디언스 마스크 50ml 3개+래디언스 마스크 브러쉬+앰플 토닉 250ml",
+      "price": 178000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2260424658"
+     }
+    ],
+    "title": "클랍 연말감사제 본품 증정+카드 할인🎁",
+    "pgm": "[코아시스] 클랍 마스크 外 (뷰티브랜드)"
+   },
+   {
     "start": "19:00",
     "end": "19:59",
     "brand": "프리마클라쎄",
@@ -10921,14 +10940,14 @@
     "end": "09:59",
     "brand": "멜라비앙카",
     "product": "로렐라이 헤어밴드 (벨벳) MHA26047 MHA26047",
-    "price": 79000,
+    "price": 55300,
     "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2260350065",
     "slot_id": "202612316006",
     "items": [
      {
       "brand": "멜라비앙카",
       "product": "로렐라이 헤어밴드 (벨벳) MHA26047 MHA26047",
-      "price": 79000,
+      "price": 55300,
       "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2260350065"
      }
     ],
