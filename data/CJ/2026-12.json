@@ -2,7 +2,7 @@
  "company": "CJ",
  "channel": "liveshow",
  "month": "2026-12",
- "updated_at": "2026-12-29T12:00:44+09:00",
+ "updated_at": "2026-12-29T18:00:44+09:00",
  "days": {
   "2026-12-01": [
    {
@@ -13245,7 +13245,7 @@
     "end": "09:59",
     "brand": "메트로시티",
     "product": "솔리드 자석 렉스 퍼 머플러 MFFB-3901",
-    "price": 44000,
+    "price": 116100,
     "link": "https://item.cjonstyle.com/item/2098022411?channelCode=30002002",
     "slot_id": "33508",
     "title": "다시보는 백화점 인기 BEST/연말선물 추천🎁메트로시티 머플러/스카프",
@@ -13790,7 +13790,7 @@
     "end": "18:59",
     "brand": "리복 골프",
     "product": "26FW 펌프 워밍 롱패딩 남성 여성 공용",
-    "price": 104000,
+    "price": 99500,
     "link": "https://item.cjonstyle.com/item/2096213568?channelCode=30002002",
     "slot_id": "33533",
     "title": "다시보는 엣지쇼 X 스포츠 패딩 아우터 특집!",
@@ -14036,14 +14036,15 @@
    {
     "start": "09:00",
     "end": "09:59",
-    "brand": "",
-    "product": "다시보는 겨울 옷 쇼핑은 여기서✨보르고세시아/드베로타/M12 최저가 혜택",
-    "price": 0,
-    "link": "https://mlive.cjonstyle.com/m/preview/33545",
+    "brand": "보르고세시아",
+    "product": "26FW 울 블렌드 저지 스카프 블라우스 2종",
+    "price": 69900,
+    "link": "https://item.cjonstyle.com/item/2093227428?channelCode=30002002",
     "slot_id": "33545",
     "title": "다시보는 겨울 옷 쇼핑은 여기서✨보르고세시아/드베로타/M12 최저가 혜택",
     "pgm": "라이브쇼",
-    "pgm_cd": "0146"
+    "pgm_cd": "0146",
+    "category": "여성패션"
    },
    {
     "start": "10:00",
@@ -14126,7 +14127,7 @@
     "start": "11:00",
     "end": "11:59",
     "brand": "다이치",
-    "product": "[피오니핑크 한정수량]원픽스 360 시즌3 에어 i-Size 신생아 카시트/선바이저+보호매트",
+    "product": "[리퍼브] 원픽스 360 시즌3 에어 i-Size 신생아 카시트/선바이저",
     "price": 599000,
     "link": "https://item.cjonstyle.com/item/2067207237?channelCode=30002002",
     "slot_id": "33392",
@@ -14151,26 +14152,28 @@
    {
     "start": "11:00",
     "end": "11:59",
-    "brand": "",
-    "product": "맘만.zip🗂️생필품, 유아동 핫딜 모아왔시유!",
-    "price": 0,
-    "link": "https://mlive.cjonstyle.com/m/preview/33549",
+    "brand": "베베숲",
+    "product": "[내일도착] 시그니처 위드블루 70매 캡 20팩+시그니처 블루 휴대 4팩",
+    "price": 33900,
+    "link": "https://item.cjonstyle.com/item/2096322245?channelCode=30002002",
     "slot_id": "33549",
     "title": "맘만.zip🗂️생필품, 유아동 핫딜 모아왔시유!",
     "pgm": "맘만하니",
-    "pgm_cd": "0099"
+    "pgm_cd": "0099",
+    "category": "유아동"
    },
    {
     "start": "12:00",
     "end": "12:59",
-    "brand": "",
-    "product": "다시보는 올록담 올리브3 브/티/단/독/구/성! 최대할인 올리티 신상🍵",
-    "price": 0,
-    "link": "https://mlive.cjonstyle.com/m/preview/33550",
+    "brand": "올록담",
+    "product": "올리브3 지중해 엑스트라버진 올리브오일 본품 9박스 +10포 5박스+지중해카드2포 2개+쇼핑백 (총 270포)",
+    "price": 239000,
+    "link": "https://item.cjonstyle.com/item/2084166469?channelCode=30002002",
     "slot_id": "33550",
     "title": "다시보는 올록담 올리브3 브/티/단/독/구/성! 최대할인 올리티 신상🍵",
     "pgm": "브티나는 생활",
-    "pgm_cd": "0101"
+    "pgm_cd": "0101",
+    "category": "식품·건강"
    },
    {
     "start": "12:00",
@@ -14212,7 +14215,7 @@
    },
    {
     "start": "14:00",
-    "end": "14:59",
+    "end": "15:00",
     "brand": "타티네쇼콜라",
     "product": "[희아PICK]에디내의 [정상가 63,000 / 27년 양띠 추천]",
     "price": 34110,
@@ -14225,7 +14228,7 @@
    },
    {
     "start": "14:00",
-    "end": "14:59",
+    "end": "15:00",
     "brand": "옥스포드리딩트리",
     "product": "NEW ORT 사운드북 1+~12단계 풀세트 (키퍼펜/그린스파크 포함)",
     "price": 2029000,
@@ -14577,10 +14580,10 @@
    {
     "start": "10:20",
     "end": "11:24",
-    "brand": "락포트",
-    "product": "[공식정품] 램스킨 로퍼",
-    "price": 179000,
-    "link": "https://item.cjonstyle.com/item/2076599023?channelCode=30002002",
+    "brand": "프라이(FRYE)",
+    "product": "[최초가299,000] 이태리직수입 스페셜에디션 플랩백",
+    "price": 299000,
+    "link": "https://item.cjonstyle.com/item/2071999822?channelCode=30002002",
     "slot_id": "33406",
     "title": "스타일나래이션❤️락포트/프라이/오야니 패션잡화 클리어런스전",
     "pgm": "스타일 나래이션",
@@ -14602,7 +14605,7 @@
    },
    {
     "start": "11:00",
-    "end": "11:59",
+    "end": "12:00",
     "brand": "타티네쇼콜라",
     "product": "[희아PICK]에디내의 [정상가 63,000 / 27년 양띠 추천]",
     "price": 34110,
@@ -14617,7 +14620,7 @@
     "start": "12:00",
     "end": "12:59",
     "brand": "다이치",
-    "product": "[피오니핑크 한정수량]원픽스 360 시즌3 에어 i-Size 신생아 카시트/선바이저+보호매트",
+    "product": "[리퍼브] 원픽스 360 시즌3 에어 i-Size 신생아 카시트/선바이저",
     "price": 599000,
     "link": "https://item.cjonstyle.com/item/2067207237?channelCode=30002002",
     "slot_id": "33554",
@@ -14654,7 +14657,7 @@
    },
    {
     "start": "14:00",
-    "end": "14:59",
+    "end": "15:00",
     "brand": "옥스포드리딩트리",
     "product": "NEW ORT 사운드북 1+~12단계 풀세트 (키퍼펜/그린스파크 포함)",
     "price": 2029000,
@@ -14722,7 +14725,7 @@
     "end": "18:00",
     "brand": "리복 골프",
     "product": "26FW 펌프 워밍 롱패딩 남성 여성 공용",
-    "price": 104000,
+    "price": 99500,
     "link": "https://item.cjonstyle.com/item/2096213568?channelCode=30002002",
     "slot_id": "33343",
     "title": "다시보는 엣지쇼 X 스포츠 패딩 아우터 특집!",
@@ -14885,7 +14888,7 @@
    },
    {
     "start": "23:00",
-    "end": "23:59",
+    "end": "00:00",
     "brand": "비아신세계",
     "product": "스위스 알프스 9일 #비즈니스클래스",
     "price": 0,

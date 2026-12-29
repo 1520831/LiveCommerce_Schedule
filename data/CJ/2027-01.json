@@ -2,20 +2,33 @@
  "company": "CJ",
  "channel": "liveshow",
  "month": "2027-01",
- "updated_at": "2026-12-29T12:00:45+09:00",
+ "updated_at": "2026-12-29T18:00:44+09:00",
  "days": {
   "2027-01-01": [
    {
     "start": "09:00",
     "end": "09:59",
-    "brand": "",
-    "product": "다시보는 르포엠 9900원~ 전상품 최저가! CJ단독 신상 공개",
-    "price": 0,
-    "link": "https://mlive.cjonstyle.com/m/preview/33588",
+    "brand": "르포엠",
+    "product": "라보엔 케이블 세미 터틀넥 니트",
+    "price": 9900,
+    "link": "https://item.cjonstyle.com/item/2098078819?channelCode=30002002",
     "slot_id": "33588",
     "title": "다시보는 르포엠 9900원~ 전상품 최저가! CJ단독 신상 공개",
     "pgm": "브랜디드 라이브쇼",
-    "pgm_cd": "1130"
+    "pgm_cd": "1130",
+    "category": "여성패션"
+   },
+   {
+    "start": "09:15",
+    "end": "10:19",
+    "brand": "",
+    "product": "🌅신년 첫 방송 지스튜디오 나래랑 쇼핑타임~🎶",
+    "price": 0,
+    "link": "https://mlive.cjonstyle.com/m/preview/33408",
+    "slot_id": "33408",
+    "title": "🌅신년 첫 방송 지스튜디오 나래랑 쇼핑타임~🎶",
+    "pgm": "스타일 나래이션",
+    "pgm_cd": "1116"
    },
    {
     "start": "10:00",
@@ -58,7 +71,7 @@
    },
    {
     "start": "12:00",
-    "end": "12:59",
+    "end": "13:00",
     "brand": "옥스포드리딩트리",
     "product": "NEW ORT 사운드북 1+~12단계 풀세트 (키퍼펜/그린스파크 포함)",
     "price": 2029000,
@@ -70,11 +83,23 @@
     "category": "유아동"
    },
    {
+    "start": "13:00",
+    "end": "13:59",
+    "brand": "",
+    "product": "다시보는 플루크 FW 신상 할인 💗트레이닝 상하의 세트 4만원대",
+    "price": 0,
+    "link": "https://mlive.cjonstyle.com/m/preview/33592",
+    "slot_id": "33592",
+    "title": "다시보는 플루크 FW 신상 할인 💗트레이닝 상하의 세트 4만원대",
+    "pgm": "브랜디드 라이브쇼",
+    "pgm_cd": "1130"
+   },
+   {
     "start": "19:00",
     "end": "19:59",
     "brand": "캘빈클라인 스포츠",
     "product": "[최신상] 26FW SOMA 벨티드 롱패딩 자켓 여성",
-    "price": 129000,
+    "price": 109650,
     "link": "https://item.cjonstyle.com/item/2095752846?channelCode=30002002",
     "slot_id": "33410",
     "title": "엣지쇼X해피뉴이어🔥겨울 아우터 초특가보장 최대 43%할인",
@@ -218,14 +243,15 @@
    {
     "start": "10:00",
     "end": "10:59",
-    "brand": "",
-    "product": "다시보는 르포엠 9900원~ 전상품 최저가! CJ단독 신상 공개",
-    "price": 0,
-    "link": "https://mlive.cjonstyle.com/m/preview/33610",
+    "brand": "르포엠",
+    "product": "라보엔 케이블 세미 터틀넥 니트",
+    "price": 9900,
+    "link": "https://item.cjonstyle.com/item/2098078819?channelCode=30002002",
     "slot_id": "33610",
     "title": "다시보는 르포엠 9900원~ 전상품 최저가! CJ단독 신상 공개",
     "pgm": "브랜디드 라이브쇼",
-    "pgm_cd": "1130"
+    "pgm_cd": "1130",
+    "category": "여성패션"
    },
    {
     "start": "11:00",
