@@ -2,7 +2,7 @@
  "company": "CJ",
  "channel": "liveshow",
  "month": "2027-01",
- "updated_at": "2026-12-30T07:00:46+09:00",
+ "updated_at": "2026-12-30T12:00:46+09:00",
  "days": {
   "2027-01-01": [
    {
@@ -23,7 +23,7 @@
     "end": "10:19",
     "brand": "지스튜디오",
     "product": "26FW 웜 기모 하이넥 브라티 3종",
-    "price": 99000,
+    "price": 49000,
     "link": "https://item.cjonstyle.com/item/2093668199?channelCode=30002002",
     "slot_id": "33408",
     "title": "🌅신년 첫 방송 지스튜디오 나래랑 쇼핑타임~🎶",
@@ -97,6 +97,44 @@
     "category": "여성패션"
    },
    {
+    "start": "14:00",
+    "end": "14:59",
+    "brand": "프라이(FRYE)",
+    "product": "[최초가299,000] 이태리직수입 스페셜에디션 플랩백",
+    "price": 109100,
+    "link": "https://item.cjonstyle.com/item/2071999822?channelCode=30002002",
+    "slot_id": "33648",
+    "title": "다시보는 스타일나래이션❤️락포트/프라이/오야니 패션잡화 클리어런스전",
+    "pgm": "스타일 나래이션",
+    "pgm_cd": "1116",
+    "category": "잡화·슈즈"
+   },
+   {
+    "start": "17:00",
+    "end": "17:59",
+    "brand": "스튜디오톰보이",
+    "product": "플리스 니트카라 퀼팅 다운점퍼 9166414881",
+    "price": 201040,
+    "link": "https://item.cjonstyle.com/item/2095040178?channelCode=30002002",
+    "slot_id": "33593",
+    "title": "다시보는 스튜디오 톰보이🔥 BEST아이템 어워즈, 득템 찬스!",
+    "pgm": "라이브쇼",
+    "pgm_cd": "1008",
+    "category": "여성패션"
+   },
+   {
+    "start": "18:00",
+    "end": "19:00",
+    "brand": "",
+    "product": "다시보는 세인트제임스 연말 기념 특별 SALE",
+    "price": 0,
+    "link": "https://mlive.cjonstyle.com/m/preview/33595",
+    "slot_id": "33595",
+    "title": "다시보는 세인트제임스 연말 기념 특별 SALE",
+    "pgm": "그루의 비밀 옷장",
+    "pgm_cd": "1140"
+   },
+   {
     "start": "19:00",
     "end": "19:59",
     "brand": "캘빈클라인 스포츠",
@@ -136,6 +174,32 @@
     "category": "가구·침구"
    },
    {
+    "start": "20:00",
+    "end": "20:59",
+    "brand": "바니스뉴욕",
+    "product": "25FW 사이먼 셔링 시스루 점퍼",
+    "price": 69000,
+    "link": "https://item.cjonstyle.com/item/2065077133?channelCode=30002002",
+    "slot_id": "34018",
+    "title": "다시보는🧡바니스뉴욕 르네디피 등 연말 클리어런스",
+    "pgm": "엣지쇼",
+    "pgm_cd": "0223",
+    "category": "여성패션"
+   },
+   {
+    "start": "21:00",
+    "end": "21:59",
+    "brand": "내셔널지오그래픽",
+    "product": "26FW 남여 헤론 U넥 경량 구스다운 점퍼 모음",
+    "price": 126650,
+    "link": "https://item.cjonstyle.com/item/2097283328?channelCode=30002002",
+    "slot_id": "33598",
+    "title": "다시보는🍂내셔널지오그래픽 FW 간절기템 모음",
+    "pgm": "엣지쇼",
+    "pgm_cd": "0223",
+    "category": "스포츠·아웃도어"
+   },
+   {
     "start": "22:00",
     "end": "22:59",
     "brand": "LG전자",
@@ -150,6 +214,19 @@
    }
   ],
   "2027-01-02": [
+   {
+    "start": "09:00",
+    "end": "09:59",
+    "brand": "럭키슈에뜨",
+    "product": "제천벨트 밴드넥 코트 LQCAX26300",
+    "price": 446880,
+    "link": "https://item.cjonstyle.com/item/2091961674?channelCode=30002002",
+    "slot_id": "33600",
+    "title": "다시보는 럭키슈에뜨👗 신상 겨울 코트/패딩 역대 최저가!",
+    "pgm": "라이브쇼",
+    "pgm_cd": "1008",
+    "category": "여성패션"
+   },
    {
     "start": "10:00",
     "end": "10:59",
@@ -190,8 +267,34 @@
     "category": "식품·건강"
    },
    {
+    "start": "11:00",
+    "end": "11:59",
+    "brand": "캘빈클라인 스포츠",
+    "product": "[최신상] 26FW SOMA 벨티드 롱패딩 자켓 여성",
+    "price": 109650,
+    "link": "https://item.cjonstyle.com/item/2095752846?channelCode=30002002",
+    "slot_id": "33653",
+    "title": "다시보는 엣지쇼X해피뉴이어🔥겨울 아우터 초특가보장",
+    "pgm": "엣지쇼",
+    "pgm_cd": "0223",
+    "category": "스포츠·아웃도어"
+   },
+   {
+    "start": "15:00",
+    "end": "15:59",
+    "brand": "프라이(FRYE)",
+    "product": "[최초가299,000] 이태리직수입 스페셜에디션 플랩백",
+    "price": 109100,
+    "link": "https://item.cjonstyle.com/item/2071999822?channelCode=30002002",
+    "slot_id": "33649",
+    "title": "다시보는 스타일나래이션❤️락포트/프라이/오야니 패션잡화 클리어런스전",
+    "pgm": "스타일 나래이션",
+    "pgm_cd": "1116",
+    "category": "잡화·슈즈"
+   },
+   {
     "start": "16:00",
-    "end": "16:59",
+    "end": "17:00",
     "brand": "옥스포드리딩트리",
     "product": "NEW ORT 사운드북 1+~12단계 풀세트 (키퍼펜/그린스파크 포함)",
     "price": 2029000,
@@ -290,7 +393,7 @@
     "price": 265680,
     "link": "https://item.cjonstyle.com/item/2095270872?channelCode=30002002",
     "slot_id": "33614",
-    "title": "다시보는 옷,가방,신발 최대 SALE❤️던스트+오소이+핏플랍+루이까또즈",
+    "title": "다시보는 던스트+루이까또즈 옷,가방 최대 SALE❤️",
     "pgm": "라이브쇼",
     "pgm_cd": "1016",
     "category": "여성패션"
@@ -374,6 +477,19 @@
     "pgm_cd": "1008"
    },
    {
+    "start": "09:15",
+    "end": "10:19",
+    "brand": "지금이야",
+    "product": "24K 순금 999.9 포나인 금테크 골드바 3.75g",
+    "price": 717300,
+    "link": "https://item.cjonstyle.com/item/2040269388?channelCode=30002002",
+    "slot_id": "33444",
+    "title": "끝장세일X신년 골드위크🪙지금이야 골드바/실버바 최저가!",
+    "pgm": "끝장세일",
+    "pgm_cd": "1082",
+    "category": "잡화·슈즈"
+   },
+   {
     "start": "10:00",
     "end": "10:59",
     "brand": "코드모스시매쓰",
@@ -424,6 +540,18 @@
     "category": "여성패션"
    },
    {
+    "start": "11:00",
+    "end": "11:59",
+    "brand": "한상궁김치",
+    "product": "한상궁김치 겉절이 2kg",
+    "price": 12200,
+    "link": "https://item.cjonstyle.com/item/2003424003?channelCode=30002002",
+    "slot_id": "33865",
+    "title": "왔다장보러📢생수+오로바일렌+함박스테이크+손질왕낙지+하남쭈꾸미+하루견과",
+    "pgm": "왔다! 장보러",
+    "pgm_cd": "1120"
+   },
+   {
     "start": "12:00",
     "end": "12:59",
     "brand": "세컨스킨",
@@ -435,6 +563,19 @@
     "pgm": "라이브쇼",
     "pgm_cd": "0213",
     "category": "여성패션"
+   },
+   {
+    "start": "14:00",
+    "end": "15:00",
+    "brand": "다니엘트루스",
+    "product": "오일퍼퓸 10mL 5종 세트",
+    "price": 267000,
+    "link": "https://item.cjonstyle.com/item/2051932494?channelCode=30002002",
+    "slot_id": "33867",
+    "title": "다시보는 겟잇뷰티💖GLOW UP with [다니엘트루스] 앵콜 방송🌸",
+    "pgm": "라이브쇼",
+    "pgm_cd": "1016",
+    "category": "뷰티"
    },
    {
     "start": "15:00",
@@ -517,13 +658,38 @@
     "end": "19:59",
     "brand": "세인트제임스",
     "product": "(20%인하) 봉봉 엘보패치 Bon Bon Elbow Patch 5종",
-    "price": 151300,
+    "price": 169100,
     "link": "https://item.cjonstyle.com/item/2067216947?channelCode=30002002",
     "slot_id": "33454",
     "title": "💕세인트제임스 시즌OFF SALE",
     "pgm": "라이브쇼",
     "pgm_cd": "1016",
     "category": "여성패션"
+   },
+   {
+    "start": "20:00",
+    "end": "20:59",
+    "brand": "피레넥스",
+    "product": "[PYRENEX] JOHN 2 Down Vest BLACK",
+    "price": 679000,
+    "link": "https://item.cjonstyle.com/item/2094176578?channelCode=30002002",
+    "slot_id": "33456",
+    "title": "프랑스 명품 다운 피레넥스/봄부지에 물량확보 ~45% OFF",
+    "pgm": "라이브쇼",
+    "pgm_cd": "0146",
+    "category": "스포츠·아웃도어"
+   },
+   {
+    "start": "20:00",
+    "end": "20:59",
+    "brand": "",
+    "product": "다시보는 잘사는💛 삼성금거래소🏅골드위크 마지막 할인🔥",
+    "price": 0,
+    "link": "https://mlive.cjonstyle.com/m/preview/33874",
+    "slot_id": "33874",
+    "title": "다시보는 잘사는💛 삼성금거래소🏅골드위크 마지막 할인🔥",
+    "pgm": "잘사는 언니들",
+    "pgm_cd": "1028"
    },
    {
     "start": "20:00",

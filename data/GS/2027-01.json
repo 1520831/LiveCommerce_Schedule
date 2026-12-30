@@ -1,0 +1,84 @@
+{
+ "company": "GS",
+ "channel": "shoppy",
+ "month": "2027-01",
+ "updated_at": "2026-12-30T12:01:18+09:00",
+ "days": {
+  "2027-01-01": [
+   {
+    "start": "09:00",
+    "end": "09:59",
+    "brand": "쏘울",
+    "product": "26FW 로얄 캐시울100 인타샤 니트 [런칭 가격 99,900원]",
+    "price": 49900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1133552008",
+    "slot_id": "50079",
+    "pgm": "[쏘울] 방송중 최대 할인! 최대 44% 할인!"
+   },
+   {
+    "start": "11:00",
+    "end": "11:59",
+    "brand": "제이슨우",
+    "product": "26FW Charlize 울 핸드메이드 체크 코트 (3 COLORS) [런칭 가격 199,900원]",
+    "price": 159900,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1130819777",
+    "slot_id": "50082",
+    "pgm": "[제이슨우] 새해맞이 최대 43% 할인 단독전!"
+   }
+  ],
+  "2027-01-02": [
+   {
+    "start": "21:00",
+    "end": "21:59",
+    "brand": "",
+    "product": "경주 코오롱 호텍 숙박권",
+    "price": 0,
+    "link": "https://m.gsshop.com/shop/mobileLive/pgm?pgmId=50111",
+    "slot_id": "50111",
+    "pgm": "경주 코오롱 호텍 숙박권"
+   }
+  ],
+  "2027-01-03": [
+   {
+    "start": "10:00",
+    "end": "10:59",
+    "brand": "",
+    "product": "NEW 웰라쥬 히알루론산 동결건조 캡슐 앰플 시즌4 최신상",
+    "price": 289000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1097069943",
+    "slot_id": "50118",
+    "pgm": "웰라쥬 앰플"
+   },
+   {
+    "start": "11:00",
+    "end": "11:59",
+    "brand": "마데카",
+    "product": "[2027NEW] 최신상 센텔리안24 마데카크림 콜라겐 파워리프팅 대용량 7통",
+    "price": 89000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1143859615",
+    "slot_id": "50120",
+    "pgm": "[마데카] 시즌9 콜라겐 포함 최신상 크림 최초공개!"
+   },
+   {
+    "start": "19:00",
+    "end": "19:59",
+    "brand": "아티잔",
+    "product": "멀티 포켓 엠보 사각 싱크볼 + 멀티 폭포 4way 수전(추가구성)엠보 배수구 커버/와이어바스켓/수세미망 무료시공",
+    "price": 1350000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1138338534",
+    "slot_id": "50129",
+    "pgm": "[아티잔] 멀티포켓 사각 싱크볼+4WAY수전 특가"
+   },
+   {
+    "start": "20:00",
+    "end": "20:59",
+    "brand": "LG노트북",
+    "product": "LG그램14 Ai 새상품 15세대 울트라5+16G+SSD512 14형 윈도우11 탑재 노트북",
+    "price": 1620000,
+    "link": "https://m.gsshop.com/prd/prd.gs?prdid=1144332290",
+    "slot_id": "50131",
+    "pgm": "[LG노트북] 리퍼제품! 방송중10만원 할인+그썬혜택!"
+   }
+  ]
+ }
+}

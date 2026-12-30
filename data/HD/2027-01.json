@@ -2,7 +2,7 @@
  "company": "HD",
  "channel": "showra",
  "month": "2027-01",
- "updated_at": "2026-12-30T07:00:39+09:00",
+ "updated_at": "2026-12-30T12:00:39+09:00",
  "days": {
   "2027-01-01": [
    {
@@ -82,6 +82,25 @@
     "pgm": "[한민금거래소] 금 (패션잡화)"
    },
    {
+    "start": "15:00",
+    "end": "15:59",
+    "brand": "밋앤밀",
+    "product": "장흥 산지직송 찰 매생이 3적 (한 적 320-350g 내외)",
+    "price": 18400,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2226432992",
+    "slot_id": "202701016003",
+    "items": [
+     {
+      "brand": "밋앤밀",
+      "product": "장흥 산지직송 찰 매생이 3적 (한 적 320-350g 내외)",
+      "price": 18400,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2226432992"
+     }
+    ],
+    "title": "[밋앤밀] 산지직송 장흥 매생이 론칭 특별가!",
+    "pgm": "[잭슨코리아] 수산물 (식품4)"
+   },
+   {
     "start": "16:00",
     "end": "17:59",
     "brand": "버버리",
@@ -139,6 +158,25 @@
     "pgm": "[히말라야] 수분크림 (뷰티1)"
    },
    {
+    "start": "21:00",
+    "end": "21:59",
+    "brand": "삼성",
+    "product": "[삼성전자] Mini LED AI TV 85형 [KU85MH80AFXKR]",
+    "price": 3690000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2260446644",
+    "slot_id": "202701016013",
+    "items": [
+     {
+      "brand": "삼성",
+      "product": "[삼성전자] Mini LED AI TV 85형 [KU85MH80AFXKR]",
+      "price": 3690000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2260446644"
+     }
+    ],
+    "title": "[삼성] 905L 냉장고 + 키친핏 김치냉장고",
+    "pgm": "[재방] 삼성특별전 (가전)"
+   },
+   {
     "start": "22:00",
     "end": "22:59",
     "brand": "테팔",
@@ -194,7 +232,7 @@
       "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2259753505"
      }
     ],
-    "title": "[노블리타] 2026 마지막 방송! 연말결산 핫딜가",
+    "title": "[노블리타] 연말결산 핫딜가",
     "pgm": "[재방] 노블리타 (노블레스)"
    },
    {
@@ -217,6 +255,25 @@
     "pgm": "현명쇼(노블레스)"
    },
    {
+    "start": "11:00",
+    "end": "11:59",
+    "brand": "똘똘한쇼",
+    "product": "한상궁 소곱창전골 1팩+한입양념구이 1팩",
+    "price": 25900,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258043324",
+    "slot_id": "202701026012",
+    "items": [
+     {
+      "brand": "똘똘한쇼",
+      "product": "한상궁 소곱창전골 1팩+한입양념구이 1팩",
+      "price": 25900,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258043324"
+     }
+    ],
+    "title": "추운날 생각나는, 소곱창전골🥘",
+    "pgm": "[브랜아크] 소곱창 전골 (일반식품1)"
+   },
+   {
     "start": "13:00",
     "end": "13:59",
     "brand": "누캐시미어",
@@ -234,6 +291,44 @@
     ],
     "title": "[현대쇼룸] 누캐시미어X로얄메르X에바큐브 연말 결산전",
     "pgm": "[재방] 현대쇼룸 (패션)"
+   },
+   {
+    "start": "16:00",
+    "end": "17:59",
+    "brand": "버버리",
+    "product": "켄트 롱 다운 패딩(8131875)",
+    "price": 2499000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2252370968",
+    "slot_id": "202701026009",
+    "items": [
+     {
+      "brand": "버버리",
+      "product": "켄트 롱 다운 패딩(8131875)",
+      "price": 2499000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2252370968"
+     }
+    ],
+    "title": "[현명쇼] 버버리 롱 패딩 50만▼ 연말특집찬스▶곧종료",
+    "pgm": "[재방] 현명쇼 (노블레스팀)"
+   },
+   {
+    "start": "19:00",
+    "end": "19:59",
+    "brand": "삼성",
+    "product": "[삼성전자] Mini LED AI TV 85형 [KU85MH80AFXKR]",
+    "price": 3690000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2260446644",
+    "slot_id": "202701026014",
+    "items": [
+     {
+      "brand": "삼성",
+      "product": "[삼성전자] Mini LED AI TV 85형 [KU85MH80AFXKR]",
+      "price": 3690000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2260446644"
+     }
+    ],
+    "title": "[삼성] 905L 냉장고 + 키친핏 김치냉장고",
+    "pgm": "[재방] 삼성특별전 (가전)"
    },
    {
     "start": "21:00",
@@ -276,6 +371,25 @@
   ],
   "2027-01-03": [
    {
+    "start": "00:00",
+    "end": "00:59",
+    "brand": "머티리얼랩",
+    "product": "[JAPAN FABRIC] 머티리얼랩 26FW 다이이치 DICROS® 다운 패딩",
+    "price": 299000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2252532766",
+    "slot_id": "202701036011",
+    "items": [
+     {
+      "brand": "머티리얼랩",
+      "product": "[JAPAN FABRIC] 머티리얼랩 26FW 다이이치 DICROS® 다운 패딩",
+      "price": 299000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2252532766"
+     }
+    ],
+    "title": "머티리얼랩 26FW 최신상만 모아 최대 10만원 쿠폰!",
+    "pgm": "[재방] 머티리얼랩 (패션Lab)"
+   },
+   {
     "start": "07:00",
     "end": "07:59",
     "brand": "스텔라밀라노",
@@ -291,8 +405,46 @@
       "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2259753505"
      }
     ],
-    "title": "[노블리타] 2026 마지막 방송! 연말결산 핫딜가",
+    "title": "[노블리타] 연말결산 핫딜가",
     "pgm": "[재방] 노블리타 (노블레스)"
+   },
+   {
+    "start": "08:00",
+    "end": "09:59",
+    "brand": "버버리",
+    "product": "후디드 벨트 롱 다운 패딩(81052081)",
+    "price": 2289000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2257709324",
+    "slot_id": "202701036012",
+    "items": [
+     {
+      "brand": "버버리",
+      "product": "후디드 벨트 롱 다운 패딩(81052081)",
+      "price": 2289000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2257709324"
+     }
+    ],
+    "title": "[현명쇼] 버버리 캐시미어 머플러 10만▼ 30점한정",
+    "pgm": "[재방] 현명쇼 (노블레스팀)"
+   },
+   {
+    "start": "10:00",
+    "end": "10:59",
+    "brand": "오키뷰티",
+    "product": "흑진주 흑효모 미스트 에센스 1개 80ml",
+    "price": 27000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2252252860",
+    "slot_id": "202701036018",
+    "items": [
+     {
+      "brand": "오키뷰티",
+      "product": "흑진주 흑효모 미스트 에센스 1개 80ml",
+      "price": 27000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2252252860"
+     }
+    ],
+    "title": "오키뷰티🤍 최강희PICK 흑진주 스킨케어 대공개",
+    "pgm": "[오키뷰티] 기초화장품 (뷰티1)"
    },
    {
     "start": "11:00",
@@ -388,6 +540,25 @@
     ],
     "title": "[휴롬] 착즙기 오늘만 몰래 준비한 역대급 특별가!🤫",
     "pgm": "[재방] 휴롬 착즙기 (가전)"
+   },
+   {
+    "start": "17:00",
+    "end": "17:59",
+    "brand": "버버리",
+    "product": "벨티드 구스 패딩코트(8110310)",
+    "price": 2299000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2242208595",
+    "slot_id": "202701036015",
+    "items": [
+     {
+      "brand": "버버리",
+      "product": "벨티드 구스 패딩코트(8110310)",
+      "price": 2299000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2242208595"
+     }
+    ],
+    "title": "[명품특별전] 막스마라 롱 패딩 30만▼ 선착순",
+    "pgm": "[재방] 명품특별전 (노블레스)"
    },
    {
     "start": "19:00",
@@ -487,25 +658,6 @@
     "pgm": "백화점 프리오픈쇼(멀티커머스)"
    },
    {
-    "start": "09:00",
-    "end": "09:59",
-    "brand": "비너스",
-    "product": "벨로아 가디건 홈웨어 세트 (VEVW104W) (VEPW104W) W104",
-    "price": 140000,
-    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258118475",
-    "slot_id": "202701046003",
-    "items": [
-     {
-      "brand": "비너스",
-      "product": "벨로아 가디건 홈웨어 세트 (VEVW104W) (VEPW104W) W104",
-      "price": 140000,
-      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2258118475"
-     }
-    ],
-    "title": "새해엔 새 속옷! 비너스 2027 첫 쇼라 특별가❤️",
-    "pgm": "백화점 프리오픈쇼(멀티커머스)"
-   },
-   {
     "start": "11:00",
     "end": "11:59",
     "brand": "스텔라밀라노",
@@ -547,20 +699,39 @@
     "start": "14:00",
     "end": "14:59",
     "brand": "골드앤",
-    "product": "24K 순금 심플 플라워 귀걸이_0.26g",
-    "price": 84400,
-    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2204378177",
+    "product": "24K 순금 프레스 골드바 3.75g",
+    "price": 859700,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2260583630",
     "slot_id": "202701046008",
     "items": [
      {
       "brand": "골드앤",
-      "product": "24K 순금 심플 플라워 귀걸이_0.26g",
-      "price": 84400,
-      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2204378177"
+      "product": "24K 순금 프레스 골드바 3.75g",
+      "price": 859700,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2260583630"
      }
     ],
     "title": "[골드앤] 2027 새해 첫 금빛 선물",
     "pgm": "[골드앤] 주얼리 (패션잡화)"
+   },
+   {
+    "start": "19:00",
+    "end": "19:59",
+    "brand": "옹쌔므옹땜",
+    "product": "오여신 1박스",
+    "price": 119000,
+    "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2250853060",
+    "slot_id": "202701046012",
+    "items": [
+     {
+      "brand": "옹쌔므옹땜",
+      "product": "오여신 1박스",
+      "price": 119000,
+      "link": "https://www.hmall.com/md/pda/itemPtc?slitmCd=2250853060"
+     }
+    ],
+    "title": "<오여신>간&체지방이 걱정이라면 클릭",
+    "pgm": "[버킷그램] 건강기능식품 (뷰티1)"
    }
   ]
  }
