@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-30T08:40:12+09:00",
+ "generated_at": "2026-12-30T09:00:12+09:00",
  "today": "2026-12-30",
  "dates": [
   "2026-12-29",
@@ -1961,7 +1961,7 @@ window.SCHEDULE = {
      "pgm": "라이브쇼",
      "pgm_cd": "0216",
      "category": "여성패션",
-     "hot": 4
+     "hot": 1
     },
     {
      "start": "08:00",
@@ -3688,7 +3688,7 @@ window.SCHEDULE = {
      "link": "https://m.gsshop.com/prd/prd.gs?prdid=1116797759",
      "slot_id": "50058",
      "pgm": "[스케쳐스] 연말결산 특집! 방송 최저가 찬스!",
-     "hot": 1
+     "hot": 4
     },
     {
      "start": "09:00",
@@ -6786,8 +6786,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크",
-     "hot": 8
+     "category": "테크"
     },
     {
      "start": "03:00",
@@ -6902,7 +6901,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 6
+     "hot": 9
     },
     {
      "start": "08:00",
@@ -7020,7 +7019,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크"
+     "category": "테크",
+     "hot": 8
     },
     {
      "start": "09:30",
@@ -17290,7 +17290,8 @@ window.SCHEDULE = {
      "slot_id": "63127",
      "pgm": "마미케어 들깨크림 ~79%",
      "title": "전구매고객 들깨 마스크팩",
-     "category": "뷰티"
+     "category": "뷰티",
+     "hot": 6
     },
     {
      "start": "08:30",
@@ -18239,8 +18240,8 @@ window.SCHEDULE = {
    "2026-12-29",
    "2026-12-30"
   ],
-  "matched": 10,
-  "unmatched": 8
+  "matched": 11,
+  "unmatched": 7
  },
  "fixed": {
   "rows": [
