@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-30T09:20:15+09:00",
+ "generated_at": "2026-12-30T09:40:11+09:00",
  "today": "2026-12-30",
  "dates": [
   "2026-12-29",
@@ -1988,7 +1988,7 @@ window.SCHEDULE = {
      "pgm": "맘만하니",
      "pgm_cd": "0099",
      "category": "잡화·슈즈",
-     "hot": 8
+     "hot": 6
     },
     {
      "start": "09:00",
@@ -2001,7 +2001,8 @@ window.SCHEDULE = {
      "title": "다시보는 겨울 옷 쇼핑은 여기서✨보르고세시아/드베로타/M12 최저가 혜택",
      "pgm": "라이브쇼",
      "pgm_cd": "0146",
-     "category": "여성패션"
+     "category": "여성패션",
+     "hot": 9
     },
     {
      "start": "10:00",
@@ -6980,8 +6981,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크",
-     "hot": 10
+     "category": "테크"
     },
     {
      "start": "08:00",
@@ -7020,7 +7020,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크"
+     "category": "테크",
+     "hot": 10
     },
     {
      "start": "09:30",
@@ -17291,7 +17292,7 @@ window.SCHEDULE = {
      "pgm": "마미케어 들깨크림 ~79%",
      "title": "전구매고객 들깨 마스크팩",
      "category": "뷰티",
-     "hot": 7
+     "hot": 5
     },
     {
      "start": "08:30",
@@ -18240,8 +18241,8 @@ window.SCHEDULE = {
    "2026-12-29",
    "2026-12-30"
   ],
-  "matched": 11,
-  "unmatched": 7
+  "matched": 12,
+  "unmatched": 6
  },
  "fixed": {
   "rows": [
