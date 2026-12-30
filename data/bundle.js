@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-30T10:00:11+09:00",
+ "generated_at": "2026-12-30T10:20:10+09:00",
  "today": "2026-12-30",
  "dates": [
   "2026-12-29",
@@ -1988,7 +1988,7 @@ window.SCHEDULE = {
      "pgm": "맘만하니",
      "pgm_cd": "0099",
      "category": "잡화·슈즈",
-     "hot": 5
+     "hot": 8
     },
     {
      "start": "09:00",
@@ -2001,8 +2001,7 @@ window.SCHEDULE = {
      "title": "다시보는 겨울 옷 쇼핑은 여기서✨보르고세시아/드베로타/M12 최저가 혜택",
      "pgm": "라이브쇼",
      "pgm_cd": "0146",
-     "category": "여성패션",
-     "hot": 7
+     "category": "여성패션"
     },
     {
      "start": "10:00",
@@ -2014,7 +2013,8 @@ window.SCHEDULE = {
      "slot_id": "33399",
      "title": "[맘만하니] 켈리맘 출연, 노부영 연말 총결산!🎉 역대급 사은품 구성❤",
      "pgm": "맘만하니",
-     "pgm_cd": "1100"
+     "pgm_cd": "1100",
+     "hot": 6
     },
     {
      "start": "10:00",
@@ -7020,8 +7020,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크",
-     "hot": 10
+     "category": "테크"
     },
     {
      "start": "09:30",
@@ -7219,7 +7218,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "라이프"
+     "category": "라이프",
+     "hot": 7
     },
     {
      "start": "10:00",
@@ -7355,7 +7355,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "라이프"
+     "category": "라이프",
+     "hot": 9
     },
     {
      "start": "10:00",
@@ -7434,7 +7435,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크"
+     "category": "테크",
+     "hot": 5
     },
     {
      "start": "10:00",
@@ -17292,7 +17294,7 @@ window.SCHEDULE = {
      "pgm": "마미케어 들깨크림 ~79%",
      "title": "전구매고객 들깨 마스크팩",
      "category": "뷰티",
-     "hot": 6
+     "hot": 10
     },
     {
      "start": "08:30",
@@ -18241,8 +18243,8 @@ window.SCHEDULE = {
    "2026-12-29",
    "2026-12-30"
   ],
-  "matched": 12,
-  "unmatched": 6
+  "matched": 14,
+  "unmatched": 4
  },
  "fixed": {
   "rows": [
