@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-30T11:00:14+09:00",
+ "generated_at": "2026-12-30T11:20:12+09:00",
  "today": "2026-12-30",
  "dates": [
   "2026-12-29",
@@ -3689,7 +3689,7 @@ window.SCHEDULE = {
      "link": "https://m.gsshop.com/prd/prd.gs?prdid=1116797759",
      "slot_id": "50058",
      "pgm": "[스케쳐스] 연말결산 특집! 방송 최저가 찬스!",
-     "hot": 7
+     "hot": 9
     },
     {
      "start": "09:00",
@@ -7218,7 +7218,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "라이프",
-     "hot": 5
+     "hot": 6
     },
     {
      "start": "10:00",
@@ -7355,7 +7355,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "라이프",
-     "hot": 8
+     "hot": 7
     },
     {
      "start": "10:00",
@@ -7777,7 +7777,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 9
+     "hot": 5
     },
     {
      "start": "10:30",
