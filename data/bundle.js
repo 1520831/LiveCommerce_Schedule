@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-30T09:40:11+09:00",
+ "generated_at": "2026-12-30T10:00:11+09:00",
  "today": "2026-12-30",
  "dates": [
   "2026-12-29",
@@ -1988,7 +1988,7 @@ window.SCHEDULE = {
      "pgm": "맘만하니",
      "pgm_cd": "0099",
      "category": "잡화·슈즈",
-     "hot": 6
+     "hot": 5
     },
     {
      "start": "09:00",
@@ -2002,7 +2002,7 @@ window.SCHEDULE = {
      "pgm": "라이브쇼",
      "pgm_cd": "0146",
      "category": "여성패션",
-     "hot": 9
+     "hot": 7
     },
     {
      "start": "10:00",
@@ -17292,7 +17292,7 @@ window.SCHEDULE = {
      "pgm": "마미케어 들깨크림 ~79%",
      "title": "전구매고객 들깨 마스크팩",
      "category": "뷰티",
-     "hot": 5
+     "hot": 6
     },
     {
      "start": "08:30",
