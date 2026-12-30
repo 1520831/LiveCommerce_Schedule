@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-30T09:00:12+09:00",
+ "generated_at": "2026-12-30T09:20:15+09:00",
  "today": "2026-12-30",
  "dates": [
   "2026-12-29",
@@ -1987,7 +1987,8 @@ window.SCHEDULE = {
      "title": "다시보는 맘만하니Ⅹ어그☃️아이와 커플템 강추!🧸",
      "pgm": "맘만하니",
      "pgm_cd": "0099",
-     "category": "잡화·슈즈"
+     "category": "잡화·슈즈",
+     "hot": 8
     },
     {
      "start": "09:00",
@@ -6900,8 +6901,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크",
-     "hot": 9
+     "category": "테크"
     },
     {
      "start": "08:00",
@@ -6980,7 +6980,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크"
+     "category": "테크",
+     "hot": 10
     },
     {
      "start": "08:00",
@@ -7019,8 +7020,7 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크",
-     "hot": 8
+     "category": "테크"
     },
     {
      "start": "09:30",
@@ -17291,7 +17291,7 @@ window.SCHEDULE = {
      "pgm": "마미케어 들깨크림 ~79%",
      "title": "전구매고객 들깨 마스크팩",
      "category": "뷰티",
-     "hot": 6
+     "hot": 7
     },
     {
      "start": "08:30",
