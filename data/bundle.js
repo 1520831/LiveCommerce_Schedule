@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "generated_at": "2026-12-30T10:40:08+09:00",
+ "generated_at": "2026-12-30T11:00:14+09:00",
  "today": "2026-12-30",
  "dates": [
   "2026-12-29",
@@ -457,7 +457,7 @@ window.SCHEDULE = {
      ],
      "title": "[라코스테우먼] 겨울 컬렉션 시즌오프 최대 44%▼",
      "pgm": "백화점 프리오픈쇼(멀티커머스)",
-     "hot": 2
+     "hot": 4
     },
     {
      "start": "09:00",
@@ -1987,8 +1987,7 @@ window.SCHEDULE = {
      "title": "다시보는 맘만하니Ⅹ어그☃️아이와 커플템 강추!🧸",
      "pgm": "맘만하니",
      "pgm_cd": "0099",
-     "category": "잡화·슈즈",
-     "hot": 10
+     "category": "잡화·슈즈"
     },
     {
      "start": "09:00",
@@ -2014,7 +2013,7 @@ window.SCHEDULE = {
      "title": "[맘만하니] 켈리맘 출연, 노부영 연말 총결산!🎉 역대급 사은품 구성❤",
      "pgm": "맘만하니",
      "pgm_cd": "1100",
-     "hot": 6
+     "hot": 3
     },
     {
      "start": "10:00",
@@ -3690,7 +3689,7 @@ window.SCHEDULE = {
      "link": "https://m.gsshop.com/prd/prd.gs?prdid=1116797759",
      "slot_id": "50058",
      "pgm": "[스케쳐스] 연말결산 특집! 방송 최저가 찬스!",
-     "hot": 5
+     "hot": 7
     },
     {
      "start": "09:00",
@@ -7219,7 +7218,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "라이프",
-     "hot": 7
+     "hot": 5
     },
     {
      "start": "10:00",
@@ -7436,7 +7435,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "테크",
-     "hot": 3
+     "hot": 2
     },
     {
      "start": "10:00",
@@ -7550,7 +7549,7 @@ window.SCHEDULE = {
       {}
      ],
      "category": "푸드",
-     "hot": 9
+     "hot": 10
     },
     {
      "start": "10:00",
@@ -7777,7 +7776,8 @@ window.SCHEDULE = {
       {},
       {}
      ],
-     "category": "테크"
+     "category": "테크",
+     "hot": 9
     },
     {
      "start": "10:30",
